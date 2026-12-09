@@ -3,13 +3,13 @@ const normalizeName = s => String(s||'').normalize('NFD').replace(/[\u0300-\u036
 const collectiveLabels = new Set(['LFI','Groupe LFI','LFI / équipe Mélenchon','Les Écologistes']);
 export async function load(){
   const data=Object.fromEntries(await Promise.all(names.map(async n=>{
-    const response=await fetch(new URL('../data/'+n+'.json',import.meta.url));
+    const response=await fetch(new URL('../data/'+n+'.json',import.meta.url),{cache:'no-store'});
     if(!response.ok)throw Error(n+' : '+response.status);
     const rows=await response.json();
     if(!Array.isArray(rows))throw Error(n+' doit être un tableau');
     return [n,rows];
   })));
-  const response=await fetch(new URL('../data/updates/corpus_20261209.json',import.meta.url));
+  const response=await fetch(new URL('../data/updates/corpus_20261209.json',import.meta.url),{cache:'no-store'});
   if(!response.ok)throw Error('Corpus 100 ressources : '+response.status);
   const corpus=await response.json();
   if(!Array.isArray(corpus.audit)||corpus.audit.length!==100 || !Array.isArray(corpus.positions))throw Error('Corpus Curebot incomplet');
