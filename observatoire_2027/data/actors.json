@@ -1808,5 +1808,50 @@
       }
     ],
     "status": "à vérifier"
+  },
+  {
+    "id": "la-france-humaniste-dominique-de-villepin",
+    "party_id": "la-france-humaniste",
+    "name": "Dominique de Villepin",
+    "role": "Fondateur et candidat à la présidentielle",
+    "bio": "Direction politique ; aucun référent énergie identifié dans la source officielle consultée.",
+    "source_ids": [
+      "lfh-officiel-20261209"
+    ],
+    "status": "Fonction documentée par source officielle"
+  },
+  {
+    "id": "nouvelle-energie-david-lisnard",
+    "party_id": "nouvelle-energie",
+    "name": "David Lisnard",
+    "role": "Président ; porte les propositions industrielles et énergétiques",
+    "bio": "Intervention devant France Industrie le 2 décembre 2026.",
+    "source_ids": [
+      "ne-equipe-20261209",
+      "ne-industrie-20261204"
+    ],
+    "status": "Fonction documentée par source officielle"
+  },
+  {
+    "id": "nouvelle-energie-herve-novelli",
+    "party_id": "nouvelle-energie",
+    "name": "Hervé Novelli",
+    "role": "Coordinateur du projet",
+    "bio": "Responsabilité programmatique générale, non spécifique à l’énergie.",
+    "source_ids": [
+      "ne-equipe-20261209"
+    ],
+    "status": "Fonction documentée par source officielle"
+  },
+  {
+    "id": "nouvelle-energie-michel-cavargini",
+    "party_id": "nouvelle-energie",
+    "name": "Michel Cavargini",
+    "role": "Responsable du projet et des groupes de travail",
+    "bio": "Responsabilité programmatique générale, non spécifique à l’énergie.",
+    "source_ids": [
+      "ne-equipe-20261209"
+    ],
+    "status": "Fonction documentée par source officielle"
   }
 ]
