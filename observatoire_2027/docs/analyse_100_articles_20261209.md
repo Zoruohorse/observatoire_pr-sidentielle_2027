@@ -8,7 +8,7 @@ Export Curebot analysé : **100 ressources** ; **69 prises de position catalogu�
 - La présence d’un verbatim indique une correspondance textuelle exacte dans le contenu fourni (ou le titre), sans valider la fidélité des transcriptions externes.
 - Verbatims retrouvés : **33** ; expressions recoupées directement sur des sources primaires publiques : **9**, dont cinq mesures du programme officiel 2027 de LFI. Les extraits de presse non vérifiés auprès de l'orateur restent qualifiés comme tels.
 - Les cellules longues (32 767 caractères) sont tronquées à la limite du tableur : la lecture porte sur le texte réellement présent, pas sur un contenu au-delà de cette limite.
-- Les colonnes de dates séparent la date de collecte de la date d’expression ; une date inconnue n’est pas remplacée par une date de collecte.
+- Les colonnes de dates distinguent la date d’expression explicitement connue et la date d’extraction. En l’absence de date explicite, l’extraction sert de date **présumée**, sans être présentée comme une déclaration datée de manière certaine.
 - Les regroupements PS–Place publique / LFI–Écologistes sont des portes d’entrée ; l’organisation d’origine reste conservée.
 - Les extraits de médias ont une fiabilité inférieure aux communiqués originaux pour la qualification des mots exacts de l’orateur.
 
@@ -170,7 +170,7 @@ Références : cb-3a4081b9-35dc-4969-9a9f-155cedf927f9, cb-09772697-df3b-4f5c-8f
 - Aucune conservation du premier jet de 28 positions : les identifiants sont remplacés et non dupliqués.
 - Source = référence bibliographique ; expression = affirmation attribuée à un acteur ; analyse = interprétation et conséquences possibles, explicitement distinguées des faits.
 - Les `status: pending` ne doivent pas être interprétés comme des validations des propos ni comme des programmes officiels de coalition.
-- La date de collecte Curebot `found_at` ne fait pas foi comme date de déclaration ou de publication.
+- La date de collecte Curebot `found_at` ne prouve pas une date de déclaration ou de publication : elle sert seulement de **date de substitution présumée** dans la chronologie, conformément à la méthode retenue.
 - Le texte n'étant disponible dans l'export que jusqu'à la limite d'une cellule XLSX, les transcriptions longues ne permettent pas de conclure à l'exhaustivité de l'enregistrement original.
 - Toute nouvelle importation nécessite une comparaison des identifiants de sources, des événements, des acteurs et des propositions déjà présents, puis le contrôle automatique `python observatoire_2027/scripts/validate.py`.
 
