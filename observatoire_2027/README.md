@@ -67,3 +67,16 @@ Le dépôt et les pages GitHub publics **ne constituent pas un hébergement inte
 - **3 thématiques supplémentaires** : IA et souveraineté numérique, Hydrogène et électrolyse, Ressources en eau.
 - **Référents de campagne** : précisions sur les responsabilités RN Industrie/Énergie et Transports, équipe-programme Attal et relais écologiques LR, sous réserve de vérification individuelle si le rôle repose sur une source de presse plutôt qu'une communication officielle.
 - **Limite méthodologique** : six cellules étaient au plafond Excel de 32 767 caractères. Les analyses portent sur la totalité des données reçues, mais pas nécessairement sur l'intégralité des publications originales.
+
+## Quatrième Smartfolder (9 décembre 2026)
+
+- **95 lignes lues et qualifiées** ; **49 URL déjà intégrées** à un lot précédent, **42 nouvelles références publiques** issues de l'export, quatre liens internes ou miroirs renvoyant aux originaux déjà catalogués et une source parlementaire primaire complémentaire.
+- **32 nouvelles expressions distinctes**, dont 22 extraits littéraux du fichier, **10 analyses**, **6 hypothèses RTE**, **5 signaux**. Total : **328 lignes auditées, 185 expressions et 50 analyses**.
+- Le moteur charge `data/updates/corpus_20261209_04.json` sans remplacer les anciens lots. Les reprises d'une même déclaration et les sources préexistantes ne multiplient pas les positions.
+- **Influence** : six relations organisationnelles ou de co-signature explicitement sourcées (campagne RN, projet Attal, équipe Retailleau, amendement Davi–Belluco). Elles ne démontrent ni une influence effective ni une adhésion du candidat à chaque mesure.
+- **Datation recoupée** : question écrite n°15564 de Clémence Guetté publiée le 2 juin 2026, réponse gouvernementale du 8 décembre 2026 ; amendement CS1239 déposé le 20 mars 2025 et rejeté le 26 mars 2025, sans le présenter comme décision applicable ou expression nouvelle de 2026.
+- **Source historique** : l'amendement officiel peut être consulté sur le site de l'Assemblée nationale ; la note d'édition Curebot et le miroir de revue de presse ne sont pas publiés.
+- **Limite de lecture** : sept cellules atteignent le plafond de 32 767 caractères d’Excel. Les textes originaux peuvent donc dépasser la matière réellement analysable.
+- **Audit complet** : [documentation du quatrième Smartfolder](docs/analyse_95_articles_lot4_20261209.md).
+
+La navigation « Sources » et « Implications RTE » reste masquée mais leurs données sont conservées et accessibles sur les fiches et dans le dépôt. La catégorie Influence présente uniquement des relations dont la source publique est conservée.
