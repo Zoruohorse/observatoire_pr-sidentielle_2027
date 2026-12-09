@@ -1,0 +1,3121 @@
+{
+  "generated_at": "2026-12-09",
+  "batch": "Smartfolder - Présidentielle - Energie - 2.xlsx",
+  "input_rows": 33,
+  "audit": [
+    {
+      "row": 2,
+      "resource_id": "24190a8e-37b0-4cce-8a6b-611976c87fae",
+      "title": "Présidentielle 2027 : l’énergie, nouveau champ de bataille ?",
+      "url": "https://www.gazdaujourdhui.fr/presidentielle-2027-lenergie-nouveau-champ-de-bataille/",
+      "source_id": "cb2-24190a8e-37b0-4cce-8a6b-611976c87fae",
+      "found_at": "2026-07-10T07:48:25.238254",
+      "content_chars": 1341,
+      "category": "analyse-contextuelle",
+      "event_group": "contexte-energie",
+      "decision": "Extrait payant limité : aperçu journalistique, pas de proposition attribuable avec sûreté.",
+      "historical": false,
+      "date_documentee": null,
+      "date_from_extraction": true,
+      "expression_count": 0,
+      "linked_expression_ids": [],
+      "linked_count": 0,
+      "is_reviewed": true
+    },
+    {
+      "row": 3,
+      "resource_id": "8506620f-cc8e-4486-9895-108595203d2e",
+      "title": "\"Elle est pour l’assistanat\" : Bruno Retailleau attaque Marine Le Pen dès l’annonce de sa candidature",
+      "url": "https://www.midilibre.fr/2026/07/09/elle-est-pour-lassistanat-bruno-retailleau-attaque-marine-le-pen-des-lannonce-de-sa-candidature-13461671.php",
+      "source_id": "cb2-8506620f-cc8e-4486-9895-108595203d2e",
+      "found_at": "2026-07-09T17:25:50.035330",
+      "content_chars": 2988,
+      "category": "contexte-politique",
+      "event_group": "droite-divergences",
+      "decision": "Accusations de variations programmatiques non détaillées ; pas de nouvelle position nucléaire attribuable.",
+      "historical": false,
+      "date_documentee": "2026-07-08",
+      "date_from_extraction": false,
+      "expression_count": 0,
+      "linked_expression_ids": [],
+      "linked_count": 0,
+      "is_reviewed": true
+    },
+    {
+      "row": 4,
+      "resource_id": "c37dfe6e-4923-44e4-ac4a-ddee761b5f96",
+      "title": "Fabien Roussel réélu sans surprise à la tête du PCF par 70% des voix, bientôt candidat à la présidentielle",
+      "url": "https://france3-regions.franceinfo.fr/hauts-de-france/nord-0/lille/fabien-roussel-reelu-sans-surprise-a-la-tete-du-pcf-par-70-des-voix-bientot-candidat-a-la-presidentielle-3381652.html",
+      "source_id": "cb2-c37dfe6e-4923-44e4-ac4a-ddee761b5f96",
+      "found_at": "2026-07-05T17:35:49.663813",
+      "content_chars": 4592,
+      "category": "etat-major-et-programme",
+      "event_group": "pcf-juillet-2026",
+      "decision": "Roussel réélu le 5 juillet ; mix nucléaire/EnR et réindustrialisation confirmés par entretien du 2 juillet, regroupement des preuves.",
+      "historical": false,
+      "date_documentee": "2026-07-05",
+      "date_from_extraction": false,
+      "expression_count": 1,
+      "linked_expression_ids": [
+        "cb2-expr-005-1"
+      ],
+      "linked_count": 1,
+      "is_reviewed": true
+    },
+    {
+      "row": 5,
+      "resource_id": "deb7ad07-e04e-4217-af92-1f07d0a79afa",
+      "title": "Présidentielle 2027 : « Si nous sommes candidats, nous devons aller jusqu’au bout », estime Fabien Roussel",
+      "url": "https://www.humanite.fr/politique/fabien-roussel/presidentielle-2027-si-nous-sommes-candidats-nous-devons-aller-jusquau-bout-estime-fabien-roussel",
+      "source_id": "cb2-deb7ad07-e04e-4217-af92-1f07d0a79afa",
+      "found_at": "2026-07-02T17:37:18.896066",
+      "content_chars": 2225,
+      "category": "expression-politique",
+      "event_group": "pcf-juillet-2026",
+      "decision": "Trois propositions propres à Fabien Roussel : mix énergétique, pôle public, rénovation et prix.",
+      "historical": false,
+      "date_documentee": null,
+      "date_from_extraction": true,
+      "expression_count": 3,
+      "linked_expression_ids": [
+        "cb2-expr-005-1",
+        "cb2-expr-005-2",
+        "cb2-expr-005-3"
+      ],
+      "linked_count": 3,
+      "is_reviewed": true
+    },
+    {
+      "row": 6,
+      "resource_id": "57134838-4cad-430f-a7d3-bbc2140609e4",
+      "title": "\"On croit que la technologie va nous sortir de cette affaire\" : comment le RN, avec son \"plan climatisation\", tente de rafraîchir son image sur l'écologie",
+      "url": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/vagues-de-chaleur-canicules/pour-un-parti-il-est-difficile-d-annoncer-qu-il-ne-croit-pas-au-rechauffement-climatique-comment-le-rn-tente-de-rafraichir-son-image-sur-l-ecologie-en-soutenant-la-climatisation_8086415.html",
+      "source_id": "cb2-57134838-4cad-430f-a7d3-bbc2140609e4",
+      "found_at": "2026-07-01T11:59:23.507875",
+      "content_chars": 7699,
+      "category": "expression-politique",
+      "event_group": "canicule-clim-2026",
+      "decision": "Chiffrage détaillé du plan RN du 30 juin : deux volets de 20 Md€, distincts des réactions et reprises.",
+      "historical": false,
+      "date_documentee": "2026-06-30",
+      "date_from_extraction": false,
+      "expression_count": 2,
+      "linked_expression_ids": [
+        "cb2-expr-006-1",
+        "cb2-expr-014-4"
+      ],
+      "linked_count": 2,
+      "is_reviewed": true
+    },
+    {
+      "row": 7,
+      "resource_id": "bf260252-83ef-4593-89c4-824510fbfa4b",
+      "title": "Canicule : écoles, ehpad et hôpitaux inadaptés, bâtiments surchauffés, déjà plus de 1000 morts… le gouvernement sous le feu des critiques pour sa gestion de la crise",
+      "url": "https://www.sudouest.fr/environnement/climat/canicule/canicule-ecoles-ehpad-et-hopitaux-surchauffes-deja-plus-de-1000-morts-le-gouvernement-sous-le-feu-des-critiques-pour-sa-gestion-de-la-crise-29699647.php",
+      "source_id": "cb2-bf260252-83ef-4593-89c4-824510fbfa4b",
+      "found_at": "2026-06-28T12:24:46.708182",
+      "content_chars": 4594,
+      "category": "reprise-et-reactions",
+      "event_group": "canicule-clim-2026",
+      "decision": "Réactions politiques multiples ; annonce d'Édouard Philippe regroupée avec lignes 9-10 ; autres réactions qualifiées séparément.",
+      "historical": false,
+      "date_documentee": "2026-06-28",
+      "date_from_extraction": false,
+      "expression_count": 2,
+      "linked_expression_ids": [
+        "cb2-expr-007-1",
+        "cb2-expr-009-1"
+      ],
+      "linked_count": 2,
+      "is_reviewed": true
+    },
+    {
+      "row": 8,
+      "resource_id": "4d14a933-03f7-4371-a81a-3a922d5f6132",
+      "title": "Raphaël Glucksmann, François Hollande et Bernard Cazeneuve… Les pontes du Parti socialiste réunis dans la Sarthe pour parler du réchauffement climatique",
+      "url": "https://france3-regions.franceinfo.fr/pays-de-la-loire/sarthe/le-mans/raphael-glucksmann-francois-hollande-et-bernard-cazeneuve-les-pontes-du-parti-socialiste-reunis-dans-la-sarthe-pour-parler-du-rechauffement-climatique-3377119.html",
+      "source_id": "cb2-4d14a933-03f7-4371-a81a-3a922d5f6132",
+      "found_at": "2026-06-28T10:07:03.472225",
+      "content_chars": 3994,
+      "category": "expression-politique",
+      "event_group": "mobilite-gauche-2026",
+      "decision": "Trois personnalités, trois mesures automobiles distinctes ; proposition Glucksmann rapprochée du meeting du 13 juin.",
+      "historical": false,
+      "date_documentee": "2026-06-27",
+      "date_from_extraction": false,
+      "expression_count": 3,
+      "linked_expression_ids": [
+        "cb2-expr-008-1",
+        "cb2-expr-008-2",
+        "cb2-expr-008-3"
+      ],
+      "linked_count": 3,
+      "is_reviewed": true
+    },
+    {
+      "row": 9,
+      "resource_id": "37e9b4f4-cd51-4566-96c6-7548cbb3d4e7",
+      "title": "Face au réchauffement climatique, le candidat à la présidentielle Edouard Philippe appelle à aller plus vite et plus loin dans l’adaptation",
+      "url": "https://www.challenges.fr/politique/face-au-rechauffement-climatique-le-candidat-a-la-presidentielle-edouard-philippe-appelle-a-aller-plus-vite-et-plus-loin-dans-ladaptation_644549",
+      "source_id": "cb2-37e9b4f4-cd51-4566-96c6-7548cbb3d4e7",
+      "found_at": "2026-06-28T09:55:03.271745",
+      "content_chars": 2598,
+      "category": "expression-politique",
+      "event_group": "philippe-adaptation-juin-2026",
+      "decision": "Deux mesures du même message : doublement du Fonds vert et DATAR 2.0 ; ligne 10 reprise AFP.",
+      "historical": false,
+      "date_documentee": null,
+      "date_from_extraction": true,
+      "expression_count": 2,
+      "linked_expression_ids": [
+        "cb2-expr-009-1",
+        "cb2-expr-009-2"
+      ],
+      "linked_count": 2,
+      "is_reviewed": true
+    },
+    {
+      "row": 10,
+      "resource_id": "4d4239f3-035c-4bda-8e45-67bf36d00d14",
+      "title": "Climat: Edouard Philippe appelle à aller plus vite et plus loin dans l'adaptation",
+      "url": "https://information.tv5monde.com/france/climat-edouard-philippe-appelle-aller-plus-vite-et-plus-loin-dans-ladaptation-2828047",
+      "source_id": "cb2-4d4239f3-035c-4bda-8e45-67bf36d00d14",
+      "found_at": "2026-06-28T08:16:09.279037",
+      "content_chars": 2477,
+      "category": "reprise",
+      "event_group": "philippe-adaptation-juin-2026",
+      "decision": "Dépêche sur le même message politique que la ligne 9 ; ajout comme seconde source, aucune expression nouvelle.",
+      "historical": false,
+      "date_documentee": null,
+      "date_from_extraction": true,
+      "expression_count": 2,
+      "linked_expression_ids": [
+        "cb2-expr-009-1",
+        "cb2-expr-009-2"
+      ],
+      "linked_count": 2,
+      "is_reviewed": true
+    },
+    {
+      "row": 11,
+      "resource_id": "45a0bd5a-79d2-4f19-8940-24d66af2836a",
+      "title": "Qui dit quoi sur l'énergie parmi les candidats déclarés à la présidentielle ?",
+      "url": "https://www.revolution-energetique.com/actus/qui-dit-quoi-sur-lenergie-parmi-les-candidats-declares-a-la-presidentielle/",
+      "source_id": "cb2-45a0bd5a-79d2-4f19-8940-24d66af2836a",
+      "found_at": "2026-06-27T05:17:46.401715",
+      "content_chars": 3234,
+      "category": "comparaison-secondaire",
+      "event_group": "mix-colloque-ufe-2026",
+      "decision": "Cinq positions nucléaires individuelles rapportées et annonce d'appels d'offres ministériels ; source secondaire, prudence sur les attributions.",
+      "historical": false,
+      "date_documentee": null,
+      "date_from_extraction": true,
+      "expression_count": 6,
+      "linked_expression_ids": [
+        "cb2-expr-011-1",
+        "cb2-expr-011-2",
+        "cb2-expr-011-3",
+        "cb2-expr-011-4",
+        "cb2-expr-011-5",
+        "cb2-expr-011-6"
+      ],
+      "linked_count": 6,
+      "is_reviewed": true
+    },
+    {
+      "row": 12,
+      "resource_id": "e3fa5510-4f39-4e9e-b806-1048d08aa0d2",
+      "title": "Radiographie de l’électorat de gauche à un an de l’élection présidentielle",
+      "url": "https://www.jean-jaures.org/publication/radiographie-de-lelectorat-de-gauche-a-un-an-de-lelection-presidentielle/",
+      "source_id": "cb2-e3fa5510-4f39-4e9e-b806-1048d08aa0d2",
+      "found_at": "2026-06-25T03:05:45.433302",
+      "content_chars": 32767,
+      "category": "etude-opinion",
+      "event_group": "sondage-gauche-2026",
+      "decision": "Étude d'opinion de 11 000+ répondants (avril 2026), non une prise de position d'un parti ; chiffres du tableau sans titres de colonnes exclus de toute comparaison.",
+      "historical": false,
+      "date_documentee": null,
+      "date_from_extraction": true,
+      "expression_count": 0,
+      "linked_expression_ids": [],
+      "linked_count": 0,
+      "is_reviewed": true
+    },
+    {
+      "row": 13,
+      "resource_id": "a11cb102-fd59-4df6-93bf-fa2893abc8d1",
+      "title": "Décryptage Canicule : la climatisation, fausse bonne idée face aux fortes chaleurs ? Le débat s'enflamme",
+      "url": "https://www.leprogres.fr/societe/2026/06/24/canicule-la-climatisation-fausse-bonne-idee-face-aux-fortes-chaleurs-le-debat-s-enflamme",
+      "source_id": "cb2-a11cb102-fd59-4df6-93bf-fa2893abc8d1",
+      "found_at": "2026-06-24T05:45:08.905927",
+      "content_chars": 4441,
+      "category": "analyse-experte",
+      "event_group": "canicule-clim-2026",
+      "decision": "Analyse de l'Ademe sur le froid, le passif et la demande ; pas d'attribution automatique à un candidat.",
+      "historical": false,
+      "date_documentee": null,
+      "date_from_extraction": true,
+      "expression_count": 0,
+      "linked_expression_ids": [],
+      "linked_count": 0,
+      "is_reviewed": true
+    },
+    {
+      "row": 14,
+      "resource_id": "fba0d3ce-4bd7-4fd2-814c-2e7a3efb1c20",
+      "title": "\"Ce sera la France des ventilateurs contre la France des climatiseurs\" : la canicule fait aussi grimper la température du débat politique.",
+      "url": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/vagues-de-chaleur-canicules/ce-sera-la-france-des-ventilateurs-contre-la-france-des-climatiseurs-la-canicule-fait-aussi-grimper-la-temperature-du-debat-politique_8073581.html",
+      "source_id": "cb2-fba0d3ce-4bd7-4fd2-814c-2e7a3efb1c20",
+      "found_at": "2026-06-23T04:29:47.876476",
+      "content_chars": 7297,
+      "category": "expression-politique",
+      "event_group": "canicule-clim-2026",
+      "decision": "Citations de Le Pen, Mélenchon, Jacobelli et Pannier-Runacher ; attribution individuelle conservée.",
+      "historical": false,
+      "date_documentee": null,
+      "date_from_extraction": true,
+      "expression_count": 5,
+      "linked_expression_ids": [
+        "cb2-expr-006-1",
+        "cb2-expr-014-1",
+        "cb2-expr-014-2",
+        "cb2-expr-014-3",
+        "cb2-expr-014-4"
+      ],
+      "linked_count": 5,
+      "is_reviewed": true
+    },
+    {
+      "row": 15,
+      "resource_id": "130d8db9-bf44-4500-88eb-0bd053d71b90",
+      "title": "Face aux canicules, la climatisation devient un nouveau champ de bataille politique",
+      "url": "https://lcp.fr/actualites/face-aux-canicules-la-climatisation-devient-un-nouveau-champ-de-bataille-politique",
+      "source_id": "cb2-130d8db9-bf44-4500-88eb-0bd053d71b90",
+      "found_at": "2026-06-22T15:20:15.324473",
+      "content_chars": 4375,
+      "category": "expression-politique",
+      "event_group": "canicule-clim-2026",
+      "decision": "Différences importantes entre Bompard, Tondelier et ministre ; éviter de classer toute la gauche comme hostile à la climatisation.",
+      "historical": false,
+      "date_documentee": null,
+      "date_from_extraction": true,
+      "expression_count": 5,
+      "linked_expression_ids": [
+        "cb2-expr-006-1",
+        "cb2-expr-014-1",
+        "cb2-expr-014-2",
+        "cb2-expr-015-1",
+        "cb2-expr-015-2"
+      ],
+      "linked_count": 5,
+      "is_reviewed": true
+    },
+    {
+      "row": 16,
+      "resource_id": "d2f5ff9f-7c21-4f97-ab2b-bd7ea237fb98",
+      "title": "Les Écologistes, La France insoumise... À gauche, la question de la climatisation continue de faire grincer des dents",
+      "url": "https://www.europe1.fr/politique/les-ecologistes-la-france-insoumise-a-gauche-la-question-de-la-climatisation-continue-de-faire-grincer-des-dents-958148?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+      "source_id": "cb2-d2f5ff9f-7c21-4f97-ab2b-bd7ea237fb98",
+      "found_at": "2026-06-22T08:22:19.682860",
+      "content_chars": 2806,
+      "category": "reprise",
+      "event_group": "canicule-clim-2026",
+      "decision": "Reprise des déclarations précédentes ; nuance écologiste ajoutée comme seconde source, pas de nouvelle position.",
+      "historical": false,
+      "date_documentee": null,
+      "date_from_extraction": true,
+      "expression_count": 5,
+      "linked_expression_ids": [
+        "cb2-expr-006-1",
+        "cb2-expr-014-1",
+        "cb2-expr-014-2",
+        "cb2-expr-015-1",
+        "cb2-expr-015-2"
+      ],
+      "linked_count": 5,
+      "is_reviewed": true
+    },
+    {
+      "row": 17,
+      "resource_id": "62d4ebde-94a9-407a-a01c-8ab64820d9be",
+      "title": "Présidentielle : Bruno Retailleau veut croire en la victoire",
+      "url": "https://www.lejdd.fr/politique/presidentielle-bruno-retailleau-veut-croire-en-la-victoire-176940",
+      "source_id": "cb2-62d4ebde-94a9-407a-a01c-8ab64820d9be",
+      "found_at": "2026-06-20T20:56:10.614827",
+      "content_chars": 4893,
+      "category": "reprise-et-contexte",
+      "event_group": "retailleau-prix-energie-2026",
+      "decision": "Promesse des deux mois de factures déjà attribuée à l'entretien du 1er juin, réaffirmée le 20 juin ; conserver le lien chronologique.",
+      "historical": false,
+      "date_documentee": "2026-06-20",
+      "date_from_extraction": false,
+      "expression_count": 1,
+      "linked_expression_ids": [
+        "cb2-expr-024-1"
+      ],
+      "linked_count": 1,
+      "is_reviewed": true
+    },
+    {
+      "row": 18,
+      "resource_id": "27435411-cbcc-475d-aad3-c7828cd58806",
+      "title": "\"On court après le réchauffement climatique\" : pourquoi la France a-t-elle tant de mal à faire face aux vagues de chaleur ?",
+      "url": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/vagues-de-chaleur-canicules/on-court-apres-le-rechauffement-climatique-des-elus-et-experts-denoncent-le-manque-de-budget-pour-faire-face-aux-vagues-de-chaleur_8068703.html",
+      "source_id": "cb2-27435411-cbcc-475d-aad3-c7828cd58806",
+      "found_at": "2026-06-19T10:46:10.411993",
+      "content_chars": 3595,
+      "category": "contexte-et-reprise",
+      "event_group": "canicule-clim-2026",
+      "decision": "Reprise du plan clim du RN et analyse du Fonds vert ; pas de nouvelle annonce de campagne distincte.",
+      "historical": false,
+      "date_documentee": "2026-06-19",
+      "date_from_extraction": false,
+      "expression_count": 2,
+      "linked_expression_ids": [
+        "cb2-expr-006-1",
+        "cb2-expr-014-1"
+      ],
+      "linked_count": 2,
+      "is_reviewed": true
+    },
+    {
+      "row": 19,
+      "resource_id": "acee9098-fe8f-4f35-9e0d-d405ea81b07a",
+      "title": "Moratoire éolien et solaire : le RN remet la pression à un an de la présidentielle",
+      "url": "https://www.revolution-energetique.com/actus/moratoire-eolien-et-solaire-le-rn-remet-la-pression-a-un-an-de-la-presidentielle/",
+      "source_id": "cb2-acee9098-fe8f-4f35-9e0d-d405ea81b07a",
+      "found_at": "2026-06-18T05:26:05.864179",
+      "content_chars": 2040,
+      "category": "expression-politique-non-votee",
+      "event_group": "rn-moratoire-2026",
+      "decision": "Projet de proposition de loi rapporté par des médias : ni loi votée ni décision réglementaire.",
+      "historical": false,
+      "date_documentee": null,
+      "date_from_extraction": true,
+      "expression_count": 2,
+      "linked_expression_ids": [
+        "cb2-expr-019-1",
+        "cb2-expr-019-2"
+      ],
+      "linked_count": 2,
+      "is_reviewed": true
+    },
+    {
+      "row": 20,
+      "resource_id": "95ec9a11-5a3d-4860-9a5c-3b765aaa06fa",
+      "title": "Défendre « le patriotisme français » : le meeting nationaliste et bourgeois de Raphaël Glucksmann",
+      "url": "https://www.revolutionpermanente.fr/Defendre-le-patriotisme-francais-le-meeting-nationaliste-et-bourgeois-de-Raphael-Glucksmann",
+      "source_id": "cb2-95ec9a11-5a3d-4860-9a5c-3b765aaa06fa",
+      "found_at": "2026-06-16T15:35:18.416694",
+      "content_chars": 6265,
+      "category": "expression-politique",
+      "event_group": "glucksmann-juin-2026",
+      "decision": "Deux orientations industrielles et de souveraineté ; approche éditoriale très critique à ne pas confondre avec les propos cités.",
+      "historical": false,
+      "date_documentee": "2026-06-13",
+      "date_from_extraction": false,
+      "expression_count": 2,
+      "linked_expression_ids": [
+        "cb2-expr-020-1",
+        "cb2-expr-020-2"
+      ],
+      "linked_count": 2,
+      "is_reviewed": true
+    },
+    {
+      "row": 21,
+      "resource_id": "6d7524b9-8787-4a1e-a24c-b397591ece57",
+      "title": "Présidentielle 2027 : Raphaël Glucksmann a-t-il vraiment l’étoffe d’un chef d’Etat ?",
+      "url": "https://www.challenges.fr/politique/presidentielle-2027-raphael-glucksmann-a-t-il-vraiment-letoffe-dun-chef-detat_644191",
+      "source_id": "cb2-6d7524b9-8787-4a1e-a24c-b397591ece57",
+      "found_at": "2026-06-16T04:59:34.538481",
+      "content_chars": 3051,
+      "category": "reprise-et-complement",
+      "event_group": "glucksmann-juin-2026",
+      "decision": "Même meeting ; précision sur le leasing et la taxation des superprofits, liée au corpus du 27 juin.",
+      "historical": false,
+      "date_documentee": "2026-06-13",
+      "date_from_extraction": false,
+      "expression_count": 2,
+      "linked_expression_ids": [
+        "cb2-expr-008-1",
+        "cb2-expr-020-1"
+      ],
+      "linked_count": 2,
+      "is_reviewed": true
+    },
+    {
+      "row": 22,
+      "resource_id": "b6178738-ab25-4a8a-ad90-5362e6ec5f8d",
+      "title": "Matthieu Pigasse, prêt à se lancer pour la présidentielle : « Il faut entendre le besoin de radicalité qui s’exprime dans la société »",
+      "url": "https://www.letelegramme.fr/france/matthieu-pigasse-pret-a-se-lancer-pour-la-presidentielle-il-faut-entendre-le-besoin-de-radicalite-qui-sexprime-dans-la-societe-7062286.php",
+      "source_id": "cb2-b6178738-ab25-4a8a-ad90-5362e6ec5f8d",
+      "found_at": "2026-06-11T15:00:35.777381",
+      "content_chars": 4448,
+      "category": "expression-hors-parti",
+      "event_group": "pigasse-nucleaire-2026",
+      "decision": "Personnalité envisageant une candidature, sans rattachement partisan établi : ne pas attribuer au PS.",
+      "historical": false,
+      "date_documentee": null,
+      "date_from_extraction": true,
+      "expression_count": 1,
+      "linked_expression_ids": [
+        "cb2-expr-022-1"
+      ],
+      "linked_count": 1,
+      "is_reviewed": true
+    },
+    {
+      "row": 23,
+      "resource_id": "589956d0-d4b0-48ba-954a-059d9ad3feb9",
+      "title": "Présidentielle 2027 : \"Quoi qu'il arrive, Raphaël Glucksmann devra se soumettre à un vote des militants socialistes s'il souhaite être candidat\", souligne le député PS Philippe Brun",
+      "url": "https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/l-invite-politique-du-jeudi-04-juin-2026_8005301.html",
+      "source_id": "cb2-589956d0-d4b0-48ba-954a-059d9ad3feb9",
+      "found_at": "2026-06-04T07:38:16.361556",
+      "content_chars": 5725,
+      "category": "expression-politique",
+      "event_group": "ps-primaire-nucleaire-2026",
+      "decision": "Philippe Brun demande un accord sur le nucléaire en amont d'une primaire ; divergence explicite avec une éventuelle sortie du nucléaire.",
+      "historical": false,
+      "date_documentee": null,
+      "date_from_extraction": true,
+      "expression_count": 1,
+      "linked_expression_ids": [
+        "cb2-expr-023-1"
+      ],
+      "linked_count": 1,
+      "is_reviewed": true
+    },
+    {
+      "row": 24,
+      "resource_id": "2751a4b5-8aa2-4c3f-93ff-f710ba902907",
+      "title": "En directInsécurité, Algérie, présidentielle 2027... Ce qu'il faut retenir de l'interview de Bruno Retailleau dans «La France en face»",
+      "url": "https://www.europe1.fr/politique/en-direct-insecurite-algerie-presidentielle-2027-ce-quil-faut-retenir-de-linterview-de-bruno-retailleau-dans-la-france-en-face-940817?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+      "source_id": "cb2-2751a4b5-8aa2-4c3f-93ff-f710ba902907",
+      "found_at": "2026-06-01T20:52:16.200312",
+      "content_chars": 6891,
+      "category": "expression-politique",
+      "event_group": "retailleau-prix-energie-2026",
+      "decision": "Proposition chiffrée et financement annoncé en coupant les soutiens aux renouvelables ; source première de la mesure reprise ligne 17.",
+      "historical": false,
+      "date_documentee": "2026-06-01",
+      "date_from_extraction": false,
+      "expression_count": 1,
+      "linked_expression_ids": [
+        "cb2-expr-024-1"
+      ],
+      "linked_count": 1,
+      "is_reviewed": true
+    },
+    {
+      "row": 25,
+      "resource_id": "521a5c15-dec8-4a74-84ee-31dcc098d96f",
+      "title": "Fabien Roussel, n° 1 du PCF, à Jean-Luc Mélenchon et François Ruffin : \"Mêlez-vous de vos affaires !\"",
+      "url": "https://www.ladepeche.fr/2026/05/29/fabien-roussel-n-1-du-pcf-a-jean-luc-melenchon-et-francois-ruffin-melez-vous-de-vos-affaires-13390980.php",
+      "source_id": "cb2-521a5c15-dec8-4a74-84ee-31dcc098d96f",
+      "found_at": "2026-05-29T05:14:50.527235",
+      "content_chars": 3615,
+      "category": "expression-politique",
+      "event_group": "roussel-industrie-2026",
+      "decision": "Nationalisation conditionnelle de Total et coût de l'électricité industrielle ; distinguer promesse présidentielle de gestion publique déjà établie.",
+      "historical": false,
+      "date_documentee": null,
+      "date_from_extraction": true,
+      "expression_count": 2,
+      "linked_expression_ids": [
+        "cb2-expr-025-1",
+        "cb2-expr-025-2"
+      ],
+      "linked_count": 2,
+      "is_reviewed": true
+    },
+    {
+      "row": 26,
+      "resource_id": "58f24083-fb8c-468e-b870-a4c75c6db754",
+      "title": "Le Rassemblement national veut séduire les patrons sans perdre le vote populaire, ça va être compliqué",
+      "url": "https://www.slate.fr/politique/rassemblement-national-seduire-patrons-cac-40-ouvriers-vote-populaire-presidentielle-2027-election-le-pen-bardella",
+      "source_id": "cb2-58f24083-fb8c-468e-b870-a4c75c6db754",
+      "found_at": "2026-05-28T20:21:23.518573",
+      "content_chars": 3835,
+      "category": "divergences-internes",
+      "event_group": "rn-fiscalite-2026",
+      "decision": "Opposition Le Pen/Bardella sur priorité de surtaxe des superprofits, reportage secondaire et contexte patronal.",
+      "historical": false,
+      "date_documentee": null,
+      "date_from_extraction": true,
+      "expression_count": 3,
+      "linked_expression_ids": [
+        "cb2-expr-026-1",
+        "cb2-expr-026-2",
+        "cb2-expr-032-1"
+      ],
+      "linked_count": 3,
+      "is_reviewed": true
+    },
+    {
+      "row": 27,
+      "resource_id": "d566d676-ae8e-4fdf-a5f0-e7c10a9b2447",
+      "title": "Vague de chaleur : la météo relance le clivage droite-gauche sur la manière de réagir face à ces épisodes caniculaires",
+      "url": "https://www.europe1.fr/politique/vague-de-chaleur-la-meteo-relance-le-clivage-droite-gauche-sur-la-maniere-de-reagir-face-a-ces-episodes-caniculaires-939206?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+      "source_id": "cb2-d566d676-ae8e-4fdf-a5f0-e7c10a9b2447",
+      "found_at": "2026-05-28T05:09:17.597093",
+      "content_chars": 1641,
+      "category": "expression-politique-et-reprise",
+      "event_group": "canicule-clim-2026",
+      "decision": "Congé climatique proposé par Tondelier et rappel de mesures LFI ; reprises d'arguments sur le froid sans doubler les fiches.",
+      "historical": false,
+      "date_documentee": null,
+      "date_from_extraction": true,
+      "expression_count": 1,
+      "linked_expression_ids": [
+        "cb2-expr-027-1"
+      ],
+      "linked_count": 1,
+      "is_reviewed": true
+    },
+    {
+      "row": 28,
+      "resource_id": "8b58e308-d0f2-4cbc-9f3d-3c490e84359d",
+      "title": "Présidentielle 2027 : les partis de droite au défi \"d'écologiser\" leur programme",
+      "url": "https://www.franceinfo.fr/replay-radio/le-brief-politique/presidentielle-2027-les-partis-de-droite-au-defi-d-ecologiser-leur-programme_7993019.html",
+      "source_id": "cb2-8b58e308-d0f2-4cbc-9f3d-3c490e84359d",
+      "found_at": "2026-05-23T07:35:40.841489",
+      "content_chars": 2155,
+      "category": "etat-major-et-analyse",
+      "event_group": "lr-ecologie-etat-major-2026",
+      "decision": "Antoine Vermorel-Marques identifié comme référent écologie LR, à qualifier comme attribution journalistique ; pas de proposition nationale écrite.",
+      "historical": false,
+      "date_documentee": null,
+      "date_from_extraction": true,
+      "expression_count": 0,
+      "linked_expression_ids": [],
+      "linked_count": 0,
+      "is_reviewed": true
+    },
+    {
+      "row": 29,
+      "resource_id": "fae852e1-3d63-4534-ac22-ba3ec317333e",
+      "title": ": Édito La crise peut rebattre les cartes de l'élection présidentielle",
+      "url": "https://www.franceinfo.fr/replay-radio/l-edito-politique/edito-la-crise-peut-rebattre-les-cartes-de-l-election-presidentielle_7991066.html",
+      "source_id": "cb2-fae852e1-3d63-4534-ac22-ba3ec317333e",
+      "found_at": "2026-05-22T06:00:34.771359",
+      "content_chars": 3114,
+      "category": "editorial-contextuel",
+      "event_group": "geopolitique-prix-2026",
+      "decision": "Éditorial sur les guerres et le prix de l'électricité ; aucun engagement attribuable à un candidat.",
+      "historical": false,
+      "date_documentee": null,
+      "date_from_extraction": true,
+      "expression_count": 0,
+      "linked_expression_ids": [],
+      "linked_count": 0,
+      "is_reviewed": true
+    },
+    {
+      "row": 30,
+      "resource_id": "1279cfb5-9e71-42fe-ad5b-560f4a9ac7de",
+      "title": "Aides au carburant : \"le fait de ne pas pouvoir aider tout le monde, ça n'est pas un choix, c'est une contrainte\", réagit François-Xavier Bellamy",
+      "url": "https://www.franceinfo.fr/politique/aides-au-carburant-le-fait-de-ne-pas-pouvoir-aider-tout-le-monde-ca-n-est-pas-un-choix-c-est-une-contrainte-reagit-francois-xavier-bellamy_8019032.html",
+      "source_id": "cb2-1279cfb5-9e71-42fe-ad5b-560f4a9ac7de",
+      "found_at": "2026-05-21T21:13:01.165361",
+      "content_chars": 5327,
+      "category": "expression-politique",
+      "event_group": "bellamy-fossiles-2026",
+      "decision": "Défend électrification et contraintes budgétaires face au prix des carburants ; attribution directe par retranscription.",
+      "historical": false,
+      "date_documentee": "2026-05-21",
+      "date_from_extraction": false,
+      "expression_count": 2,
+      "linked_expression_ids": [
+        "cb2-expr-030-1",
+        "cb2-expr-030-2"
+      ],
+      "linked_count": 2,
+      "is_reviewed": true
+    },
+    {
+      "row": 31,
+      "resource_id": "792530bb-02e6-456b-bb1f-ae73959aa50f",
+      "title": "Valerie Précresse dévoile son plan pour décarboner l'Île-de-France",
+      "url": "https://www.revolution-energetique.com/actus/le-plan-de-pecresse-pour-electrifier/",
+      "source_id": "cb2-792530bb-02e6-456b-bb1f-ae73959aa50f",
+      "found_at": "2026-05-15T05:55:12.847899",
+      "content_chars": 2517,
+      "category": "politique-territoriale",
+      "event_group": "idf-plan-energie-2026",
+      "decision": "Plan régional Pécresse 2026-2028, pas programme présidentiel de LR ; contraste avec les lignes nationales anti-subventions.",
+      "historical": false,
+      "date_documentee": "2026-05-12",
+      "date_from_extraction": false,
+      "expression_count": 2,
+      "linked_expression_ids": [
+        "cb2-expr-031-1",
+        "cb2-expr-031-2"
+      ],
+      "linked_count": 2,
+      "is_reviewed": true
+    },
+    {
+      "row": 32,
+      "resource_id": "d07dfbfc-5f9f-49e6-ab7b-162f021dd5c2",
+      "title": "Energie: la patronne d'Engie dénonce des idées du RN \"mauvaises pour la France\"",
+      "url": "https://www.connaissancedesenergies.org/afp/energie-la-patronne-dengie-denonce-des-idees-du-rn-mauvaises-pour-la-france-260421",
+      "source_id": "cb2-d07dfbfc-5f9f-49e6-ab7b-162f021dd5c2",
+      "found_at": "2026-04-21T22:29:25.203949",
+      "content_chars": 2104,
+      "category": "expression-acteur-externe",
+      "event_group": "engie-rn-2026",
+      "decision": "Critique publique de Catherine MacGregor ; expression d'entreprise, jamais une prise de position d'un parti.",
+      "historical": false,
+      "date_documentee": null,
+      "date_from_extraction": true,
+      "expression_count": 1,
+      "linked_expression_ids": [
+        "cb2-expr-032-1"
+      ],
+      "linked_count": 1,
+      "is_reviewed": true
+    },
+    {
+      "row": 33,
+      "resource_id": "16dcaa32-8971-49f9-bb4a-56eb1c2dfc94",
+      "title": "Politique. Les écologistes bretons se mettent en ordre de bataille pour 2022",
+      "url": "https://rennes.maville.com/actu/actudet_-politique.-les-ecologistes-bretons-se-mettent-en-ordre-de-bataille-pour-2022-_dep-5036173_actu.Htm",
+      "source_id": "cb2-16dcaa32-8971-49f9-bb4a-56eb1c2dfc94",
+      "found_at": "2022-01-17T18:46:57.635533",
+      "content_chars": 3487,
+      "category": "archives-historiques",
+      "event_group": "archive-2022",
+      "decision": "Article de janvier 2022 : archive pour suivi historique des écologistes, exclue de la chronologie 2027.",
+      "historical": true,
+      "date_documentee": "2022-01-17",
+      "date_from_extraction": false,
+      "expression_count": 0,
+      "linked_expression_ids": [],
+      "linked_count": 0,
+      "is_reviewed": true
+    },
+    {
+      "row": 34,
+      "resource_id": "84af54b5-d791-4d9a-995d-e0957d52260d",
+      "title": "Climat: Emmanuel Macron, plus nucléaire qu’éolien",
+      "url": "https://www.lopinion.fr/edition/politique/climat-emmanuel-macron-plus-nucleaire-qu-eolien-250868",
+      "source_id": "cb2-84af54b5-d791-4d9a-995d-e0957d52260d",
+      "found_at": "2021-07-27T17:15:19.953061",
+      "content_chars": 1869,
+      "category": "archives-historiques",
+      "event_group": "archive-2021",
+      "decision": "Propos d'Emmanuel Macron en juillet 2021 : contexte historique, ni nouvelle déclaration ni position de candidat 2027.",
+      "historical": true,
+      "date_documentee": "2021-07-27",
+      "date_from_extraction": false,
+      "expression_count": 0,
+      "linked_expression_ids": [],
+      "linked_count": 0,
+      "is_reviewed": true
+    }
+  ],
+  "sources": [
+    {
+      "id": "cb2-24190a8e-37b0-4cce-8a6b-611976c87fae",
+      "title": "Présidentielle 2027 : l’énergie, nouveau champ de bataille ?",
+      "url": "https://www.gazdaujourdhui.fr/presidentielle-2027-lenergie-nouveau-champ-de-bataille/",
+      "publisher": "gazdaujourdhui.fr",
+      "date": "",
+      "found_at": "2026-07-10T07:48:25.238254",
+      "source_row": 2,
+      "source_batch": "presidentielle-energie-2",
+      "kind": "analyse-contextuelle",
+      "provenance": "source-secondaire",
+      "summary": "À moins d’un an de l’élection présidentielle de 2027, l’énergie n’est plus seulement un sujet technique, elle est devenue un clivage politique majeur, structurant les lignes idéologiques entre les camps. Le débat ne porte plus seulement sur la transition écologique, mais sur la souveraineté industrielle, le pouvoir d’achat, la dépendance géopolitique, le rôle de l’État et la place de l’Europe. Pou",
+      "tags": "#energie #presidentielle_2027",
+      "event_group": "contexte-energie",
+      "archive": false,
+      "extract_length": 1341
+    },
+    {
+      "id": "cb2-8506620f-cc8e-4486-9895-108595203d2e",
+      "title": "\"Elle est pour l’assistanat\" : Bruno Retailleau attaque Marine Le Pen dès l’annonce de sa candidature",
+      "url": "https://www.midilibre.fr/2026/07/09/elle-est-pour-lassistanat-bruno-retailleau-attaque-marine-le-pen-des-lannonce-de-sa-candidature-13461671.php",
+      "publisher": "midilibre.fr",
+      "date": "2026-07-08",
+      "found_at": "2026-07-09T17:25:50.035330",
+      "source_row": 3,
+      "source_batch": "presidentielle-energie-2",
+      "kind": "contexte-politique",
+      "provenance": "source-secondaire",
+      "summary": "Après l’annonce de la candidature de Marine Le Pen à l’élection présidentielle de 2027, Bruno Retailleau a immédiatement revu son angle d’attaque. Le président des Républicains entend désormais faire de la cheffe de file du Rassemblement national sa principale adversaire, en misant sur les divergences économiques entre les deux camps.Le retour de Marine Le Pen dans la course à l’Élysée bouleverse",
+      "tags": "#RN #energie #nucléaire #presidentielle_2027 #programme",
+      "event_group": "droite-divergences",
+      "archive": false,
+      "extract_length": 2988
+    },
+    {
+      "id": "cb2-c37dfe6e-4923-44e4-ac4a-ddee761b5f96",
+      "title": "Fabien Roussel réélu sans surprise à la tête du PCF par 70% des voix, bientôt candidat à la présidentielle",
+      "url": "https://france3-regions.franceinfo.fr/hauts-de-france/nord-0/lille/fabien-roussel-reelu-sans-surprise-a-la-tete-du-pcf-par-70-des-voix-bientot-candidat-a-la-presidentielle-3381652.html",
+      "publisher": "france3-regions.franceinfo.fr",
+      "date": "2026-07-05",
+      "found_at": "2026-07-05T17:35:49.663813",
+      "source_row": 4,
+      "source_batch": "presidentielle-energie-2",
+      "kind": "etat-major-et-programme",
+      "provenance": "source-secondaire",
+      "summary": "Le 40e congrès du PCF s'est ouvert vendredi 3 juillet et se clôt ce dimanche 5 juillet 2026, à Lille (Nord). Fabien Roussel a été réélu en tant que secrétaire du parti avec plus de 70% des voix. Il devrait prochainement annoncer sa candidature aux élections présidentielles de 2027.Il n'y avait pas beaucoup de suspense. Fabien Roussel a été réélu par 70,1% des voix à la tête du Parti Communiste Fra",
+      "tags": "#EnR #PCF #nucélaire #politique #presidentielle_2027 #programme #énergie",
+      "event_group": "pcf-juillet-2026",
+      "archive": false,
+      "extract_length": 4592
+    },
+    {
+      "id": "cb2-deb7ad07-e04e-4217-af92-1f07d0a79afa",
+      "title": "Présidentielle 2027 : « Si nous sommes candidats, nous devons aller jusqu’au bout », estime Fabien Roussel",
+      "url": "https://www.humanite.fr/politique/fabien-roussel/presidentielle-2027-si-nous-sommes-candidats-nous-devons-aller-jusquau-bout-estime-fabien-roussel",
+      "publisher": "humanite.fr",
+      "date": "",
+      "found_at": "2026-07-02T17:37:18.896066",
+      "source_row": 5,
+      "source_batch": "presidentielle-energie-2",
+      "kind": "expression-politique",
+      "provenance": "interview-ou-reportage",
+      "summary": "PCF Alors que se tient ce week-end, à Lille, le congrès du Parti communiste, son secrétaire national, Fabien Roussel, a répondu à nos questions sur sa vision du projet communiste, l’intérêt d’une candidature présidentielle, et les défis de l’organisation.C’est l’heure des choix décisifs pour le PCF. Les communistes ont rendez-vous à Lille (Nord), du 3 au 5 juillet, pour le 40e congrès national du",
+      "tags": "#EnR #PCF #energie #fabien_roussel #mix_energétique #nucléaire #politique #presidentielle_2027",
+      "event_group": "pcf-juillet-2026",
+      "archive": false,
+      "extract_length": 2225
+    },
+    {
+      "id": "cb2-57134838-4cad-430f-a7d3-bbc2140609e4",
+      "title": "\"On croit que la technologie va nous sortir de cette affaire\" : comment le RN, avec son \"plan climatisation\", tente de rafraîchir son image sur l'écologie",
+      "url": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/vagues-de-chaleur-canicules/pour-un-parti-il-est-difficile-d-annoncer-qu-il-ne-croit-pas-au-rechauffement-climatique-comment-le-rn-tente-de-rafraichir-son-image-sur-l-ecologie-en-soutenant-la-climatisation_8086415.html",
+      "publisher": "franceinfo.fr",
+      "date": "2026-06-30",
+      "found_at": "2026-07-01T11:59:23.507875",
+      "source_row": 6,
+      "source_batch": "presidentielle-energie-2",
+      "kind": "expression-politique",
+      "provenance": "interview-ou-reportage",
+      "summary": "A fond la clim ! Le Rassemblement national a présenté, mardi 30 juin, son grand plan de climatisation pour lutter contre les épisodes de la canicule, dans la petite salle surchauffée de l'Assemblée nationale dédiée aux conférences de presse. De quoi alimenter le propos. \"Vous avez tous envie qu'on vous refroidisse un petit peu\", a plaisanté en préambule Jean-Philippe Tanguy, député RN de l'Aisne,",
+      "tags": "#RN #energie #presidentielle_2027 #programme",
+      "event_group": "canicule-clim-2026",
+      "archive": false,
+      "extract_length": 7699
+    },
+    {
+      "id": "cb2-bf260252-83ef-4593-89c4-824510fbfa4b",
+      "title": "Canicule : écoles, ehpad et hôpitaux inadaptés, bâtiments surchauffés, déjà plus de 1000 morts… le gouvernement sous le feu des critiques pour sa gestion de la crise",
+      "url": "https://www.sudouest.fr/environnement/climat/canicule/canicule-ecoles-ehpad-et-hopitaux-surchauffes-deja-plus-de-1000-morts-le-gouvernement-sous-le-feu-des-critiques-pour-sa-gestion-de-la-crise-29699647.php",
+      "publisher": "sudouest.fr",
+      "date": "2026-06-28",
+      "found_at": "2026-06-28T12:24:46.708182",
+      "source_row": 7,
+      "source_batch": "presidentielle-energie-2",
+      "kind": "reprise-et-reactions",
+      "provenance": "source-secondaire",
+      "summary": "Alors que le bilan des décès liés à la canicule s’alourdit, l’exécutif fait face à une offensive politique virulente sur sa gestion de la crise et sa stratégie d’adaptation climatiqueAprès 11 jours d’une canicule exceptionnelle et face au lourd bilan humain qui commence à se dessiner, la pression politique s’est encore accentuée sur le gouvernement, accusé d'« incompétence » et d'« inaction ». Mai",
+      "tags": "#EELV #Politique #RN #climatisation #presidentielle_2027 #énergie",
+      "event_group": "canicule-clim-2026",
+      "archive": false,
+      "extract_length": 4594
+    },
+    {
+      "id": "cb2-4d14a933-03f7-4371-a81a-3a922d5f6132",
+      "title": "Raphaël Glucksmann, François Hollande et Bernard Cazeneuve… Les pontes du Parti socialiste réunis dans la Sarthe pour parler du réchauffement climatique",
+      "url": "https://france3-regions.franceinfo.fr/pays-de-la-loire/sarthe/le-mans/raphael-glucksmann-francois-hollande-et-bernard-cazeneuve-les-pontes-du-parti-socialiste-reunis-dans-la-sarthe-pour-parler-du-rechauffement-climatique-3377119.html",
+      "publisher": "france3-regions.franceinfo.fr",
+      "date": "2026-06-27",
+      "found_at": "2026-06-28T10:07:03.472225",
+      "source_row": 8,
+      "source_batch": "presidentielle-energie-2",
+      "kind": "expression-politique",
+      "provenance": "source-secondaire",
+      "summary": "Ce samedi 27 juin, à l'invitation de Stéphane Le Foll, le maire du Mans, François Hollande, Bernard Cazeneuve et Raphaël Glucksmann étaient réunis à Coulaines dans la Sarthe. L'occasion pour ces personnalités, qui envisagent de se présenter aux prochaines élections présidentielles, de parler de leurs propositions face au réchauffement climatique.C'était une conférence sur l'écologie aux allures de",
+      "tags": "#PS #politique #presidentielle_2027 #énergie",
+      "event_group": "mobilite-gauche-2026",
+      "archive": false,
+      "extract_length": 3994
+    },
+    {
+      "id": "cb2-37e9b4f4-cd51-4566-96c6-7548cbb3d4e7",
+      "title": "Face au réchauffement climatique, le candidat à la présidentielle Edouard Philippe appelle à aller plus vite et plus loin dans l’adaptation",
+      "url": "https://www.challenges.fr/politique/face-au-rechauffement-climatique-le-candidat-a-la-presidentielle-edouard-philippe-appelle-a-aller-plus-vite-et-plus-loin-dans-ladaptation_644549",
+      "publisher": "challenges.fr",
+      "date": "",
+      "found_at": "2026-06-28T09:55:03.271745",
+      "source_row": 9,
+      "source_batch": "presidentielle-energie-2",
+      "kind": "expression-politique",
+      "provenance": "source-secondaire",
+      "summary": "Edouard Philllipe fera-t-il du changement climatique un thème central de sa campagne présidentielle ? La récente vague de chaleur qui a frappé la France a peut-être bousculé la hiérarchie des priorités programmatiques du candidat à l’Elysée. L’ancien Premier ministre affirme qu’il faut aller plus « vite » et « plus loin » en matière d’adaptation au réchauffement climatique, et propose une série de",
+      "tags": "#Edouard_Philippe #Horizons #presidentielle_2027 #énergie",
+      "event_group": "philippe-adaptation-juin-2026",
+      "archive": false,
+      "extract_length": 2598
+    },
+    {
+      "id": "cb2-4d4239f3-035c-4bda-8e45-67bf36d00d14",
+      "title": "Climat: Edouard Philippe appelle à aller plus vite et plus loin dans l'adaptation",
+      "url": "https://information.tv5monde.com/france/climat-edouard-philippe-appelle-aller-plus-vite-et-plus-loin-dans-ladaptation-2828047",
+      "publisher": "information.tv5monde.com",
+      "date": "",
+      "found_at": "2026-06-28T08:16:09.279037",
+      "source_row": 10,
+      "source_batch": "presidentielle-energie-2",
+      "kind": "reprise",
+      "provenance": "source-secondaire",
+      "summary": "L'ex-Premier ministre Edouard Philippe affirme qu'il faut aller plus \"vite\" et \"plus loin\" en matière d'adaptation au réchauffement climatique, et propose une série de mesures allant d'un plan de climatisation à la reconquête des espaces de baignade, dans un message posté sur le réseau X.En matière d'adaptation au changement climatique, \"nous n'allons pas assez vite et il nous faudra aller plus lo",
+      "tags": "#Edouard_Philippe #Horizons #climat #energie #presidentielle_2027",
+      "event_group": "philippe-adaptation-juin-2026",
+      "archive": false,
+      "extract_length": 2477
+    },
+    {
+      "id": "cb2-45a0bd5a-79d2-4f19-8940-24d66af2836a",
+      "title": "Qui dit quoi sur l'énergie parmi les candidats déclarés à la présidentielle ?",
+      "url": "https://www.revolution-energetique.com/actus/qui-dit-quoi-sur-lenergie-parmi-les-candidats-declares-a-la-presidentielle/",
+      "publisher": "revolution-energetique.com",
+      "date": "",
+      "found_at": "2026-06-27T05:17:46.401715",
+      "source_row": 11,
+      "source_batch": "presidentielle-energie-2",
+      "kind": "comparaison-secondaire",
+      "provenance": "source-secondaire",
+      "summary": "Et si on comparait les programmes des candidats déclarés à la présidentielle ? Sur l’énergie, il y a rarement eu autant de clivages et de revirements, de polarisation (tout nucléaire/tout renouvelable), avec un RN prêt à tout arrêter sur les ENR. Révolution Énergétique fait le point sur leurs programmes.À dix mois de l’élection présidentielle, l’Union française de l’électricité (UFE), lors de son",
+      "tags": "#energie #presidentielle_2027 #programme",
+      "event_group": "mix-colloque-ufe-2026",
+      "archive": false,
+      "extract_length": 3234
+    },
+    {
+      "id": "cb2-e3fa5510-4f39-4e9e-b806-1048d08aa0d2",
+      "title": "Radiographie de l’électorat de gauche à un an de l’élection présidentielle",
+      "url": "https://www.jean-jaures.org/publication/radiographie-de-lelectorat-de-gauche-a-un-an-de-lelection-presidentielle/",
+      "publisher": "jean-jaures.org",
+      "date": "",
+      "found_at": "2026-06-25T03:05:45.433302",
+      "source_row": 12,
+      "source_batch": "presidentielle-energie-2",
+      "kind": "etude-opinion",
+      "provenance": "source-secondaire",
+      "summary": "À quoi ressemble l’électorat de gauche à un an de l’élection présidentielle ? À partir des données de l’Enquête électorale française réalisée par Ipsos pour la Fondation Jean-Jaurès, Le Monde et le Cevipof, Antoine Bristielle, directeur de l’Observatoire de l’opinion de la Fondation, dresse une radiographie et met en lumière quatre grandes familles qui, si elles partagent un socle important de pré",
+      "tags": "#gauche #politique #presidentielle_2027 #programme #énergie",
+      "event_group": "sondage-gauche-2026",
+      "archive": false,
+      "extract_length": 32767
+    },
+    {
+      "id": "cb2-a11cb102-fd59-4df6-93bf-fa2893abc8d1",
+      "title": "Décryptage Canicule : la climatisation, fausse bonne idée face aux fortes chaleurs ? Le débat s'enflamme",
+      "url": "https://www.leprogres.fr/societe/2026/06/24/canicule-la-climatisation-fausse-bonne-idee-face-aux-fortes-chaleurs-le-debat-s-enflamme",
+      "publisher": "leprogres.fr",
+      "date": "",
+      "found_at": "2026-06-24T05:45:08.905927",
+      "source_row": 13,
+      "source_batch": "presidentielle-energie-2",
+      "kind": "analyse-experte",
+      "provenance": "source-secondaire",
+      "summary": "Face à la multiplication des vagues de chaleur, la climatisation s’invite au cœur du débat public. Entre impératif de santé publique et préoccupations environnementales, elle cristallise les tensions et les paradoxes autour de l’adaptation au réchauffement climatique.Horreur écologique ou outil de santé publique indispensable face à l’augmentation des températures extrêmes ? Alors que la France su",
+      "tags": "#LFI #RN #climatisation #energie #présidentielle_2027",
+      "event_group": "canicule-clim-2026",
+      "archive": false,
+      "extract_length": 4441
+    },
+    {
+      "id": "cb2-fba0d3ce-4bd7-4fd2-814c-2e7a3efb1c20",
+      "title": "\"Ce sera la France des ventilateurs contre la France des climatiseurs\" : la canicule fait aussi grimper la température du débat politique.",
+      "url": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/vagues-de-chaleur-canicules/ce-sera-la-france-des-ventilateurs-contre-la-france-des-climatiseurs-la-canicule-fait-aussi-grimper-la-temperature-du-debat-politique_8073581.html",
+      "publisher": "franceinfo.fr",
+      "date": "",
+      "found_at": "2026-06-23T04:29:47.876476",
+      "source_row": 14,
+      "source_batch": "presidentielle-energie-2",
+      "kind": "expression-politique",
+      "provenance": "interview-ou-reportage",
+      "summary": "Alors que l'Hexagone est écrasé par la chaleur, les politiques rivalisent de propositions au sujet de la climatisation. Vantée par l'extrême droite mais aussi certains au sein du bloc central, elle est critiquée par La France insoumise. Les Ecologistes se défendent de la rejeter, tout en privilégiant d'autres solutions.La prochaine élection présidentielle aura lieu au milieu du printemps 2027. Pas",
+      "tags": "#climatisation #présidentielle_2027 #énergie",
+      "event_group": "canicule-clim-2026",
+      "archive": false,
+      "extract_length": 7297
+    },
+    {
+      "id": "cb2-130d8db9-bf44-4500-88eb-0bd053d71b90",
+      "title": "Face aux canicules, la climatisation devient un nouveau champ de bataille politique",
+      "url": "https://lcp.fr/actualites/face-aux-canicules-la-climatisation-devient-un-nouveau-champ-de-bataille-politique",
+      "publisher": "lcp.fr",
+      "date": "",
+      "found_at": "2026-06-22T15:20:15.324473",
+      "source_row": 15,
+      "source_batch": "presidentielle-energie-2",
+      "kind": "expression-politique",
+      "provenance": "source-secondaire",
+      "summary": "ActualitéAlors que la France et ses infrastructures ne sont encore que partiellement équipées en matière de climatisation, certaines personnalités politiques en font la priorité numéro un pour s'adapater au changement climatique. Quand d'autres rappellent que si elle s'avèrent parfois indispensable, sa massification contribue au réchauffement global.Solution-miracle ou facteur aggravant du réchauf",
+      "tags": "#LFI #LR #RN #climatisation #consommation #présidentielle #présidentielle_2027 #énergie",
+      "event_group": "canicule-clim-2026",
+      "archive": false,
+      "extract_length": 4375
+    },
+    {
+      "id": "cb2-d2f5ff9f-7c21-4f97-ab2b-bd7ea237fb98",
+      "title": "Les Écologistes, La France insoumise... À gauche, la question de la climatisation continue de faire grincer des dents",
+      "url": "https://www.europe1.fr/politique/les-ecologistes-la-france-insoumise-a-gauche-la-question-de-la-climatisation-continue-de-faire-grincer-des-dents-958148?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+      "publisher": "europe1.fr",
+      "date": "",
+      "found_at": "2026-06-22T08:22:19.682860",
+      "source_row": 16,
+      "source_batch": "presidentielle-energie-2",
+      "kind": "reprise",
+      "provenance": "interview-ou-reportage",
+      "summary": "L'épisode de canicule se poursuit en France et marque avec lui, le retour du débat sur la climatisation. Alors qu'à droite, les élus préconisent de mettre un grand plan en place pour refroidir un maximum les Français, à gauche, les divergences autour du sujet sont nombreuses.La canicule sévit en France et avec elle, le débat autour de la climatisation. Alors que Marine Le Pen réclame \"un plan mass",
+      "tags": "#climatisation #presidentielle_2027 #énergie",
+      "event_group": "canicule-clim-2026",
+      "archive": false,
+      "extract_length": 2806
+    },
+    {
+      "id": "cb2-62d4ebde-94a9-407a-a01c-8ab64820d9be",
+      "title": "Présidentielle : Bruno Retailleau veut croire en la victoire",
+      "url": "https://www.lejdd.fr/politique/presidentielle-bruno-retailleau-veut-croire-en-la-victoire-176940",
+      "publisher": "lejdd.fr",
+      "date": "2026-06-20",
+      "found_at": "2026-06-20T20:56:10.614827",
+      "source_row": 17,
+      "source_batch": "presidentielle-energie-2",
+      "kind": "reprise-et-contexte",
+      "provenance": "source-secondaire",
+      "summary": "COMBATIF. Devant Boualem Sansal et près de 6 000 sympathisants, le candidat LR à l’élection présidentielle a déroulé des réformes choc et promis de créer la surprise en 2027.En pleine canicule, un vent d’espoir souffle au parc floral de Paris avec l’apparition de l’écrivain Boualem Sansal, accueilli en héros par les milliers de sympathisants venus assister au premier grand meeting de campagne de B",
+      "tags": "#bruno_retailleau #energie #nucléaire #politique #présidentielle_2027",
+      "event_group": "retailleau-prix-energie-2026",
+      "archive": false,
+      "extract_length": 4893
+    },
+    {
+      "id": "cb2-27435411-cbcc-475d-aad3-c7828cd58806",
+      "title": "\"On court après le réchauffement climatique\" : pourquoi la France a-t-elle tant de mal à faire face aux vagues de chaleur ?",
+      "url": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/vagues-de-chaleur-canicules/on-court-apres-le-rechauffement-climatique-des-elus-et-experts-denoncent-le-manque-de-budget-pour-faire-face-aux-vagues-de-chaleur_8068703.html",
+      "publisher": "franceinfo.fr",
+      "date": "2026-06-19",
+      "found_at": "2026-06-19T10:46:10.411993",
+      "source_row": 18,
+      "source_batch": "presidentielle-energie-2",
+      "kind": "contexte-et-reprise",
+      "provenance": "interview-ou-reportage",
+      "summary": "\"Dès qu'il y a quelques économies à faire, ce sont les budgets liés à la transition écologique qui dégustent\", regrette sur franceinfo le vice-président de l'association des maires de France.Des cours annulés, des examens reportés, des trains supprimés, des logements-bouilloires. La canicule exceptionnelle qui frappe la France rappelle notre vulnérabilité face au réchauffement climatique, et peut-",
+      "tags": "#RN #climatisation #energie #présidentielle_2027",
+      "event_group": "canicule-clim-2026",
+      "archive": false,
+      "extract_length": 3595
+    },
+    {
+      "id": "cb2-acee9098-fe8f-4f35-9e0d-d405ea81b07a",
+      "title": "Moratoire éolien et solaire : le RN remet la pression à un an de la présidentielle",
+      "url": "https://www.revolution-energetique.com/actus/moratoire-eolien-et-solaire-le-rn-remet-la-pression-a-un-an-de-la-presidentielle/",
+      "publisher": "revolution-energetique.com",
+      "date": "",
+      "found_at": "2026-06-18T05:26:05.864179",
+      "source_row": 19,
+      "source_batch": "presidentielle-energie-2",
+      "kind": "expression-politique-non-votee",
+      "provenance": "source-secondaire",
+      "summary": "Le parti d’extrême droite n’a pas dit son dernier mot concernant le moratoire sur les énergies renouvelables. Révélé par le média Greenunivers, le RN préparerait une nouvelle proposition de loi à faire passer avant la présidentielle.Le Rassemblement national (RN) relance son moratoire sur les ENR. Selon le média Greeunivers, les députés RN finalisent une nouvelle proposition de loi (PPL) visant à",
+      "tags": "#EnR #RN #Solaire #energie #présidentielle_2027 #éoliennes",
+      "event_group": "rn-moratoire-2026",
+      "archive": false,
+      "extract_length": 2040
+    },
+    {
+      "id": "cb2-95ec9a11-5a3d-4860-9a5c-3b765aaa06fa",
+      "title": "Défendre « le patriotisme français » : le meeting nationaliste et bourgeois de Raphaël Glucksmann",
+      "url": "https://www.revolutionpermanente.fr/Defendre-le-patriotisme-francais-le-meeting-nationaliste-et-bourgeois-de-Raphael-Glucksmann",
+      "publisher": "revolutionpermanente.fr",
+      "date": "2026-06-13",
+      "found_at": "2026-06-16T15:35:18.416694",
+      "source_row": 20,
+      "source_batch": "presidentielle-energie-2",
+      "kind": "expression-politique",
+      "provenance": "source-secondaire",
+      "summary": "Pas encore officiellement candidat, Raphaël Glucksmann a tenu samedi 13 juin à Aubervilliers un meeting qui avait tout d’un lancement de campagne. Sous le slogan « Gagner en 2027 », celui qui aspire à s’imposer comme candidat du PS a tenté d’incarner un renouveau de la social-démocratie. Entouré d’anciens cadres socialistes, de macronistes et d’écologistes, il a esquissé une forme de nouvel « en m",
+      "tags": "#Raphael_gkucksmann #energie #presidentielle_2027",
+      "event_group": "glucksmann-juin-2026",
+      "archive": false,
+      "extract_length": 6265
+    },
+    {
+      "id": "cb2-6d7524b9-8787-4a1e-a24c-b397591ece57",
+      "title": "Présidentielle 2027 : Raphaël Glucksmann a-t-il vraiment l’étoffe d’un chef d’Etat ?",
+      "url": "https://www.challenges.fr/politique/presidentielle-2027-raphael-glucksmann-a-t-il-vraiment-letoffe-dun-chef-detat_644191",
+      "publisher": "challenges.fr",
+      "date": "2026-06-13",
+      "found_at": "2026-06-16T04:59:34.538481",
+      "source_row": 21,
+      "source_batch": "presidentielle-energie-2",
+      "kind": "reprise-et-complement",
+      "provenance": "source-secondaire",
+      "summary": "Raphaël Glucksmann a affiché sa détermination à être candidat à la présidentielle, samedi 13 juin, lors de son premier meeting à Aubervilliers, près de Paris. Un succès auprès des militants, notamment socialistes, à la recherche d’une boussole. Bien que le programme politique, lui, soit encore loin d’être solide.Il y a un sujet Glucksmann. Le leader de Place publique fait toujours la course en têt",
+      "tags": "#Raphael_gkucksmann #energie #presidentielle_2027",
+      "event_group": "glucksmann-juin-2026",
+      "archive": false,
+      "extract_length": 3051
+    },
+    {
+      "id": "cb2-b6178738-ab25-4a8a-ad90-5362e6ec5f8d",
+      "title": "Matthieu Pigasse, prêt à se lancer pour la présidentielle : « Il faut entendre le besoin de radicalité qui s’exprime dans la société »",
+      "url": "https://www.letelegramme.fr/france/matthieu-pigasse-pret-a-se-lancer-pour-la-presidentielle-il-faut-entendre-le-besoin-de-radicalite-qui-sexprime-dans-la-societe-7062286.php",
+      "publisher": "letelegramme.fr",
+      "date": "",
+      "found_at": "2026-06-11T15:00:35.777381",
+      "source_row": 22,
+      "source_batch": "presidentielle-energie-2",
+      "kind": "expression-hors-parti",
+      "provenance": "source-secondaire",
+      "summary": "Matthieu Pigasse, banquier d’affaires et patron de presse, se dit prêt à être la « solution » de gauche pour la présidentielle, prônant une « gauche radicale de gouvernement » et un Smic à 1 773 € net.Banquier d’affaires, entrepreneur, patron de presse et bientôt candidat à la présidentielle ? Lors d’un entretien à l’AFP, Matthieu Pigasse se dit « prêt » à être la « solution » à gauche, autour d’u",
+      "tags": "#energie #matthieu_pigasse #nucléaire #presidentielle_2027",
+      "event_group": "pigasse-nucleaire-2026",
+      "archive": false,
+      "extract_length": 4448
+    },
+    {
+      "id": "cb2-589956d0-d4b0-48ba-954a-059d9ad3feb9",
+      "title": "Présidentielle 2027 : \"Quoi qu'il arrive, Raphaël Glucksmann devra se soumettre à un vote des militants socialistes s'il souhaite être candidat\", souligne le député PS Philippe Brun",
+      "url": "https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/l-invite-politique-du-jeudi-04-juin-2026_8005301.html",
+      "publisher": "franceinfo.fr",
+      "date": "",
+      "found_at": "2026-06-04T07:38:16.361556",
+      "source_row": 23,
+      "source_batch": "presidentielle-energie-2",
+      "kind": "expression-politique",
+      "provenance": "interview-ou-reportage",
+      "summary": "10minInterrogé sur la question houleuse d'une primaire à gauche, le député socialiste de l'Eure estime que la proposition d'Olivier Faure de faire un choix en deux temps est \"positive\", \"si ça permet de rassembler un maximum de Glucksmann à Ruffin\". Mais il tient à ce qu'une ligne commune soit choisie : \"Ça ne va pas être le programme du NFP revisité, il faut faire quelque chose de neuf, qui parle",
+      "tags": "#EELV #LFI #PS #energie #gauche #nucléaire #présidentielle_2027",
+      "event_group": "ps-primaire-nucleaire-2026",
+      "archive": false,
+      "extract_length": 5725
+    },
+    {
+      "id": "cb2-2751a4b5-8aa2-4c3f-93ff-f710ba902907",
+      "title": "En directInsécurité, Algérie, présidentielle 2027... Ce qu'il faut retenir de l'interview de Bruno Retailleau dans «La France en face»",
+      "url": "https://www.europe1.fr/politique/en-direct-insecurite-algerie-presidentielle-2027-ce-quil-faut-retenir-de-linterview-de-bruno-retailleau-dans-la-france-en-face-940817?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+      "publisher": "europe1.fr",
+      "date": "2026-06-01",
+      "found_at": "2026-06-01T20:52:16.200312",
+      "source_row": 24,
+      "source_batch": "presidentielle-energie-2",
+      "kind": "expression-politique",
+      "provenance": "interview-ou-reportage",
+      "summary": "Bruno Retailleau, candidat des Républicains à l'élection présidentielle, était l'invité de \"La France en face\" sur Europe 1 et CNews, ce lundi 1er juin 2026. Pendant une heure, l'ancien ministre de l'Intérieur a répondu aux questions de Laurence Ferrari et de Pierre de Vilno sur les principaux sujets de l'actualité.22:58\"J'étais rassuré quand j'ai vu le meeting de Gabriel Attal. En réalité, il mar",
+      "tags": "#EnR #bruno_retailleau #energie #presidentielle_2027",
+      "event_group": "retailleau-prix-energie-2026",
+      "archive": false,
+      "extract_length": 6891
+    },
+    {
+      "id": "cb2-521a5c15-dec8-4a74-84ee-31dcc098d96f",
+      "title": "Fabien Roussel, n° 1 du PCF, à Jean-Luc Mélenchon et François Ruffin : \"Mêlez-vous de vos affaires !\"",
+      "url": "https://www.ladepeche.fr/2026/05/29/fabien-roussel-n-1-du-pcf-a-jean-luc-melenchon-et-francois-ruffin-melez-vous-de-vos-affaires-13390980.php",
+      "publisher": "ladepeche.fr",
+      "date": "",
+      "found_at": "2026-05-29T05:14:50.527235",
+      "source_row": 25,
+      "source_batch": "presidentielle-energie-2",
+      "kind": "expression-politique",
+      "provenance": "interview-ou-reportage",
+      "summary": "Le n° 1 du PCF, Fabien Roussel, ne veut pas que les Insoumis ou d'autres interfèrent dans les choix des communistes en leur demandant de se ranger derrière eux à la présidentielle. Le dirigeant, qui est à Toulouse ce samedi pour la Fête de l’Huma, se prépare à être candidat.La Fête de l'Huma ouvre ce soir, à 18 heures, à Pechbonnieu (30, chemin de la Bastidole). Fabien Roussel, n° 1 du Parti commu",
+      "tags": "#PCF #electricité #energie #fabien_roussel #présidentielle_2027",
+      "event_group": "roussel-industrie-2026",
+      "archive": false,
+      "extract_length": 3615
+    },
+    {
+      "id": "cb2-58f24083-fb8c-468e-b870-a4c75c6db754",
+      "title": "Le Rassemblement national veut séduire les patrons sans perdre le vote populaire, ça va être compliqué",
+      "url": "https://www.slate.fr/politique/rassemblement-national-seduire-patrons-cac-40-ouvriers-vote-populaire-presidentielle-2027-election-le-pen-bardella",
+      "publisher": "slate.fr",
+      "date": "",
+      "found_at": "2026-05-28T20:21:23.518573",
+      "source_row": 26,
+      "source_batch": "presidentielle-energie-2",
+      "kind": "divergences-internes",
+      "provenance": "source-secondaire",
+      "summary": "En cherchant à rassurer les milieux économiques tout en conservant son électorat ouvrier, le RN avance sur une ligne de crête de plus en plus instable. Une contradiction qui fragilise sa crédibilité à l'approche de 2027.C'est l'histoire d'un duo qui ne parle pas toujours la même langue: d'un côté, Jordan Bardella et son discours calibré pour rassurer les patrons du CAC 40; de l'autre, Marine Le Pe",
+      "tags": "#RN #enedis #energie #présidentielle_2027",
+      "event_group": "rn-fiscalite-2026",
+      "archive": false,
+      "extract_length": 3835
+    },
+    {
+      "id": "cb2-d566d676-ae8e-4fdf-a5f0-e7c10a9b2447",
+      "title": "Vague de chaleur : la météo relance le clivage droite-gauche sur la manière de réagir face à ces épisodes caniculaires",
+      "url": "https://www.europe1.fr/politique/vague-de-chaleur-la-meteo-relance-le-clivage-droite-gauche-sur-la-maniere-de-reagir-face-a-ces-episodes-caniculaires-939206?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+      "publisher": "europe1.fr",
+      "date": "",
+      "found_at": "2026-05-28T05:09:17.597093",
+      "source_row": 27,
+      "source_batch": "presidentielle-energie-2",
+      "kind": "expression-politique-et-reprise",
+      "provenance": "interview-ou-reportage",
+      "summary": "C'est une canicule historique pour un mois de mai et elle relance déjà une bataille politique. Alors que la France suffoque, Sébastien Lecornu réunit ce jeudi plusieurs ministres pour préparer les prochaines vagues de chaleur. Matignon assure que toutes les mesures ont été prises. Mais à 11 mois de la présidentielle, la météo relance le débat sur comment répondre au changement climatique.La canicu",
+      "tags": "#LR #RN #climatisation #energie #présidentielle_2027",
+      "event_group": "canicule-clim-2026",
+      "archive": false,
+      "extract_length": 1641
+    },
+    {
+      "id": "cb2-8b58e308-d0f2-4cbc-9f3d-3c490e84359d",
+      "title": "Présidentielle 2027 : les partis de droite au défi \"d'écologiser\" leur programme",
+      "url": "https://www.franceinfo.fr/replay-radio/le-brief-politique/presidentielle-2027-les-partis-de-droite-au-defi-d-ecologiser-leur-programme_7993019.html",
+      "publisher": "franceinfo.fr",
+      "date": "",
+      "found_at": "2026-05-23T07:35:40.841489",
+      "source_row": 28,
+      "source_batch": "presidentielle-energie-2",
+      "kind": "etat-major-et-analyse",
+      "provenance": "interview-ou-reportage",
+      "summary": "À un an de la présidentielle, l'écologie est-elle l'angle mort de la droite ?\"Il n'y a pas de vision de droite sur l'écologie\" : c'est l'aveu d'un député LR, qui concède que \"Bruno Retailleau pourrait avoir une originalité sur le sujet\", mais que \"son entourage n'y est pas sensible.\" Il y a bien un groupe de travail qui planche sur l'écologie pour le candidat à la présidentielle, des propositions",
+      "tags": "#LR #energie #présidentielle_2027",
+      "event_group": "lr-ecologie-etat-major-2026",
+      "archive": false,
+      "extract_length": 2155
+    },
+    {
+      "id": "cb2-fae852e1-3d63-4534-ac22-ba3ec317333e",
+      "title": ": Édito La crise peut rebattre les cartes de l'élection présidentielle",
+      "url": "https://www.franceinfo.fr/replay-radio/l-edito-politique/edito-la-crise-peut-rebattre-les-cartes-de-l-election-presidentielle_7991066.html",
+      "publisher": "franceinfo.fr",
+      "date": "",
+      "found_at": "2026-05-22T06:00:34.771359",
+      "source_row": 29,
+      "source_batch": "presidentielle-energie-2",
+      "kind": "editorial-contextuel",
+      "provenance": "interview-ou-reportage",
+      "summary": "Le conflit au Moyen-Orient et les tensions géopolitiques mondiales plongent la France dans une crise économique qui pourrait profondément modifier la campagne présidentielle de 2027. Pouvoir d’achat, défense et sécurité devraient redevenir des thèmes centraux du débat politique.Le gouvernement passe donc en mode gestion de crise, ce qui pourrait bouleverser le paysage politique en vue de 2027. L’é",
+      "tags": "#conflit_moyen_orient #présidentielle_2027 #électricité #énergie",
+      "event_group": "geopolitique-prix-2026",
+      "archive": false,
+      "extract_length": 3114
+    },
+    {
+      "id": "cb2-1279cfb5-9e71-42fe-ad5b-560f4a9ac7de",
+      "title": "Aides au carburant : \"le fait de ne pas pouvoir aider tout le monde, ça n'est pas un choix, c'est une contrainte\", réagit François-Xavier Bellamy",
+      "url": "https://www.franceinfo.fr/politique/aides-au-carburant-le-fait-de-ne-pas-pouvoir-aider-tout-le-monde-ca-n-est-pas-un-choix-c-est-une-contrainte-reagit-francois-xavier-bellamy_8019032.html",
+      "publisher": "franceinfo.fr",
+      "date": "2026-05-21",
+      "found_at": "2026-05-21T21:13:01.165361",
+      "source_row": 30,
+      "source_batch": "presidentielle-energie-2",
+      "kind": "expression-politique",
+      "provenance": "interview-ou-reportage",
+      "summary": "22minFrançois-Xavier Bellamy était l'invité de \"Tout est politique\", jeudi 21 mai, sur franceinfo. Le vice-président des Républicains et député européen a répondu aux questions de Sonia Chironi et de Nathalie Saint-Cricq sur les nouvelles aides annoncées par le gouvernement pour faire face à la hausse des prix des carburants.Ce texte correspond à une partie de la retranscription de l'interview ci-",
+      "tags": "#François_Xavier_Bellamy #energie #présidentielle_2027",
+      "event_group": "bellamy-fossiles-2026",
+      "archive": false,
+      "extract_length": 5327
+    },
+    {
+      "id": "cb2-792530bb-02e6-456b-bb1f-ae73959aa50f",
+      "title": "Valerie Précresse dévoile son plan pour décarboner l'Île-de-France",
+      "url": "https://www.revolution-energetique.com/actus/le-plan-de-pecresse-pour-electrifier/",
+      "publisher": "revolution-energetique.com",
+      "date": "2026-05-12",
+      "found_at": "2026-05-15T05:55:12.847899",
+      "source_row": 31,
+      "source_batch": "presidentielle-energie-2",
+      "kind": "politique-territoriale",
+      "provenance": "source-secondaire",
+      "summary": "Le plan Energie 2026-2028 de la région Ile-de-France a été dévoilé par sa présidente, Valérie Pécresse. Un plan écologique largement poussé par la crise des prix sur les énergies fossiles.La région Île-de-France veut accélérer sa transition énergétique. Sa présidente, Valérie Pécresse, a présenté le 12 mai un « Plan Énergie 2026-2028 » doté de 850 millions d’euros. « À une période où l’on parle ta",
+      "tags": "#EnR #LR #energie #présidentielle_2027",
+      "event_group": "idf-plan-energie-2026",
+      "archive": false,
+      "extract_length": 2517
+    },
+    {
+      "id": "cb2-d07dfbfc-5f9f-49e6-ab7b-162f021dd5c2",
+      "title": "Energie: la patronne d'Engie dénonce des idées du RN \"mauvaises pour la France\"",
+      "url": "https://www.connaissancedesenergies.org/afp/energie-la-patronne-dengie-denonce-des-idees-du-rn-mauvaises-pour-la-france-260421",
+      "publisher": "connaissancedesenergies.org",
+      "date": "",
+      "found_at": "2026-04-21T22:29:25.203949",
+      "source_row": 32,
+      "source_batch": "presidentielle-energie-2",
+      "kind": "expression-acteur-externe",
+      "provenance": "source-secondaire",
+      "summary": "La dirigeante d'Engie, Catherine MacGregor, a confirmé mardi avoir assisté début avril à un dîner de grands patrons avec Marine Le Pen, mais affirme l'avoir fait pour défendre les intérêts de son groupe contre des idées du RN \"mauvaises pour la France\" en matière d'énergie.\"Nous ne pouvons pas laisser ces idées qui sont mauvaises pour la France, pour la sécurité énergétique du pays, pour les prix",
+      "tags": "#engie #politique #presidentielle_2027 #énergie",
+      "event_group": "engie-rn-2026",
+      "archive": false,
+      "extract_length": 2104
+    },
+    {
+      "id": "cb2-16dcaa32-8971-49f9-bb4a-56eb1c2dfc94",
+      "title": "Politique. Les écologistes bretons se mettent en ordre de bataille pour 2022",
+      "url": "https://rennes.maville.com/actu/actudet_-politique.-les-ecologistes-bretons-se-mettent-en-ordre-de-bataille-pour-2022-_dep-5036173_actu.Htm",
+      "publisher": "rennes.maville.com",
+      "date": "2022-01-17",
+      "found_at": "2022-01-17T18:46:57.635533",
+      "source_row": 33,
+      "source_batch": "presidentielle-energie-2",
+      "kind": "archives-historiques",
+      "provenance": "source-secondaire",
+      "summary": "Élus et militants bretons d’Europe Écologie Les Verts (EELV) se mettent en ordre de bataille pour aborder 2022. Avec, en point de mire, la présidentielle mais aussi les législatives qui suivront. Ce lundi 17 janvier 2022 à Rennes, EELV a précisé son positionnement sur un certain nombre de sujets, régionaux et nationaux.Élus et militants bretons d’Europe Écologie Les Verts (EELV) se mettent en ordr",
+      "tags": "#bzh #eelv #présidentielles #relations_publiques #renouvelable #énergie",
+      "event_group": "archive-2022",
+      "archive": true,
+      "extract_length": 3487
+    },
+    {
+      "id": "cb2-84af54b5-d791-4d9a-995d-e0957d52260d",
+      "title": "Climat: Emmanuel Macron, plus nucléaire qu’éolien",
+      "url": "https://www.lopinion.fr/edition/politique/climat-emmanuel-macron-plus-nucleaire-qu-eolien-250868",
+      "publisher": "lopinion.fr",
+      "date": "2021-07-27",
+      "found_at": "2021-07-27T17:15:19.953061",
+      "source_row": 34,
+      "source_batch": "presidentielle-energie-2",
+      "kind": "archives-historiques",
+      "provenance": "source-secondaire",
+      "summary": "Emmanuel Macron, en visite en Polynésie française à Papeete, a mis les pieds dans le plat ce mardi au sujet du mix énergétique français.Le chef de l’État a encore une fois présenté le nucléaire comme la « chance » de la France pour lutter contre le réchauffement climatique. L’atome constitue en effet un atout considérable pour décarboner l’énergie : il ne rejette aucune émission de CO2, ce qui le",
+      "tags": "+nl.hdf.politique #energie #enr #eolien #hdf #nucléaire #politique #presidentielle2022",
+      "event_group": "archive-2021",
+      "archive": true,
+      "extract_length": 1869
+    }
+  ],
+  "positions": [
+    {
+      "id": "cb2-expr-005-1",
+      "title": "Fabien Roussel — Mix nucléaire-renouvelables et relocalisation industrielle pour la neutralité carbone en 2050.",
+      "party_id": "pcf",
+      "actor_label": "Fabien Roussel",
+      "origin_organization": "PCF",
+      "theme_ids": [
+        "nucleaire",
+        "reindustrialisation",
+        "ppe-et-snbc"
+      ],
+      "date": "2026-07-02",
+      "date_basis": "date d’extraction Curebot (prise de parole présumée)",
+      "date_inferred": true,
+      "scope": "individuelle",
+      "orientation": "favorable",
+      "proposal": "Mix nucléaire-renouvelables et relocalisation industrielle pour la neutralité carbone en 2050.",
+      "arguments": "Entretien direct et réaffirmation lors du congrès du PCF ; le mix n'est pas présenté comme un programme entièrement chiffré.",
+      "quote": "Cela suppose une nouvelle industrialisation, qui s’appuie sur le mix énergétique, le renouvelable et le nucléaire",
+      "quote_status": "exact-extrait-de-la-ressource",
+      "source_ids": [
+        "cb2-deb7ad07-e04e-4217-af92-1f07d0a79afa",
+        "cb2-c37dfe6e-4923-44e4-ac4a-ddee761b5f96"
+      ],
+      "status": "pending",
+      "source_row": 5,
+      "source_rows": [
+        5,
+        4
+      ],
+      "event_group": "pcf-juillet-2026"
+    },
+    {
+      "id": "cb2-expr-005-2",
+      "title": "Fabien Roussel — Constituer un pôle public de l’énergie pour piloter la réindustrialisation.",
+      "party_id": "pcf",
+      "actor_label": "Fabien Roussel",
+      "origin_organization": "PCF",
+      "theme_ids": [
+        "gouvernance-des-operateurs",
+        "souverainete-energetique"
+      ],
+      "date": "2026-07-02",
+      "date_basis": "date d’extraction Curebot (prise de parole présumée)",
+      "date_inferred": true,
+      "scope": "individuelle",
+      "orientation": "favorable",
+      "proposal": "Constituer un pôle public de l’énergie pour piloter la réindustrialisation.",
+      "arguments": "Proposition exprimée dans l'entretien à L’Humanité du 2 juillet.",
+      "quote": "dans le cadre d’un pôle public de l’énergie",
+      "quote_status": "exact-extrait-de-la-ressource",
+      "source_ids": [
+        "cb2-deb7ad07-e04e-4217-af92-1f07d0a79afa"
+      ],
+      "status": "pending",
+      "source_row": 5,
+      "source_rows": [
+        5
+      ],
+      "event_group": "pcf-juillet-2026"
+    },
+    {
+      "id": "cb2-expr-005-3",
+      "title": "Fabien Roussel — Rénovation des bâtiments, équipements de rafraîchissement et baisse des prix de l’électricité et du train.",
+      "party_id": "pcf",
+      "actor_label": "Fabien Roussel",
+      "origin_organization": "PCF",
+      "theme_ids": [
+        "sobriete",
+        "electrification",
+        "prix-de-lelectricite",
+        "adaptation-climatique"
+      ],
+      "date": "2026-07-02",
+      "date_basis": "date d’extraction Curebot (prise de parole présumée)",
+      "date_inferred": true,
+      "scope": "individuelle",
+      "orientation": "favorable",
+      "proposal": "Rénovation des bâtiments, équipements de rafraîchissement et baisse des prix de l’électricité et du train.",
+      "arguments": "Ensemble de mesures d'urgence exposées dans l'entretien, sans mécanisme budgétaire détaillé.",
+      "quote": "rénovation des logements et des bâtiments publics, achat de clims, installation de volets, baisse du prix de l’électricité et du train",
+      "quote_status": "exact-extrait-de-la-ressource",
+      "source_ids": [
+        "cb2-deb7ad07-e04e-4217-af92-1f07d0a79afa"
+      ],
+      "status": "pending",
+      "source_row": 5,
+      "source_rows": [
+        5
+      ],
+      "event_group": "pcf-juillet-2026"
+    },
+    {
+      "id": "cb2-expr-006-1",
+      "title": "Jean-Philippe Tanguy — Plan de climatisation RN de 40 Md€ : 20 Md€ de bâtiments publics et 20 Md€ pour les logements, via aides et prêts à taux zéro.",
+      "party_id": "rn",
+      "actor_label": "Jean-Philippe Tanguy",
+      "origin_organization": "RN",
+      "theme_ids": [
+        "climatisation-et-froid",
+        "adaptation-climatique",
+        "financement"
+      ],
+      "date": "2026-06-30",
+      "date_basis": "date explicitement identifiée dans le contenu",
+      "date_inferred": false,
+      "scope": "programme-proposé",
+      "orientation": "favorable",
+      "proposal": "Plan de climatisation RN de 40 Md€ : 20 Md€ de bâtiments publics et 20 Md€ pour les logements, via aides et prêts à taux zéro.",
+      "arguments": "Chiffres annoncés le 30 juin 2026 : volet public étagé sur deux mandats, volet privé facilité par prêts. Les 600–700 M€/an cités portent sur les intérêts pris en charge, non sur l’investissement total.",
+      "quote": "",
+      "quote_status": "non-disponible",
+      "source_ids": [
+        "cb2-57134838-4cad-430f-a7d3-bbc2140609e4",
+        "cb2-fba0d3ce-4bd7-4fd2-814c-2e7a3efb1c20",
+        "cb2-130d8db9-bf44-4500-88eb-0bd053d71b90",
+        "cb2-d2f5ff9f-7c21-4f97-ab2b-bd7ea237fb98",
+        "cb2-27435411-cbcc-475d-aad3-c7828cd58806"
+      ],
+      "status": "pending",
+      "source_row": 6,
+      "source_rows": [
+        6,
+        14,
+        15,
+        16,
+        18
+      ],
+      "event_group": "canicule-clim-2026"
+    },
+    {
+      "id": "cb2-expr-007-1",
+      "title": "Marine Tondelier — Dénonce la baisse du Fonds vert et demande des comptes sur les moyens de l’adaptation climatique.",
+      "party_id": "lfi",
+      "actor_label": "Marine Tondelier",
+      "origin_organization": "Les Écologistes",
+      "theme_ids": [
+        "adaptation-climatique",
+        "financement"
+      ],
+      "date": "2026-06-28",
+      "date_basis": "date explicitement identifiée dans le contenu",
+      "date_inferred": false,
+      "scope": "individuelle",
+      "orientation": "critique",
+      "proposal": "Dénonce la baisse du Fonds vert et demande des comptes sur les moyens de l’adaptation climatique.",
+      "arguments": "Propos tenus lors de la canicule et de la controverse sur le financement ; ce n'est pas une annonce de doublement du Fonds vert par les Écologistes.",
+      "quote": "La baisse de ces crédits est une « ineptie »",
+      "quote_status": "exact-extrait-de-la-ressource",
+      "source_ids": [
+        "cb2-bf260252-83ef-4593-89c4-824510fbfa4b"
+      ],
+      "status": "pending",
+      "source_row": 7,
+      "source_rows": [
+        7
+      ],
+      "event_group": "canicule-clim-2026"
+    },
+    {
+      "id": "cb2-expr-008-1",
+      "title": "Raphaël Glucksmann — Leasing social de véhicule électrique à 100 €/mois pour travailleurs parcourant plus de 30 km/jour et gagnant moins de 2 000 €/mois.",
+      "party_id": "ps",
+      "actor_label": "Raphaël Glucksmann",
+      "origin_organization": "Place publique",
+      "theme_ids": [
+        "mobilite-electrique",
+        "electrification",
+        "financement"
+      ],
+      "date": "2026-06-27",
+      "date_basis": "date explicitement identifiée dans le contenu",
+      "date_inferred": false,
+      "scope": "individuelle",
+      "orientation": "favorable",
+      "proposal": "Leasing social de véhicule électrique à 100 €/mois pour travailleurs parcourant plus de 30 km/jour et gagnant moins de 2 000 €/mois.",
+      "arguments": "Déclaration à Coulaines le 27 juin ; un compte rendu du meeting du 13 juin évoque le leasing et un financement par taxe sur les superprofits pétroliers ; ne pas assimiler cette mesure à un accord PS–Place publique.",
+      "quote": "ait accès à une voiture électrique pour un loyer de 100 euros par mois",
+      "quote_status": "exact-extrait-de-la-ressource",
+      "source_ids": [
+        "cb2-4d14a933-03f7-4371-a81a-3a922d5f6132",
+        "cb2-6d7524b9-8787-4a1e-a24c-b397591ece57"
+      ],
+      "status": "pending",
+      "source_row": 8,
+      "source_rows": [
+        8,
+        21
+      ],
+      "event_group": "mobilite-gauche-2026"
+    },
+    {
+      "id": "cb2-expr-008-2",
+      "title": "Bernard Cazeneuve — Développer le marché d’occasion électrique pour rendre la transition automobile accessible.",
+      "party_id": null,
+      "actor_label": "Bernard Cazeneuve",
+      "origin_organization": "Entourage social-démocrate",
+      "theme_ids": [
+        "mobilite-electrique"
+      ],
+      "date": "2026-06-27",
+      "date_basis": "date explicitement identifiée dans le contenu",
+      "date_inferred": false,
+      "scope": "individuelle",
+      "orientation": "favorable",
+      "proposal": "Développer le marché d’occasion électrique pour rendre la transition automobile accessible.",
+      "arguments": "Intervention du 27 juin à Coulaines ; personnalité extérieure aux entrées politiques : pas de rattachement PS attribué automatiquement.",
+      "quote": "Il y a aussi la nécessité de développer le parc d'occasion électrique",
+      "quote_status": "exact-extrait-de-la-ressource",
+      "source_ids": [
+        "cb2-4d14a933-03f7-4371-a81a-3a922d5f6132"
+      ],
+      "status": "pending",
+      "source_row": 8,
+      "source_rows": [
+        8
+      ],
+      "event_group": "mobilite-gauche-2026"
+    },
+    {
+      "id": "cb2-expr-008-3",
+      "title": "François Hollande — Prime de 5 000 euros destinée aux ménages les plus dépendants d’une voiture électrique.",
+      "party_id": "ps",
+      "actor_label": "François Hollande",
+      "origin_organization": "Parti socialiste",
+      "theme_ids": [
+        "mobilite-electrique",
+        "financement"
+      ],
+      "date": "2026-06-27",
+      "date_basis": "date explicitement identifiée dans le contenu",
+      "date_inferred": false,
+      "scope": "individuelle",
+      "orientation": "favorable",
+      "proposal": "Prime de 5 000 euros destinée aux ménages les plus dépendants d’une voiture électrique.",
+      "arguments": "Proposition individuelle lors de la rencontre de Coulaines, distincte du leasing de Glucksmann.",
+      "quote": "une prime pour les personnes qui ont le plus besoin de voitures électriques de 5 000 euros",
+      "quote_status": "exact-extrait-de-la-ressource",
+      "source_ids": [
+        "cb2-4d14a933-03f7-4371-a81a-3a922d5f6132"
+      ],
+      "status": "pending",
+      "source_row": 8,
+      "source_rows": [
+        8
+      ],
+      "event_group": "mobilite-gauche-2026"
+    },
+    {
+      "id": "cb2-expr-009-1",
+      "title": "Édouard Philippe — Doubler et recentrer le Fonds vert sur l’adaptation et la climatisation des écoles, crèches et hôpitaux.",
+      "party_id": "horizons",
+      "actor_label": "Édouard Philippe",
+      "origin_organization": "Horizons",
+      "theme_ids": [
+        "climatisation-et-froid",
+        "adaptation-climatique",
+        "financement"
+      ],
+      "date": "2026-06-28",
+      "date_basis": "date d’extraction Curebot (prise de parole présumée)",
+      "date_inferred": true,
+      "scope": "candidat",
+      "orientation": "favorable",
+      "proposal": "Doubler et recentrer le Fonds vert sur l’adaptation et la climatisation des écoles, crèches et hôpitaux.",
+      "arguments": "Le montant de 837,5 M€ cité par les journalistes correspond au fonds 2026, pas au montant du doublement promis.",
+      "quote": "le Fonds vert, qui doit être doublé et recentré sur l’adaptation et la climatisation des lieux publics",
+      "quote_status": "exact-extrait-de-la-ressource",
+      "source_ids": [
+        "cb2-37e9b4f4-cd51-4566-96c6-7548cbb3d4e7",
+        "cb2-4d4239f3-035c-4bda-8e45-67bf36d00d14",
+        "cb2-bf260252-83ef-4593-89c4-824510fbfa4b"
+      ],
+      "status": "pending",
+      "source_row": 9,
+      "source_rows": [
+        9,
+        10,
+        7
+      ],
+      "event_group": "philippe-adaptation-juin-2026"
+    },
+    {
+      "id": "cb2-expr-009-2",
+      "title": "Édouard Philippe — Créer une DATAR 2.0 regroupant des agences pour l’adaptation territoriale et soutenir les infrastructures résilientes.",
+      "party_id": "horizons",
+      "actor_label": "Édouard Philippe",
+      "origin_organization": "Horizons",
+      "theme_ids": [
+        "adaptation-climatique",
+        "grands-projets"
+      ],
+      "date": "2026-06-28",
+      "date_basis": "date d’extraction Curebot (prise de parole présumée)",
+      "date_inferred": true,
+      "scope": "candidat",
+      "orientation": "favorable",
+      "proposal": "Créer une DATAR 2.0 regroupant des agences pour l’adaptation territoriale et soutenir les infrastructures résilientes.",
+      "arguments": "Mesure de coordination territoriale : canaux possibles pour les projets de réseau et de protection contre les chaleurs.",
+      "quote": "direction de l’aménagement du territoire et de l’adaptation au réchauffement",
+      "quote_status": "exact-extrait-de-la-ressource",
+      "source_ids": [
+        "cb2-37e9b4f4-cd51-4566-96c6-7548cbb3d4e7",
+        "cb2-4d4239f3-035c-4bda-8e45-67bf36d00d14"
+      ],
+      "status": "pending",
+      "source_row": 9,
+      "source_rows": [
+        9,
+        10
+      ],
+      "event_group": "philippe-adaptation-juin-2026"
+    },
+    {
+      "id": "cb2-expr-011-1",
+      "title": "Bruno Retailleau — Prolongation du parc nucléaire, six EPR2 et relance de réacteurs rapides.",
+      "party_id": "lr",
+      "actor_label": "Bruno Retailleau",
+      "origin_organization": "LR",
+      "theme_ids": [
+        "nucleaire",
+        "ppe-et-snbc"
+      ],
+      "date": "2026-06-27",
+      "date_basis": "date d’extraction Curebot (prise de parole présumée)",
+      "date_inferred": true,
+      "scope": "individuelle",
+      "orientation": "favorable",
+      "proposal": "Prolongation du parc nucléaire, six EPR2 et relance de réacteurs rapides.",
+      "arguments": "Synthèse journalistique du colloque UFE ; déclaration non recoupée sur programme officiel dans ce lot.",
+      "quote": "",
+      "quote_status": "non-disponible",
+      "source_ids": [
+        "cb2-45a0bd5a-79d2-4f19-8940-24d66af2836a"
+      ],
+      "status": "pending",
+      "source_row": 11,
+      "source_rows": [
+        11
+      ],
+      "event_group": "mix-colloque-ufe-2026"
+    },
+    {
+      "id": "cb2-expr-011-2",
+      "title": "Marine Tondelier — Sortie du nucléaire à terme, mais sans fermeture anticipée des centrales actuelles selon le comparatif de juin.",
+      "party_id": "lfi",
+      "actor_label": "Marine Tondelier",
+      "origin_organization": "Les Écologistes",
+      "theme_ids": [
+        "nucleaire",
+        "ppe-et-snbc"
+      ],
+      "date": "2026-06-27",
+      "date_basis": "date d’extraction Curebot (prise de parole présumée)",
+      "date_inferred": true,
+      "scope": "individuelle",
+      "orientation": "sortie à terme",
+      "proposal": "Sortie du nucléaire à terme, mais sans fermeture anticipée des centrales actuelles selon le comparatif de juin.",
+      "arguments": "À mettre en regard de sa prise de position d'août-septembre 2026, dont la portée et l’échéance doivent être réconciliées.",
+      "quote": "",
+      "quote_status": "non-disponible",
+      "source_ids": [
+        "cb2-45a0bd5a-79d2-4f19-8940-24d66af2836a"
+      ],
+      "status": "pending",
+      "source_row": 11,
+      "source_rows": [
+        11
+      ],
+      "event_group": "mix-colloque-ufe-2026"
+    },
+    {
+      "id": "cb2-expr-011-3",
+      "title": "Olivier Faure — Remplacement partiel du parc nucléaire sans engagement explicite sur un nombre de nouveaux EPR2.",
+      "party_id": "ps",
+      "actor_label": "Olivier Faure",
+      "origin_organization": "Parti socialiste",
+      "theme_ids": [
+        "nucleaire",
+        "ppe-et-snbc"
+      ],
+      "date": "2026-06-27",
+      "date_basis": "date d’extraction Curebot (prise de parole présumée)",
+      "date_inferred": true,
+      "scope": "individuelle",
+      "orientation": "prudente",
+      "proposal": "Remplacement partiel du parc nucléaire sans engagement explicite sur un nombre de nouveaux EPR2.",
+      "arguments": "Le reportage indique un programme PS 2025 à huit EPR2 puis une rédaction de juin 2026 moins précise ; ne pas transformer ce résumé en doctrine commune.",
+      "quote": "",
+      "quote_status": "non-disponible",
+      "source_ids": [
+        "cb2-45a0bd5a-79d2-4f19-8940-24d66af2836a"
+      ],
+      "status": "pending",
+      "source_row": 11,
+      "source_rows": [
+        11
+      ],
+      "event_group": "mix-colloque-ufe-2026"
+    },
+    {
+      "id": "cb2-expr-011-4",
+      "title": "Boris Vallaud — Défend six à huit EPR2 selon l’article comparatif.",
+      "party_id": "ps",
+      "actor_label": "Boris Vallaud",
+      "origin_organization": "Parti socialiste",
+      "theme_ids": [
+        "nucleaire"
+      ],
+      "date": "2026-06-27",
+      "date_basis": "date d’extraction Curebot (prise de parole présumée)",
+      "date_inferred": true,
+      "scope": "individuelle",
+      "orientation": "favorable",
+      "proposal": "Défend six à huit EPR2 selon l’article comparatif.",
+      "arguments": "Expression rapportée par une source secondaire ; document primaire à collecter.",
+      "quote": "",
+      "quote_status": "non-disponible",
+      "source_ids": [
+        "cb2-45a0bd5a-79d2-4f19-8940-24d66af2836a"
+      ],
+      "status": "pending",
+      "source_row": 11,
+      "source_rows": [
+        11
+      ],
+      "event_group": "mix-colloque-ufe-2026"
+    },
+    {
+      "id": "cb2-expr-011-5",
+      "title": "Bernard Cazeneuve — Soutient la reprise des réacteurs nucléaires de quatrième génération selon le comparatif.",
+      "party_id": null,
+      "actor_label": "Bernard Cazeneuve",
+      "origin_organization": "Sensibilité social-démocrate",
+      "theme_ids": [
+        "nucleaire"
+      ],
+      "date": "2026-06-27",
+      "date_basis": "date d’extraction Curebot (prise de parole présumée)",
+      "date_inferred": true,
+      "scope": "individuelle",
+      "orientation": "favorable",
+      "proposal": "Soutient la reprise des réacteurs nucléaires de quatrième génération selon le comparatif.",
+      "arguments": "À distinguer de la candidature/du programme socialiste, sans rattachement automatique au PS.",
+      "quote": "",
+      "quote_status": "non-disponible",
+      "source_ids": [
+        "cb2-45a0bd5a-79d2-4f19-8940-24d66af2836a"
+      ],
+      "status": "pending",
+      "source_row": 11,
+      "source_rows": [
+        11
+      ],
+      "event_group": "mix-colloque-ufe-2026"
+    },
+    {
+      "id": "cb2-expr-011-6",
+      "title": "Maud Bregeon — Poursuivre les appels d’offres éoliens terrestres et photovoltaïques jusqu’à la présidentielle, avec session annoncée pour janvier 2027.",
+      "party_id": null,
+      "actor_label": "Maud Bregeon",
+      "origin_organization": "Gouvernement",
+      "theme_ids": [
+        "eolien-terrestre",
+        "photovoltaique",
+        "ppe-et-snbc"
+      ],
+      "date": "2026-06-27",
+      "date_basis": "date d’extraction Curebot (prise de parole présumée)",
+      "date_inferred": true,
+      "scope": "gouvernement",
+      "orientation": "favorable",
+      "proposal": "Poursuivre les appels d’offres éoliens terrestres et photovoltaïques jusqu’à la présidentielle, avec session annoncée pour janvier 2027.",
+      "arguments": "Annonce ministérielle selon le reportage, non assimilable à une position de campagne Renaissance ; vérifier le calendrier effectif auprès des autorités compétentes.",
+      "quote": "",
+      "quote_status": "non-disponible",
+      "source_ids": [
+        "cb2-45a0bd5a-79d2-4f19-8940-24d66af2836a"
+      ],
+      "status": "pending",
+      "source_row": 11,
+      "source_rows": [
+        11
+      ],
+      "event_group": "mix-colloque-ufe-2026"
+    },
+    {
+      "id": "cb2-expr-014-1",
+      "title": "Marine Le Pen — Plan massif de climatisation en priorité dans les écoles, Ehpad et hôpitaux.",
+      "party_id": "rn",
+      "actor_label": "Marine Le Pen",
+      "origin_organization": "RN",
+      "theme_ids": [
+        "climatisation-et-froid",
+        "adaptation-climatique"
+      ],
+      "date": "2026-06-19",
+      "date_basis": "date explicitement identifiée dans le contenu",
+      "date_inferred": false,
+      "scope": "candidat",
+      "orientation": "favorable",
+      "proposal": "Plan massif de climatisation en priorité dans les écoles, Ehpad et hôpitaux.",
+      "arguments": "Promesse formulée lors de VivaTech le 19 juin ; chiffrage par Tanguy le 30 juin documenté séparément.",
+      "quote": "Si je suis élue à l'élection présidentielle, je mettrai en place un plan massif de climatisation",
+      "quote_status": "exact-extrait-de-la-ressource",
+      "source_ids": [
+        "cb2-fba0d3ce-4bd7-4fd2-814c-2e7a3efb1c20",
+        "cb2-130d8db9-bf44-4500-88eb-0bd053d71b90",
+        "cb2-d2f5ff9f-7c21-4f97-ab2b-bd7ea237fb98",
+        "cb2-27435411-cbcc-475d-aad3-c7828cd58806"
+      ],
+      "status": "pending",
+      "source_row": 14,
+      "source_rows": [
+        14,
+        15,
+        16,
+        18
+      ],
+      "event_group": "canicule-clim-2026"
+    },
+    {
+      "id": "cb2-expr-014-2",
+      "title": "Jean-Luc Mélenchon — Rejette une climatisation généralisée et préfère l’isolation des bâtiments.",
+      "party_id": "lfi",
+      "actor_label": "Jean-Luc Mélenchon",
+      "origin_organization": "LFI",
+      "theme_ids": [
+        "climatisation-et-froid",
+        "sobriete"
+      ],
+      "date": "2026-06-19",
+      "date_basis": "date explicitement identifiée dans le contenu",
+      "date_inferred": false,
+      "scope": "candidat",
+      "orientation": "opposé à la généralisation",
+      "proposal": "Rejette une climatisation généralisée et préfère l’isolation des bâtiments.",
+      "arguments": "Il ne s'agit pas d'une interdiction de toute climatisation au sein de LFI : Bompard accepte une priorité pour les établissements vulnérables.",
+      "quote": "Climatiser partout, ça veut dire augmenter les dégâts",
+      "quote_status": "exact-extrait-de-la-ressource",
+      "source_ids": [
+        "cb2-fba0d3ce-4bd7-4fd2-814c-2e7a3efb1c20",
+        "cb2-130d8db9-bf44-4500-88eb-0bd053d71b90",
+        "cb2-d2f5ff9f-7c21-4f97-ab2b-bd7ea237fb98"
+      ],
+      "status": "pending",
+      "source_row": 14,
+      "source_rows": [
+        14,
+        15,
+        16
+      ],
+      "event_group": "canicule-clim-2026"
+    },
+    {
+      "id": "cb2-expr-014-3",
+      "title": "Laurent Jacobelli — Mobiliser l’électricité nucléaire pour alimenter la climatisation, en s’opposant à ce qu’il appelle l’écologie punitive.",
+      "party_id": "rn",
+      "actor_label": "Laurent Jacobelli",
+      "origin_organization": "RN",
+      "theme_ids": [
+        "climatisation-et-froid",
+        "nucleaire"
+      ],
+      "date": "2026-06-23",
+      "date_basis": "date d’extraction Curebot (prise de parole présumée)",
+      "date_inferred": true,
+      "scope": "individuelle",
+      "orientation": "favorable",
+      "proposal": "Mobiliser l’électricité nucléaire pour alimenter la climatisation, en s’opposant à ce qu’il appelle l’écologie punitive.",
+      "arguments": "Déclaration individuelle lors du débat de juin, distincte du volet financier du RN.",
+      "quote": "faisons confiance à notre énergie nucléaire, peu coûteuse, qui permettra d'alimenter nos climatiseurs",
+      "quote_status": "exact-extrait-de-la-ressource",
+      "source_ids": [
+        "cb2-fba0d3ce-4bd7-4fd2-814c-2e7a3efb1c20"
+      ],
+      "status": "pending",
+      "source_row": 14,
+      "source_rows": [
+        14
+      ],
+      "event_group": "canicule-clim-2026"
+    },
+    {
+      "id": "cb2-expr-014-4",
+      "title": "Agnès Pannier-Runacher — Conteste le plan RN de climatisation généralisée en raison du risque pour la facture énergétique des ménages modestes.",
+      "party_id": "renaissance",
+      "actor_label": "Agnès Pannier-Runacher",
+      "origin_organization": "Renaissance",
+      "theme_ids": [
+        "climatisation-et-froid",
+        "prix-de-lelectricite"
+      ],
+      "date": "2026-06-23",
+      "date_basis": "date d’extraction Curebot (prise de parole présumée)",
+      "date_inferred": true,
+      "scope": "individuelle",
+      "orientation": "critique",
+      "proposal": "Conteste le plan RN de climatisation généralisée en raison du risque pour la facture énergétique des ménages modestes.",
+      "arguments": "Critique attribuée à la députée, pas évaluation indépendante de la hausse de facture.",
+      "quote": "une mesure gadget dont la mise en œuvre ferait exploser la facture énergétique des plus pauvres",
+      "quote_status": "exact-extrait-de-la-ressource",
+      "source_ids": [
+        "cb2-fba0d3ce-4bd7-4fd2-814c-2e7a3efb1c20",
+        "cb2-57134838-4cad-430f-a7d3-bbc2140609e4"
+      ],
+      "status": "pending",
+      "source_row": 14,
+      "source_rows": [
+        14,
+        6
+      ],
+      "event_group": "canicule-clim-2026"
+    },
+    {
+      "id": "cb2-expr-015-1",
+      "title": "Manuel Bompard — Accepte une climatisation prioritaire des établissements accueillant des personnes vulnérables, refuse sa généralisation.",
+      "party_id": "lfi",
+      "actor_label": "Manuel Bompard",
+      "origin_organization": "LFI",
+      "theme_ids": [
+        "climatisation-et-froid",
+        "adaptation-climatique"
+      ],
+      "date": "2026-06-22",
+      "date_basis": "date d’extraction Curebot (prise de parole présumée)",
+      "date_inferred": true,
+      "scope": "individuelle",
+      "orientation": "conditionnelle",
+      "proposal": "Accepte une climatisation prioritaire des établissements accueillant des personnes vulnérables, refuse sa généralisation.",
+      "arguments": "Nuance documentée dans un entretien du 21 juin, différente d'un rejet de tous les systèmes de froid.",
+      "quote": "Il faut climatiser en priorité les Ehpad, les hôpitaux, les écoles qui accueillent des personnes vulnérables",
+      "quote_status": "exact-extrait-de-la-ressource",
+      "source_ids": [
+        "cb2-130d8db9-bf44-4500-88eb-0bd053d71b90",
+        "cb2-d2f5ff9f-7c21-4f97-ab2b-bd7ea237fb98"
+      ],
+      "status": "pending",
+      "source_row": 15,
+      "source_rows": [
+        15,
+        16
+      ],
+      "event_group": "canicule-clim-2026"
+    },
+    {
+      "id": "cb2-expr-015-2",
+      "title": "Marine Tondelier — Climatisation ni interdite ni généralisée : priorité à l’isolation et aux établissements où elle est nécessaire.",
+      "party_id": "lfi",
+      "actor_label": "Marine Tondelier",
+      "origin_organization": "Les Écologistes",
+      "theme_ids": [
+        "climatisation-et-froid",
+        "adaptation-climatique",
+        "sobriete"
+      ],
+      "date": "2026-06-22",
+      "date_basis": "date d’extraction Curebot (prise de parole présumée)",
+      "date_inferred": true,
+      "scope": "individuelle",
+      "orientation": "conditionnelle",
+      "proposal": "Climatisation ni interdite ni généralisée : priorité à l’isolation et aux établissements où elle est nécessaire.",
+      "arguments": "Point distinct du programme nucléaire des Écologistes ; preuve de position nuancée sur les moyens de rafraîchissement.",
+      "quote": "ni un tabou, ni une réponse à tout",
+      "quote_status": "exact-extrait-de-la-ressource",
+      "source_ids": [
+        "cb2-130d8db9-bf44-4500-88eb-0bd053d71b90",
+        "cb2-d2f5ff9f-7c21-4f97-ab2b-bd7ea237fb98"
+      ],
+      "status": "pending",
+      "source_row": 15,
+      "source_rows": [
+        15,
+        16
+      ],
+      "event_group": "canicule-clim-2026"
+    },
+    {
+      "id": "cb2-expr-019-1",
+      "title": "Maxime Amblard — Projet RN de moratoire sur nouveaux soutiens à l’éolien et au solaire en métropole, sans adoption acquise.",
+      "party_id": "rn",
+      "actor_label": "Maxime Amblard",
+      "origin_organization": "RN",
+      "theme_ids": [
+        "eolien-en-mer",
+        "eolien-terrestre",
+        "photovoltaique",
+        "financement"
+      ],
+      "date": "2026-06-18",
+      "date_basis": "date d’extraction Curebot (prise de parole présumée)",
+      "date_inferred": true,
+      "scope": "proposition-de-loi-en-preparation",
+      "orientation": "opposé",
+      "proposal": "Projet RN de moratoire sur nouveaux soutiens à l’éolien et au solaire en métropole, sans adoption acquise.",
+      "arguments": "Article fondé sur GreenUnivers : le texte est en préparation, il ne s'agit ni d'un moratoire en vigueur ni d'une suppression déjà votée.",
+      "quote": "",
+      "quote_status": "non-disponible",
+      "source_ids": [
+        "cb2-acee9098-fe8f-4f35-9e0d-d405ea81b07a"
+      ],
+      "status": "pending",
+      "source_row": 19,
+      "source_rows": [
+        19
+      ],
+      "event_group": "rn-moratoire-2026"
+    },
+    {
+      "id": "cb2-expr-019-2",
+      "title": "Jean-Philippe Tanguy — Prix national régulé ciblé à 50–60 €/MWh, réexamen des contrats d’aides existants et du mécanisme de capacité envisagés.",
+      "party_id": "rn",
+      "actor_label": "Jean-Philippe Tanguy",
+      "origin_organization": "RN",
+      "theme_ids": [
+        "marche-europeen",
+        "prix-de-lelectricite",
+        "financement"
+      ],
+      "date": "2026-06-18",
+      "date_basis": "date d’extraction Curebot (prise de parole présumée)",
+      "date_inferred": true,
+      "scope": "proposition-de-loi-en-preparation",
+      "orientation": "réforme",
+      "proposal": "Prix national régulé ciblé à 50–60 €/MWh, réexamen des contrats d’aides existants et du mécanisme de capacité envisagés.",
+      "arguments": "Les cibles de prix et amendements sont des intentions rapportées, non des mesures entrées en vigueur ; statut et coûts à vérifier.",
+      "quote": "",
+      "quote_status": "non-disponible",
+      "source_ids": [
+        "cb2-acee9098-fe8f-4f35-9e0d-d405ea81b07a"
+      ],
+      "status": "pending",
+      "source_row": 19,
+      "source_rows": [
+        19
+      ],
+      "event_group": "rn-moratoire-2026"
+    },
+    {
+      "id": "cb2-expr-020-1",
+      "title": "Raphaël Glucksmann — Faire de l’indépendance fossile, industrielle et technologique trois priorités de souveraineté française et européenne.",
+      "party_id": "ps",
+      "actor_label": "Raphaël Glucksmann",
+      "origin_organization": "Place publique",
+      "theme_ids": [
+        "souverainete-energetique",
+        "reindustrialisation",
+        "data-centers-et-ia"
+      ],
+      "date": "2026-06-13",
+      "date_basis": "date explicitement identifiée dans le contenu",
+      "date_inferred": false,
+      "scope": "individuelle",
+      "orientation": "favorable",
+      "proposal": "Faire de l’indépendance fossile, industrielle et technologique trois priorités de souveraineté française et européenne.",
+      "arguments": "Compte rendu orienté d'un meeting de juin : seules les affirmations attribuées au candidat sont retenues, pas les commentaires sur le ton du discours.",
+      "quote": "dépendance aux « énergies fossiles »",
+      "quote_status": "exact-extrait-de-la-ressource",
+      "source_ids": [
+        "cb2-95ec9a11-5a3d-4860-9a5c-3b765aaa06fa",
+        "cb2-6d7524b9-8787-4a1e-a24c-b397591ece57"
+      ],
+      "status": "pending",
+      "source_row": 20,
+      "source_rows": [
+        20,
+        21
+      ],
+      "event_group": "glucksmann-juin-2026"
+    },
+    {
+      "id": "cb2-expr-020-2",
+      "title": "Raphaël Glucksmann — Déclarer un état d’urgence industriel pour répondre aux dépendances de production et aux importations chinoises.",
+      "party_id": "ps",
+      "actor_label": "Raphaël Glucksmann",
+      "origin_organization": "Place publique",
+      "theme_ids": [
+        "reindustrialisation",
+        "souverainete-energetique"
+      ],
+      "date": "2026-06-13",
+      "date_basis": "date explicitement identifiée dans le contenu",
+      "date_inferred": false,
+      "scope": "individuelle",
+      "orientation": "favorable",
+      "proposal": "Déclarer un état d’urgence industriel pour répondre aux dépendances de production et aux importations chinoises.",
+      "arguments": "Proposition de meeting, sans décret ni calendrier opérationnel exposé dans l'article.",
+      "quote": "l’état d’urgence industriel",
+      "quote_status": "exact-extrait-de-la-ressource",
+      "source_ids": [
+        "cb2-95ec9a11-5a3d-4860-9a5c-3b765aaa06fa"
+      ],
+      "status": "pending",
+      "source_row": 20,
+      "source_rows": [
+        20
+      ],
+      "event_group": "glucksmann-juin-2026"
+    },
+    {
+      "id": "cb2-expr-022-1",
+      "title": "Matthieu Pigasse — Refuse une sortie du nucléaire tout en se présentant comme personnalité de gauche ouverte à la présidentielle.",
+      "party_id": null,
+      "actor_label": "Matthieu Pigasse",
+      "origin_organization": "Personnalité indépendante de gauche",
+      "theme_ids": [
+        "nucleaire",
+        "ppe-et-snbc"
+      ],
+      "date": "2026-06-11",
+      "date_basis": "date d’extraction Curebot (prise de parole présumée)",
+      "date_inferred": true,
+      "scope": "individuelle",
+      "orientation": "opposé à la sortie",
+      "proposal": "Refuse une sortie du nucléaire tout en se présentant comme personnalité de gauche ouverte à la présidentielle.",
+      "arguments": "Aucun alignement automatique avec PS–Place publique ; position personnelle rapportée par entretien à l'AFP.",
+      "quote": "je ne pense pas qu’il faille sortir du nucléaire",
+      "quote_status": "exact-extrait-de-la-ressource",
+      "source_ids": [
+        "cb2-b6178738-ab25-4a8a-ad90-5362e6ec5f8d"
+      ],
+      "status": "pending",
+      "source_row": 22,
+      "source_rows": [
+        22
+      ],
+      "event_group": "pigasse-nucleaire-2026"
+    },
+    {
+      "id": "cb2-expr-023-1",
+      "title": "Philippe Brun — Demande un accord programmatique préalable aux primaires et refuse qu’une victoire écologiste impose la sortie du nucléaire au PS.",
+      "party_id": "ps",
+      "actor_label": "Philippe Brun",
+      "origin_organization": "Parti socialiste",
+      "theme_ids": [
+        "nucleaire",
+        "ppe-et-snbc"
+      ],
+      "date": "2026-06-04",
+      "date_basis": "date d’extraction Curebot (prise de parole présumée)",
+      "date_inferred": true,
+      "scope": "individuelle",
+      "orientation": "conditionnelle",
+      "proposal": "Demande un accord programmatique préalable aux primaires et refuse qu’une victoire écologiste impose la sortie du nucléaire au PS.",
+      "arguments": "Transcription directe Franceinfo. Les regroupements de navigation ne sont pas des doctrines nucléaires communes.",
+      "quote": "qu'on soutienne la sortie du nucléaire",
+      "quote_status": "exact-extrait-de-la-ressource",
+      "source_ids": [
+        "cb2-589956d0-d4b0-48ba-954a-059d9ad3feb9"
+      ],
+      "status": "pending",
+      "source_row": 23,
+      "source_rows": [
+        23
+      ],
+      "event_group": "ps-primaire-nucleaire-2026"
+    },
+    {
+      "id": "cb2-expr-024-1",
+      "title": "Bruno Retailleau — Alléger l’équivalent de deux mois de facture d’électricité en supprimant des subventions aux renouvelables.",
+      "party_id": "lr",
+      "actor_label": "Bruno Retailleau",
+      "origin_organization": "LR",
+      "theme_ids": [
+        "prix-de-lelectricite",
+        "financement",
+        "eolien-terrestre",
+        "photovoltaique"
+      ],
+      "date": "2026-06-01",
+      "date_basis": "date explicitement identifiée dans le contenu",
+      "date_inferred": false,
+      "scope": "candidat",
+      "orientation": "réforme",
+      "proposal": "Alléger l’équivalent de deux mois de facture d’électricité en supprimant des subventions aux renouvelables.",
+      "arguments": "Proposition annoncée le 1er juin puis reprise au meeting du 20 juin ; aucun calcul de financement détaillé dans ces extraits.",
+      "quote": "Je propose d'alléger de deux mois la facture d'électricité des Français, en arrêtant de subventionner les énergies renouvelables",
+      "quote_status": "exact-extrait-de-la-ressource",
+      "source_ids": [
+        "cb2-2751a4b5-8aa2-4c3f-93ff-f710ba902907",
+        "cb2-62d4ebde-94a9-407a-a01c-8ab64820d9be"
+      ],
+      "status": "pending",
+      "source_row": 24,
+      "source_rows": [
+        24,
+        17
+      ],
+      "event_group": "retailleau-prix-energie-2026"
+    },
+    {
+      "id": "cb2-expr-025-1",
+      "title": "Fabien Roussel — Nationaliser TotalEnergies si le groupe refuse une limitation des marges et des prix des carburants autour de 1,50–1,60 €/L.",
+      "party_id": "pcf",
+      "actor_label": "Fabien Roussel",
+      "origin_organization": "PCF",
+      "theme_ids": [
+        "gouvernance-des-operateurs",
+        "prix-des-carburants",
+        "souverainete-energetique"
+      ],
+      "date": "2026-05-29",
+      "date_basis": "date d’extraction Curebot (prise de parole présumée)",
+      "date_inferred": true,
+      "scope": "individuelle",
+      "orientation": "favorable sous condition",
+      "proposal": "Nationaliser TotalEnergies si le groupe refuse une limitation des marges et des prix des carburants autour de 1,50–1,60 €/L.",
+      "arguments": "Déclaration conditionnelle sur fond de hausse du pétrole, à distinguer d'une nationalisation effective et de la position de LFI qui excluait TotalEnergies en novembre.",
+      "quote": "si Total ne le fait pas, nous devons nationaliser cette entreprise",
+      "quote_status": "exact-extrait-de-la-ressource",
+      "source_ids": [
+        "cb2-521a5c15-dec8-4a74-84ee-31dcc098d96f"
+      ],
+      "status": "pending",
+      "source_row": 25,
+      "source_rows": [
+        25
+      ],
+      "event_group": "roussel-industrie-2026"
+    },
+    {
+      "id": "cb2-expr-025-2",
+      "title": "Fabien Roussel — Vendre l’électricité nucléaire à des prix de production plus faibles pour sauver des sites industriels et offrir une alternative au pétrole.",
+      "party_id": "pcf",
+      "actor_label": "Fabien Roussel",
+      "origin_organization": "PCF",
+      "theme_ids": [
+        "prix-de-lelectricite",
+        "reindustrialisation",
+        "electrification"
+      ],
+      "date": "2026-05-29",
+      "date_basis": "date d’extraction Curebot (prise de parole présumée)",
+      "date_inferred": true,
+      "scope": "individuelle",
+      "orientation": "favorable",
+      "proposal": "Vendre l’électricité nucléaire à des prix de production plus faibles pour sauver des sites industriels et offrir une alternative au pétrole.",
+      "arguments": "Le chiffre « 30 % moins cher » est une affirmation du responsable politique, non un coût calculé par RTE ; exemple de Fibre Excellence à Saint-Gaudens.",
+      "quote": "Baisser les prix de l'électricité doit aller de pair parce qu'il faut offrir une alternative à l'essence",
+      "quote_status": "exact-extrait-de-la-ressource",
+      "source_ids": [
+        "cb2-521a5c15-dec8-4a74-84ee-31dcc098d96f"
+      ],
+      "status": "pending",
+      "source_row": 25,
+      "source_rows": [
+        25
+      ],
+      "event_group": "roussel-industrie-2026"
+    },
+    {
+      "id": "cb2-expr-026-1",
+      "title": "Marine Le Pen — Taxe sur les superprofits des grands énergéticiens envisagée par Marine Le Pen.",
+      "party_id": "rn",
+      "actor_label": "Marine Le Pen",
+      "origin_organization": "RN",
+      "theme_ids": [
+        "financement",
+        "gouvernance-des-operateurs"
+      ],
+      "date": "2026-05-28",
+      "date_basis": "date d’extraction Curebot (prise de parole présumée)",
+      "date_inferred": true,
+      "scope": "individuelle",
+      "orientation": "favorable",
+      "proposal": "Taxe sur les superprofits des grands énergéticiens envisagée par Marine Le Pen.",
+      "arguments": "Article de Slate relayant une divergence avec Bardella ; orientation individuelle secondaire, non un projet fiscal finalisé.",
+      "quote": "",
+      "quote_status": "non-disponible",
+      "source_ids": [
+        "cb2-58f24083-fb8c-468e-b870-a4c75c6db754"
+      ],
+      "status": "pending",
+      "source_row": 26,
+      "source_rows": [
+        26
+      ],
+      "event_group": "rn-fiscalite-2026"
+    },
+    {
+      "id": "cb2-expr-026-2",
+      "title": "Jordan Bardella — Ne considère pas la taxe sur les superprofits énergétiques comme prioritaire.",
+      "party_id": "rn",
+      "actor_label": "Jordan Bardella",
+      "origin_organization": "RN",
+      "theme_ids": [
+        "financement",
+        "gouvernance-des-operateurs"
+      ],
+      "date": "2026-05-28",
+      "date_basis": "date d’extraction Curebot (prise de parole présumée)",
+      "date_inferred": true,
+      "scope": "individuelle",
+      "orientation": "réservé",
+      "proposal": "Ne considère pas la taxe sur les superprofits énergétiques comme prioritaire.",
+      "arguments": "Divergence avec Marine Le Pen sur la hiérarchie des mesures ; le qualificatif « pas une priorité » est rapporté par Slate.",
+      "quote": "pas une priorité",
+      "quote_status": "exact-extrait-de-la-ressource",
+      "source_ids": [
+        "cb2-58f24083-fb8c-468e-b870-a4c75c6db754"
+      ],
+      "status": "pending",
+      "source_row": 26,
+      "source_rows": [
+        26
+      ],
+      "event_group": "rn-fiscalite-2026"
+    },
+    {
+      "id": "cb2-expr-027-1",
+      "title": "Marine Tondelier — Propose jusqu’à cinq jours de congé climatique indemnisé lors d’événements extrêmes.",
+      "party_id": "lfi",
+      "actor_label": "Marine Tondelier",
+      "origin_organization": "Les Écologistes",
+      "theme_ids": [
+        "adaptation-climatique",
+        "financement"
+      ],
+      "date": "2026-05-28",
+      "date_basis": "date d’extraction Curebot (prise de parole présumée)",
+      "date_inferred": true,
+      "scope": "individuelle",
+      "orientation": "favorable",
+      "proposal": "Propose jusqu’à cinq jours de congé climatique indemnisé lors d’événements extrêmes.",
+      "arguments": "Volet social de l'adaptation, sans estimation chiffrée de consommation électrique ; source radio secondaire.",
+      "quote": "congé climatique",
+      "quote_status": "exact-extrait-de-la-ressource",
+      "source_ids": [
+        "cb2-d566d676-ae8e-4fdf-a5f0-e7c10a9b2447"
+      ],
+      "status": "pending",
+      "source_row": 27,
+      "source_rows": [
+        27
+      ],
+      "event_group": "canicule-clim-2026"
+    },
+    {
+      "id": "cb2-expr-030-1",
+      "title": "François-Xavier Bellamy — Accélérer l’électrification des usages et sortir autant que possible des combustibles fossiles.",
+      "party_id": "lr",
+      "actor_label": "François-Xavier Bellamy",
+      "origin_organization": "LR",
+      "theme_ids": [
+        "electrification",
+        "prix-des-carburants"
+      ],
+      "date": "2026-05-21",
+      "date_basis": "date explicitement identifiée dans le contenu",
+      "date_inferred": false,
+      "scope": "individuelle",
+      "orientation": "favorable",
+      "proposal": "Accélérer l’électrification des usages et sortir autant que possible des combustibles fossiles.",
+      "arguments": "Interview Franceinfo. La position est associée à un constat de contrainte de dette, non à une promesse de subventions généralisées.",
+      "quote": "il faudra électrifier nos usages, il faudra se passer le plus possible des énergies fossiles",
+      "quote_status": "exact-extrait-de-la-ressource",
+      "source_ids": [
+        "cb2-1279cfb5-9e71-42fe-ad5b-560f4a9ac7de"
+      ],
+      "status": "pending",
+      "source_row": 30,
+      "source_rows": [
+        30
+      ],
+      "event_group": "bellamy-fossiles-2026"
+    },
+    {
+      "id": "cb2-expr-030-2",
+      "title": "François-Xavier Bellamy — Affirme que l’endettement limite la capacité de l’État à aider tous les ménages face à la crise des carburants.",
+      "party_id": "lr",
+      "actor_label": "François-Xavier Bellamy",
+      "origin_organization": "LR",
+      "theme_ids": [
+        "prix-des-carburants",
+        "financement"
+      ],
+      "date": "2026-05-21",
+      "date_basis": "date explicitement identifiée dans le contenu",
+      "date_inferred": false,
+      "scope": "individuelle",
+      "orientation": "critique",
+      "proposal": "Affirme que l’endettement limite la capacité de l’État à aider tous les ménages face à la crise des carburants.",
+      "arguments": "Expression personnelle sur l'arbitrage budgétaire, ne signifiant pas opposition au principe d'électrification.",
+      "quote": "Ce qui ressort de cette conférence de presse, c'est d'abord tout ce que le Premier ministre ne peut pas faire",
+      "quote_status": "exact-extrait-de-la-ressource",
+      "source_ids": [
+        "cb2-1279cfb5-9e71-42fe-ad5b-560f4a9ac7de"
+      ],
+      "status": "pending",
+      "source_row": 30,
+      "source_rows": [
+        30
+      ],
+      "event_group": "bellamy-fossiles-2026"
+    },
+    {
+      "id": "cb2-expr-031-1",
+      "title": "Valérie Pécresse — Plan régional Énergie 2026–2028 de 850 M€ : 390 M€ de rénovation thermique des lycées, 70 M€ pour collectivités.",
+      "party_id": "lr",
+      "actor_label": "Valérie Pécresse",
+      "origin_organization": "Région Île-de-France (exécutif territorial)",
+      "theme_ids": [
+        "sobriete",
+        "adaptation-climatique",
+        "financement"
+      ],
+      "date": "2026-05-12",
+      "date_basis": "présentation du plan le 12 mai 2026",
+      "date_inferred": false,
+      "scope": "territoriale",
+      "orientation": "favorable",
+      "proposal": "Plan régional Énergie 2026–2028 de 850 M€ : 390 M€ de rénovation thermique des lycées, 70 M€ pour collectivités.",
+      "arguments": "Échelon régional. Les chiffres sont des montants annoncés par la Région, pas une position du candidat LR et pas un budget RTE.",
+      "quote": "nous préférons une politique d’investissement",
+      "quote_status": "exact-extrait-de-la-ressource",
+      "source_ids": [
+        "cb2-792530bb-02e6-456b-bb1f-ae73959aa50f"
+      ],
+      "status": "pending",
+      "source_row": 31,
+      "source_rows": [
+        31
+      ],
+      "event_group": "idf-plan-energie-2026"
+    },
+    {
+      "id": "cb2-expr-031-2",
+      "title": "Valérie Pécresse — Soutenir géothermie, réseaux de chaleur renouvelable, solaire et méthanisation, avec environ 30 M€ dédiés.",
+      "party_id": "lr",
+      "actor_label": "Valérie Pécresse",
+      "origin_organization": "Région Île-de-France (exécutif territorial)",
+      "theme_ids": [
+        "geoenergie-geothermie",
+        "photovoltaique",
+        "electrification"
+      ],
+      "date": "2026-05-12",
+      "date_basis": "présentation du plan le 12 mai 2026",
+      "date_inferred": false,
+      "scope": "territoriale",
+      "orientation": "favorable",
+      "proposal": "Soutenir géothermie, réseaux de chaleur renouvelable, solaire et méthanisation, avec environ 30 M€ dédiés.",
+      "arguments": "Programme territorial distinct des critiques nationales sur le financement des EnR ; source secondaire, chiffres à attribuer au plan régional.",
+      "quote": "",
+      "quote_status": "non-disponible",
+      "source_ids": [
+        "cb2-792530bb-02e6-456b-bb1f-ae73959aa50f"
+      ],
+      "status": "pending",
+      "source_row": 31,
+      "source_rows": [
+        31
+      ],
+      "event_group": "idf-plan-energie-2026"
+    },
+    {
+      "id": "cb2-expr-032-1",
+      "title": "Catherine MacGregor — Critique les propositions énergétiques du RN comme défavorables aux prix et à la sécurité énergétique.",
+      "party_id": null,
+      "actor_label": "Catherine MacGregor",
+      "origin_organization": "Engie — direction générale",
+      "theme_ids": [
+        "marche-europeen",
+        "souverainete-energetique",
+        "gouvernance-des-operateurs"
+      ],
+      "date": "2026-04-21",
+      "date_basis": "date d’extraction Curebot (prise de parole présumée)",
+      "date_inferred": true,
+      "scope": "entreprise",
+      "orientation": "critique",
+      "proposal": "Critique les propositions énergétiques du RN comme défavorables aux prix et à la sécurité énergétique.",
+      "arguments": "Position d'entreprise publiquement rapportée : ne constitue pas un programme politique ni une prise de position institutionnelle de RTE.",
+      "quote": "ces idées qui sont mauvaises pour la France, pour la sécurité énergétique du pays, pour les prix de l'électricité",
+      "quote_status": "exact-extrait-de-la-ressource",
+      "source_ids": [
+        "cb2-d07dfbfc-5f9f-49e6-ab7b-162f021dd5c2",
+        "cb2-58f24083-fb8c-468e-b870-a4c75c6db754"
+      ],
+      "status": "pending",
+      "source_row": 32,
+      "source_rows": [
+        32,
+        26
+      ],
+      "event_group": "engie-rn-2026"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "cb2-an-climatisation-2026",
+      "title": "Climatisation : un nouveau clivage sur les usages électriques et la santé publique",
+      "date": "2026-12-09",
+      "author": "Synthèse de veille — reprise du lot Curebot 2",
+      "status": "analyse-documentee",
+      "body": "FAITS EXTRAITS DES SOURCES — Le RN présente un plan à deux volets (20 Md€ + 20 Md€). Mélenchon critique la généralisation ; Bompard accepte les établissements vulnérables. Tondelier considère la climatisation nécessaire dans certains lieux sous condition d'isolation. Philippe propose un Fonds vert doublé pour les bâtiments sensibles.\n\nLECTURE POLITIQUE — Le désaccord porte surtout sur la généralisation, les priorités d'équipement, l'isolation préalable, le financement et le recours au nucléaire — non sur une opposition binaire pour ou contre toute climatisation.\n\nLIMITES ET SUIVI / CONSÉQUENCES POSSIBLES POUR RTE — Un plan massif peut modifier les pointes estivales, notamment urbaines. Le fichier ne fournit ni taux d'équipement, ni MW de surcroît, ni étude thermosensible : chiffrage réseau à établir avant toute projection.",
+      "party_ids": [
+        "rn",
+        "lfi",
+        "renaissance",
+        "horizons"
+      ],
+      "theme_ids": [
+        "climatisation-et-froid",
+        "adaptation-climatique",
+        "sobriete"
+      ],
+      "source_ids": [
+        "cb2-57134838-4cad-430f-a7d3-bbc2140609e4",
+        "cb2-bf260252-83ef-4593-89c4-824510fbfa4b",
+        "cb2-37e9b4f4-cd51-4566-96c6-7548cbb3d4e7",
+        "cb2-4d4239f3-035c-4bda-8e45-67bf36d00d14",
+        "cb2-a11cb102-fd59-4df6-93bf-fa2893abc8d1",
+        "cb2-fba0d3ce-4bd7-4fd2-814c-2e7a3efb1c20",
+        "cb2-130d8db9-bf44-4500-88eb-0bd053d71b90",
+        "cb2-d2f5ff9f-7c21-4f97-ab2b-bd7ea237fb98",
+        "cb2-27435411-cbcc-475d-aad3-c7828cd58806",
+        "cb2-d566d676-ae8e-4fdf-a5f0-e7c10a9b2447"
+      ],
+      "position_ids": [
+        "cb2-expr-006-1",
+        "cb2-expr-007-1",
+        "cb2-expr-009-1",
+        "cb2-expr-009-2",
+        "cb2-expr-014-1",
+        "cb2-expr-014-2",
+        "cb2-expr-014-3",
+        "cb2-expr-014-4",
+        "cb2-expr-015-1",
+        "cb2-expr-015-2",
+        "cb2-expr-027-1"
+      ],
+      "source_batch": "presidentielle-energie-2"
+    },
+    {
+      "id": "cb2-an-financement-adaptation",
+      "title": "Adaptation : Fonds vert, établissements publics et arbitrages budgétaires",
+      "date": "2026-12-09",
+      "author": "Synthèse de veille — reprise du lot Curebot 2",
+      "status": "analyse-documentee",
+      "body": "FAITS EXTRAITS DES SOURCES — Philippe propose de doubler un Fonds vert donné à 837,5 M€ en 2026 ; Tondelier critique sa baisse ; Pécresse détaille un plan régional de 850 M€ dont 390 M€ pour les lycées.\n\nLECTURE POLITIQUE — Les débats mêlent engagement budgétaire national, projets territoriaux et promesses de campagne de portée juridique différente. Le montant des deux fonds n'est ni cumulé ni comparable sans périmètre.\n\nLIMITES ET SUIVI / CONSÉQUENCES POSSIBLES POUR RTE — Suivre les décisions budgétaires effectives, les équipements de bâtiments sensibles et les besoins électriques induits sur les réseaux de distribution, sans assimiler adaptation climatique et hausse certaine de consommation.",
+      "party_ids": [
+        "horizons",
+        "lfi",
+        "renaissance",
+        "rn"
+      ],
+      "theme_ids": [
+        "adaptation-climatique",
+        "financement",
+        "grands-projets"
+      ],
+      "source_ids": [
+        "cb2-bf260252-83ef-4593-89c4-824510fbfa4b",
+        "cb2-37e9b4f4-cd51-4566-96c6-7548cbb3d4e7",
+        "cb2-4d4239f3-035c-4bda-8e45-67bf36d00d14",
+        "cb2-27435411-cbcc-475d-aad3-c7828cd58806",
+        "cb2-792530bb-02e6-456b-bb1f-ae73959aa50f"
+      ],
+      "position_ids": [
+        "cb2-expr-007-1",
+        "cb2-expr-009-1",
+        "cb2-expr-009-2",
+        "cb2-expr-031-1",
+        "cb2-expr-031-2"
+      ],
+      "source_batch": "presidentielle-energie-2"
+    },
+    {
+      "id": "cb2-an-ps-mix",
+      "title": "PS et Place publique : le nucléaire comme point d’arbitrage d’une candidature commune",
+      "date": "2026-12-09",
+      "author": "Synthèse de veille — reprise du lot Curebot 2",
+      "status": "analyse-documentee",
+      "body": "FAITS EXTRAITS DES SOURCES — Le comparatif distingue Faure (prudence), Vallaud (six à huit EPR2) et Cazeneuve (quatrième génération). Philippe Brun insiste sur un accord nucléaire préalable pour éviter la reprise automatique d'un programme de sortie après une primaire.\n\nLECTURE POLITIQUE — Les regroupements PS–Place publique et LFI–Écologistes sont des portes d'entrée éditoriales et ne doivent jamais masquer les différentes sensibilités ou donner l'illusion d'une doctrine adoptée.\n\nLIMITES ET SUIVI / CONSÉQUENCES POSSIBLES POUR RTE — Documenter tout accord officiel écrit avec date et signataires avant d'attribuer une position de coalition aux nouveaux réacteurs ; ne pas confondre absence de mention d'EPR2 avec opposition formelle.",
+      "party_ids": [
+        "ps",
+        "lfi"
+      ],
+      "theme_ids": [
+        "nucleaire",
+        "ppe-et-snbc"
+      ],
+      "source_ids": [
+        "cb2-45a0bd5a-79d2-4f19-8940-24d66af2836a",
+        "cb2-b6178738-ab25-4a8a-ad90-5362e6ec5f8d",
+        "cb2-589956d0-d4b0-48ba-954a-059d9ad3feb9"
+      ],
+      "position_ids": [
+        "cb2-expr-011-1",
+        "cb2-expr-011-2",
+        "cb2-expr-011-3",
+        "cb2-expr-011-4",
+        "cb2-expr-011-5",
+        "cb2-expr-011-6",
+        "cb2-expr-022-1",
+        "cb2-expr-023-1"
+      ],
+      "source_batch": "presidentielle-energie-2"
+    },
+    {
+      "id": "cb2-an-rn-moratoire",
+      "title": "RN : moratoire éolien et photovoltaïque encore à l’état de proposition",
+      "date": "2026-12-09",
+      "author": "Synthèse de veille — reprise du lot Curebot 2",
+      "status": "analyse-documentee",
+      "body": "FAITS EXTRAITS DES SOURCES — Amblard et Tanguy sont présentés comme porteurs d'une proposition de loi de moratoire, arrêt de nouveaux soutiens et possibles réexamens des contrats ; le prix régulé 50–60 €/MWh est rapporté comme objectif politique.\n\nLECTURE POLITIQUE — La remise en cause des appels d'offres et contrats existants constituerait une inflexion majeure mais ne saurait être traitée comme réglementation entrée en vigueur. Les conditions juridiques de révision contractuelle manquent.\n\nLIMITES ET SUIVI / CONSÉQUENCES POSSIBLES POUR RTE — Suivre dépôt officiel de la PPL, calendrier législatif, périmètre exact, décisions CRE et conséquences possibles sur les raccordements déjà instruits ; ne pas confondre scénario politique et décision prise.",
+      "party_ids": [
+        "rn"
+      ],
+      "theme_ids": [
+        "eolien-terrestre",
+        "photovoltaique",
+        "financement",
+        "marche-europeen"
+      ],
+      "source_ids": [
+        "cb2-acee9098-fe8f-4f35-9e0d-d405ea81b07a",
+        "cb2-45a0bd5a-79d2-4f19-8940-24d66af2836a",
+        "cb2-58f24083-fb8c-468e-b870-a4c75c6db754"
+      ],
+      "position_ids": [
+        "cb2-expr-011-1",
+        "cb2-expr-011-2",
+        "cb2-expr-011-3",
+        "cb2-expr-011-4",
+        "cb2-expr-011-5",
+        "cb2-expr-011-6",
+        "cb2-expr-019-1",
+        "cb2-expr-019-2",
+        "cb2-expr-026-1",
+        "cb2-expr-026-2"
+      ],
+      "source_batch": "presidentielle-energie-2"
+    },
+    {
+      "id": "cb2-an-pcf-plan",
+      "title": "PCF : mix énergétique, pôle public et prix administrés pour l’industrie",
+      "date": "2026-12-09",
+      "author": "Synthèse de veille — reprise du lot Curebot 2",
+      "status": "analyse-documentee",
+      "body": "FAITS EXTRAITS DES SOURCES — Roussel revendique la neutralité carbone 2050, le maintien d'un mix nucléaire-renouvelables, un pôle public, une baisse des prix de l'électricité pour les sites industriels et la nationalisation conditionnelle de Total.\n\nLECTURE POLITIQUE — La logique articule réindustrialisation, décarbonation et pouvoir d'achat ; les propositions sur Total et le prix au coût de production n'ont pas la même nature juridique ni le même secteur de marché.\n\nLIMITES ET SUIVI / CONSÉQUENCES POSSIBLES POUR RTE — Examiner séparément l'effet potentiel sur la demande industrielle, les mécanismes de prix et les investissements, sans reprendre les 30 % d'économie avancés comme une estimation vérifiée.",
+      "party_ids": [
+        "pcf"
+      ],
+      "theme_ids": [
+        "nucleaire",
+        "gouvernance-des-operateurs",
+        "prix-de-lelectricite",
+        "reindustrialisation"
+      ],
+      "source_ids": [
+        "cb2-c37dfe6e-4923-44e4-ac4a-ddee761b5f96",
+        "cb2-deb7ad07-e04e-4217-af92-1f07d0a79afa",
+        "cb2-521a5c15-dec8-4a74-84ee-31dcc098d96f"
+      ],
+      "position_ids": [
+        "cb2-expr-005-1",
+        "cb2-expr-005-2",
+        "cb2-expr-005-3",
+        "cb2-expr-025-1",
+        "cb2-expr-025-2"
+      ],
+      "source_batch": "presidentielle-energie-2"
+    },
+    {
+      "id": "cb2-an-lr-contradiction",
+      "title": "LR : critique nationale des aides aux EnR versus investissements régionaux",
+      "date": "2026-12-09",
+      "author": "Synthèse de veille — reprise du lot Curebot 2",
+      "status": "analyse-documentee",
+      "body": "FAITS EXTRAITS DES SOURCES — Retailleau propose de cesser les soutiens aux renouvelables pour réduire la facture d'électricité ; Pécresse annonce au même moment un plan régional comprenant géothermie, solaire et méthanisation.\n\nLECTURE POLITIQUE — La contradiction apparente doit être contextualisée : un programme de candidat et un dispositif d'une région de droite ne sont pas deux décisions prises par la même instance ; les régimes d'aides concernés diffèrent.\n\nLIMITES ET SUIVI / CONSÉQUENCES POSSIBLES POUR RTE — Pour la veille de RTE, comparer les textes officiels LR et les budgets territoriaux, plutôt que conclure à une divergence certaine de doctrine sur la seule base du journalisme politique.",
+      "party_ids": [
+        "lr"
+      ],
+      "theme_ids": [
+        "photovoltaique",
+        "geoenergie-geothermie",
+        "financement",
+        "prix-de-lelectricite"
+      ],
+      "source_ids": [
+        "cb2-2751a4b5-8aa2-4c3f-93ff-f710ba902907",
+        "cb2-8b58e308-d0f2-4cbc-9f3d-3c490e84359d",
+        "cb2-792530bb-02e6-456b-bb1f-ae73959aa50f",
+        "cb2-62d4ebde-94a9-407a-a01c-8ab64820d9be"
+      ],
+      "position_ids": [
+        "cb2-expr-024-1",
+        "cb2-expr-031-1",
+        "cb2-expr-031-2"
+      ],
+      "source_batch": "presidentielle-energie-2"
+    },
+    {
+      "id": "cb2-an-automobile",
+      "title": "Voiture électrique : aides sociales concurrentes et financement",
+      "date": "2026-12-09",
+      "author": "Synthèse de veille — reprise du lot Curebot 2",
+      "status": "analyse-documentee",
+      "body": "FAITS EXTRAITS DES SOURCES — Glucksmann propose un leasing 100 €/mois sous conditions de distance et de revenu ; Hollande évoque une prime de 5 000 € ; Cazeneuve veut un marché d'occasion. Bellamy soutient l'électrification, Roussel défend une alternative à l'essence.\n\nLECTURE POLITIQUE — Les instruments ne sont ni équivalents ni automatiquement cumulatifs. Le leasing et le bonus répondent aux arbitrages de financement et de soutenabilité sociale de l'électrification.\n\nLIMITES ET SUIVI / CONSÉQUENCES POSSIBLES POUR RTE — Suivre les conditions d'éligibilité, les rythmes d'immatriculation, le parc et les points de recharge avant d'en déduire une demande supplémentaire par territoire.",
+      "party_ids": [
+        "ps",
+        "lr",
+        "pcf"
+      ],
+      "theme_ids": [
+        "mobilite-electrique",
+        "electrification",
+        "financement",
+        "prix-des-carburants"
+      ],
+      "source_ids": [
+        "cb2-4d14a933-03f7-4371-a81a-3a922d5f6132",
+        "cb2-6d7524b9-8787-4a1e-a24c-b397591ece57",
+        "cb2-1279cfb5-9e71-42fe-ad5b-560f4a9ac7de",
+        "cb2-521a5c15-dec8-4a74-84ee-31dcc098d96f"
+      ],
+      "position_ids": [
+        "cb2-expr-008-1",
+        "cb2-expr-008-2",
+        "cb2-expr-008-3",
+        "cb2-expr-025-1",
+        "cb2-expr-025-2",
+        "cb2-expr-030-1",
+        "cb2-expr-030-2"
+      ],
+      "source_batch": "presidentielle-energie-2"
+    },
+    {
+      "id": "cb2-an-glucksmann-souverainete",
+      "title": "Place publique : triptyque souveraineté énergétique, industrielle, technologique",
+      "date": "2026-12-09",
+      "author": "Synthèse de veille — reprise du lot Curebot 2",
+      "status": "analyse-documentee",
+      "body": "FAITS EXTRAITS DES SOURCES — Le meeting du 13 juin lie la dépendance aux fossiles, les produits industriels chinois et les grandes plateformes numériques ; l'état d'urgence industriel est mentionné.\n\nLECTURE POLITIQUE — Le parti relie souveraineté européenne et réindustrialisation mais les mesures d'électrification et de raccordement ne sont pas détaillées dans les extraits. Les commentaires très critiques de Révolution permanente ne constituent pas le programme.\n\nLIMITES ET SUIVI / CONSÉQUENCES POSSIBLES POUR RTE — Suivre les instruments annoncés (achat européen, production nationale, protection du marché) sans leur attribuer de MW ou d'impact industriel quantifié.",
+      "party_ids": [
+        "ps"
+      ],
+      "theme_ids": [
+        "souverainete-energetique",
+        "reindustrialisation",
+        "data-centers-et-ia"
+      ],
+      "source_ids": [
+        "cb2-95ec9a11-5a3d-4860-9a5c-3b765aaa06fa",
+        "cb2-6d7524b9-8787-4a1e-a24c-b397591ece57",
+        "cb2-4d14a933-03f7-4371-a81a-3a922d5f6132"
+      ],
+      "position_ids": [
+        "cb2-expr-008-1",
+        "cb2-expr-008-2",
+        "cb2-expr-008-3",
+        "cb2-expr-020-1",
+        "cb2-expr-020-2"
+      ],
+      "source_batch": "presidentielle-energie-2"
+    },
+    {
+      "id": "cb2-an-rn-concurrence",
+      "title": "RN : tensions entre ligne protectrice et rapprochement patronal",
+      "date": "2026-12-09",
+      "author": "Synthèse de veille — reprise du lot Curebot 2",
+      "status": "analyse-documentee",
+      "body": "FAITS EXTRAITS DES SOURCES — Slate décrit un désaccord entre Le Pen et Bardella sur une taxe des superprofits de l'énergie. Catherine MacGregor dénonce, à titre d'entreprise, des propositions de marché défavorables à la sécurité énergétique.\n\nLECTURE POLITIQUE — Les positions de Bardella, Le Pen, d'une dirigeante d'entreprise et de journalistes appartiennent à quatre registres distincts ; aucune n'autorise à déclarer une réforme officielle du marché européen.\n\nLIMITES ET SUIVI / CONSÉQUENCES POSSIBLES POUR RTE — Surveiller textes RN adoptés, prises de position de la filière et exigences de régulation, sans assimiler la présence de dirigeants au dîner à une approbation des propositions politiques.",
+      "party_ids": [
+        "rn"
+      ],
+      "theme_ids": [
+        "financement",
+        "gouvernance-des-operateurs",
+        "marche-europeen"
+      ],
+      "source_ids": [
+        "cb2-58f24083-fb8c-468e-b870-a4c75c6db754",
+        "cb2-d07dfbfc-5f9f-49e6-ab7b-162f021dd5c2",
+        "cb2-8506620f-cc8e-4486-9895-108595203d2e"
+      ],
+      "position_ids": [
+        "cb2-expr-026-1",
+        "cb2-expr-026-2",
+        "cb2-expr-032-1"
+      ],
+      "source_batch": "presidentielle-energie-2"
+    },
+    {
+      "id": "cb2-an-enquete-historicite",
+      "title": "Enquête d’opinion et archives : distinguer sondages, programme et prise de parole actuelle",
+      "date": "2026-12-09",
+      "author": "Synthèse de veille — reprise du lot Curebot 2",
+      "status": "analyse-documentee",
+      "body": "FAITS EXTRAITS DES SOURCES — L'étude Ipsos/Jean-Jaurès porte sur plus de 11 000 répondants et identifie quatre familles d'électorat de gauche. Les articles 2021 et 2022 concernent d'autres campagnes et des acteurs à d'autres fonctions.\n\nLECTURE POLITIQUE — Un sondage ne renseigne pas directement les choix programmatiques ; les pourcentages issus de la table sans en-tête lisible ont été écartés. Les archives sont conservées sans alimenter la chronologie 2027.\n\nLIMITES ET SUIVI / CONSÉQUENCES POSSIBLES POUR RTE — Faire une lecture longitudinale des positions sans présenter les opinions de 2021-2022 comme une preuve de l'état-major ou de la plateforme actuelle des alliances.",
+      "party_ids": [
+        "lfi",
+        "ps"
+      ],
+      "theme_ids": [
+        "nucleaire",
+        "eolien-en-mer",
+        "ppe-et-snbc"
+      ],
+      "source_ids": [
+        "cb2-e3fa5510-4f39-4e9e-b806-1048d08aa0d2",
+        "cb2-16dcaa32-8971-49f9-bb4a-56eb1c2dfc94",
+        "cb2-84af54b5-d791-4d9a-995d-e0957d52260d"
+      ],
+      "position_ids": [],
+      "source_batch": "presidentielle-energie-2"
+    }
+  ],
+  "impacts": [
+    {
+      "id": "cb2-imp-cooling-peak",
+      "title": "Climatisation électrifiée : sensibilité des pointes d’été",
+      "date": "2026-12-09",
+      "author": "Analyse de veille — hypothèse, non décision RTE",
+      "status": "hypothese-a-instruire",
+      "body": "HYPOTHÈSE : l'adoption de plans de climatisation des écoles, établissements médico-sociaux et logements pourrait augmenter la consommation et la pointe estivale. La localisation et la simultanéité sont déterminantes. À instruire : parc des appareils, facteur de charge thermosensible, réseaux de distribution, flexibilités, délestage et mesures passives. Aucun MW ne peut être extrapolé du seul montant de 40 Md€.",
+      "theme_ids": [
+        "climatisation-et-froid",
+        "adaptation-climatique",
+        "reseaux-electriques-et-grt"
+      ],
+      "party_ids": [
+        "rn",
+        "lfi",
+        "horizons"
+      ],
+      "source_ids": [
+        "cb2-57134838-4cad-430f-a7d3-bbc2140609e4",
+        "cb2-37e9b4f4-cd51-4566-96c6-7548cbb3d4e7",
+        "cb2-a11cb102-fd59-4df6-93bf-fa2893abc8d1",
+        "cb2-fba0d3ce-4bd7-4fd2-814c-2e7a3efb1c20",
+        "cb2-130d8db9-bf44-4500-88eb-0bd053d71b90"
+      ],
+      "source_batch": "presidentielle-energie-2"
+    },
+    {
+      "id": "cb2-imp-climate-resilience",
+      "title": "Adaptation climatique : résilience du réseau et financement public",
+      "date": "2026-12-09",
+      "author": "Analyse de veille — hypothèse, non décision RTE",
+      "status": "hypothese-a-instruire",
+      "body": "HYPOTHÈSE : réforme de la gouvernance territoriale (DATAR 2.0) ou des fonds d'adaptation pouvant affecter la coordination des travaux énergétiques. À vérifier : textes budgétaires, compétences nouvelles et articulation avec les concessionnaires et RTE. Les discours ne modifient pas à eux seuls les autorisations ou les investissements.",
+      "theme_ids": [
+        "adaptation-climatique",
+        "grands-projets",
+        "reseaux-electriques-et-grt"
+      ],
+      "party_ids": [
+        "horizons",
+        "lfi"
+      ],
+      "source_ids": [
+        "cb2-bf260252-83ef-4593-89c4-824510fbfa4b",
+        "cb2-37e9b4f4-cd51-4566-96c6-7548cbb3d4e7",
+        "cb2-4d4239f3-035c-4bda-8e45-67bf36d00d14",
+        "cb2-27435411-cbcc-475d-aad3-c7828cd58806"
+      ],
+      "source_batch": "presidentielle-energie-2"
+    },
+    {
+      "id": "cb2-imp-moratoire-renewables",
+      "title": "Moratoire ENR : raccordements et risques de révision de projet",
+      "date": "2026-12-09",
+      "author": "Analyse de veille — hypothèse, non décision RTE",
+      "status": "hypothese-a-instruire",
+      "body": "HYPOTHÈSE : un arrêt des dispositifs de soutien ou révision des contrats pourrait décaler des décisions d'investissement et de raccordement pour les projets concernés ; ce n'est pas une conséquence déjà observée. À instruire : statut officiel de la PPL, projets bénéficiaires, contrats, raccordements signés et prévisions territoriales.",
+      "theme_ids": [
+        "eolien-terrestre",
+        "photovoltaique",
+        "raccordement",
+        "financement"
+      ],
+      "party_ids": [
+        "rn"
+      ],
+      "source_ids": [
+        "cb2-acee9098-fe8f-4f35-9e0d-d405ea81b07a"
+      ],
+      "source_batch": "presidentielle-energie-2"
+    },
+    {
+      "id": "cb2-imp-nuclear-discussion",
+      "title": "Nucléaire et électricité industrielle : scénarios de mix concurrents",
+      "date": "2026-12-09",
+      "author": "Analyse de veille — hypothèse, non décision RTE",
+      "status": "hypothese-a-instruire",
+      "body": "HYPOTHÈSE : des choix de calendrier EPR2, de prolongation et de tarification pourraient influencer capacités disponibles et demande industrielle. Les déclarations sont hétérogènes et non financées dans ces extraits. À instruire : scénarios RTE, calendriers ASN/EDF, hypothèses d’électrification et contrats industriels.",
+      "theme_ids": [
+        "nucleaire",
+        "ppe-et-snbc",
+        "reindustrialisation"
+      ],
+      "party_ids": [
+        "lr",
+        "pcf",
+        "ps"
+      ],
+      "source_ids": [
+        "cb2-deb7ad07-e04e-4217-af92-1f07d0a79afa",
+        "cb2-45a0bd5a-79d2-4f19-8940-24d66af2836a",
+        "cb2-589956d0-d4b0-48ba-954a-059d9ad3feb9",
+        "cb2-521a5c15-dec8-4a74-84ee-31dcc098d96f"
+      ],
+      "source_batch": "presidentielle-energie-2"
+    },
+    {
+      "id": "cb2-imp-ev-adoption",
+      "title": "Aides au véhicule électrique : conséquences différenciées sur les usages",
+      "date": "2026-12-09",
+      "author": "Analyse de veille — hypothèse, non décision RTE",
+      "status": "hypothese-a-instruire",
+      "body": "HYPOTHÈSE : aides ciblées et diffusion du marché d'occasion susceptibles de changer l'adoption de l'électromobilité et la recharge, notamment périurbaine. Le fichier n'établit ni taux de conversion ni évolution de la pointe. Prévoir suivi des coûts, bornes et puissances souscrites.",
+      "theme_ids": [
+        "mobilite-electrique",
+        "electrification",
+        "raccordement"
+      ],
+      "party_ids": [
+        "ps"
+      ],
+      "source_ids": [
+        "cb2-4d14a933-03f7-4371-a81a-3a922d5f6132",
+        "cb2-6d7524b9-8787-4a1e-a24c-b397591ece57"
+      ],
+      "source_batch": "presidentielle-energie-2"
+    },
+    {
+      "id": "cb2-imp-heat-regional",
+      "title": "Plan Énergie Île-de-France : charge électrique et chaleur renouvelable",
+      "date": "2026-12-09",
+      "author": "Analyse de veille — hypothèse, non décision RTE",
+      "status": "hypothese-a-instruire",
+      "body": "HYPOTHÈSE TERRITORIALE : la rénovation de lycées et le soutien à la géothermie pourraient modifier les courbes locales de consommation et les besoins en chaleur, avec des effets distincts selon les technologies. Une politique régionale n'est ni une programmation RTE ni un programme présidentiel.",
+      "theme_ids": [
+        "geoenergie-geothermie",
+        "sobriete",
+        "electrification"
+      ],
+      "party_ids": [
+        "lr"
+      ],
+      "source_ids": [
+        "cb2-792530bb-02e6-456b-bb1f-ae73959aa50f"
+      ],
+      "source_batch": "presidentielle-energie-2"
+    }
+  ],
+  "signals": [
+    {
+      "id": "cb2-signal-climatisation",
+      "title": "Institutionnalisation de la climatisation dans les programmes 2027",
+      "date": "2026-12-09",
+      "author": "Veille — signal documentaire",
+      "status": "a-suivre",
+      "body": "À SUIVRE : passage d'annonces électorales à chiffrage, arbitrages bâtiment et normes d'été ; croiser propositions RN, priorité donnée aux établissements vulnérables par LFI et conditionnalité écologiste.",
+      "party_ids": [
+        "rn",
+        "lfi",
+        "horizons"
+      ],
+      "theme_ids": [
+        "climatisation-et-froid",
+        "adaptation-climatique"
+      ],
+      "source_ids": [
+        "cb2-57134838-4cad-430f-a7d3-bbc2140609e4",
+        "cb2-37e9b4f4-cd51-4566-96c6-7548cbb3d4e7",
+        "cb2-fba0d3ce-4bd7-4fd2-814c-2e7a3efb1c20",
+        "cb2-130d8db9-bf44-4500-88eb-0bd053d71b90"
+      ],
+      "source_batch": "presidentielle-energie-2"
+    },
+    {
+      "id": "cb2-signal-nuclear-left",
+      "title": "Arbitrages nucléaires avant éventuelles coalitions de gauche",
+      "date": "2026-12-09",
+      "author": "Veille — signal documentaire",
+      "status": "a-suivre",
+      "body": "À SUIVRE : accord écrit PS–Place publique et échanges avec Écologistes sur renouvellement du parc, nouveaux réacteurs et calendrier de sortie ; ne pas supposer d'accord actuel.",
+      "party_ids": [
+        "ps",
+        "lfi"
+      ],
+      "theme_ids": [
+        "nucleaire"
+      ],
+      "source_ids": [
+        "cb2-45a0bd5a-79d2-4f19-8940-24d66af2836a",
+        "cb2-589956d0-d4b0-48ba-954a-059d9ad3feb9"
+      ],
+      "source_batch": "presidentielle-energie-2"
+    },
+    {
+      "id": "cb2-signal-rn-ppl",
+      "title": "Dépôt éventuel de la proposition RN de moratoire renouvelables",
+      "date": "2026-12-09",
+      "author": "Veille — signal documentaire",
+      "status": "a-suivre",
+      "body": "À SUIVRE : numéro officiel du dépôt, contenu, régime des contrats existants et éventuelle procédure législative ; aucun moratoire adopté n'est établi dans le fichier.",
+      "party_ids": [
+        "rn"
+      ],
+      "theme_ids": [
+        "eolien-terrestre",
+        "photovoltaique"
+      ],
+      "source_ids": [
+        "cb2-acee9098-fe8f-4f35-9e0d-d405ea81b07a"
+      ],
+      "source_batch": "presidentielle-energie-2"
+    },
+    {
+      "id": "cb2-signal-lr-env",
+      "title": "Référent écologie et différences entre échelons LR",
+      "date": "2026-12-09",
+      "author": "Veille — signal documentaire",
+      "status": "a-suivre",
+      "body": "À SUIVRE : rôle réel d’Antoine Vermorel-Marques dans la campagne LR, articulation de la ligne nationale de suppression des aides ENR avec le plan régional Île-de-France.",
+      "party_ids": [
+        "lr"
+      ],
+      "theme_ids": [
+        "financement",
+        "geoenergie-geothermie"
+      ],
+      "source_ids": [
+        "cb2-2751a4b5-8aa2-4c3f-93ff-f710ba902907",
+        "cb2-8b58e308-d0f2-4cbc-9f3d-3c490e84359d",
+        "cb2-792530bb-02e6-456b-bb1f-ae73959aa50f"
+      ],
+      "source_batch": "presidentielle-energie-2"
+    },
+    {
+      "id": "cb2-signal-energy-markets",
+      "title": "Dispute RN / énergéticiens sur le marché européen",
+      "date": "2026-12-09",
+      "author": "Veille — signal documentaire",
+      "status": "a-suivre",
+      "body": "À SUIVRE : programme énergétique final RN, rôle de la régulation indépendante et réactions des acteurs économiques, sans inférer de soutien politique de leurs rencontres.",
+      "party_ids": [
+        "rn"
+      ],
+      "theme_ids": [
+        "marche-europeen",
+        "gouvernance-des-operateurs"
+      ],
+      "source_ids": [
+        "cb2-58f24083-fb8c-468e-b870-a4c75c6db754",
+        "cb2-d07dfbfc-5f9f-49e6-ab7b-162f021dd5c2"
+      ],
+      "source_batch": "presidentielle-energie-2"
+    }
+  ],
+  "actors": [
+    {
+      "id": "lr-antoine-vermorel-marques",
+      "name": "Antoine Vermorel-Marques",
+      "party_id": "lr",
+      "role": "Référent écologie signalé au sein des Républicains par Franceinfo (mai 2026)",
+      "bio": "Identification dans un reportage Franceinfo du 23 mai 2026. Fonction de campagne à confirmer par une publication officielle ; aucune position personnelle n’est attribuée sur cette seule base.",
+      "source_ids": [
+        "cb2-8b58e308-d0f2-4cbc-9f3d-3c490e84359d"
+      ],
+      "status": "fonction rapportée par la presse"
+    }
+  ],
+  "new_themes": [
+    {
+      "id": "adaptation-climatique",
+      "name": "Adaptation au changement climatique",
+      "family": "transition",
+      "axes": [
+        "Bâtiments et chaleur",
+        "Fonds publics",
+        "Résilience territoriale",
+        "Équipements de santé"
+      ]
+    },
+    {
+      "id": "climatisation-et-froid",
+      "name": "Climatisation et demande de froid",
+      "family": "demande",
+      "axes": [
+        "Climatisation ciblée ou généralisée",
+        "Pic électrique estival",
+        "Rénovation et sobriété",
+        "Coût et financement"
+      ]
+    },
+    {
+      "id": "geoenergie-geothermie",
+      "name": "Géothermie et chaleur renouvelable",
+      "family": "production",
+      "axes": [
+        "Investissements",
+        "Réseaux de chaleur",
+        "Applications locales",
+        "Électricité et chaleur"
+      ]
+    },
+    {
+      "id": "prix-des-carburants",
+      "name": "Prix des carburants et substitution électrique",
+      "family": "economie",
+      "axes": [
+        "Taxes et soutien",
+        "Électrification",
+        "Industrie et transports",
+        "Ménages"
+      ]
+    }
+  ],
+  "metrics": {
+    "input_rows": 33,
+    "sources": 33,
+    "positions": 39,
+    "quotes_exact": 28,
+    "expressions_primary_confirmed": 0,
+    "analyses": 10,
+    "impacts": 6,
+    "signals": 5,
+    "historical_rows": 2,
+    "reviewed_rows": 33,
+    "clusters": 22,
+    "source_bytes": 154000
+  },
+  "method": {
+    "date": "date explicitement attestée dans la source ; sinon date extraction Curebot, signalée présumée",
+    "dedup": "un même événement dans plusieurs médias = une position par locuteur et par proposition ; sources multiples rattachées",
+    "sources": "toutes les 33 ressources publiées et liées au journal, y compris les archives ; aucune référence à une note interne non citable",
+    "quotes": "citations sous-chaînes présentes exactement dans les contenus importés, non vérifiées en amont auprès des déclarants",
+    "warnings": [
+      "Les contenus du Smartfolder peuvent être des transcriptions partielles ou articles payants.",
+      "Une analyse de média n équivaut pas à une proposition officielle de parti.",
+      "Les articles de 2021-2022 restent historiques, exclus des expressions actives."
+    ]
+  }
+}
