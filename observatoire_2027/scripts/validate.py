@@ -115,6 +115,71 @@ if path3.exists():
 else:
     errors.append("Troisième lot introuvable : data/updates/corpus_20261209_03.json.")
 
+
+# Quatrième Smartfolder : 95 décisions, URL préexistantes conservées sans dupliquer les fiches.
+path4 = root / "updates" / "corpus_20261209_04.json"
+if path4.exists():
+    batch4 = json.loads(path4.read_text(encoding="utf-8"))
+    expected4 = {"audit":95, "sources":42, "positions":32, "analyses":10,
+                 "impacts":6, "signals":5, "relations":5}
+    for key, expected in expected4.items():
+        if len(batch4.get(key, [])) != expected:
+            errors.append(f"Quatrième lot : {key} {len(batch4.get(key, []))} au lieu de {expected}")
+    rows4 = [x.get("row") for x in batch4.get("audit", [])]
+    if set(rows4) != set(range(2, 97)) or len(rows4) != len(set(rows4)):
+        errors.append("Quatrième lot : audit ligne par ligne incomplet (lignes 2 à 96).")
+    for x in batch4.get("audit", []):
+        if not x.get("source_id") or not x.get("decision") or not x.get("is_reviewed"):
+            errors.append(f"Quatrième lot : ligne {x.get('row')} sans qualification.")
+    for x in batch4.get("positions", []):
+        if not x.get("source_ids") or not x.get("date") or not x.get("date_basis"):
+            errors.append(f"Quatrième lot : expression non documentée {x.get('id')}.")
+        if x.get("status") == "verified" and not x.get("quote"):
+            errors.append(f"Quatrième lot : expression vérifiée sans citation {x.get('id')}.")
+    for group in ("sources", "positions", "analyses", "impacts", "signals", "relations"):
+        data[group] += batch4.get(group, [])
+    all_source_ids = {x.get("id") for x in data["sources"]}
+    all_position_ids = {x.get("id") for x in data["positions"]}
+    for x in batch4.get("audit", []):
+        if x.get("source_id") not in all_source_ids:
+            errors.append(f"Quatrième lot : source de la ligne {x.get('row')} introuvable.")
+    for x in batch4.get("actor_updates", []):
+        if any(sid not in all_source_ids for sid in x.get("source_ids", [])):
+            errors.append(f"Quatrième lot : acteur {x.get('name')} sans source.")
+    for x in batch4.get("source_augmentations", []):
+        if x.get("source_id") not in all_source_ids or any(pid not in all_position_ids for pid in x.get("position_ids", [])):
+            errors.append(f"Quatrième lot : fusion de sources invalide : {x}.")
+    if len(batch4.get("actor_updates", [])) != 2:
+        errors.append("Quatrième lot : mises à jour des acteurs incomplètes.")
+    for x in batch4.get("sources", []):
+        url = x.get("url", "")
+        if not url.startswith(("https://", "http://")):
+            errors.append(f"Quatrième lot : URL non publique {x.get('id')}.")
+    for x in batch4.get("relations", []):
+        if x.get("status") != "verified" or not x.get("source_ids"):
+            errors.append(f"Quatrième lot : relation sans source vérifiée {x.get('id')}.")
+else:
+    errors.append("Quatrième lot introuvable : corpus_20261209_04.json.")
+
+# Les fiches de personnalités sont complétées à l'exécution par la jointure
+# des expressions et les mises à jour d'acteurs. Reproduire cet ensemble pour
+# valider les identifiants des relations entre candidats et responsables.
+def norm_name(s):
+    import unicodedata
+    s = ''.join(c for c in unicodedata.normalize("NFD", str(s or ""))
+                if not unicodedata.combining(c)).lower()
+    return re.sub(r"(^-+|-+$)", "", re.sub(r"[^a-z0-9]+", "-", s))
+
+runtime_actor_ids = set()
+collective_labels = {'LFI','Groupe LFI','LFI / équipe Mélenchon','Les Écologistes',
+                     'LFI / programme Mer','Alliance LFI–Les Écologistes'}
+for x in data["positions"]:
+    if x.get("actor_label") and x["actor_label"] not in collective_labels:
+        runtime_actor_ids.add((x.get("party_id") or "independant") + "-" + norm_name(x["actor_label"]))
+for bt in (batch3 if path3.exists() else {}, batch4 if path4.exists() else {}):
+    for x in bt.get("actor_updates", []):
+        runtime_actor_ids.add(x["id"])
+
 ids = {}
 for group, items in data.items():
     if not isinstance(items, list):
@@ -131,6 +196,8 @@ for group, items in data.items():
                 date.fromisoformat(item["date"])
             except (ValueError, TypeError):
                 errors.append(f"{group}/{identifier}: date invalide")
+
+ids['actors'].update(runtime_actor_ids)
 
 references = {
     "party_id": "parties", "actor_id": "actors", "from_id": "actors",
@@ -165,5 +232,5 @@ if path.exists():
 if errors:
     print("\n".join(errors))
 else:
-    print("Corpus valide : 233 lignes auditées, 153 expressions, références cohérentes.")
+    print("Corpus valide : 328 lignes auditées, 185 expressions, relations et références cohérentes.")
 sys.exit(bool(errors))
