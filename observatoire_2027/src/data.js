@@ -1,6 +1,6 @@
 export const names=['themes','parties','actors','positions','sources','analyses','relations','signals','impacts'];
 const normalizeName = s => String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
-const collectiveLabels = new Set(['LFI','Groupe LFI','LFI / équipe Mélenchon','Les Écologistes']);
+const collectiveLabels = new Set(['LFI','Groupe LFI','LFI / équipe Mélenchon','Les Écologistes','LFI / programme Mer','Alliance LFI–Les Écologistes']);
 export async function load(){
   const data=Object.fromEntries(await Promise.all(names.map(async n=>{
     const response=await fetch(new URL('../data/'+n+'.json',import.meta.url),{cache:'no-store'});
@@ -9,20 +9,47 @@ export async function load(){
     if(!Array.isArray(rows))throw Error(n+' doit être un tableau');
     return [n,rows];
   })));
-  const paths=['../data/updates/corpus_20261209.json','../data/updates/corpus_20261209_02.json'];
+  const paths=['../data/updates/corpus_20261209.json','../data/updates/corpus_20261209_02.json','../data/updates/corpus_20261209_03.json'];
   const batches=await Promise.all(paths.map(async path=>{
     const response=await fetch(new URL(path,import.meta.url),{cache:'no-store'});
     if(!response.ok)throw Error('Corpus documentaire '+path+' : '+response.status);
     return response.json();
   }));
-  if(batches[0].audit?.length!==100||batches[1].audit?.length!==33||
-     batches[0].positions?.length!==69||batches[1].positions?.length!==39)
-       throw Error('Les deux corpus documentaires sont incomplets.');
+  if(batches[0].audit?.length!==100||batches[1].audit?.length!==33||batches[2].audit?.length!==100||
+     batches[0].positions?.length!==69||batches[1].positions?.length!==39||batches[2].positions?.length!==45)
+       throw Error('Au moins un des trois corpus documentaires est incomplet.');
   const legacy=x=>String(x.id||'').startsWith('curebot-20261209-l');
   data.sources=[...data.sources.filter(x=>!legacy(x)),...batches.flatMap(c=>c.sources)];
   data.positions=[...data.positions.filter(x=>!legacy(x)),...batches.flatMap(c=>c.positions)];
   for(const kind of ['analyses','signals','impacts'])
     data[kind]=[...data[kind],...batches.flatMap(c=>c[kind]||[])];
+
+  // Les compléments liés aux articles déjà capitalisés ne créent pas de nouvelles prises de position.
+  const positionsById=new Map(data.positions.map(x=>[x.id,x]));
+  for(const supplement of batches[2].source_augmentations||[]){
+    for(const id of supplement.position_ids||[]){
+      const position=positionsById.get(id);
+      if(!position)continue;
+      position.source_ids=position.source_ids||[];
+      if(data.sources.some(x=>x.id===supplement.source_id)&&!position.source_ids.includes(supplement.source_id))
+        position.source_ids.push(supplement.source_id);
+    }
+  }
+  // Mettre à jour les référents thématiques nommés publiquement sans créer de doublons de profils.
+  const actorByName=new Map(data.actors.map(x=>[(x.party_id||'')+'|'+normalizeName(x.name),x]));
+  for(const incoming of batches[2].actor_updates||[]){
+    const key=(incoming.party_id||'')+'|'+normalizeName(incoming.name);
+    const existing=actorByName.get(key);
+    if(existing){
+      existing.role=incoming.role||existing.role;
+      existing.bio=incoming.bio||existing.bio;
+      existing.status=incoming.status||existing.status;
+      existing.source_ids=[...new Set([...(existing.source_ids||[]),...(incoming.source_ids||[])])];
+    }else{
+      data.actors.push(incoming);
+      actorByName.set(key,incoming);
+    }
+  }
   const known=new Map(data.actors.map(x=>[(x.party_id||'')+'|'+normalizeName(x.name),x]));
   for(const position of data.positions){
     if(!position.actor_label||collectiveLabels.has(position.actor_label))continue;
@@ -43,14 +70,17 @@ export async function load(){
   data.audit=batches.flatMap((c,i)=>c.audit.map(item=>({...item,batch_index:i+1,batch_label:'Lot '+(i+1)})));
   data.metrics={
     input_rows:data.audit.length,
-    unique_curebot_urls:133,
+    unique_curebot_urls:230,
     political_expressions:data.positions.length,
     verbatim_present:data.positions.filter(p=>p.quote).length,
     analyses:data.analyses.length,
     impacts:data.impacts.length,
     signals:data.signals.length,
     dates_inferred_from_extraction:data.positions.filter(p=>p.date_inferred).length,
-    batch_details:batches.map(c=>c.metrics)
+    batch_details:batches.map(c=>c.metrics),
+    unique_source_references:data.sources.length,
+    source_merges_across_batches:(batches[2].source_augmentations||[]).length,
+    cumulative_resource_rows:data.audit.length
   };
   return data;
 }
