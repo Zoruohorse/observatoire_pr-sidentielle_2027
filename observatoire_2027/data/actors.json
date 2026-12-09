@@ -516,8 +516,10 @@
     "name": "Antoine VERMOREL-MARQUES",
     "party_id": "lr",
     "role": "Environnement",
-    "bio": "lr — Équipe de campagne — Environnement\nlr — Équipe de campagne — Fonction à préciser\nlr — État-major du parti — Fonction à préciser\nlr — Secrétaires nationaux thématiques — Environnement\nFonctions recensées à l'automne 2026 ; vérification indépendante à compléter.",
-    "source_ids": [],
+    "bio": "lr — Équipe de campagne — Environnement\nlr — Équipe de campagne — Fonction à préciser\nlr — État-major du parti — Fonction à préciser\nlr — Secrétaires nationaux thématiques — Environnement\nFonctions recensées à l'automne 2026 ; vérification indépendante à compléter.\nFranceinfo (23 mai 2026) le présente comme référent écologie LR, à confirmer auprès d'une publication officielle.",
+    "source_ids": [
+      "cb2-8b58e308-d0f2-4cbc-9f3d-3c490e84359d"
+    ],
     "appointments": [
       {
         "organization": "lr",
