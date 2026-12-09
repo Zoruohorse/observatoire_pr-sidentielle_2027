@@ -16,3 +16,15 @@ small,.muted{color:var(--muted)}.empty{background:#eef3f5;border:1px dashed #c5d
 @media(max-width:600px){header{padding:16px}nav{gap:3px}nav a{padding:6px;font-size:12px}main{padding:18px 14px 40px}.grid{gap:12px}.hero{border-radius:16px}.checks label{white-space:normal}}
 @media(prefers-reduced-motion:reduce){.card{transition:none}.card:hover{transform:none}}
 @media print{body{background:white}.hero,.theme-card,.entry-card{print-color-adjust:exact;-webkit-print-color-adjust:exact}.card:hover{transform:none}}
+
+/* Navigation du corpus Curebot : annuaire de 100 sources et décisions de qualification */
+[hidden]{display:none!important}
+.toolbar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:15px 0}
+.toolbar input[type="search"]{flex:1 1 270px;min-width:0}
+.toolbar input[type="search"],.toolbar select,#actorsearch{padding:11px 13px;border:1px solid #b9c9d0;border-radius:10px;background:white;color:#1b3341;font:inherit}
+.source-result{padding:15px 17px}
+.source-result h3{margin:0 0 7px;font-size:15px;line-height:1.45}
+.source-result small{font-size:12px;line-height:1.5}
+details.panel{margin-top:20px}
+details.panel>summary{cursor:pointer;font-weight:650;line-height:1.5}
+details.panel>.scroll{margin-top:14px}
