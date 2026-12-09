@@ -21,8 +21,8 @@ if path.exists():
         data[name] += corpus[name]
     if len(corpus.get("audit", [])) != 100:
         errors.append("Lot Curebot: l'audit doit couvrir 100 lignes.")
-    if len(corpus.get("sources", [])) != 100:
-        errors.append("Lot Curebot: il manque des références de sources.")
+    if sum(1 for item in corpus.get("sources", []) if item.get("source_row") is not None) != 100:
+        errors.append("Lot Curebot: les 100 lignes d'export doivent conserver une référence publique ou une entrée masquée.")
     if len(corpus.get("positions", [])) != 69:
         errors.append("Lot Curebot: le nombre des expressions a changé sans nouveau contrôle éditorial.")
     rows = [x.get("row") for x in corpus.get("audit", [])]
@@ -31,6 +31,13 @@ if path.exists():
     for item in corpus.get("audit", []):
         if not item.get("decision") or not item.get("source_id"):
             errors.append(f"Lot Curebot: qualification incomplète ligne {item.get('row')}")
+    for item in corpus.get("positions", []):
+        if not item.get("date") or not item.get("date_basis"):
+            errors.append(f"Lot Curebot: date ou provenance de date manquante pour {item.get('id')}")
+    if any(item.get('id') == 'modem' for item in data.get('parties', [])):
+        errors.append('MoDem ne doit plus figurer parmi les forces politiques.')
+    if any(str(s.get('id', '')).startswith('cilab-') for s in data.get('sources', [])):
+        errors.append('Références aux documents non citables présentes dans le catalogue public.')
 else:
     errors.append("Lot Curebot introuvable : data/updates/corpus_20261209.json")
 
