@@ -355,14 +355,14 @@
     {
       "row": 29,
       "resource_id": "1315e212-e18a-4f80-b1b5-c94437f32cf4",
-      "title": "Programme LFI - L'avenir en commun",
+      "title": "L’Avenir en commun 2027 — chapitre 3 : grands chantiers et énergie",
       "category": "expression-politique",
-      "provenance": "source-primaire",
+      "provenance": "source-primaire-public",
       "event_group": "lfi-programme-2026",
       "extract_chars": 3265,
       "date_expression_identifiee": false,
-      "primary_url": "curebot://curebot/authoring/d0ed2c04-dcf5-4e69-88b8-74a641370d43",
-      "decision": "Document conservé et rattaché à un ensemble documentaire ; prise de position créée uniquement si attribution suffisante.",
+      "primary_url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+      "decision": "Entrée de travail recoupée avec le programme officiel 2027 ; seule la source publique est citée, la note d’origine n’est pas reproduite.",
       "source_id": "cb-1315e212-e18a-4f80-b1b5-c94437f32cf4"
     },
     {
@@ -1683,17 +1683,16 @@
     },
     {
       "id": "cb-1315e212-e18a-4f80-b1b5-c94437f32cf4",
-      "title": "Programme LFI - L'avenir en commun",
-      "url": "curebot://curebot/authoring/d0ed2c04-dcf5-4e69-88b8-74a641370d43",
-      "publisher": "curebot",
-      "date": "",
+      "title": "L’Avenir en commun 2027 — chapitre 3 : grands chantiers et énergie",
+      "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+      "publisher": "L’Avenir en commun — site du programme 2027",
+      "date": "2026-11-06",
       "found_at": "2026-11-06T11:07:48Z",
-      "kind": "expression-politique",
-      "provenance": "note-documentaire-interne",
-      "summary": "Note rédigée par CitLabLe programme présidentiel de Jean-Luc MÉLENCHON.À l’occasion de la présentation vendredi 6 novembre, de la nouvelleversion de son programme L’Avenir en commun , La France insoumise (LFI) aprécisé ses orientations en matière d’énergie et de transition écologique,avant son officialisation lors d’un",
+      "kind": "programme-officiel",
+      "provenance": "source-primaire",
+      "summary": "Édition présidentielle 2027 du programme L’Avenir en commun. Contient les propositions relatives aux lignes à haute tension, au mix 100 % renouvelable en 2060, à la renationalisation d’Engie et à la tarification de l’énergie. Source publique consultée le 9 décembre 2026.",
       "source_row": 29,
-      "event_group": "lfi-programme-2026",
-      "tags": "#LFI #energie #programme #présidentielle"
+      "event_group": "lfi-programme-2026"
     },
     {
       "id": "cb-530f8b1d-cd11-48c4-bb5f-0435ff4b6b6c",
@@ -2702,6 +2701,18 @@
       "source_row": 101,
       "event_group": "royal-primaire-20260710",
       "tags": "#PS #energie #primaire #présidentielle_2027 #ségolène_royale"
+    },
+    {
+      "id": "lfi-programme-2027-planification",
+      "title": "L’Avenir en commun 2027 — chapitre 1 : planification écologique",
+      "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre1",
+      "publisher": "L’Avenir en commun — site du programme 2027",
+      "date": "2026-11-06",
+      "found_at": "2026-12-09",
+      "kind": "programme-officiel",
+      "provenance": "source-primaire",
+      "summary": "Programme 2027 : proposition de moratoire sur les grands projets inutiles, imposés et écocidaires, et réévaluation au regard de la règle verte.",
+      "event_group": "lfi-programme-2026"
     }
   ],
   "positions": [
@@ -2717,7 +2728,7 @@
         "prix-de-lelectricite",
         "souverainete-energetique"
       ],
-      "date": "",
+      "date": "2026-12-09",
       "scope": "candidat",
       "orientation": "réforme",
       "proposal": "Remettre en cause la formation des prix du marché européen de l’électricité au nom d’un prix de production français.",
@@ -2729,7 +2740,9 @@
       ],
       "status": "pending",
       "source_row": 2,
-      "event_group": "rn-programme-energie"
+      "event_group": "rn-programme-energie",
+      "date_basis": "date d’extraction Curebot (prise de parole présumée)",
+      "date_inferred": true
     },
     {
       "id": "cb-expr-002-2",
@@ -2742,7 +2755,7 @@
         "nucleaire",
         "souverainete-energetique"
       ],
-      "date": "",
+      "date": "2026-12-09",
       "scope": "candidat",
       "orientation": "favorable",
       "proposal": "Défend la coopération nucléaire dans Euratom et la vente de réacteurs français aux partenaires européens.",
@@ -2754,7 +2767,9 @@
       ],
       "status": "pending",
       "source_row": 2,
-      "event_group": "rn-programme-energie"
+      "event_group": "rn-programme-energie",
+      "date_basis": "date d’extraction Curebot (prise de parole présumée)",
+      "date_inferred": true
     },
     {
       "id": "cb-expr-003-1",
@@ -2778,7 +2793,8 @@
       ],
       "status": "verified",
       "source_row": 3,
-      "event_group": "row-3"
+      "event_group": "row-3",
+      "date_basis": "date explicitement identifiée dans la ressource"
     },
     {
       "id": "cb-expr-004-1",
@@ -2802,7 +2818,8 @@
       ],
       "status": "verified",
       "source_row": 4,
-      "event_group": "rn-programme-energie"
+      "event_group": "rn-programme-energie",
+      "date_basis": "date explicitement identifiée dans la ressource"
     },
     {
       "id": "cb-expr-005-1",
@@ -2827,7 +2844,8 @@
       ],
       "status": "verified",
       "source_row": 5,
-      "event_group": "lfi-nucleaire-epr2-20261208"
+      "event_group": "lfi-nucleaire-epr2-20261208",
+      "date_basis": "date explicitement identifiée dans la ressource"
     },
     {
       "id": "cb-expr-006-1",
@@ -2853,7 +2871,8 @@
       ],
       "status": "pending",
       "source_row": 6,
-      "event_group": "roussel-gaz-pac"
+      "event_group": "roussel-gaz-pac",
+      "date_basis": "date explicitement identifiée dans la ressource"
     },
     {
       "id": "cb-expr-007-1",
@@ -2866,7 +2885,7 @@
         "prix-de-lelectricite",
         "reindustrialisation"
       ],
-      "date": "",
+      "date": "2026-12-08",
       "scope": "candidat",
       "orientation": "réforme",
       "proposal": "Défend devant l’U2P une électricité compétitive pour les entreprises de proximité ; transcription non vérifiée à la source primaire.",
@@ -2878,7 +2897,9 @@
       ],
       "status": "pending",
       "source_row": 7,
-      "event_group": "row-7"
+      "event_group": "row-7",
+      "date_basis": "date d’extraction Curebot (prise de parole présumée)",
+      "date_inferred": true
     },
     {
       "id": "cb-expr-009-1",
@@ -2891,7 +2912,7 @@
         "data-centers-et-ia",
         "souverainete-energetique"
       ],
-      "date": "",
+      "date": "2026-12-03",
       "scope": "candidat",
       "orientation": "favorable",
       "proposal": "Souhaite encadrer les investissements étrangers dans les infrastructures de données sensibles et développer une stratégie industrielle européenne.",
@@ -2903,7 +2924,9 @@
       ],
       "status": "pending",
       "source_row": 9,
-      "event_group": "attal-programme"
+      "event_group": "attal-programme",
+      "date_basis": "date d’extraction Curebot (prise de parole présumée)",
+      "date_inferred": true
     },
     {
       "id": "cb-expr-009-2",
@@ -2916,7 +2939,7 @@
         "nucleaire",
         "reindustrialisation"
       ],
-      "date": "",
+      "date": "2026-12-03",
       "scope": "candidat",
       "orientation": "favorable",
       "proposal": "Propose une coopération de recherche européenne sur la fusion nucléaire dans le cadre d’une souveraineté technologique renforcée.",
@@ -2928,7 +2951,9 @@
       ],
       "status": "pending",
       "source_row": 9,
-      "event_group": "attal-programme"
+      "event_group": "attal-programme",
+      "date_basis": "date d’extraction Curebot (prise de parole présumée)",
+      "date_inferred": true
     },
     {
       "id": "cb-expr-011-1",
@@ -2955,7 +2980,8 @@
       ],
       "status": "pending",
       "source_row": 11,
-      "event_group": "roussel-nucleaire-20261201"
+      "event_group": "roussel-nucleaire-20261201",
+      "date_basis": "date explicitement identifiée dans la ressource"
     },
     {
       "id": "cb-expr-013-1",
@@ -2968,7 +2994,7 @@
         "nucleaire",
         "ppe-et-snbc"
       ],
-      "date": "",
+      "date": "2026-11-26",
       "scope": "institutionnelle",
       "orientation": "opposée",
       "proposal": "Réaffirme la sortie progressive du nucléaire et conteste la prolongation des réacteurs au-delà de soixante ans.",
@@ -2980,7 +3006,9 @@
       ],
       "status": "pending",
       "source_row": 13,
-      "event_group": "terr-nova-lfi"
+      "event_group": "terr-nova-lfi",
+      "date_basis": "date d’extraction Curebot (prise de parole présumée)",
+      "date_inferred": true
     },
     {
       "id": "cb-expr-013-2",
@@ -2993,7 +3021,7 @@
         "hydraulique",
         "gouvernance-des-operateurs"
       ],
-      "date": "",
+      "date": "2026-11-26",
       "scope": "institutionnelle",
       "orientation": "réforme",
       "proposal": "Défend la maîtrise publique des concessions hydroélectriques et la nationalisation d’Engie malgré les objections de Terra Nova.",
@@ -3005,7 +3033,9 @@
       ],
       "status": "pending",
       "source_row": 13,
-      "event_group": "terr-nova-lfi"
+      "event_group": "terr-nova-lfi",
+      "date_basis": "date d’extraction Curebot (prise de parole présumée)",
+      "date_inferred": true
     },
     {
       "id": "cb-expr-015-1",
@@ -3019,7 +3049,7 @@
         "sobriete",
         "nucleaire"
       ],
-      "date": "",
+      "date": "2026-11-26",
       "scope": "individuelle",
       "orientation": "favorable à la planification",
       "proposal": "Défend une planification écologique intégrée à la stratégie énergétique du candidat Mélenchon.",
@@ -3031,7 +3061,9 @@
       ],
       "status": "pending",
       "source_row": 15,
-      "event_group": "row-15"
+      "event_group": "row-15",
+      "date_basis": "date d’extraction Curebot (prise de parole présumée)",
+      "date_inferred": true
     },
     {
       "id": "cb-expr-017-1",
@@ -3056,7 +3088,8 @@
       ],
       "status": "pending",
       "source_row": 17,
-      "event_group": "row-17"
+      "event_group": "row-17",
+      "date_basis": "date explicitement identifiée dans la ressource"
     },
     {
       "id": "cb-expr-020-1",
@@ -3082,7 +3115,8 @@
       ],
       "status": "pending",
       "source_row": 20,
-      "event_group": "roussel-gaz-pac"
+      "event_group": "roussel-gaz-pac",
+      "date_basis": "date explicitement identifiée dans la ressource"
     },
     {
       "id": "cb-expr-021-1",
@@ -3096,7 +3130,7 @@
         "souverainete-energetique",
         "reseaux-electriques-et-grt"
       ],
-      "date": "",
+      "date": "2026-11-17",
       "scope": "individuelle",
       "orientation": "régulation",
       "proposal": "Alerte sur la hausse de consommation électrique des centres de données et réclame une souveraineté numérique ; sans attribution automatique à LFI.",
@@ -3108,7 +3142,9 @@
       ],
       "status": "pending",
       "source_row": 21,
-      "event_group": "row-21"
+      "event_group": "row-21",
+      "date_basis": "date d’extraction Curebot (prise de parole présumée)",
+      "date_inferred": true
     },
     {
       "id": "cb-expr-024-1",
@@ -3121,7 +3157,7 @@
         "ppe-et-snbc",
         "souverainete-energetique"
       ],
-      "date": "",
+      "date": "2026-11-15",
       "scope": "individuelle",
       "orientation": "critique",
       "proposal": "Critique l’absence d’Emmanuel Macron à la COP31 ; sujet climatique, sans proposition précise sur le réseau.",
@@ -3133,7 +3169,9 @@
       ],
       "status": "pending",
       "source_row": 24,
-      "event_group": "row-24"
+      "event_group": "row-24",
+      "date_basis": "date d’extraction Curebot (prise de parole présumée)",
+      "date_inferred": true
     },
     {
       "id": "cb-expr-025-1",
@@ -3145,7 +3183,7 @@
       "theme_ids": [
         "prix-de-lelectricite"
       ],
-      "date": "",
+      "date": "2026-11-13",
       "scope": "individuelle",
       "orientation": "critique",
       "proposal": "Question parlementaire sur les factures d’énergie, la protection des ménages et le chèque énergie.",
@@ -3157,7 +3195,9 @@
       ],
       "status": "pending",
       "source_row": 25,
-      "event_group": "row-25"
+      "event_group": "row-25",
+      "date_basis": "date d’extraction Curebot (prise de parole présumée)",
+      "date_inferred": true
     },
     {
       "id": "cb-expr-026-1",
@@ -3171,7 +3211,7 @@
         "financement",
         "sobriete"
       ],
-      "date": "",
+      "date": "2026-11-10",
       "scope": "individuelle",
       "orientation": "favorable",
       "proposal": "Soutient le Fonds chaleur comme investissement public permettant de réduire les fossiles.",
@@ -3183,7 +3223,9 @@
       ],
       "status": "pending",
       "source_row": 26,
-      "event_group": "aprunacher-fossiles"
+      "event_group": "aprunacher-fossiles",
+      "date_basis": "date d’extraction Curebot (prise de parole présumée)",
+      "date_inferred": true
     },
     {
       "id": "cb-expr-028-1",
@@ -3195,7 +3237,7 @@
       "theme_ids": [
         "data-centers-et-ia"
       ],
-      "date": "",
+      "date": "2026-11-06",
       "scope": "programme",
       "orientation": "restrictive",
       "proposal": "Propose un moratoire sur les data centers non souverains portés par des acteurs extra-européens.",
@@ -3207,7 +3249,9 @@
       ],
       "status": "pending",
       "source_row": 28,
-      "event_group": "lfi-programme-2026"
+      "event_group": "lfi-programme-2026",
+      "date_basis": "date d’extraction Curebot (prise de parole présumée)",
+      "date_inferred": true
     },
     {
       "id": "cb-expr-029-1",
@@ -3223,18 +3267,16 @@
       "scope": "programme",
       "orientation": "favorable",
       "proposal": "Accélérer la modernisation et l’enfouissement des lignes à haute tension.",
-      "arguments": "Expression individualisée issue de l'export Curebot, ligne 29. La qualification « programme » détermine sa portée politique ; ne pas extrapoler à un programme de coalition. L’extrait provient d’une note CitLab, non d’un document officiel directement contrôlé.",
-      "quote": "Accélérer la modernisation et l’enfouissement du réseau de lignes àhaute tension",
-      "quote_status": "exact-extrait-de-note",
+      "arguments": "Expression individualisée issue de l'export Curebot, ligne 29. La qualification « programme » détermine sa portée politique ; ne pas extrapoler à un programme de coalition. Proposition contrôlée dans le programme public 2027, distincte d’une doctrine de coalition.",
+      "quote": "Accélérer la modernisation et l’enfouissement du réseau de lignes à haute tension",
+      "quote_status": "extrait exact de source primaire publique",
       "source_ids": [
-        "cb-1315e212-e18a-4f80-b1b5-c94437f32cf4",
-        "cb-80664a91-ca74-465d-9c18-ce762825bb78",
-        "cb-4ee5fd13-7d5f-4325-9fee-f29c9c11c510",
-        "cb-524105ca-0676-42f3-832a-8d01e9824205"
+        "cb-1315e212-e18a-4f80-b1b5-c94437f32cf4"
       ],
-      "status": "pending",
+      "status": "verified",
       "source_row": 29,
-      "event_group": "lfi-programme-2026"
+      "event_group": "lfi-programme-2026",
+      "date_basis": "publication explicite du programme"
     },
     {
       "id": "cb-expr-029-2",
@@ -3252,18 +3294,16 @@
       "scope": "programme",
       "orientation": "100 % renouvelables",
       "proposal": "Atteindre 100 % d’énergies renouvelables au plus tard en 2060, avec sortie des fossiles avant 2050 et arrêt programmé du nucléaire.",
-      "arguments": "Expression individualisée issue de l'export Curebot, ligne 29. La qualification « programme » détermine sa portée politique ; ne pas extrapoler à un programme de coalition. L’extrait provient d’une note CitLab, non d’un document officiel directement contrôlé.",
-      "quote": "100 % d’énergies renouvelables au plus tard en 2060",
-      "quote_status": "exact-extrait-de-note",
+      "arguments": "Expression individualisée issue de l'export Curebot, ligne 29. La qualification « programme » détermine sa portée politique ; ne pas extrapoler à un programme de coalition. Proposition contrôlée dans le programme public 2027, distincte d’une doctrine de coalition.",
+      "quote": "Atteindre le 100 % d’énergies renouvelables au plus tard en 2060",
+      "quote_status": "extrait exact de source primaire publique",
       "source_ids": [
-        "cb-1315e212-e18a-4f80-b1b5-c94437f32cf4",
-        "cb-80664a91-ca74-465d-9c18-ce762825bb78",
-        "cb-4ee5fd13-7d5f-4325-9fee-f29c9c11c510",
-        "cb-524105ca-0676-42f3-832a-8d01e9824205"
+        "cb-1315e212-e18a-4f80-b1b5-c94437f32cf4"
       ],
-      "status": "pending",
+      "status": "verified",
       "source_row": 29,
-      "event_group": "lfi-programme-2026"
+      "event_group": "lfi-programme-2026",
+      "date_basis": "publication explicite du programme"
     },
     {
       "id": "cb-expr-029-3",
@@ -3281,18 +3321,16 @@
       "scope": "programme",
       "orientation": "nationalisation",
       "proposal": "Arrêter la libéralisation de l’électricité et du gaz, préserver les barrages, constituer un pôle public et renationaliser Engie.",
-      "arguments": "Expression individualisée issue de l'export Curebot, ligne 29. La qualification « programme » détermine sa portée politique ; ne pas extrapoler à un programme de coalition. L’extrait provient d’une note CitLab, non d’un document officiel directement contrôlé.",
-      "quote": "renationalisantEngie",
-      "quote_status": "exact-extrait-de-note",
+      "arguments": "Expression individualisée issue de l'export Curebot, ligne 29. La qualification « programme » détermine sa portée politique ; ne pas extrapoler à un programme de coalition. Proposition contrôlée dans le programme public 2027, distincte d’une doctrine de coalition.",
+      "quote": "Annuler la libéralisation du marché de l’électricité et du gaz",
+      "quote_status": "extrait exact de source primaire publique",
       "source_ids": [
-        "cb-1315e212-e18a-4f80-b1b5-c94437f32cf4",
-        "cb-80664a91-ca74-465d-9c18-ce762825bb78",
-        "cb-4ee5fd13-7d5f-4325-9fee-f29c9c11c510",
-        "cb-524105ca-0676-42f3-832a-8d01e9824205"
+        "cb-1315e212-e18a-4f80-b1b5-c94437f32cf4"
       ],
-      "status": "pending",
+      "status": "verified",
       "source_row": 29,
-      "event_group": "lfi-programme-2026"
+      "event_group": "lfi-programme-2026",
+      "date_basis": "publication explicite du programme"
     },
     {
       "id": "cb-expr-029-4",
@@ -3309,18 +3347,16 @@
       "scope": "programme",
       "orientation": "gratuité initiale",
       "proposal": "Gratuité des premiers volumes essentiels de fluides et d’énergie ; modalités à préciser.",
-      "arguments": "Expression individualisée issue de l'export Curebot, ligne 29. La qualification « programme » détermine sa portée politique ; ne pas extrapoler à un programme de coalition.",
-      "quote": "",
-      "quote_status": "non-disponible",
+      "arguments": "Expression individualisée issue de l'export Curebot, ligne 29. La qualification « programme » détermine sa portée politique ; ne pas extrapoler à un programme de coalition. Proposition contrôlée dans le programme public 2027, distincte d’une doctrine de coalition.",
+      "quote": "gratuité des premières quantités indispensables à une vie digne",
+      "quote_status": "extrait exact de source primaire publique",
       "source_ids": [
-        "cb-1315e212-e18a-4f80-b1b5-c94437f32cf4",
-        "cb-80664a91-ca74-465d-9c18-ce762825bb78",
-        "cb-4ee5fd13-7d5f-4325-9fee-f29c9c11c510",
-        "cb-524105ca-0676-42f3-832a-8d01e9824205"
+        "cb-1315e212-e18a-4f80-b1b5-c94437f32cf4"
       ],
-      "status": "pending",
+      "status": "verified",
       "source_row": 29,
-      "event_group": "lfi-programme-2026"
+      "event_group": "lfi-programme-2026",
+      "date_basis": "publication explicite du programme"
     },
     {
       "id": "cb-expr-029-5",
@@ -3337,18 +3373,16 @@
       "scope": "programme",
       "orientation": "moratoire",
       "proposal": "Moratoire sur les projets jugés inutiles, imposés et écocidaires au regard de la règle verte.",
-      "arguments": "Expression individualisée issue de l'export Curebot, ligne 29. La qualification « programme » détermine sa portée politique ; ne pas extrapoler à un programme de coalition.",
-      "quote": "",
-      "quote_status": "non-disponible",
+      "arguments": "Expression individualisée issue de l'export Curebot, ligne 29. La qualification « programme » détermine sa portée politique ; ne pas extrapoler à un programme de coalition. Proposition contrôlée dans le programme public 2027, distincte d’une doctrine de coalition.",
+      "quote": "Instaurer un moratoire sur les grands projets inutiles, imposés et écocidaires",
+      "quote_status": "extrait exact de source primaire publique",
       "source_ids": [
-        "cb-1315e212-e18a-4f80-b1b5-c94437f32cf4",
-        "cb-80664a91-ca74-465d-9c18-ce762825bb78",
-        "cb-4ee5fd13-7d5f-4325-9fee-f29c9c11c510",
-        "cb-524105ca-0676-42f3-832a-8d01e9824205"
+        "lfi-programme-2027-planification"
       ],
-      "status": "pending",
+      "status": "verified",
       "source_row": 29,
-      "event_group": "lfi-programme-2026"
+      "event_group": "lfi-programme-2026",
+      "date_basis": "publication explicite du programme"
     },
     {
       "id": "cb-expr-031-1",
@@ -3361,7 +3395,7 @@
         "souverainete-energetique",
         "ppe-et-snbc"
       ],
-      "date": "",
+      "date": "2026-11-03",
       "scope": "candidat",
       "orientation": "réforme",
       "proposal": "Annonce vouloir abroger la loi Hulot interdisant la recherche et l’exploitation de nouveaux hydrocarbures en France.",
@@ -3373,7 +3407,9 @@
       ],
       "status": "pending",
       "source_row": 31,
-      "event_group": "rn-programme-energie"
+      "event_group": "rn-programme-energie",
+      "date_basis": "date d’extraction Curebot (prise de parole présumée)",
+      "date_inferred": true
     },
     {
       "id": "cb-expr-032-1",
@@ -3387,7 +3423,7 @@
         "eolien-terrestre",
         "photovoltaique"
       ],
-      "date": "",
+      "date": "2026-11-03",
       "scope": "individuelle",
       "orientation": "favorable",
       "proposal": "Demande une loi de programmation énergie-climat et la priorité aux renouvelables.",
@@ -3399,7 +3435,9 @@
       ],
       "status": "pending",
       "source_row": 32,
-      "event_group": "row-32"
+      "event_group": "row-32",
+      "date_basis": "date d’extraction Curebot (prise de parole présumée)",
+      "date_inferred": true
     },
     {
       "id": "cb-expr-033-1",
@@ -3412,7 +3450,7 @@
         "nucleaire",
         "financement"
       ],
-      "date": "",
+      "date": "2026-11-03",
       "scope": "institutionnelle",
       "orientation": "opposée",
       "proposal": "Dénonce le recours aux ressources du Livret A pour financer les EPR2 au détriment du logement social ; transcription à authentifier.",
@@ -3424,7 +3462,9 @@
       ],
       "status": "pending",
       "source_row": 33,
-      "event_group": "row-33"
+      "event_group": "row-33",
+      "date_basis": "date d’extraction Curebot (prise de parole présumée)",
+      "date_inferred": true
     },
     {
       "id": "cb-expr-034-1",
@@ -3449,7 +3489,8 @@
       ],
       "status": "pending",
       "source_row": 34,
-      "event_group": "row-34"
+      "event_group": "row-34",
+      "date_basis": "date explicitement identifiée dans la ressource"
     },
     {
       "id": "cb-expr-036-1",
@@ -3475,7 +3516,8 @@
       ],
       "status": "pending",
       "source_row": 36,
-      "event_group": "ser-tribune-20260929"
+      "event_group": "ser-tribune-20260929",
+      "date_basis": "date explicitement identifiée dans la ressource"
     },
     {
       "id": "cb-expr-037-1",
@@ -3500,7 +3542,8 @@
       ],
       "status": "pending",
       "source_row": 37,
-      "event_group": "ser-tribune-20260929"
+      "event_group": "ser-tribune-20260929",
+      "date_basis": "date explicitement identifiée dans la ressource"
     },
     {
       "id": "cb-expr-038-1",
@@ -3514,7 +3557,7 @@
         "electrification",
         "reindustrialisation"
       ],
-      "date": "",
+      "date": "2026-10-23",
       "scope": "individuelle",
       "orientation": "favorable",
       "proposal": "Questionne la cohérence de la PPE3 avec l’augmentation des besoins électriques industriels et de décarbonation.",
@@ -3526,7 +3569,9 @@
       ],
       "status": "pending",
       "source_row": 38,
-      "event_group": "row-38"
+      "event_group": "row-38",
+      "date_basis": "date d’extraction Curebot (prise de parole présumée)",
+      "date_inferred": true
     },
     {
       "id": "cb-expr-040-1",
@@ -3554,7 +3599,8 @@
       ],
       "status": "pending",
       "source_row": 40,
-      "event_group": "ser-tribune-20260929"
+      "event_group": "ser-tribune-20260929",
+      "date_basis": "date explicitement identifiée dans la ressource"
     },
     {
       "id": "cb-expr-041-1",
@@ -3579,7 +3625,8 @@
       ],
       "status": "pending",
       "source_row": 41,
-      "event_group": "row-41"
+      "event_group": "row-41",
+      "date_basis": "date explicitement identifiée dans la ressource"
     },
     {
       "id": "cb-expr-042-1",
@@ -3605,7 +3652,8 @@
       ],
       "status": "pending",
       "source_row": 42,
-      "event_group": "ser-tribune-20260929"
+      "event_group": "ser-tribune-20260929",
+      "date_basis": "date explicitement identifiée dans la ressource"
     },
     {
       "id": "cb-expr-043-1",
@@ -3620,7 +3668,7 @@
         "eolien-en-mer",
         "ppe-et-snbc"
       ],
-      "date": "",
+      "date": "2026-10-19",
       "scope": "individuelle",
       "orientation": "mix diversifié",
       "proposal": "Entretien programmatique sur nucléaire, hydraulique, renouvelables et besoins du réseau ; détails à rattacher aux citations spécifiques de l’article.",
@@ -3632,7 +3680,9 @@
       ],
       "status": "pending",
       "source_row": 43,
-      "event_group": "aprunacher-fossiles"
+      "event_group": "aprunacher-fossiles",
+      "date_basis": "date d’extraction Curebot (prise de parole présumée)",
+      "date_inferred": true
     },
     {
       "id": "cb-expr-044-1",
@@ -3658,7 +3708,8 @@
       ],
       "status": "pending",
       "source_row": 44,
-      "event_group": "ser-tribune-20260929"
+      "event_group": "ser-tribune-20260929",
+      "date_basis": "date explicitement identifiée dans la ressource"
     },
     {
       "id": "cb-expr-045-1",
@@ -3671,7 +3722,7 @@
         "souverainete-energetique",
         "ppe-et-snbc"
       ],
-      "date": "",
+      "date": "2026-10-19",
       "scope": "individuelle",
       "orientation": "favorable",
       "proposal": "Présente la réduction de la dépendance aux fossiles comme condition de souveraineté nationale.",
@@ -3683,7 +3734,9 @@
       ],
       "status": "pending",
       "source_row": 45,
-      "event_group": "aprunacher-fossiles"
+      "event_group": "aprunacher-fossiles",
+      "date_basis": "date d’extraction Curebot (prise de parole présumée)",
+      "date_inferred": true
     },
     {
       "id": "cb-expr-046-1",
@@ -3709,7 +3762,8 @@
       ],
       "status": "pending",
       "source_row": 46,
-      "event_group": "rn-programme-energie"
+      "event_group": "rn-programme-energie",
+      "date_basis": "date explicitement identifiée dans la ressource"
     },
     {
       "id": "cb-expr-046-2",
@@ -3734,7 +3788,8 @@
       ],
       "status": "pending",
       "source_row": 46,
-      "event_group": "rn-programme-energie"
+      "event_group": "rn-programme-energie",
+      "date_basis": "date explicitement identifiée dans la ressource"
     },
     {
       "id": "cb-expr-047-1",
@@ -3747,7 +3802,7 @@
         "electrification",
         "sobriete"
       ],
-      "date": "",
+      "date": "2026-10-18",
       "scope": "institutionnelle",
       "orientation": "conditionnelle",
       "proposal": "Soutient le déploiement des pompes à chaleur à condition de coupler les aides à la rénovation et à l’isolation.",
@@ -3759,7 +3814,9 @@
       ],
       "status": "pending",
       "source_row": 47,
-      "event_group": "row-47"
+      "event_group": "row-47",
+      "date_basis": "date d’extraction Curebot (prise de parole présumée)",
+      "date_inferred": true
     },
     {
       "id": "cb-expr-048-1",
@@ -3772,7 +3829,7 @@
         "nucleaire",
         "financement"
       ],
-      "date": "",
+      "date": "2026-10-18",
       "scope": "institutionnelle",
       "orientation": "opposée",
       "proposal": "Critique le coût des EPR2 et le recours éventuel aux financements du Livret A.",
@@ -3784,7 +3841,9 @@
       ],
       "status": "pending",
       "source_row": 48,
-      "event_group": "row-48"
+      "event_group": "row-48",
+      "date_basis": "date d’extraction Curebot (prise de parole présumée)",
+      "date_inferred": true
     },
     {
       "id": "cb-expr-049-1",
@@ -3796,7 +3855,7 @@
       "theme_ids": [
         "prix-de-lelectricite"
       ],
-      "date": "",
+      "date": "2026-10-16",
       "scope": "individuelle",
       "orientation": "favorable aux aides",
       "proposal": "Propose un accès plus large au chèque énergie pour les ménages précaires.",
@@ -3808,7 +3867,9 @@
       ],
       "status": "pending",
       "source_row": 49,
-      "event_group": "row-49"
+      "event_group": "row-49",
+      "date_basis": "date d’extraction Curebot (prise de parole présumée)",
+      "date_inferred": true
     },
     {
       "id": "cb-expr-050-1",
@@ -3835,7 +3896,8 @@
       ],
       "status": "pending",
       "source_row": 50,
-      "event_group": "ser-tribune-20260929"
+      "event_group": "ser-tribune-20260929",
+      "date_basis": "date explicitement identifiée dans la ressource"
     },
     {
       "id": "cb-expr-050-2",
@@ -3860,7 +3922,8 @@
       ],
       "status": "pending",
       "source_row": 50,
-      "event_group": "ser-tribune-20260929"
+      "event_group": "ser-tribune-20260929",
+      "date_basis": "date explicitement identifiée dans la ressource"
     },
     {
       "id": "cb-expr-054-1",
@@ -3874,7 +3937,7 @@
         "eolien-en-mer",
         "eolien-terrestre"
       ],
-      "date": "",
+      "date": "2026-10-13",
       "scope": "candidat",
       "orientation": "mix diversifié",
       "proposal": "Défend le nucléaire tout en jugeant les renouvelables utiles pour couvrir un risque de disponibilité du parc.",
@@ -3886,7 +3949,9 @@
       ],
       "status": "pending",
       "source_row": 54,
-      "event_group": "row-54"
+      "event_group": "row-54",
+      "date_basis": "date d’extraction Curebot (prise de parole présumée)",
+      "date_inferred": true
     },
     {
       "id": "cb-expr-057-1",
@@ -3899,7 +3964,7 @@
         "ppe-et-snbc",
         "financement"
       ],
-      "date": "",
+      "date": "2026-09-29",
       "scope": "programme",
       "orientation": "favorable",
       "proposal": "Intègre une dette écologique au programme et lie transition bas-carbone aux risques macroéconomiques.",
@@ -3911,7 +3976,9 @@
       ],
       "status": "pending",
       "source_row": 57,
-      "event_group": "attal-programme"
+      "event_group": "attal-programme",
+      "date_basis": "date d’extraction Curebot (prise de parole présumée)",
+      "date_inferred": true
     },
     {
       "id": "cb-expr-058-1",
@@ -3925,7 +3992,7 @@
         "prix-de-lelectricite",
         "electrification"
       ],
-      "date": "",
+      "date": "2026-09-25",
       "scope": "candidat",
       "orientation": "favorable",
       "proposal": "Défend une relance du nucléaire et l’électrification, avec un objectif de coût de 75 €/MWh pour le nouveau nucléaire et des contrats industriels plus bas.",
@@ -3937,7 +4004,9 @@
       ],
       "status": "pending",
       "source_row": 58,
-      "event_group": "attal-programme"
+      "event_group": "attal-programme",
+      "date_basis": "date d’extraction Curebot (prise de parole présumée)",
+      "date_inferred": true
     },
     {
       "id": "cb-expr-062-1",
@@ -3950,7 +4019,7 @@
         "eolien-en-mer",
         "financement"
       ],
-      "date": "",
+      "date": "2026-09-11",
       "scope": "individuelle",
       "orientation": "critique",
       "proposal": "Conteste le coût annoncé de 63 milliards d’euros d’engagements de soutien à l’éolien en mer et le calendrier des AO.",
@@ -3962,7 +4031,9 @@
       ],
       "status": "pending",
       "source_row": 62,
-      "event_group": "renewables-marine-opposition"
+      "event_group": "renewables-marine-opposition",
+      "date_basis": "date d’extraction Curebot (prise de parole présumée)",
+      "date_inferred": true
     },
     {
       "id": "cb-expr-063-1",
@@ -3975,7 +4046,7 @@
         "nucleaire",
         "eolien-en-mer"
       ],
-      "date": "",
+      "date": "2026-09-11",
       "scope": "individuelle",
       "orientation": "mix diversifié",
       "proposal": "Affirme le soutien du PCF au nucléaire sans abandon des renouvelables.",
@@ -3987,7 +4058,9 @@
       ],
       "status": "pending",
       "source_row": 63,
-      "event_group": "row-63"
+      "event_group": "row-63",
+      "date_basis": "date d’extraction Curebot (prise de parole présumée)",
+      "date_inferred": true
     },
     {
       "id": "cb-expr-067-1",
@@ -4000,7 +4073,7 @@
         "financement",
         "ppe-et-snbc"
       ],
-      "date": "",
+      "date": "2026-09-09",
       "scope": "candidat",
       "orientation": "fiscalité climat",
       "proposal": "Propose de surtaxer de 10 % les 1 % des héritages les plus élevés pour financer la transition.",
@@ -4012,7 +4085,9 @@
       ],
       "status": "pending",
       "source_row": 67,
-      "event_group": "tondelier-programme"
+      "event_group": "tondelier-programme",
+      "date_basis": "date d’extraction Curebot (prise de parole présumée)",
+      "date_inferred": true
     },
     {
       "id": "cb-expr-068-1",
@@ -4025,7 +4100,7 @@
         "sobriete",
         "ppe-et-snbc"
       ],
-      "date": "",
+      "date": "2026-09-09",
       "scope": "individuelle",
       "orientation": "adaptation",
       "proposal": "Propose d’adapter les bâtiments à la chaleur par des volets et une revégétalisation.",
@@ -4037,7 +4112,9 @@
       ],
       "status": "pending",
       "source_row": 68,
-      "event_group": "row-68"
+      "event_group": "row-68",
+      "date_basis": "date d’extraction Curebot (prise de parole présumée)",
+      "date_inferred": true
     },
     {
       "id": "cb-expr-069-1",
@@ -4062,7 +4139,8 @@
       ],
       "status": "pending",
       "source_row": 69,
-      "event_group": "row-69"
+      "event_group": "row-69",
+      "date_basis": "date explicitement identifiée dans la ressource"
     },
     {
       "id": "cb-expr-070-1",
@@ -4087,7 +4165,8 @@
       ],
       "status": "pending",
       "source_row": 70,
-      "event_group": "row-70"
+      "event_group": "row-70",
+      "date_basis": "date explicitement identifiée dans la ressource"
     },
     {
       "id": "cb-expr-071-1",
@@ -4112,7 +4191,8 @@
       ],
       "status": "pending",
       "source_row": 71,
-      "event_group": "ser-tribune-20260929"
+      "event_group": "ser-tribune-20260929",
+      "date_basis": "date explicitement identifiée dans la ressource"
     },
     {
       "id": "cb-expr-072-1",
@@ -4137,7 +4217,8 @@
       ],
       "status": "pending",
       "source_row": 72,
-      "event_group": "ser-tribune-20260929"
+      "event_group": "ser-tribune-20260929",
+      "date_basis": "date explicitement identifiée dans la ressource"
     },
     {
       "id": "cb-expr-073-1",
@@ -4164,7 +4245,8 @@
       ],
       "status": "pending",
       "source_row": 73,
-      "event_group": "ser-tribune-20260929"
+      "event_group": "ser-tribune-20260929",
+      "date_basis": "date explicitement identifiée dans la ressource"
     },
     {
       "id": "cb-expr-074-1",
@@ -4177,7 +4259,7 @@
         "eolien-terrestre",
         "photovoltaique"
       ],
-      "date": "",
+      "date": "2026-09-04",
       "scope": "individuelle",
       "orientation": "moratoire EnR",
       "proposal": "Critique les soutiens aux renouvelables à l’Assemblée ; expression complémentaire, même ligne RN que le SER.",
@@ -4189,7 +4271,9 @@
       ],
       "status": "pending",
       "source_row": 74,
-      "event_group": "rn-programme-energie"
+      "event_group": "rn-programme-energie",
+      "date_basis": "date d’extraction Curebot (prise de parole présumée)",
+      "date_inferred": true
     },
     {
       "id": "cb-expr-079-1",
@@ -4203,7 +4287,7 @@
         "reindustrialisation",
         "souverainete-energetique"
       ],
-      "date": "",
+      "date": "2026-08-26",
       "scope": "candidat",
       "orientation": "favorable",
       "proposal": "Associe lutte climatique, réduction des importations fossiles, politique industrielle et souveraineté européenne.",
@@ -4216,7 +4300,9 @@
       ],
       "status": "pending",
       "source_row": 79,
-      "event_group": "glucksmann-fossiles"
+      "event_group": "glucksmann-fossiles",
+      "date_basis": "date d’extraction Curebot (prise de parole présumée)",
+      "date_inferred": true
     },
     {
       "id": "cb-expr-081-1",
@@ -4228,7 +4314,7 @@
       "theme_ids": [
         "nucleaire"
       ],
-      "date": "",
+      "date": "2026-08-24",
       "scope": "candidat",
       "orientation": "favorable sous condition",
       "proposal": "Défend le maintien du nucléaire en sûreté et la construction de nouvelles unités selon l’article comparatif de Marianne.",
@@ -4240,7 +4326,9 @@
       ],
       "status": "pending",
       "source_row": 81,
-      "event_group": "row-81"
+      "event_group": "row-81",
+      "date_basis": "date d’extraction Curebot (prise de parole présumée)",
+      "date_inferred": true
     },
     {
       "id": "cb-expr-081-2",
@@ -4252,7 +4340,7 @@
       "theme_ids": [
         "nucleaire"
       ],
-      "date": "",
+      "date": "2026-08-24",
       "scope": "individuelle",
       "orientation": "sortie progressive",
       "proposal": "En désaccord avec l’approche du nucléaire de Glucksmann malgré son soutien de campagne : divergence interne au regroupement, non synthèse de doctrine.",
@@ -4264,7 +4352,9 @@
       ],
       "status": "pending",
       "source_row": 81,
-      "event_group": "row-81"
+      "event_group": "row-81",
+      "date_basis": "date d’extraction Curebot (prise de parole présumée)",
+      "date_inferred": true
     },
     {
       "id": "cb-expr-083-1",
@@ -4277,7 +4367,7 @@
         "nucleaire",
         "eolien-terrestre"
       ],
-      "date": "",
+      "date": "2026-08-14",
       "scope": "individuelle",
       "orientation": "critique",
       "proposal": "Conteste les présentations médiatiques jugeant le nucléaire insuffisamment flexible ; réseau social, contexte à vérifier.",
@@ -4289,7 +4379,9 @@
       ],
       "status": "pending",
       "source_row": 83,
-      "event_group": "row-83"
+      "event_group": "row-83",
+      "date_basis": "date d’extraction Curebot (prise de parole présumée)",
+      "date_inferred": true
     },
     {
       "id": "cb-expr-084-1",
@@ -4302,7 +4394,7 @@
         "reindustrialisation",
         "financement"
       ],
-      "date": "",
+      "date": "2026-08-13",
       "scope": "candidat",
       "orientation": "favorable",
       "proposal": "Défend un fonds d’avenir de 500 milliards d’euros pour emploi, formation, réindustrialisation et transition.",
@@ -4314,7 +4406,9 @@
       ],
       "status": "pending",
       "source_row": 84,
-      "event_group": "row-84"
+      "event_group": "row-84",
+      "date_basis": "date d’extraction Curebot (prise de parole présumée)",
+      "date_inferred": true
     },
     {
       "id": "cb-expr-085-1",
@@ -4327,7 +4421,7 @@
         "reindustrialisation",
         "prix-de-lelectricite"
       ],
-      "date": "",
+      "date": "2026-08-12",
       "scope": "candidat",
       "orientation": "souveraineté",
       "proposal": "Relie soutien aux entreprises, souveraineté industrielle et compétitivité de l’énergie dans son discours de Reims.",
@@ -4339,7 +4433,9 @@
       ],
       "status": "pending",
       "source_row": 85,
-      "event_group": "rn-programme-energie"
+      "event_group": "rn-programme-energie",
+      "date_basis": "date d’extraction Curebot (prise de parole présumée)",
+      "date_inferred": true
     },
     {
       "id": "cb-expr-087-1",
@@ -4352,7 +4448,7 @@
         "nucleaire",
         "souverainete-energetique"
       ],
-      "date": "",
+      "date": "2026-08-08",
       "scope": "candidat",
       "orientation": "favorable",
       "proposal": "Présente le nucléaire et la stabilité énergétique comme piliers de souveraineté ; entretien de campagne à nuancer par les mesures détaillées.",
@@ -4364,7 +4460,9 @@
       ],
       "status": "pending",
       "source_row": 87,
-      "event_group": "lisnard-programme"
+      "event_group": "lisnard-programme",
+      "date_basis": "date d’extraction Curebot (prise de parole présumée)",
+      "date_inferred": true
     },
     {
       "id": "cb-expr-088-1",
@@ -4377,7 +4475,7 @@
         "marche-europeen",
         "prix-de-lelectricite"
       ],
-      "date": "",
+      "date": "2026-07-29",
       "scope": "individuelle",
       "orientation": "sortie",
       "proposal": "Propose une sortie du marché européen de l’électricité pour réduire les coûts industriels.",
@@ -4389,7 +4487,9 @@
       ],
       "status": "pending",
       "source_row": 88,
-      "event_group": "row-88"
+      "event_group": "row-88",
+      "date_basis": "date d’extraction Curebot (prise de parole présumée)",
+      "date_inferred": true
     },
     {
       "id": "cb-expr-095-1",
@@ -4401,7 +4501,7 @@
       "theme_ids": [
         "ppe-et-snbc"
       ],
-      "date": "",
+      "date": "2026-07-21",
       "scope": "individuelle",
       "orientation": "enjeu climat",
       "proposal": "Défend la transition écologique comme axe du débat présidentiel ; pas de mesure précise retenue dans cette source.",
@@ -4413,7 +4513,9 @@
       ],
       "status": "pending",
       "source_row": 95,
-      "event_group": "row-95"
+      "event_group": "row-95",
+      "date_basis": "date d’extraction Curebot (prise de parole présumée)",
+      "date_inferred": true
     },
     {
       "id": "cb-expr-097-1",
@@ -4437,7 +4539,8 @@
       ],
       "status": "pending",
       "source_row": 97,
-      "event_group": "tondelier-programme"
+      "event_group": "tondelier-programme",
+      "date_basis": "date explicitement identifiée dans la ressource"
     },
     {
       "id": "cb-expr-099-1",
@@ -4462,7 +4565,8 @@
       ],
       "status": "verified",
       "source_row": 99,
-      "event_group": "lisnard-programme"
+      "event_group": "lisnard-programme",
+      "date_basis": "date explicitement identifiée dans la ressource"
     }
   ],
   "analyses": [
@@ -4890,7 +4994,7 @@
       "date": "2026-12-09",
       "author": "Observatoire — synthèse analytique",
       "status": "analyse-documentee",
-      "body": "CONSTATS DOCUMENTÉS — L’enquête Contexte et le document CiLab permettent de distinguer équipes de candidat, direction de parti, référents énergie, experts associés et rédacteurs du projet. GreenUnivers évoque l’équipe énergie de David Lisnard sans la détailler dans l’extrait exporté. Il serait injustifié d’attribuer des fonctions nominatives sectorielles à des personnes que l’extrait ne cite pas.\n\nIMPLICATIONS / HYPOTHÈSES POUR RTE — Priorité de capitalisation : source datée de chaque nomination, rôle documenté et séparation acteur–parti–coalition. La simple proximité ou participation à un débat ne prouve pas une influence sur le programme.\n\nMÉTHODE — Sources issues de l’export Curebot ; il ne s’agit pas d’une validation technique indépendante des chiffres politiques. Les expressions individuelles ne sont pas assimilées à un programme de coalition.",
+      "body": "CONSTATS DOCUMENTÉS — Le suivi des états-majors doit distinguer équipes de candidat, directions partisanes, référents énergie, experts associés et rédacteurs du projet ; les rôles non confirmés par une source publique restent à vérifier. GreenUnivers évoque l’équipe énergie de David Lisnard sans la détailler dans l’extrait exporté. Il serait injustifié d’attribuer des fonctions nominatives sectorielles à des personnes que l’extrait ne cite pas.\n\nIMPLICATIONS / HYPOTHÈSES POUR RTE — Priorité de capitalisation : source datée de chaque nomination, rôle documenté et séparation acteur–parti–coalition. La simple proximité ou participation à un débat ne prouve pas une influence sur le programme.\n\nMÉTHODE — Sources issues de l’export Curebot ; il ne s’agit pas d’une validation technique indépendante des chiffres politiques. Les expressions individuelles ne sont pas assimilées à un programme de coalition.",
       "theme_ids": [
         "ppe-et-snbc",
         "souverainete-energetique"
@@ -5389,12 +5493,15 @@
     "input_rows": 100,
     "unique_curebot_urls": 100,
     "political_expressions": 69,
-    "verbatim_present": 31,
-    "direct_verified": 4,
+    "verbatim_present": 33,
+    "direct_verified": 9,
     "analyses": 15,
     "impacts": 8,
     "signals": 7,
     "excluded_rows": 12,
-    "event_groups": 17
+    "event_groups": 17,
+    "source_references": 101,
+    "dates_inferred_from_extraction": 39,
+    "source_items_excluded_from_public_citations": 1
   }
 }
