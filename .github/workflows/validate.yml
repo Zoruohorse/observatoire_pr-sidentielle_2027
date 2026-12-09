@@ -1,0 +1,21 @@
+name: Validation du corpus de veille
+on:
+  push:
+    branches: [main]
+    paths:
+      - "observatoire_2027/data/**"
+      - "observatoire_2027/scripts/validate.py"
+      - ".github/workflows/validate.yml"
+  pull_request:
+    paths:
+      - "observatoire_2027/data/**"
+      - "observatoire_2027/scripts/validate.py"
+      - ".github/workflows/validate.yml"
+jobs:
+  verify-corpus:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Validation JSON et traçabilité
+        run: python observatoire_2027/scripts/validate.py
