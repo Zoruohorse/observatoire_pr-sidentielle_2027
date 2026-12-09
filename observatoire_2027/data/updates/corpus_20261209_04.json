@@ -3002,7 +3002,11 @@
       "status": "pending",
       "source_row": 80,
       "source_batch": "presidentielle-energie-4",
-      "event_group": "lot4-event-80"
+      "event_group": "lot4-event-80",
+      "actor_ids": [
+        "lfi-hendrik-davi",
+        "lfi-lisa-belluco"
+      ]
     },
     {
       "id": "cb4-expr-083-1",
