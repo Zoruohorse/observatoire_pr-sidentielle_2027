@@ -9,15 +9,15 @@ export async function load(){
     if(!Array.isArray(rows))throw Error(n+' doit être un tableau');
     return [n,rows];
   })));
-  const paths=['../data/updates/corpus_20261209.json','../data/updates/corpus_20261209_02.json','../data/updates/corpus_20261209_03.json'];
+  const paths=['../data/updates/corpus_20261209.json','../data/updates/corpus_20261209_02.json','../data/updates/corpus_20261209_03.json','../data/updates/corpus_20261209_04.json'];
   const batches=await Promise.all(paths.map(async path=>{
     const response=await fetch(new URL(path,import.meta.url),{cache:'no-store'});
     if(!response.ok)throw Error('Corpus documentaire '+path+' : '+response.status);
     return response.json();
   }));
-  if(batches[0].audit?.length!==100||batches[1].audit?.length!==33||batches[2].audit?.length!==100||
-     batches[0].positions?.length!==69||batches[1].positions?.length!==39||batches[2].positions?.length!==45)
-       throw Error('Au moins un des trois corpus documentaires est incomplet.');
+  if(batches[0].audit?.length!==100||batches[1].audit?.length!==33||batches[2].audit?.length!==100||batches[3].audit?.length!==95||
+     batches[0].positions?.length!==69||batches[1].positions?.length!==39||batches[2].positions?.length!==45||batches[3].positions?.length!==32)
+       throw Error('Au moins un des quatre corpus documentaires est incomplet.');
   const legacy=x=>String(x.id||'').startsWith('curebot-20261209-l');
   data.sources=[...data.sources.filter(x=>!legacy(x)),...batches.flatMap(c=>c.sources)];
   data.positions=[...data.positions.filter(x=>!legacy(x)),...batches.flatMap(c=>c.positions)];
@@ -26,7 +26,7 @@ export async function load(){
 
   // Les compléments liés aux articles déjà capitalisés ne créent pas de nouvelles prises de position.
   const positionsById=new Map(data.positions.map(x=>[x.id,x]));
-  for(const supplement of batches[2].source_augmentations||[]){
+  for(const supplement of batches.flatMap(c=>c.source_augmentations||[])){
     for(const id of supplement.position_ids||[]){
       const position=positionsById.get(id);
       if(!position)continue;
@@ -37,7 +37,7 @@ export async function load(){
   }
   // Mettre à jour les référents thématiques nommés publiquement sans créer de doublons de profils.
   const actorByName=new Map(data.actors.map(x=>[(x.party_id||'')+'|'+normalizeName(x.name),x]));
-  for(const incoming of batches[2].actor_updates||[]){
+  for(const incoming of batches.flatMap(c=>c.actor_updates||[])){
     const key=(incoming.party_id||'')+'|'+normalizeName(incoming.name);
     const existing=actorByName.get(key);
     if(existing){
@@ -67,10 +67,12 @@ export async function load(){
     linked.source_ids=linked.source_ids||[];
     for(const id of position.source_ids||[])if(!linked.source_ids.includes(id))linked.source_ids.push(id);
   }
+  data.relations=[...data.relations,...batches.flatMap(c=>c.relations||[])];
   data.audit=batches.flatMap((c,i)=>c.audit.map(item=>({...item,batch_index:i+1,batch_label:'Lot '+(i+1)})));
+  if(data.audit.length!==328)throw Error('Journal d’audit incomplet : 328 lignes attendues.');
   data.metrics={
     input_rows:data.audit.length,
-    unique_curebot_urls:230,
+    unique_curebot_urls:new Set(data.sources.filter(x=>/^https?:/.test(x.url||'')).map(x=>x.url)).size,
     political_expressions:data.positions.length,
     verbatim_present:data.positions.filter(p=>p.quote).length,
     analyses:data.analyses.length,
@@ -79,7 +81,7 @@ export async function load(){
     dates_inferred_from_extraction:data.positions.filter(p=>p.date_inferred).length,
     batch_details:batches.map(c=>c.metrics),
     unique_source_references:data.sources.length,
-    source_merges_across_batches:(batches[2].source_augmentations||[]).length,
+    source_merges_across_batches:batches.reduce((n,c)=>n+(c.source_augmentations||[]).length,0),
     cumulative_resource_rows:data.audit.length
   };
   return data;
