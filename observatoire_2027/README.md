@@ -4,13 +4,15 @@ Site statique consacré aux orientations politiques en matière d’énergie, d�
 
 ## Corpus disponible (9 décembre 2026)
 
-- **22 thématiques**, **11 entrées politiques** (dont les regroupements éditoriaux PS – Place publique et LFI – Les Écologistes).
+- **22 thématiques**, **10 entrées politiques** (dont les regroupements éditoriaux PS – Place publique et LFI – Les Écologistes).
 - **100 ressources** de l’export Curebot « Présidentielle – Énergie », chacune qualifiée, référencée et documentée dans un audit nominatif.
-- **69 expressions politiques** distinctes, classées par proposition et non par article ; 31 extraits textuels littéraux, 4 expressions assorties d'un verbatim issu de source primaire dans le corpus.
+- **69 expressions politiques** distinctes, classées par proposition et non par article ; **33 extraits textuels littéraux** et **9 expressions recoupées sur des sources primaires publiques**.
 - **15 analyses transversales**, **8 hypothèses d'impacts RTE**, **7 signaux de veille**.
-- Autres références historiques : cartographie des états-majors CiLab et sources institutionnelles.
+- Autres références publiques : sites officiels des mouvements et des équipes politiques. Les références aux documents de travail non citables ont été exclues du catalogue public.
 
 Le corpus consolidé et son journal d'audit sont dans `data/updates/corpus_20261209.json`. Le premier jet de 28 positions et 22 sources provisoires a été retiré pour éviter les doublons. Les données de l'interface sont assemblées dans `src/data.js`, sans dupliquer les positions dans les fichiers de base.
+
+**Chronologie :** en l’absence de date d’expression explicitement identifiée, la date d’extraction de Curebot est utilisée comme **date présumée**, sans être présentée comme une date de déclaration vérifiée. Le champ `date_basis` documente cette règle.
 
 **Statut des preuves :** `verified` signifie qu'un extrait est présent dans une source primaire fournie ; `pending` signifie attribution ou correspondance avec la source originale à confirmer. Un extrait reproduit dans la presse ou une note intermédiaire peut être littéralement exact sans être une déclaration originalement vérifiée. Aucune position personnelle ne devient automatiquement une doctrine commune des organisations regroupées.
 
