@@ -1,4 +1,4 @@
-export const names=['themes','parties','actors','positions','sources','analyses','relations','signals','impacts'];
+export const names=['themes','parties','actors','positions','sources','analyses','relations','signals','impacts','projects'];
 const normalizeName = s => String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
 const collectiveLabels = new Set(['LFI','Groupe LFI','LFI / équipe Mélenchon','Les Écologistes','LFI / programme Mer','Alliance LFI–Les Écologistes']);
 export async function load(){
