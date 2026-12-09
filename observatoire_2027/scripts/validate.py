@@ -41,6 +41,40 @@ if path.exists():
 else:
     errors.append("Lot Curebot introuvable : data/updates/corpus_20261209.json")
 
+
+# Deuxième Smartfolder (33 nouvelles ressources, 39 expressions distinctes).
+path2 = root / "updates" / "corpus_20261209_02.json"
+if path2.exists():
+    batch2 = json.loads(path2.read_text(encoding="utf-8"))
+    expected = {"audit": 33, "sources": 33, "positions": 39, "analyses": 10, "impacts": 6, "signals": 5}
+    for name, count in expected.items():
+        if len(batch2.get(name, [])) != count:
+            errors.append(f"Deuxième lot : {name} contient {len(batch2.get(name, []))} entrées au lieu de {count}.")
+    for name in ("sources", "positions", "analyses", "impacts", "signals"):
+        data[name] += batch2.get(name, [])
+    rows2 = [item.get("row") for item in batch2.get("audit", [])]
+    if len(set(rows2)) != len(rows2) or set(rows2) != set(range(2, 35)):
+        errors.append("Deuxième lot : audit ligne par ligne incomplet (lignes 2 à 34).")
+    for item in batch2.get("audit", []):
+        if not item.get("is_reviewed") or not item.get("source_id") or not item.get("decision"):
+            errors.append(f"Deuxième lot : qualification incomplète ligne {item.get('row')}.")
+    for item in batch2.get("positions", []):
+        if not item.get("date") or not item.get("date_basis"):
+            errors.append(f"Deuxième lot : date ou justification manquante {item.get('id')}.")
+        if not item.get("source_ids"):
+            errors.append(f"Deuxième lot : expression sans source {item.get('id')}.")
+    historical = [x for x in batch2.get("audit", []) if x.get("historical")]
+    if sorted(x.get("row") for x in historical) != [33, 34]:
+        errors.append("Deuxième lot : les deux archives historiques doivent être identifiées.")
+    if any(x.get("source_row") in [33, 34] for x in batch2.get("positions", [])):
+        errors.append("Deuxième lot : les archives 2021/2022 ne doivent pas créer de positions actuelles.")
+    if any("cilab" in json.dumps(x, ensure_ascii=False).lower() or "citlab" in json.dumps(x, ensure_ascii=False).lower()
+           for group in ("sources", "positions", "analyses", "impacts", "signals")
+           for x in batch2.get(group, [])):
+        errors.append("Deuxième lot : référence à une note interne non citable.")
+else:
+    errors.append("Deuxième lot introuvable : data/updates/corpus_20261209_02.json.")
+
 ids = {}
 for group, items in data.items():
     if not isinstance(items, list):
@@ -91,5 +125,5 @@ if path.exists():
 if errors:
     print("\n".join(errors))
 else:
-    print("Corpus valide : 100 sources auditées, 69 expressions, références cohérentes.")
+    print("Corpus valide : 133 lignes auditées, 108 expressions, références cohérentes.")
 sys.exit(bool(errors))
