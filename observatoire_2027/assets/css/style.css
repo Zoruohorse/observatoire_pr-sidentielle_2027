@@ -88,3 +88,21 @@ details.panel>.scroll{margin-top:14px}
   .party-badge{font-size:10px}
   .expression-card{min-height:0}
 }
+
+
+/* Couleurs partisanes également dans le comparateur */
+.party-table-heading.party-color{
+  background:linear-gradient(145deg,var(--party-tint),#fff 88%);
+  border-top:3px solid var(--party-accent);
+  min-width:125px;
+}
+.party-table-heading .party-badge{display:inline-flex;margin:0 6px 6px 0}
+.party-table-heading a{color:var(--party-accent);font-weight:750;display:inline}
+.party-choice.party-color{
+  display:inline-flex;align-items:center;gap:8px;
+  padding:8px 12px;border:1px solid #d5e0e5;border-left:3px solid var(--party-accent);
+  border-radius:9px;background:linear-gradient(115deg,var(--party-tint),#fff 90%);
+  cursor:pointer;
+}
+.party-choice input{margin:0;accent-color:var(--party-accent)}
+.party-choice-text{font-size:13px;font-weight:650}
