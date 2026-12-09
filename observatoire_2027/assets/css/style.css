@@ -28,3 +28,63 @@ small,.muted{color:var(--muted)}.empty{background:#eef3f5;border:1px dashed #c5d
 details.panel{margin-top:20px}
 details.panel>summary{cursor:pointer;font-weight:650;line-height:1.5}
 details.panel>.scroll{margin-top:14px}
+
+
+/* Couleurs partisanes : cartes de partis, personnalités et expressions sourcées */
+.party-color{
+  --party-accent:#466e8b;--party-tint:#e7f0f7;
+  background:linear-gradient(142deg,var(--party-tint) 0%,#ffffff 82%);
+  border-top:3px solid var(--party-accent);
+  color:var(--ink);
+}
+.party-color[data-party="rn"]{--party-accent:#183f67;--party-tint:#e3edf8}
+.party-color[data-party="renaissance"]{--party-accent:#aa7520;--party-tint:#fff1d2}
+.party-color[data-party="ps"]{--party-accent:#c23d61;--party-tint:#fce5eb}
+.party-color[data-party="lfi"]{--party-accent:#7545a5;--party-tint:#eee5f8}
+.party-color[data-party="lr"]{--party-accent:#2754a0;--party-tint:#e4ecfc}
+.party-color[data-party="pcf"]{--party-accent:#aa272b;--party-tint:#fbe7e7}
+.party-color[data-party="reconquete"]{--party-accent:#803a57;--party-tint:#f5e5eb}
+.party-color[data-party="horizons"]{--party-accent:#32758c;--party-tint:#e5f3f5}
+.party-color[data-party="la-france-humaniste"]{--party-accent:#49758a;--party-tint:#e5f0f3}
+.party-color[data-party="nouvelle-energie"]{--party-accent:#3478ac;--party-tint:#e6f3fd}
+.party-color.origin-ecologistes{--party-accent:#27794a;--party-tint:#e0f3e7}
+.party-color.origin-place-publique{--party-accent:#c05b39;--party-tint:#fff0e7}
+.card.party-color:hover{border-color:var(--party-accent);transform:translateY(-3px);box-shadow:0 12px 25px #21394818}
+.party-badge{
+  display:inline-flex;align-items:center;justify-content:center;
+  padding:4px 10px;border-radius:999px;
+  background:var(--party-accent);color:#fff;font-size:11px;
+  font-weight:800;letter-spacing:.035em;line-height:1.55;
+  white-space:nowrap;box-shadow:0 1px 5px #0000000a;
+}
+.party-card-label{display:flex;align-items:center;margin-bottom:12px;min-height:26px}
+.party-color .arrow{color:var(--party-accent)}
+.party-color.card small{color:#536575}
+.party-color.card h3{line-height:1.45;overflow-wrap:anywhere}
+.party-heading{border-radius:18px;border:1px solid var(--line);border-top:5px solid var(--party-accent);padding:26px 30px;margin:12px 0 25px;box-shadow:0 4px 15px #1f344b0b}
+.party-heading h1{margin:11px 0 8px;max-width:950px}
+.party-heading p{color:#4d6474;max-width:850px}
+.party-heading a{color:var(--party-accent);text-decoration:underline}
+.expression-card{display:flex;flex-direction:column;align-items:stretch;min-height:196px;gap:8px;transition:transform .18s,box-shadow .18s}
+.expression-card .expression-top{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+.expression-date{font-size:11px;color:#536575;white-space:nowrap}
+.expression-card h3{margin:2px 0 0;align-items:baseline}
+.expression-title{color:#18334a;display:block;font-size:15px;font-weight:700;line-height:1.45}
+.expression-title:hover{text-decoration:underline;color:var(--party-accent)}
+.expression-card .expression-description{display:block;color:#546876;font-size:12px;line-height:1.5}
+.expression-citations{display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:12px;border-top:1px solid #20394c20}
+.expression-citations a{display:inline-flex;align-items:center;padding:5px 8px;border:1px solid #cdd9dc;border-radius:7px;background:#ffffffb8;color:#284e65;font-size:11px;font-weight:650;line-height:1.3}
+.expression-citations a:hover{background:#fff;text-decoration:underline;border-color:var(--party-accent)}
+.source-unverified{font-size:11px;color:#7a5252;font-style:italic}
+.citation-list{display:flex;gap:9px;align-items:center;flex-wrap:wrap}
+.timeline-method{background:#edf4f5;padding:12px 16px;border-radius:10px;border-left:3px solid #317c7c;margin:12px 0 17px;color:#3c5664}
+.timeline-entry{margin:0 0 22px 18px;position:relative}
+.timeline-entry:before{content:"";position:absolute;left:-26px;top:15px;width:10px;height:10px;background:#377b76;border-radius:50%;box-shadow:0 0 0 3px #fff}
+.timeline-entry>small{display:block;font-weight:700;margin-bottom:8px;color:#446579}
+.timeline-entry .expression-card{max-width:930px;min-height:0}
+@media(max-width:600px){
+  .party-heading{padding:21px 18px}
+  .expression-date{white-space:normal}
+  .party-badge{font-size:10px}
+  .expression-card{min-height:0}
+}
