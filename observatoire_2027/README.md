@@ -4,13 +4,13 @@ Site statique consacré aux orientations politiques en matière d’énergie, d�
 
 ## Corpus disponible (9 décembre 2026)
 
-- **26 thématiques**, **10 entrées politiques** (dont les regroupements éditoriaux PS – Place publique et LFI – Les Écologistes).
-- **133 ressources** issues de deux exports Curebot « Présidentielle – Énergie », chacune qualifiée, référencée et documentée dans un audit nominatif.
-- **108 expressions politiques** distinctes, classées par proposition et non par article ; **61 extraits textuels littéraux** et **9 expressions recoupées sur des sources primaires publiques**.
-- **25 analyses transversales**, **14 hypothèses d'impacts RTE**, **12 signaux de veille**.
+- **29 thématiques**, **10 entrées politiques** (dont les regroupements éditoriaux PS – Place publique et LFI – Les Écologistes).
+- **233 ressources** issues de trois exports Curebot « Présidentielle – Énergie », chacune qualifiée, référencée et documentée dans un audit nominatif.
+- **153 expressions politiques** distinctes, classées par proposition et non par article ; **98 extraits textuels littéraux** et **9 expressions recoupées sur des sources primaires publiques**.
+- **40 analyses transversales**, **23 hypothèses d'impacts RTE**, **19 signaux de veille**.
 - Autres références publiques : sites officiels des mouvements et des équipes politiques. Les références aux documents de travail non citables ont été exclues du catalogue public.
 
-Les deux corpus et journaux d'audit se trouvent dans `data/updates/corpus_20261209.json` (lot 1) et `data/updates/corpus_20261209_02.json` (lot 2). Le premier jet de 28 positions et 22 sources provisoires a été retiré pour éviter les doublons. Les données de l'interface sont assemblées dans `src/data.js`, sans dupliquer les positions dans les fichiers de base.
+Les trois corpus et journaux d'audit se trouvent dans `data/updates/corpus_20261209.json` (lot 1), `data/updates/corpus_20261209_02.json` (lot 2) et `data/updates/corpus_20261209_03.json` (lot 3). Le premier jet de 28 positions et 22 sources provisoires a été retiré pour éviter les doublons. Les données de l'interface sont assemblées dans `src/data.js`, sans dupliquer les positions dans les fichiers de base.
 
 **Chronologie :** en l’absence de date d’expression explicitement identifiée, la date d’extraction de Curebot est utilisée comme **date présumée**, sans être présentée comme une date de déclaration vérifiée. Le champ `date_basis` documente cette règle.
 
@@ -30,6 +30,7 @@ Ouvrir http://localhost:8000. Ne pas ouvrir `index.html` directement : les modul
 
 - `docs/analyse_100_articles_20261209.md` : analyses du premier lot de 100 sources.
 - `docs/analyse_33_articles_20261209.md` : lecture ligne par ligne et 10 analyses du deuxième lot de 33 sources.
+- `docs/analyse_100_articles_lot3_20261209.md` : audit exhaustif du troisième lot de 100 sources, 15 analyses, 9 hypothèses RTE et 7 signaux.
 - `data/updates/corpus_20261209.json` : sources, expressions, audit ligne par ligne, analyses et scénarios.
 - `docs/modele-donnees.md` : modèles JSON de référence.
 - `scripts/validate.py` : contrôle des identifiants, dates, références croisées, extraits et complétude du corpus.
@@ -57,3 +58,12 @@ Le dépôt et les pages GitHub publics **ne constituent pas un hébergement inte
 - Les **28 citations supplémentaires** sont des extraits littéralement présents dans l’export, pas des vérifications indépendantes des discours ou vidéos d’origine.
 - Les annonces de lois ou de moratoires sont étiquetées **propositions** ; les plans régionaux ne sont pas assimilés à des programmes de parti, et les interventions d’acteurs économiques ne sont pas des doctrines politiques.
 - Les deux exports disposent d’un audit ligne par ligne et d’une validation de références croisées.
+
+## Nouveautés du troisième export (9 décembre 2026)
+
+- **100 ressources** passées en revue ligne par ligne, dont **2 URL déjà présentes dans le premier export** et une note interne remplacée par une citation publique ; **97 références nouvelles issues de l'export** et une référence officielle complémentaire.
+- **45 nouvelles expressions politiques**, **37 extraits textuels littéraux**, **15 analyses de fond**, **9 hypothèses RTE**, **7 signaux de veille**. Les huit expressions sans passage exact retrouvé ne sont pas accompagnées d'un verbatim inventé.
+- **16 rapprochements documentaires** avec des positions déjà présentes, en conservant l'historique et en évitant les doublons d'affirmation.
+- **3 thématiques supplémentaires** : IA et souveraineté numérique, Hydrogène et électrolyse, Ressources en eau.
+- **Référents de campagne** : précisions sur les responsabilités RN Industrie/Énergie et Transports, équipe-programme Attal et relais écologiques LR, sous réserve de vérification individuelle si le rôle repose sur une source de presse plutôt qu'une communication officielle.
+- **Limite méthodologique** : six cellules étaient au plafond Excel de 32 767 caractères. Les analyses portent sur la totalité des données reçues, mais pas nécessairement sur l'intégralité des publications originales.
