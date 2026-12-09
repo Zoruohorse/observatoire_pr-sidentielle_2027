@@ -70,10 +70,12 @@
     "name": "Grands projets",
     "family": "reseaux",
     "axes": [
-      "Objectifs",
-      "Mesures",
-      "Calendrier",
-      "Financement"
+      "Projets du réseau de transport RTE",
+      "Sites de data centers et raccordements",
+      "Déclarations nommant explicitement le projet",
+      "Origine politique et date de chaque prise de position",
+      "Enjeux de concertation et d’acceptabilité",
+      "Propositions et calendriers : distinguer projet et politique générale"
     ]
   },
   {
