@@ -6,7 +6,7 @@ Export Curebot analysé : **100 ressources** ; **69 prises de position catalogu�
 - Les 100 références sont distinctes par URL ; elles recoupent 17 ensembles éditoriaux/événementiels identifiés.
 - Un même événement peut fournir plusieurs positions distinctes lorsqu’il y a plusieurs auteurs : ce n’est pas un doublon.
 - La présence d’un verbatim indique une correspondance textuelle exacte dans le contenu fourni (ou le titre), sans valider la fidélité des transcriptions externes.
-- Verbatims retrouvés : **31** ; expressions avec extrait directement issu d'une source primaire : **4** (les extraits d'une note CiLab et d'un article de presse restent à confirmer auprès de leur source originale).
+- Verbatims retrouvés : **33** ; expressions recoupées directement sur des sources primaires publiques : **9**, dont cinq mesures du programme officiel 2027 de LFI. Les extraits de presse non vérifiés auprès de l'orateur restent qualifiés comme tels.
 - Les cellules longues (32 767 caractères) sont tronquées à la limite du tableur : la lecture porte sur le texte réellement présent, pas sur un contenu au-delà de cette limite.
 - Les colonnes de dates séparent la date de collecte de la date d’expression ; une date inconnue n’est pas remplacée par une date de collecte.
 - Les regroupements PS–Place publique / LFI–Écologistes sont des portes d’entrée ; l’organisation d’origine reste conservée.
@@ -116,7 +116,7 @@ Références : cb-547fc995-3711-44bf-9ce5-2bc68e68c0d9, cb-30f31c71-92ee-4ff8-a3
 
 ### Équipes énergie : identification des producteurs de programme
 
-CONSTATS DOCUMENTÉS — L’enquête Contexte et le document CiLab permettent de distinguer équipes de candidat, direction de parti, référents énergie, experts associés et rédacteurs du projet. GreenUnivers évoque l’équipe énergie de David Lisnard sans la détailler dans l’extrait exporté. Il serait injustifié d’attribuer des fonctions nominatives sectorielles à des personnes que l’extrait ne cite pas.
+CONSTATS DOCUMENTÉS — La veille sur les équipes politiques doit distinguer équipes de candidat, direction de parti, référents énergie, experts associés et rédacteurs du projet. Les fonctions non confirmées par une source publique restent à vérifier. GreenUnivers évoque l’équipe énergie de David Lisnard sans la détailler dans l’extrait exporté. Il serait injustifié d’attribuer des fonctions nominatives sectorielles à des personnes que l’extrait ne cite pas.
 
 IMPLICATIONS / HYPOTHÈSES POUR RTE — Priorité de capitalisation : source datée de chaque nomination, rôle documenté et séparation acteur–parti–coalition. La simple proximité ou participation à un débat ne prouve pas une influence sur le programme.
 
@@ -174,3 +174,10 @@ Références : cb-3a4081b9-35dc-4969-9a9f-155cedf927f9, cb-09772697-df3b-4f5c-8f
 - Le texte n'étant disponible dans l'export que jusqu'à la limite d'une cellule XLSX, les transcriptions longues ne permettent pas de conclure à l'exhaustivité de l'enregistrement original.
 - Toute nouvelle importation nécessite une comparaison des identifiants de sources, des événements, des acteurs et des propositions déjà présents, puis le contrôle automatique `python observatoire_2027/scripts/validate.py`.
 
+
+## Règles de publication ajoutées le 9 décembre 2026
+
+- Les documents de travail non destinés à être cités ne figurent pas dans les références publiques et leurs numéros de page ne sont pas repris sur les fiches.
+- Les cinq mesures du programme LFI extraites initialement d’une note de travail ont été recoupées directement sur les chapitres [planification écologique](https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre1) et [grands chantiers et énergie](https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3) de l’édition présidentielle 2027.
+- Si une date de déclaration ou de publication est explicitement documentée, elle est conservée ; sinon, la date d’extraction du Smartfolder est utilisée comme présomption de prise de parole. **39 expressions** relèvent de ce second cas.
+- Le bloc PS – Place publique et le bloc LFI – Les Écologistes sont des regroupements de navigation : les positions individuelles et l’organisation d’origine restent dissociées.
