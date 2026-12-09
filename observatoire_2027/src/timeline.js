@@ -12,7 +12,7 @@ return `<h1>Chronologie des expressions politiques</h1>
 <label>Filtrer une thématique<select id="timetheme"><option value="">Toutes les thématiques</option>${themes}</select></label>
 <label class="timeline-switch"><input id="timelineDates" type="checkbox"> Dates explicites uniquement</label>
 </div>
-<section class="timeline-dashboard" aria-labelledby="timeline-chart-title"><div class="timeline-dashboard-head"><div><h2 id="timeline-chart-title">Volume d’expressions dans le temps</h2><p id="timelineCount" aria-live="polite"></p></div></div><div class="timeline-chart-scroll" id="timelineChart" role="region" aria-label="Histogramme chronologique, défilement horizontal possible"></div><div id="timelineLegend" class="timeline-legend" aria-label="Légende des couleurs"></div></section>
+<section class="timeline-dashboard" aria-labelledby="timeline-chart-title"><div class="timeline-dashboard-head"><div><h2 id="timeline-chart-title">Volume d’expressions dans le temps</h2><p id="timelineCount" aria-live="polite"></p></div></div><div class="timeline-chart-scroll" id="timelineChart" role="region" aria-label="Histogramme chronologique, défilement horizontal possible"></div><div id="timelineLegend" class="timeline-legend" aria-label="Légende des couleurs"></div><p class="muted timeline-scroll-hint">Graphique défilable horizontalement. La vue s’ouvre sur les semaines les plus récentes ; faites défiler vers la gauche pour remonter dans le temps.</p></section>
 <section class="timeline-drilldown"><h2>Expressions associées</h2><div id="timelineDetail" aria-live="polite"><p class="muted">Sélectionnez un segment de barre pour consulter les expressions correspondantes.</p></div></section>`;
 }
 
@@ -45,8 +45,8 @@ function timelineKey(date,grain){
 function timelinePeriodLabel(period,grain){
  if(grain==='week'){
   const monday=isoWeekMonday(period),sunday=new Date(monday.getTime()+6*24*60*60*1000);
-  const dd=d=>String(d.getUTCDate()).padStart(2,'0')+'/'+String(d.getUTCMonth()+1).padStart(2,'0');
-  return 'Semaine '+period.slice(6)+' de '+period.slice(0,4)+' · '+dd(monday)+' au '+dd(sunday)+'/'+sunday.getUTCFullYear();
+  const dd=d=>String(d.getUTCDate()).padStart(2,'0')+'/'+String(d.getUTCMonth()+1).padStart(2,'0')+'/'+d.getUTCFullYear();
+  return 'Semaine '+period.slice(6)+' de '+period.slice(0,4)+' · du '+dd(monday)+' au '+dd(sunday);
  }
  if(grain==='month')return period.slice(5)+'/'+period.slice(0,4);
  return period.replace('-',' ');
