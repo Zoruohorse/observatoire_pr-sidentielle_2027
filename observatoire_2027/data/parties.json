@@ -1,0 +1,46 @@
+[
+  {
+    "id": "rn",
+    "name": "RN"
+  },
+  {
+    "id": "renaissance",
+    "name": "Renaissance"
+  },
+  {
+    "id": "ps",
+    "name": "PS"
+  },
+  {
+    "id": "place-publique",
+    "name": "Place publique"
+  },
+  {
+    "id": "lfi",
+    "name": "LFI"
+  },
+  {
+    "id": "lr",
+    "name": "LR"
+  },
+  {
+    "id": "les-ecologistes",
+    "name": "Les Écologistes"
+  },
+  {
+    "id": "pcf",
+    "name": "PCF"
+  },
+  {
+    "id": "reconquete",
+    "name": "Reconquête"
+  },
+  {
+    "id": "modem",
+    "name": "MoDem"
+  },
+  {
+    "id": "horizons",
+    "name": "Horizons"
+  }
+]

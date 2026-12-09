@@ -1,0 +1,244 @@
+[
+  {
+    "id": "nucleaire",
+    "name": "Nucléaire",
+    "family": "production",
+    "axes": [
+      "Nouveaux réacteurs",
+      "Prolongation",
+      "Financement",
+      "Calendrier"
+    ]
+  },
+  {
+    "id": "eolien-en-mer",
+    "name": "Éolien en mer",
+    "family": "production",
+    "axes": [
+      "Objectifs",
+      "Moratoires",
+      "Acceptabilité",
+      "Raccordement"
+    ]
+  },
+  {
+    "id": "eolien-terrestre",
+    "name": "Éolien terrestre",
+    "family": "production",
+    "axes": [
+      "Objectifs",
+      "Mesures",
+      "Calendrier",
+      "Financement"
+    ]
+  },
+  {
+    "id": "photovoltaique",
+    "name": "Photovoltaïque",
+    "family": "production",
+    "axes": [
+      "Objectifs",
+      "Mesures",
+      "Calendrier",
+      "Financement"
+    ]
+  },
+  {
+    "id": "hydraulique",
+    "name": "Hydraulique",
+    "family": "production",
+    "axes": [
+      "Objectifs",
+      "Mesures",
+      "Calendrier",
+      "Financement"
+    ]
+  },
+  {
+    "id": "reseaux-electriques-et-grt",
+    "name": "Réseaux électriques et GRT",
+    "family": "reseaux",
+    "axes": [
+      "Objectifs",
+      "Mesures",
+      "Calendrier",
+      "Financement"
+    ]
+  },
+  {
+    "id": "grands-projets",
+    "name": "Grands projets",
+    "family": "reseaux",
+    "axes": [
+      "Objectifs",
+      "Mesures",
+      "Calendrier",
+      "Financement"
+    ]
+  },
+  {
+    "id": "interconnexions",
+    "name": "Interconnexions",
+    "family": "reseaux",
+    "axes": [
+      "Objectifs",
+      "Mesures",
+      "Calendrier",
+      "Financement"
+    ]
+  },
+  {
+    "id": "raccordement",
+    "name": "Raccordement",
+    "family": "reseaux",
+    "axes": [
+      "Objectifs",
+      "Mesures",
+      "Calendrier",
+      "Financement"
+    ]
+  },
+  {
+    "id": "data-centers-et-ia",
+    "name": "Data centers et IA",
+    "family": "demande",
+    "axes": [
+      "Implantation",
+      "Consommation",
+      "Souveraineté",
+      "Restrictions"
+    ]
+  },
+  {
+    "id": "reindustrialisation",
+    "name": "Réindustrialisation",
+    "family": "demande",
+    "axes": [
+      "Objectifs",
+      "Mesures",
+      "Calendrier",
+      "Financement"
+    ]
+  },
+  {
+    "id": "electrification",
+    "name": "Électrification",
+    "family": "demande",
+    "axes": [
+      "Objectifs",
+      "Mesures",
+      "Calendrier",
+      "Financement"
+    ]
+  },
+  {
+    "id": "mobilite-electrique",
+    "name": "Mobilité électrique",
+    "family": "demande",
+    "axes": [
+      "Objectifs",
+      "Mesures",
+      "Calendrier",
+      "Financement"
+    ]
+  },
+  {
+    "id": "prix-de-lelectricite",
+    "name": "Prix de l’électricité",
+    "family": "economie",
+    "axes": [
+      "Objectifs",
+      "Mesures",
+      "Calendrier",
+      "Financement"
+    ]
+  },
+  {
+    "id": "marche-europeen",
+    "name": "Marché européen",
+    "family": "economie",
+    "axes": [
+      "Objectifs",
+      "Mesures",
+      "Calendrier",
+      "Financement"
+    ]
+  },
+  {
+    "id": "financement",
+    "name": "Financement",
+    "family": "economie",
+    "axes": [
+      "Objectifs",
+      "Mesures",
+      "Calendrier",
+      "Financement"
+    ]
+  },
+  {
+    "id": "souverainete-energetique",
+    "name": "Souveraineté énergétique",
+    "family": "gouvernance",
+    "axes": [
+      "Objectifs",
+      "Mesures",
+      "Calendrier",
+      "Financement"
+    ]
+  },
+  {
+    "id": "gouvernance-des-operateurs",
+    "name": "Gouvernance des opérateurs",
+    "family": "gouvernance",
+    "axes": [
+      "Objectifs",
+      "Mesures",
+      "Calendrier",
+      "Financement"
+    ]
+  },
+  {
+    "id": "ppe-et-snbc",
+    "name": "PPE et SNBC",
+    "family": "transition",
+    "axes": [
+      "Objectifs",
+      "Mesures",
+      "Calendrier",
+      "Financement"
+    ]
+  },
+  {
+    "id": "sobriete",
+    "name": "Sobriété",
+    "family": "transition",
+    "axes": [
+      "Objectifs",
+      "Mesures",
+      "Calendrier",
+      "Financement"
+    ]
+  },
+  {
+    "id": "flexibilite",
+    "name": "Flexibilité",
+    "family": "transition",
+    "axes": [
+      "Objectifs",
+      "Mesures",
+      "Calendrier",
+      "Financement"
+    ]
+  },
+  {
+    "id": "zan",
+    "name": "ZAN",
+    "family": "transition",
+    "axes": [
+      "Objectifs",
+      "Mesures",
+      "Calendrier",
+      "Financement"
+    ]
+  }
+]
