@@ -75,6 +75,46 @@ if path2.exists():
 else:
     errors.append("Deuxième lot introuvable : data/updates/corpus_20261209_02.json.")
 
+# Troisième Smartfolder (100 ressources, dont deux URL déjà présentes et une note non diffusable).
+path3 = root / "updates" / "corpus_20261209_03.json"
+if path3.exists():
+    batch3 = json.loads(path3.read_text(encoding="utf-8"))
+    expected3 = {"audit": 100, "sources": 98, "positions": 45, "analyses": 15, "impacts": 9, "signals": 7}
+    for key, count in expected3.items():
+        if len(batch3.get(key, [])) != count:
+            errors.append(f"Troisième lot : {key} contient {len(batch3.get(key, []))} éléments, attendu {count}.")
+    rows3 = [entry.get("row") for entry in batch3.get("audit", [])]
+    if set(rows3) != set(range(2, 102)) or len(rows3) != len(set(rows3)):
+        errors.append("Troisième lot : audit incomplet, lignes Excel 2 à 101 attendues.")
+    for entry in batch3.get("audit", []):
+        if not entry.get("source_id") or not entry.get("decision"):
+            errors.append(f"Troisième lot : ligne {entry.get('row')} sans qualification ou référence.")
+    for entry in batch3.get("positions", []):
+        if not entry.get("source_ids") or not entry.get("date") or not entry.get("date_basis"):
+            errors.append(f"Troisième lot : expression mal documentée {entry.get('id')}.")
+        if entry.get("status") == "verified" and not entry.get("quote"):
+            errors.append(f"Troisième lot : vérifié sans verbatim {entry.get('id')}.")
+    for group in ("sources", "positions", "analyses", "impacts", "signals"):
+        for entry in batch3.get(group, []):
+            value = json.dumps(entry, ensure_ascii=False).lower()
+            if "cilab" in value or "citlab" in value:
+                errors.append(f"Troisième lot : mention à un document interne dans {group}/{entry.get('id')}.")
+        data[group] += batch3.get(group, [])
+    known_position_ids = {item.get("id") for item in data["positions"]}
+    known_source_ids = {item.get("id") for item in data["sources"]}
+    for supplement in batch3.get("source_augmentations", []):
+        if supplement.get("source_id") not in known_source_ids:
+            errors.append(f"Troisième lot : source de fusion manquante {supplement.get('source_id')}.")
+        for pid in supplement.get("position_ids", []):
+            if pid not in known_position_ids:
+                errors.append(f"Troisième lot : position à enrichir introuvable {pid}.")
+    for item in batch3.get("actor_updates", []):
+        for sid in item.get("source_ids", []):
+            if sid not in known_source_ids:
+                errors.append(f"Troisième lot : source d'acteur introuvable {sid}.")
+else:
+    errors.append("Troisième lot introuvable : data/updates/corpus_20261209_03.json.")
+
 ids = {}
 for group, items in data.items():
     if not isinstance(items, list):
@@ -125,5 +165,5 @@ if path.exists():
 if errors:
     print("\n".join(errors))
 else:
-    print("Corpus valide : 133 lignes auditées, 108 expressions, références cohérentes.")
+    print("Corpus valide : 233 lignes auditées, 153 expressions, références cohérentes.")
 sys.exit(bool(errors))
