@@ -229,8 +229,43 @@ if path.exists():
     if len(corpus_ids) != len(set(corpus_ids)):
         errors.append("Lot Curebot: positions dupliquées.")
 
+
+# Référentiel territorial: fiches séparées des prises de position génériques.
+projects = data.get("projects", [])
+required_projects = {
+    "fos-jonquieres", "landes-de-gascogne", "golfe-de-gascogne", "gila",
+    "amiens-petit-caux", "eguzon-marmagne", "chaingy-dambron",
+    "celtic-interconnector", "dc-chateauroux", "dc-dunkerque-loon-plage",
+    "dc-bosquel", "dc-escaudain", "dc-fouju", "dc-poulainville", "dc-montereau"
+}
+if {p.get("id") for p in projects} != required_projects:
+    errors.append("Référentiel grands projets : un ou plusieurs des 15 projets manquent.")
+if sum(p.get("type") == "reseau-rte" for p in projects) != 8 or sum(
+        p.get("type") == "data-center" for p in projects) != 7:
+    errors.append("Référentiel grands projets : attendu 8 projets RTE et 7 sites ou territoires de data centers.")
+for p in projects:
+    project_id = p.get("id")
+    if not p.get("name") or not p.get("area") or not p.get("description"):
+        errors.append(f"Projet {project_id}: fiche descriptive incomplète.")
+    if p.get("type") == "reseau-rte" and not str(p.get("official_url") or "").startswith("https://"):
+        errors.append(f"Projet RTE {project_id}: référence publique officielle absente.")
+    if p.get("official_url") and not str(p["official_url"]).startswith("https://"):
+        errors.append(f"Projet {project_id}: URL institutionnelle invalide.")
+    for pid in p.get("position_ids", []):
+        expression = next((x for x in data["positions"] if x.get("id") == pid), None)
+        if expression is None:
+            continue  # Le contrôle générique des références signale aussi cet identifiant.
+        import unicodedata
+        def normalized(s):
+            return "".join(c for c in unicodedata.normalize("NFD", str(s or "").lower())
+                           if not unicodedata.combining(c))
+        statement = normalized(" ".join(str(expression.get(k) or "")
+                                        for k in ("title", "proposal", "arguments", "quote")))
+        if not any(normalized(k) in statement for k in p.get("keywords", [])):
+            errors.append(f"Projet {project_id}: rattachement {pid} sans mention explicite du projet.")
+
 if errors:
     print("\n".join(errors))
 else:
-    print("Corpus valide : 328 lignes auditées, 185 expressions, relations et références cohérentes.")
+    print("Corpus valide : 328 lignes auditées, 185 expressions, 15 grands projets, relations et références cohérentes.")
 sys.exit(bool(errors))
