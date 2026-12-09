@@ -10,8 +10,8 @@
 - Sept cellules ont atteint 32 767 caractères : l’extraction intégrale des articles correspondants est techniquement impossible à partir de ce fichier.
 
 ## Résultats
-- **95** lignes auditées ; **49** liens déjà recensés ; **42** références publiques nouvelles ; **4** renvois vers une source publique.
-- **32** expressions nouvelles et non répliquées ; **22** extraits littéraux ; **10** synthèses ; **6** hypothèses RTE ; **5** signaux ; **5** relations d’équipe vérifiées.
+- **95** lignes auditées ; **49** liens déjà recensés ; **42** références publiques nouvelles issues du fichier et une source parlementaire primaire complémentaire ; **4** renvois vers une source publique.
+- **32** expressions nouvelles et non répliquées ; **22** extraits littéraux ; **10** synthèses ; **6** hypothèses RTE ; **5** signaux ; **6** relations documentées (cinq responsabilités d’équipe et une coopération parlementaire de 2025).
 
 ## Enseignements structurants
 1. **Données et influence intellectuelle :** les publications de Maxime Laisney et Matthias Tavel citent RTE et négaWatt comme références. Il s’agit de réemplois déclarés et non d’un soutien officiel de ces organismes.
@@ -29,6 +29,7 @@
 | renaissance-gabriel-attal | renaissance-agnes-pannier-runacher | Copilote du projet de campagne | `cb3-e2d2add4-810e-4d26-a199-2ac4b0fd1d31` |
 | renaissance-gabriel-attal | renaissance-paul-midy | Copilote du projet de campagne | `cb3-e2d2add4-810e-4d26-a199-2ac4b0fd1d31` |
 | lr-bruno-retailleau | lr-othman-nasrou | Coordinateur de l’équipe des porte-parole | `cb3-d8cdd197-52de-4760-84ea-759a1092d726` |
+| lfi-hendrik-davi | lfi-lisa-belluco | Cosignataires d’un amendement sur les data centers (2025) | `cb4-amdt-2025-cs1239` |
 
 ## Audit exhaustif (95 lignes)
 | Ligne Excel | Référence | Catégorie | Traitement |
@@ -129,8 +130,16 @@
 | 95 | Maxime Amblard (@MaximeAmblard5) | expression individuelle — chaleur fatale nucléaire | Ressource nouvelle examinée ; expressions et/ou analyse documentaires ajoutées si pertinentes, attribution limitée à ce que dit le texte. |
 | 96 | Datacenters : la « prospérité écologique » des Verts à l’épreuve des mégawa | analyse secondaire programme écologiste — data centers | Ressource nouvelle examinée ; expressions et/ou analyse documentaires ajoutées si pertinentes, attribution limitée à ce que dit le texte. |
 
+## Recoupement externe de dates et d’affiliations
+
+- La question écrite n°15564 de Clémence Guetté a été publiée **le 2 juin 2026** ; la réponse gouvernementale l’a été **le 8 décembre 2026** (site de l’Assemblée nationale).
+- L’amendement n°CS1239 a été déposé **le 20 mars 2025**, cosigné par Hendrik Davi et Lisa Belluco et **rejeté le 26 mars 2025**. Il n’est ni une mesure en vigueur ni une nouvelle proposition 2026. Source : https://www.assemblee-nationale.fr/dyn/17/amendements/0481/CSVIEECO/1239.
+- Claire Lejeune est rattachée à La France insoumise (Assemblée nationale) ; ne pas la présenter comme membre des Écologistes.
+
 ## Réserves sur le contrôle des sources
 - Les 22 verbatims correspondent à des segments littéraux de l’export ; sauf vérification externe explicite, ils restent à confirmer sur le document ou la vidéo d’origine.
 - Les URL publiques restent citées dans `sources` et les fiches ; aucun extrait de l’ancienne cartographie interne n’est utilisé.
 - Le caractère d’une nomination, d’un vote régional, d’un communiqué de parti et d’une promesse présidentielle est qualifié séparément.
 - La rubrique Influence ne doit afficher que des relations assorties de sources ; la simple proximité ne prouve rien.
+
+**Précision dédoublonnage :** aucune expression déjà recensée n’a reçu une source supplémentaire uniquement parce qu’elle traite du même thème ; les reprises d’une même expression sont regroupées seulement lorsqu’un événement commun est établi.
