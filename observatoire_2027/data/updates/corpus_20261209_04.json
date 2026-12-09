@@ -3828,51 +3828,7 @@
       ]
     }
   ],
-  "source_augmentations": [
-    {
-      "source_id": "cb4-3a142e18-508f-47cc-b3fb-0557792e9e1a",
-      "position_ids": [
-        "cb-expr-046-1",
-        "cb-expr-074-1"
-      ],
-      "justification": "Nouvelle source apportant une précision temporelle ou personnelle ; expression originale conservée."
-    },
-    {
-      "source_id": "cb4-9d301129-d1f8-424e-a780-ba94328a6bf2",
-      "position_ids": [
-        "cb-expr-081-2"
-      ],
-      "justification": "Nouvelle source apportant une précision temporelle ou personnelle ; expression originale conservée."
-    },
-    {
-      "source_id": "cb4-dd701406-afb2-4995-a935-ac80b6b5b611",
-      "position_ids": [
-        "cb-expr-033-1"
-      ],
-      "justification": "Nouvelle source apportant une précision temporelle ou personnelle ; expression originale conservée."
-    },
-    {
-      "source_id": "cb4-2ad36ce0-5054-45f8-9f23-b667a12e6dec",
-      "position_ids": [
-        "cb3-expr-051-1"
-      ],
-      "justification": "Nouvelle source apportant une précision temporelle ou personnelle ; expression originale conservée."
-    },
-    {
-      "source_id": "cb4-1deab2e2-89b2-4e05-afd4-f526c3ab79fd",
-      "position_ids": [
-        "cb-expr-028-1"
-      ],
-      "justification": "Nouvelle source apportant une précision temporelle ou personnelle ; expression originale conservée."
-    },
-    {
-      "source_id": "cb4-c7f3ea89-b9e1-4499-a417-d3873abeef50",
-      "position_ids": [
-        "cb-expr-046-1"
-      ],
-      "justification": "Nouvelle source apportant une précision temporelle ou personnelle ; expression originale conservée."
-    }
-  ],
+  "source_augmentations": [],
   "metrics": {
     "input_rows": 95,
     "previously_indexed_url_rows": 49,
@@ -3884,7 +3840,7 @@
     "impacts": 6,
     "signals": 5,
     "relations_verified": 5,
-    "source_merges": 6,
+    "source_merges": 0,
     "truncated_excel_content_cells": 7
   }
 }
