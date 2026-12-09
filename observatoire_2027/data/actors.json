@@ -4,39 +4,31 @@
     "name": "Paul MIDY",
     "party_id": "renaissance",
     "role": "Responsables du programme · Intelligence artificielle · Essonne · Numérique et Intelligence artificielle",
-    "bio": "renaissance — Équipe de campagne : Responsables du programme (p. 3)\nrenaissance — Équipe de campagne : Intelligence artificielle (p. 3)\nrenaissance — Mention dans la cartographie : Essonne (p. 5)\nrenaissance — Secrétaires nationaux thématiques : Numérique et Intelligence artificielle (p. 6)\nExtraction documentaire au 19/10/2026, non officielle ; à vérifier.",
-    "source_ids": [
-      "cilab-20261019-p3",
-      "cilab-20261019-p5",
-      "cilab-20261019-p6"
-    ],
+    "bio": "renaissance — Équipe de campagne — Responsables du programme\nrenaissance — Équipe de campagne — Intelligence artificielle\nrenaissance — Mention dans la cartographie — Essonne\nrenaissance — Secrétaires nationaux thématiques — Numérique et Intelligence artificielle\nFonctions recensées à l'automne 2026 ; vérification indépendante à compléter.",
+    "source_ids": [],
     "appointments": [
       {
         "organization": "renaissance",
         "scope": "Équipe de campagne",
         "role": "Responsables du programme",
-        "page": 3,
         "date": "2026-10-19"
       },
       {
         "organization": "renaissance",
         "scope": "Équipe de campagne",
         "role": "Intelligence artificielle",
-        "page": 3,
         "date": "2026-10-19"
       },
       {
         "organization": "renaissance",
         "scope": "Mention dans la cartographie",
         "role": "Essonne",
-        "page": 5,
         "date": "2026-10-19"
       },
       {
         "organization": "renaissance",
         "scope": "Secrétaires nationaux thématiques",
         "role": "Numérique et Intelligence artificielle",
-        "page": 6,
         "date": "2026-10-19"
       }
     ],
@@ -47,16 +39,13 @@
     "name": "Stéphanie YON-COURTIN",
     "party_id": "renaissance",
     "role": "Numérique",
-    "bio": "renaissance — Équipe de campagne : Numérique (p. 3)\nExtraction documentaire au 19/10/2026, non officielle ; à vérifier.",
-    "source_ids": [
-      "cilab-20261019-p3"
-    ],
+    "bio": "renaissance — Équipe de campagne — Numérique\nFonctions recensées à l'automne 2026 ; vérification indépendante à compléter.",
+    "source_ids": [],
     "appointments": [
       {
         "organization": "renaissance",
         "scope": "Équipe de campagne",
         "role": "Numérique",
-        "page": 3,
         "date": "2026-10-19"
       }
     ],
@@ -67,16 +56,13 @@
     "name": "Hugo WEBER",
     "party_id": "renaissance",
     "role": "Numérique",
-    "bio": "renaissance — Équipe de campagne : Numérique (p. 3)\nExtraction documentaire au 19/10/2026, non officielle ; à vérifier.",
-    "source_ids": [
-      "cilab-20261019-p3"
-    ],
+    "bio": "renaissance — Équipe de campagne — Numérique\nFonctions recensées à l'automne 2026 ; vérification indépendante à compléter.",
+    "source_ids": [],
     "appointments": [
       {
         "organization": "renaissance",
         "scope": "Équipe de campagne",
         "role": "Numérique",
-        "page": 3,
         "date": "2026-10-19"
       }
     ],
@@ -87,16 +73,13 @@
     "name": "Sandrine Le FEUR",
     "party_id": "renaissance",
     "role": "Responsable du pôle « Production et transformation écologique »",
-    "bio": "renaissance — Équipe de campagne : Responsable du pôle « Production et transformation écologique » (p. 3)\nExtraction documentaire au 19/10/2026, non officielle ; à vérifier.",
-    "source_ids": [
-      "cilab-20261019-p3"
-    ],
+    "bio": "renaissance — Équipe de campagne — Responsable du pôle « Production et transformation écologique »\nFonctions recensées à l'automne 2026 ; vérification indépendante à compléter.",
+    "source_ids": [],
     "appointments": [
       {
         "organization": "renaissance",
         "scope": "Équipe de campagne",
         "role": "Responsable du pôle « Production et transformation écologique »",
-        "page": 3,
         "date": "2026-10-19"
       }
     ],
@@ -107,11 +90,8 @@
     "name": "Jean-Luc FUGIT",
     "party_id": "renaissance",
     "role": "Énergie · Agriculture · Transition et Souveraineté énergétique",
-    "bio": "renaissance — Équipe de campagne : Énergie (p. 3)\nrenaissance — Mention dans la cartographie : Agriculture (p. 4)\nrenaissance — Secrétaires nationaux thématiques : Transition et Souveraineté énergétique (p. 6)\nExtraction documentaire au 19/10/2026, non officielle ; à vérifier.",
+    "bio": "renaissance — Équipe de campagne — Énergie\nrenaissance — Mention dans la cartographie — Agriculture\nrenaissance — Secrétaires nationaux thématiques — Transition et Souveraineté énergétique\nFonctions recensées à l'automne 2026 ; vérification indépendante à compléter.",
     "source_ids": [
-      "cilab-20261019-p3",
-      "cilab-20261019-p4",
-      "cilab-20261019-p6",
       "cb-8bf10dd7-3ea1-4000-849a-39a1592aa954"
     ],
     "appointments": [
@@ -119,21 +99,18 @@
         "organization": "renaissance",
         "scope": "Équipe de campagne",
         "role": "Énergie",
-        "page": 3,
         "date": "2026-10-19"
       },
       {
         "organization": "renaissance",
         "scope": "Mention dans la cartographie",
         "role": "Agriculture",
-        "page": 4,
         "date": "2026-10-19"
       },
       {
         "organization": "renaissance",
         "scope": "Secrétaires nationaux thématiques",
         "role": "Transition et Souveraineté énergétique",
-        "page": 6,
         "date": "2026-10-19"
       }
     ],
@@ -144,16 +121,13 @@
     "name": "Alexis MARTINEZ",
     "party_id": "renaissance",
     "role": "Énergie",
-    "bio": "renaissance — Équipe de campagne : Énergie (p. 3)\nExtraction documentaire au 19/10/2026, non officielle ; à vérifier.",
-    "source_ids": [
-      "cilab-20261019-p3"
-    ],
+    "bio": "renaissance — Équipe de campagne — Énergie\nFonctions recensées à l'automne 2026 ; vérification indépendante à compléter.",
+    "source_ids": [],
     "appointments": [
       {
         "organization": "renaissance",
         "scope": "Équipe de campagne",
         "role": "Énergie",
-        "page": 3,
         "date": "2026-10-19"
       }
     ],
@@ -164,16 +138,13 @@
     "name": "Laurianne ROSSI",
     "party_id": "renaissance",
     "role": "Mobilité",
-    "bio": "renaissance — Mention dans la cartographie : Mobilité (p. 4)\nExtraction documentaire au 19/10/2026, non officielle ; à vérifier.",
-    "source_ids": [
-      "cilab-20261019-p4"
-    ],
+    "bio": "renaissance — Mention dans la cartographie — Mobilité\nFonctions recensées à l'automne 2026 ; vérification indépendante à compléter.",
+    "source_ids": [],
     "appointments": [
       {
         "organization": "renaissance",
         "scope": "Mention dans la cartographie",
         "role": "Mobilité",
-        "page": 4,
         "date": "2026-10-19"
       }
     ],
@@ -184,16 +155,13 @@
     "name": "Damien PICHEREAU",
     "party_id": "renaissance",
     "role": "Mobilité",
-    "bio": "renaissance — Mention dans la cartographie : Mobilité (p. 4)\nExtraction documentaire au 19/10/2026, non officielle ; à vérifier.",
-    "source_ids": [
-      "cilab-20261019-p4"
-    ],
+    "bio": "renaissance — Mention dans la cartographie — Mobilité\nFonctions recensées à l'automne 2026 ; vérification indépendante à compléter.",
+    "source_ids": [],
     "appointments": [
       {
         "organization": "renaissance",
         "scope": "Mention dans la cartographie",
         "role": "Mobilité",
-        "page": 4,
         "date": "2026-10-19"
       }
     ],
@@ -204,24 +172,19 @@
     "name": "Antoine PELLION",
     "party_id": "renaissance",
     "role": "Écologie",
-    "bio": "renaissance — Mention dans la cartographie : Écologie (p. 4)\nrenaissance — Secrétaires nationaux thématiques : Écologie (p. 6)\nExtraction documentaire au 19/10/2026, non officielle ; à vérifier.",
-    "source_ids": [
-      "cilab-20261019-p4",
-      "cilab-20261019-p6"
-    ],
+    "bio": "renaissance — Mention dans la cartographie — Écologie\nrenaissance — Secrétaires nationaux thématiques — Écologie\nFonctions recensées à l'automne 2026 ; vérification indépendante à compléter.",
+    "source_ids": [],
     "appointments": [
       {
         "organization": "renaissance",
         "scope": "Mention dans la cartographie",
         "role": "Écologie",
-        "page": 4,
         "date": "2026-10-19"
       },
       {
         "organization": "renaissance",
         "scope": "Secrétaires nationaux thématiques",
         "role": "Écologie",
-        "page": 6,
         "date": "2026-10-19"
       }
     ],
@@ -232,24 +195,19 @@
     "name": "François CORMIER-BOULIGEON",
     "party_id": "renaissance",
     "role": "Cher · Industrie et Défense",
-    "bio": "renaissance — Référents départementaux de la campagne : Cher (p. 4)\nrenaissance — Secrétaires nationaux thématiques : Industrie et Défense (p. 6)\nExtraction documentaire au 19/10/2026, non officielle ; à vérifier.",
-    "source_ids": [
-      "cilab-20261019-p4",
-      "cilab-20261019-p6"
-    ],
+    "bio": "renaissance — Référents départementaux de la campagne — Cher\nrenaissance — Secrétaires nationaux thématiques — Industrie et Défense\nFonctions recensées à l'automne 2026 ; vérification indépendante à compléter.",
+    "source_ids": [],
     "appointments": [
       {
         "organization": "renaissance",
         "scope": "Référents départementaux de la campagne",
         "role": "Cher",
-        "page": 4,
         "date": "2026-10-19"
       },
       {
         "organization": "renaissance",
         "scope": "Secrétaires nationaux thématiques",
         "role": "Industrie et Défense",
-        "page": 6,
         "date": "2026-10-19"
       }
     ],
@@ -260,24 +218,19 @@
     "name": "Claire GAGNAIRE",
     "party_id": "renaissance",
     "role": "Reconquête industrielle",
-    "bio": "renaissance — Conseil des entreprises : Fonction à préciser (p. 5)\nrenaissance — Secrétaires nationaux thématiques : Reconquête industrielle (p. 6)\nExtraction documentaire au 19/10/2026, non officielle ; à vérifier.",
-    "source_ids": [
-      "cilab-20261019-p5",
-      "cilab-20261019-p6"
-    ],
+    "bio": "renaissance — Conseil des entreprises — Fonction à préciser\nrenaissance — Secrétaires nationaux thématiques — Reconquête industrielle\nFonctions recensées à l'automne 2026 ; vérification indépendante à compléter.",
+    "source_ids": [],
     "appointments": [
       {
         "organization": "renaissance",
         "scope": "Conseil des entreprises",
         "role": "Fonction à préciser",
-        "page": 5,
         "date": "2026-10-19"
       },
       {
         "organization": "renaissance",
         "scope": "Secrétaires nationaux thématiques",
         "role": "Reconquête industrielle",
-        "page": 6,
         "date": "2026-10-19"
       }
     ],
@@ -288,31 +241,25 @@
     "name": "Christelle MORANÇAIS",
     "party_id": "horizons",
     "role": "Économie · Vice-présidente et présidente de la Commission nationale d’investiture (CNI) · Économie et industrie",
-    "bio": "horizons — Équipe de campagne : Économie (p. 7)\nhorizons — État-major du parti : Vice-présidente et présidente de la Commission nationale d’investiture (CNI) (p. 9)\nhorizons — Secrétaires nationaux thématiques : Économie et industrie (p. 9)\nExtraction documentaire au 19/10/2026, non officielle ; à vérifier.",
-    "source_ids": [
-      "cilab-20261019-p7",
-      "cilab-20261019-p9"
-    ],
+    "bio": "horizons — Équipe de campagne — Économie\nhorizons — État-major du parti — Vice-présidente et présidente de la Commission nationale d’investiture (CNI)\nhorizons — Secrétaires nationaux thématiques — Économie et industrie\nFonctions recensées à l'automne 2026 ; vérification indépendante à compléter.",
+    "source_ids": [],
     "appointments": [
       {
         "organization": "horizons",
         "scope": "Équipe de campagne",
         "role": "Économie",
-        "page": 7,
         "date": "2026-10-19"
       },
       {
         "organization": "horizons",
         "scope": "État-major du parti",
         "role": "Vice-présidente et présidente de la Commission nationale d’investiture (CNI)",
-        "page": 9,
         "date": "2026-10-19"
       },
       {
         "organization": "horizons",
         "scope": "Secrétaires nationaux thématiques",
         "role": "Économie et industrie",
-        "page": 9,
         "date": "2026-10-19"
       }
     ],
@@ -323,31 +270,25 @@
     "name": "Henri ALFANDARI",
     "party_id": "horizons",
     "role": "Énergie · Centre-Val de Loire",
-    "bio": "horizons — Équipe de campagne : Énergie (p. 7)\nhorizons — État-major du parti : Centre-Val de Loire (p. 9)\nhorizons — Secrétaires nationaux thématiques : Énergie (p. 9)\nExtraction documentaire au 19/10/2026, non officielle ; à vérifier.",
-    "source_ids": [
-      "cilab-20261019-p7",
-      "cilab-20261019-p9"
-    ],
+    "bio": "horizons — Équipe de campagne — Énergie\nhorizons — État-major du parti — Centre-Val de Loire\nhorizons — Secrétaires nationaux thématiques — Énergie\nFonctions recensées à l'automne 2026 ; vérification indépendante à compléter.",
+    "source_ids": [],
     "appointments": [
       {
         "organization": "horizons",
         "scope": "Équipe de campagne",
         "role": "Énergie",
-        "page": 7,
         "date": "2026-10-19"
       },
       {
         "organization": "horizons",
         "scope": "État-major du parti",
         "role": "Centre-Val de Loire",
-        "page": 9,
         "date": "2026-10-19"
       },
       {
         "organization": "horizons",
         "scope": "Secrétaires nationaux thématiques",
         "role": "Énergie",
-        "page": 9,
         "date": "2026-10-19"
       }
     ],
@@ -358,31 +299,25 @@
     "name": "Anne-Cécile VIOLLAND",
     "party_id": "horizons",
     "role": "Environnement · Auvergne-Rhône-Alpes",
-    "bio": "horizons — Équipe de campagne : Environnement (p. 7)\nhorizons — État-major du parti : Auvergne-Rhône-Alpes (p. 9)\nhorizons — Secrétaires nationaux thématiques : Environnement (p. 9)\nExtraction documentaire au 19/10/2026, non officielle ; à vérifier.",
-    "source_ids": [
-      "cilab-20261019-p7",
-      "cilab-20261019-p9"
-    ],
+    "bio": "horizons — Équipe de campagne — Environnement\nhorizons — État-major du parti — Auvergne-Rhône-Alpes\nhorizons — Secrétaires nationaux thématiques — Environnement\nFonctions recensées à l'automne 2026 ; vérification indépendante à compléter.",
+    "source_ids": [],
     "appointments": [
       {
         "organization": "horizons",
         "scope": "Équipe de campagne",
         "role": "Environnement",
-        "page": 7,
         "date": "2026-10-19"
       },
       {
         "organization": "horizons",
         "scope": "État-major du parti",
         "role": "Auvergne-Rhône-Alpes",
-        "page": 9,
         "date": "2026-10-19"
       },
       {
         "organization": "horizons",
         "scope": "Secrétaires nationaux thématiques",
         "role": "Environnement",
-        "page": 9,
         "date": "2026-10-19"
       }
     ],
@@ -393,24 +328,19 @@
     "name": "Grégoire de LASTEYRIE",
     "party_id": "horizons",
     "role": "Transports · Transports et infrastructures",
-    "bio": "horizons — Équipe de campagne : Transports (p. 7)\nhorizons — Secrétaires nationaux thématiques : Transports et infrastructures (p. 9)\nExtraction documentaire au 19/10/2026, non officielle ; à vérifier.",
-    "source_ids": [
-      "cilab-20261019-p7",
-      "cilab-20261019-p9"
-    ],
+    "bio": "horizons — Équipe de campagne — Transports\nhorizons — Secrétaires nationaux thématiques — Transports et infrastructures\nFonctions recensées à l'automne 2026 ; vérification indépendante à compléter.",
+    "source_ids": [],
     "appointments": [
       {
         "organization": "horizons",
         "scope": "Équipe de campagne",
         "role": "Transports",
-        "page": 7,
         "date": "2026-10-19"
       },
       {
         "organization": "horizons",
         "scope": "Secrétaires nationaux thématiques",
         "role": "Transports et infrastructures",
-        "page": 9,
         "date": "2026-10-19"
       }
     ],
@@ -421,24 +351,19 @@
     "name": "Bérangère ABBA",
     "party_id": "horizons",
     "role": "Environnement · Secrétaire générale déléguée à l'animation territoriale du parti",
-    "bio": "horizons — Mention dans la cartographie : Environnement (p. 8)\nhorizons — État-major du parti : Secrétaire générale déléguée à l'animation territoriale du parti (p. 9)\nExtraction documentaire au 19/10/2026, non officielle ; à vérifier.",
-    "source_ids": [
-      "cilab-20261019-p8",
-      "cilab-20261019-p9"
-    ],
+    "bio": "horizons — Mention dans la cartographie — Environnement\nhorizons — État-major du parti — Secrétaire générale déléguée à l'animation territoriale du parti\nFonctions recensées à l'automne 2026 ; vérification indépendante à compléter.",
+    "source_ids": [],
     "appointments": [
       {
         "organization": "horizons",
         "scope": "Mention dans la cartographie",
         "role": "Environnement",
-        "page": 8,
         "date": "2026-10-19"
       },
       {
         "organization": "horizons",
         "scope": "État-major du parti",
         "role": "Secrétaire générale déléguée à l'animation territoriale du parti",
-        "page": 9,
         "date": "2026-10-19"
       }
     ],
@@ -449,16 +374,13 @@
     "name": "Jimmy BRUN",
     "party_id": "horizons",
     "role": "Transports",
-    "bio": "horizons — Mention dans la cartographie : Transports (p. 8)\nExtraction documentaire au 19/10/2026, non officielle ; à vérifier.",
-    "source_ids": [
-      "cilab-20261019-p8"
-    ],
+    "bio": "horizons — Mention dans la cartographie — Transports\nFonctions recensées à l'automne 2026 ; vérification indépendante à compléter.",
+    "source_ids": [],
     "appointments": [
       {
         "organization": "horizons",
         "scope": "Mention dans la cartographie",
         "role": "Transports",
-        "page": 8,
         "date": "2026-10-19"
       }
     ],
@@ -469,16 +391,13 @@
     "name": "Julien MICHEL",
     "party_id": "horizons",
     "role": "Transports",
-    "bio": "horizons — Mention dans la cartographie : Transports (p. 8)\nExtraction documentaire au 19/10/2026, non officielle ; à vérifier.",
-    "source_ids": [
-      "cilab-20261019-p8"
-    ],
+    "bio": "horizons — Mention dans la cartographie — Transports\nFonctions recensées à l'automne 2026 ; vérification indépendante à compléter.",
+    "source_ids": [],
     "appointments": [
       {
         "organization": "horizons",
         "scope": "Mention dans la cartographie",
         "role": "Transports",
-        "page": 8,
         "date": "2026-10-19"
       }
     ],
@@ -489,16 +408,13 @@
     "name": "Jean-Marc ZULESI",
     "party_id": "horizons",
     "role": "Transports",
-    "bio": "horizons — Mention dans la cartographie : Transports (p. 8)\nExtraction documentaire au 19/10/2026, non officielle ; à vérifier.",
-    "source_ids": [
-      "cilab-20261019-p8"
-    ],
+    "bio": "horizons — Mention dans la cartographie — Transports\nFonctions recensées à l'automne 2026 ; vérification indépendante à compléter.",
+    "source_ids": [],
     "appointments": [
       {
         "organization": "horizons",
         "scope": "Mention dans la cartographie",
         "role": "Transports",
-        "page": 8,
         "date": "2026-10-19"
       }
     ],
@@ -509,16 +425,13 @@
     "name": "Romain LAZERME",
     "party_id": "horizons",
     "role": "Transports",
-    "bio": "horizons — Mention dans la cartographie : Transports (p. 8)\nExtraction documentaire au 19/10/2026, non officielle ; à vérifier.",
-    "source_ids": [
-      "cilab-20261019-p8"
-    ],
+    "bio": "horizons — Mention dans la cartographie — Transports\nFonctions recensées à l'automne 2026 ; vérification indépendante à compléter.",
+    "source_ids": [],
     "appointments": [
       {
         "organization": "horizons",
         "scope": "Mention dans la cartographie",
         "role": "Transports",
-        "page": 8,
         "date": "2026-10-19"
       }
     ],
@@ -529,16 +442,13 @@
     "name": "Vivien CHBICHEB",
     "party_id": "horizons",
     "role": "Transports",
-    "bio": "horizons — Mention dans la cartographie : Transports (p. 8)\nExtraction documentaire au 19/10/2026, non officielle ; à vérifier.",
-    "source_ids": [
-      "cilab-20261019-p8"
-    ],
+    "bio": "horizons — Mention dans la cartographie — Transports\nFonctions recensées à l'automne 2026 ; vérification indépendante à compléter.",
+    "source_ids": [],
     "appointments": [
       {
         "organization": "horizons",
         "scope": "Mention dans la cartographie",
         "role": "Transports",
-        "page": 8,
         "date": "2026-10-19"
       }
     ],
@@ -549,16 +459,13 @@
     "name": "Lionel MONTILLAUD",
     "party_id": "horizons",
     "role": "Président de la commission « Transition écologique »",
-    "bio": "horizons — État-major du parti : Président de la commission « Transition écologique » (p. 9)\nExtraction documentaire au 19/10/2026, non officielle ; à vérifier.",
-    "source_ids": [
-      "cilab-20261019-p9"
-    ],
+    "bio": "horizons — État-major du parti — Président de la commission « Transition écologique »\nFonctions recensées à l'automne 2026 ; vérification indépendante à compléter.",
+    "source_ids": [],
     "appointments": [
       {
         "organization": "horizons",
         "scope": "État-major du parti",
         "role": "Président de la commission « Transition écologique »",
-        "page": 9,
         "date": "2026-10-19"
       }
     ],
@@ -569,16 +476,13 @@
     "name": "Fatima EL OUASDI",
     "party_id": "horizons",
     "role": "Numérique et innovation",
-    "bio": "horizons — Secrétaires nationaux thématiques : Numérique et innovation (p. 9)\nExtraction documentaire au 19/10/2026, non officielle ; à vérifier.",
-    "source_ids": [
-      "cilab-20261019-p9"
-    ],
+    "bio": "horizons — Secrétaires nationaux thématiques — Numérique et innovation\nFonctions recensées à l'automne 2026 ; vérification indépendante à compléter.",
+    "source_ids": [],
     "appointments": [
       {
         "organization": "horizons",
         "scope": "Secrétaires nationaux thématiques",
         "role": "Numérique et innovation",
-        "page": 9,
         "date": "2026-10-19"
       }
     ],
@@ -589,24 +493,19 @@
     "name": "Stéphane PIEDNOIR",
     "party_id": "lr",
     "role": "Énergie",
-    "bio": "lr — Équipe de campagne : Énergie (p. 10)\nlr — Secrétaires nationaux thématiques : Énergie (p. 11)\nExtraction documentaire au 19/10/2026, non officielle ; à vérifier.",
-    "source_ids": [
-      "cilab-20261019-p10",
-      "cilab-20261019-p11"
-    ],
+    "bio": "lr — Équipe de campagne — Énergie\nlr — Secrétaires nationaux thématiques — Énergie\nFonctions recensées à l'automne 2026 ; vérification indépendante à compléter.",
+    "source_ids": [],
     "appointments": [
       {
         "organization": "lr",
         "scope": "Équipe de campagne",
         "role": "Énergie",
-        "page": 10,
         "date": "2026-10-19"
       },
       {
         "organization": "lr",
         "scope": "Secrétaires nationaux thématiques",
         "role": "Énergie",
-        "page": 11,
         "date": "2026-10-19"
       }
     ],
@@ -617,38 +516,31 @@
     "name": "Antoine VERMOREL-MARQUES",
     "party_id": "lr",
     "role": "Environnement",
-    "bio": "lr — Équipe de campagne : Environnement (p. 10)\nlr — Équipe de campagne : Fonction à préciser (p. 10)\nlr — État-major du parti : Fonction à préciser (p. 11)\nlr — Secrétaires nationaux thématiques : Environnement (p. 11)\nExtraction documentaire au 19/10/2026, non officielle ; à vérifier.",
-    "source_ids": [
-      "cilab-20261019-p10",
-      "cilab-20261019-p11"
-    ],
+    "bio": "lr — Équipe de campagne — Environnement\nlr — Équipe de campagne — Fonction à préciser\nlr — État-major du parti — Fonction à préciser\nlr — Secrétaires nationaux thématiques — Environnement\nFonctions recensées à l'automne 2026 ; vérification indépendante à compléter.",
+    "source_ids": [],
     "appointments": [
       {
         "organization": "lr",
         "scope": "Équipe de campagne",
         "role": "Environnement",
-        "page": 10,
         "date": "2026-10-19"
       },
       {
         "organization": "lr",
         "scope": "Équipe de campagne",
         "role": "Fonction à préciser",
-        "page": 10,
         "date": "2026-10-19"
       },
       {
         "organization": "lr",
         "scope": "État-major du parti",
         "role": "Fonction à préciser",
-        "page": 11,
         "date": "2026-10-19"
       },
       {
         "organization": "lr",
         "scope": "Secrétaires nationaux thématiques",
         "role": "Environnement",
-        "page": 11,
         "date": "2026-10-19"
       }
     ],
@@ -659,23 +551,19 @@
     "name": "Laetitia PUYFAUCHER",
     "party_id": "lr",
     "role": "Énergie · Écologie",
-    "bio": "lr — Équipe de campagne : Énergie (p. 10)\nlr — Équipe de campagne : Écologie (p. 10)\nExtraction documentaire au 19/10/2026, non officielle ; à vérifier.",
-    "source_ids": [
-      "cilab-20261019-p10"
-    ],
+    "bio": "lr — Équipe de campagne — Énergie\nlr — Équipe de campagne — Écologie\nFonctions recensées à l'automne 2026 ; vérification indépendante à compléter.",
+    "source_ids": [],
     "appointments": [
       {
         "organization": "lr",
         "scope": "Équipe de campagne",
         "role": "Énergie",
-        "page": 10,
         "date": "2026-10-19"
       },
       {
         "organization": "lr",
         "scope": "Équipe de campagne",
         "role": "Écologie",
-        "page": 10,
         "date": "2026-10-19"
       }
     ],
@@ -686,24 +574,19 @@
     "name": "André MERLIN",
     "party_id": "lr",
     "role": "Énergie",
-    "bio": "lr — Équipe de campagne : Énergie (p. 10)\nlr — Secrétaires nationaux thématiques : Énergie (p. 11)\nExtraction documentaire au 19/10/2026, non officielle ; à vérifier.",
-    "source_ids": [
-      "cilab-20261019-p10",
-      "cilab-20261019-p11"
-    ],
+    "bio": "lr — Équipe de campagne — Énergie\nlr — Secrétaires nationaux thématiques — Énergie\nFonctions recensées à l'automne 2026 ; vérification indépendante à compléter.",
+    "source_ids": [],
     "appointments": [
       {
         "organization": "lr",
         "scope": "Équipe de campagne",
         "role": "Énergie",
-        "page": 10,
         "date": "2026-10-19"
       },
       {
         "organization": "lr",
         "scope": "Secrétaires nationaux thématiques",
         "role": "Énergie",
-        "page": 11,
         "date": "2026-10-19"
       }
     ],
@@ -714,16 +597,13 @@
     "name": "François HENIMANN",
     "party_id": "lr",
     "role": "Énergie",
-    "bio": "lr — Équipe de campagne : Énergie (p. 10)\nExtraction documentaire au 19/10/2026, non officielle ; à vérifier.",
-    "source_ids": [
-      "cilab-20261019-p10"
-    ],
+    "bio": "lr — Équipe de campagne — Énergie\nFonctions recensées à l'automne 2026 ; vérification indépendante à compléter.",
+    "source_ids": [],
     "appointments": [
       {
         "organization": "lr",
         "scope": "Équipe de campagne",
         "role": "Énergie",
-        "page": 10,
         "date": "2026-10-19"
       }
     ],
@@ -734,24 +614,19 @@
     "name": "Philippe CHARLEZ",
     "party_id": "lr",
     "role": "Énergie · Énergie-climat (hors électricité)",
-    "bio": "lr — Équipe de campagne : Énergie (p. 10)\nlr — Secrétaires nationaux thématiques : Énergie-climat (hors électricité) (p. 11)\nExtraction documentaire au 19/10/2026, non officielle ; à vérifier.",
-    "source_ids": [
-      "cilab-20261019-p10",
-      "cilab-20261019-p11"
-    ],
+    "bio": "lr — Équipe de campagne — Énergie\nlr — Secrétaires nationaux thématiques — Énergie-climat (hors électricité)\nFonctions recensées à l'automne 2026 ; vérification indépendante à compléter.",
+    "source_ids": [],
     "appointments": [
       {
         "organization": "lr",
         "scope": "Équipe de campagne",
         "role": "Énergie",
-        "page": 10,
         "date": "2026-10-19"
       },
       {
         "organization": "lr",
         "scope": "Secrétaires nationaux thématiques",
         "role": "Énergie-climat (hors électricité)",
-        "page": 11,
         "date": "2026-10-19"
       }
     ],
@@ -762,16 +637,13 @@
     "name": "Bruno TRIQUENAUX",
     "party_id": "lr",
     "role": "Écologie",
-    "bio": "lr — Équipe de campagne : Écologie (p. 10)\nExtraction documentaire au 19/10/2026, non officielle ; à vérifier.",
-    "source_ids": [
-      "cilab-20261019-p10"
-    ],
+    "bio": "lr — Équipe de campagne — Écologie\nFonctions recensées à l'automne 2026 ; vérification indépendante à compléter.",
+    "source_ids": [],
     "appointments": [
       {
         "organization": "lr",
         "scope": "Équipe de campagne",
         "role": "Écologie",
-        "page": 10,
         "date": "2026-10-19"
       }
     ],
@@ -782,16 +654,13 @@
     "name": "Sébastien RICARD",
     "party_id": "lr",
     "role": "Écologie",
-    "bio": "lr — Équipe de campagne : Écologie (p. 10)\nExtraction documentaire au 19/10/2026, non officielle ; à vérifier.",
-    "source_ids": [
-      "cilab-20261019-p10"
-    ],
+    "bio": "lr — Équipe de campagne — Écologie\nFonctions recensées à l'automne 2026 ; vérification indépendante à compléter.",
+    "source_ids": [],
     "appointments": [
       {
         "organization": "lr",
         "scope": "Équipe de campagne",
         "role": "Écologie",
-        "page": 10,
         "date": "2026-10-19"
       }
     ],
@@ -802,16 +671,13 @@
     "name": "Vincent PAUL-PETIT",
     "party_id": "lr",
     "role": "Écologie",
-    "bio": "lr — Équipe de campagne : Écologie (p. 10)\nExtraction documentaire au 19/10/2026, non officielle ; à vérifier.",
-    "source_ids": [
-      "cilab-20261019-p10"
-    ],
+    "bio": "lr — Équipe de campagne — Écologie\nFonctions recensées à l'automne 2026 ; vérification indépendante à compléter.",
+    "source_ids": [],
     "appointments": [
       {
         "organization": "lr",
         "scope": "Équipe de campagne",
         "role": "Écologie",
-        "page": 10,
         "date": "2026-10-19"
       }
     ],
@@ -822,16 +688,13 @@
     "name": "Virginie DUBY-MULLER",
     "party_id": "lr",
     "role": "Responsables du numérique",
-    "bio": "lr — État-major du parti : Responsables du numérique (p. 11)\nExtraction documentaire au 19/10/2026, non officielle ; à vérifier.",
-    "source_ids": [
-      "cilab-20261019-p11"
-    ],
+    "bio": "lr — État-major du parti — Responsables du numérique\nFonctions recensées à l'automne 2026 ; vérification indépendante à compléter.",
+    "source_ids": [],
     "appointments": [
       {
         "organization": "lr",
         "scope": "État-major du parti",
         "role": "Responsables du numérique",
-        "page": 11,
         "date": "2026-10-19"
       }
     ],
@@ -842,16 +705,13 @@
     "name": "Constance NEBBULA",
     "party_id": "lr",
     "role": "Responsables du numérique",
-    "bio": "lr — État-major du parti : Responsables du numérique (p. 11)\nExtraction documentaire au 19/10/2026, non officielle ; à vérifier.",
-    "source_ids": [
-      "cilab-20261019-p11"
-    ],
+    "bio": "lr — État-major du parti — Responsables du numérique\nFonctions recensées à l'automne 2026 ; vérification indépendante à compléter.",
+    "source_ids": [],
     "appointments": [
       {
         "organization": "lr",
         "scope": "État-major du parti",
         "role": "Responsables du numérique",
-        "page": 11,
         "date": "2026-10-19"
       }
     ],
@@ -862,16 +722,13 @@
     "name": "Cédric NOUVELOT",
     "party_id": "lr",
     "role": "Industrie",
-    "bio": "lr — Secrétaires nationaux thématiques : Industrie (p. 11)\nExtraction documentaire au 19/10/2026, non officielle ; à vérifier.",
-    "source_ids": [
-      "cilab-20261019-p11"
-    ],
+    "bio": "lr — Secrétaires nationaux thématiques — Industrie\nFonctions recensées à l'automne 2026 ; vérification indépendante à compléter.",
+    "source_ids": [],
     "appointments": [
       {
         "organization": "lr",
         "scope": "Secrétaires nationaux thématiques",
         "role": "Industrie",
-        "page": 11,
         "date": "2026-10-19"
       }
     ],
@@ -882,16 +739,13 @@
     "name": "Julien DIVE",
     "party_id": "lr",
     "role": "Industrie automobile",
-    "bio": "lr — Secrétaires nationaux thématiques : Industrie automobile (p. 11)\nExtraction documentaire au 19/10/2026, non officielle ; à vérifier.",
-    "source_ids": [
-      "cilab-20261019-p11"
-    ],
+    "bio": "lr — Secrétaires nationaux thématiques — Industrie automobile\nFonctions recensées à l'automne 2026 ; vérification indépendante à compléter.",
+    "source_ids": [],
     "appointments": [
       {
         "organization": "lr",
         "scope": "Secrétaires nationaux thématiques",
         "role": "Industrie automobile",
-        "page": 11,
         "date": "2026-10-19"
       }
     ],
@@ -902,30 +756,25 @@
     "name": "Ambroise de RANCOURT",
     "party_id": "rn",
     "role": "Coordinateur du programme et des groupes de travail · Énergie · Agriculture",
-    "bio": "rn — Équipe de campagne : Coordinateur du programme et des groupes de travail (p. 12)\nrn — Équipe de campagne : Énergie (p. 12)\nrn — Équipe de campagne : Agriculture (p. 12)\nExtraction documentaire au 19/10/2026, non officielle ; à vérifier.",
-    "source_ids": [
-      "cilab-20261019-p12"
-    ],
+    "bio": "rn — Équipe de campagne — Coordinateur du programme et des groupes de travail\nrn — Équipe de campagne — Énergie\nrn — Équipe de campagne — Agriculture\nFonctions recensées à l'automne 2026 ; vérification indépendante à compléter.",
+    "source_ids": [],
     "appointments": [
       {
         "organization": "rn",
         "scope": "Équipe de campagne",
         "role": "Coordinateur du programme et des groupes de travail",
-        "page": 12,
         "date": "2026-10-19"
       },
       {
         "organization": "rn",
         "scope": "Équipe de campagne",
         "role": "Énergie",
-        "page": 12,
         "date": "2026-10-19"
       },
       {
         "organization": "rn",
         "scope": "Équipe de campagne",
         "role": "Agriculture",
-        "page": 12,
         "date": "2026-10-19"
       }
     ],
@@ -936,9 +785,8 @@
     "name": "Jean-Philippe TANGUY",
     "party_id": "rn",
     "role": "Responsable du pôle économie et finances · Énergie",
-    "bio": "rn — Équipe de campagne : Responsable du pôle économie et finances (p. 12)\nrn — Équipe de campagne : Énergie (p. 12)\nExtraction documentaire au 19/10/2026, non officielle ; à vérifier.",
+    "bio": "rn — Équipe de campagne — Responsable du pôle économie et finances\nrn — Équipe de campagne — Énergie\nFonctions recensées à l'automne 2026 ; vérification indépendante à compléter.",
     "source_ids": [
-      "cilab-20261019-p12",
       "cb-b1ae26ec-4377-4a18-9cb4-1ddcadf00e6b"
     ],
     "appointments": [
@@ -946,14 +794,12 @@
         "organization": "rn",
         "scope": "Équipe de campagne",
         "role": "Responsable du pôle économie et finances",
-        "page": 12,
         "date": "2026-10-19"
       },
       {
         "organization": "rn",
         "scope": "Équipe de campagne",
         "role": "Énergie",
-        "page": 12,
         "date": "2026-10-19"
       }
     ],
@@ -964,9 +810,8 @@
     "name": "Maxime AMBLARD",
     "party_id": "rn",
     "role": "Énergie",
-    "bio": "rn — Équipe de campagne : Énergie (p. 12)\nExtraction documentaire au 19/10/2026, non officielle ; à vérifier.",
+    "bio": "rn — Équipe de campagne — Énergie\nFonctions recensées à l'automne 2026 ; vérification indépendante à compléter.",
     "source_ids": [
-      "cilab-20261019-p12",
       "cb-e6b230fa-cb87-40af-aba2-9ad2fddb1649"
     ],
     "appointments": [
@@ -974,7 +819,6 @@
         "organization": "rn",
         "scope": "Équipe de campagne",
         "role": "Énergie",
-        "page": 12,
         "date": "2026-10-19"
       }
     ],
@@ -985,23 +829,19 @@
     "name": "Matthias RENAULT",
     "party_id": "rn",
     "role": "Travail · Transports (sous réserve)",
-    "bio": "rn — Équipe de campagne : Travail (p. 12)\nrn — Équipe de campagne : Transports (sous réserve) (p. 12)\nExtraction documentaire au 19/10/2026, non officielle ; à vérifier.",
-    "source_ids": [
-      "cilab-20261019-p12"
-    ],
+    "bio": "rn — Équipe de campagne — Travail\nrn — Équipe de campagne — Transports (sous réserve)\nFonctions recensées à l'automne 2026 ; vérification indépendante à compléter.",
+    "source_ids": [],
     "appointments": [
       {
         "organization": "rn",
         "scope": "Équipe de campagne",
         "role": "Travail",
-        "page": 12,
         "date": "2026-10-19"
       },
       {
         "organization": "rn",
         "scope": "Équipe de campagne",
         "role": "Transports (sous réserve)",
-        "page": 12,
         "date": "2026-10-19"
       }
     ],
@@ -1012,16 +852,13 @@
     "name": "Pierre MEURIN",
     "party_id": "rn",
     "role": "Transports (sous réserve)",
-    "bio": "rn — Équipe de campagne : Transports (sous réserve) (p. 12)\nExtraction documentaire au 19/10/2026, non officielle ; à vérifier.",
-    "source_ids": [
-      "cilab-20261019-p12"
-    ],
+    "bio": "rn — Équipe de campagne — Transports (sous réserve)\nFonctions recensées à l'automne 2026 ; vérification indépendante à compléter.",
+    "source_ids": [],
     "appointments": [
       {
         "organization": "rn",
         "scope": "Équipe de campagne",
         "role": "Transports (sous réserve)",
-        "page": 12,
         "date": "2026-10-19"
       }
     ],
@@ -1032,24 +869,19 @@
     "name": "Mathilde ANDROUËT",
     "party_id": "rn",
     "role": "Transports (sous réserve) · Évènementiel",
-    "bio": "rn — Équipe de campagne : Transports (sous réserve) (p. 12)\nrn — État-major du parti : Évènementiel (p. 13)\nExtraction documentaire au 19/10/2026, non officielle ; à vérifier.",
-    "source_ids": [
-      "cilab-20261019-p12",
-      "cilab-20261019-p13"
-    ],
+    "bio": "rn — Équipe de campagne — Transports (sous réserve)\nrn — État-major du parti — Évènementiel\nFonctions recensées à l'automne 2026 ; vérification indépendante à compléter.",
+    "source_ids": [],
     "appointments": [
       {
         "organization": "rn",
         "scope": "Équipe de campagne",
         "role": "Transports (sous réserve)",
-        "page": 12,
         "date": "2026-10-19"
       },
       {
         "organization": "rn",
         "scope": "État-major du parti",
         "role": "Évènementiel",
-        "page": 13,
         "date": "2026-10-19"
       }
     ],
@@ -1060,31 +892,25 @@
     "name": "Alexandre LOUBET",
     "party_id": "rn",
     "role": "Industrie · Énergie · Conseiller spécial",
-    "bio": "rn — Équipe de campagne : Industrie (p. 12)\nrn — Équipe de campagne : Énergie (p. 12)\nrn — État-major du parti : Conseiller spécial (p. 13)\nExtraction documentaire au 19/10/2026, non officielle ; à vérifier.",
-    "source_ids": [
-      "cilab-20261019-p12",
-      "cilab-20261019-p13"
-    ],
+    "bio": "rn — Équipe de campagne — Industrie\nrn — Équipe de campagne — Énergie\nrn — État-major du parti — Conseiller spécial\nFonctions recensées à l'automne 2026 ; vérification indépendante à compléter.",
+    "source_ids": [],
     "appointments": [
       {
         "organization": "rn",
         "scope": "Équipe de campagne",
         "role": "Industrie",
-        "page": 12,
         "date": "2026-10-19"
       },
       {
         "organization": "rn",
         "scope": "Équipe de campagne",
         "role": "Énergie",
-        "page": 12,
         "date": "2026-10-19"
       },
       {
         "organization": "rn",
         "scope": "État-major du parti",
         "role": "Conseiller spécial",
-        "page": 13,
         "date": "2026-10-19"
       }
     ],
@@ -1095,16 +921,13 @@
     "name": "Samuel LAFONT",
     "party_id": "reconquete",
     "role": "Directeur de la communication, de la stratégie numérique et de la levée de fonds",
-    "bio": "reconquete — État-major du parti : Directeur de la communication, de la stratégie numérique et de la levée de fonds (p. 14)\nExtraction documentaire au 19/10/2026, non officielle ; à vérifier.",
-    "source_ids": [
-      "cilab-20261019-p14"
-    ],
+    "bio": "reconquete — État-major du parti — Directeur de la communication, de la stratégie numérique et de la levée de fonds\nFonctions recensées à l'automne 2026 ; vérification indépendante à compléter.",
+    "source_ids": [],
     "appointments": [
       {
         "organization": "reconquete",
         "scope": "État-major du parti",
         "role": "Directeur de la communication, de la stratégie numérique et de la levée de fonds",
-        "page": 14,
         "date": "2026-10-19"
       }
     ],
@@ -1115,38 +938,31 @@
     "name": "Alma DUFOUR",
     "party_id": "lfi",
     "role": "Industrie · Énergie · Responsable du volet industrie du programme · Coordinateurs de l’espace « Communication »",
-    "bio": "lfi — Équipe de campagne : Industrie (p. 15)\nlfi — Équipe de campagne : Énergie (p. 15)\nlfi — État-major du parti : Responsable du volet industrie du programme (p. 15)\nlfi — Mention dans la cartographie : Coordinateurs de l’espace « Communication » (p. 16)\nExtraction documentaire au 19/10/2026, non officielle ; à vérifier.",
-    "source_ids": [
-      "cilab-20261019-p15",
-      "cilab-20261019-p16"
-    ],
+    "bio": "lfi — Équipe de campagne — Industrie\nlfi — Équipe de campagne — Énergie\nlfi — État-major du parti — Responsable du volet industrie du programme\nlfi — Mention dans la cartographie — Coordinateurs de l’espace « Communication »\nFonctions recensées à l'automne 2026 ; vérification indépendante à compléter.",
+    "source_ids": [],
     "appointments": [
       {
         "organization": "lfi",
         "scope": "Équipe de campagne",
         "role": "Industrie",
-        "page": 15,
         "date": "2026-10-19"
       },
       {
         "organization": "lfi",
         "scope": "Équipe de campagne",
         "role": "Énergie",
-        "page": 15,
         "date": "2026-10-19"
       },
       {
         "organization": "lfi",
         "scope": "État-major du parti",
         "role": "Responsable du volet industrie du programme",
-        "page": 15,
         "date": "2026-10-19"
       },
       {
         "organization": "lfi",
         "scope": "Mention dans la cartographie",
         "role": "Coordinateurs de l’espace « Communication »",
-        "page": 16,
         "date": "2026-10-19"
       }
     ],
@@ -1157,23 +973,19 @@
     "name": "Claire LEJEUNE",
     "party_id": "lfi",
     "role": "Environnement · Responsable du département de planification écologique de l’Institut La Boétie",
-    "bio": "lfi — Équipe de campagne : Environnement (p. 15)\nlfi — État-major du parti : Responsable du département de planification écologique de l’Institut La Boétie (p. 15)\nExtraction documentaire au 19/10/2026, non officielle ; à vérifier.",
-    "source_ids": [
-      "cilab-20261019-p15"
-    ],
+    "bio": "lfi — Équipe de campagne — Environnement\nlfi — État-major du parti — Responsable du département de planification écologique de l’Institut La Boétie\nFonctions recensées à l'automne 2026 ; vérification indépendante à compléter.",
+    "source_ids": [],
     "appointments": [
       {
         "organization": "lfi",
         "scope": "Équipe de campagne",
         "role": "Environnement",
-        "page": 15,
         "date": "2026-10-19"
       },
       {
         "organization": "lfi",
         "scope": "État-major du parti",
         "role": "Responsable du département de planification écologique de l’Institut La Boétie",
-        "page": 15,
         "date": "2026-10-19"
       }
     ],
@@ -1184,16 +996,13 @@
     "name": "Angélique HUGUIN",
     "party_id": "lfi",
     "role": "Énergie",
-    "bio": "lfi — Équipe de campagne : Énergie (p. 15)\nExtraction documentaire au 19/10/2026, non officielle ; à vérifier.",
-    "source_ids": [
-      "cilab-20261019-p15"
-    ],
+    "bio": "lfi — Équipe de campagne — Énergie\nFonctions recensées à l'automne 2026 ; vérification indépendante à compléter.",
+    "source_ids": [],
     "appointments": [
       {
         "organization": "lfi",
         "scope": "Équipe de campagne",
         "role": "Énergie",
-        "page": 15,
         "date": "2026-10-19"
       }
     ],
@@ -1204,16 +1013,13 @@
     "name": "Jean-Marie BROM",
     "party_id": "lfi",
     "role": "Énergie",
-    "bio": "lfi — Équipe de campagne : Énergie (p. 15)\nExtraction documentaire au 19/10/2026, non officielle ; à vérifier.",
-    "source_ids": [
-      "cilab-20261019-p15"
-    ],
+    "bio": "lfi — Équipe de campagne — Énergie\nFonctions recensées à l'automne 2026 ; vérification indépendante à compléter.",
+    "source_ids": [],
     "appointments": [
       {
         "organization": "lfi",
         "scope": "Équipe de campagne",
         "role": "Énergie",
-        "page": 15,
         "date": "2026-10-19"
       }
     ],
@@ -1224,16 +1030,13 @@
     "name": "Thibault LAUNAY",
     "party_id": "lfi",
     "role": "Mobilité",
-    "bio": "lfi — Équipe de campagne : Mobilité (p. 15)\nExtraction documentaire au 19/10/2026, non officielle ; à vérifier.",
-    "source_ids": [
-      "cilab-20261019-p15"
-    ],
+    "bio": "lfi — Équipe de campagne — Mobilité\nFonctions recensées à l'automne 2026 ; vérification indépendante à compléter.",
+    "source_ids": [],
     "appointments": [
       {
         "organization": "lfi",
         "scope": "Équipe de campagne",
         "role": "Mobilité",
-        "page": 15,
         "date": "2026-10-19"
       }
     ],
@@ -1244,16 +1047,13 @@
     "name": "Valérie FRANÇOIS",
     "party_id": "lfi",
     "role": "Mobilité",
-    "bio": "lfi — Équipe de campagne : Mobilité (p. 15)\nExtraction documentaire au 19/10/2026, non officielle ; à vérifier.",
-    "source_ids": [
-      "cilab-20261019-p15"
-    ],
+    "bio": "lfi — Équipe de campagne — Mobilité\nFonctions recensées à l'automne 2026 ; vérification indépendante à compléter.",
+    "source_ids": [],
     "appointments": [
       {
         "organization": "lfi",
         "scope": "Équipe de campagne",
         "role": "Mobilité",
-        "page": 15,
         "date": "2026-10-19"
       }
     ],
@@ -1264,16 +1064,13 @@
     "name": "Maxime LAISNEY",
     "party_id": "lfi",
     "role": "Énergie",
-    "bio": "lfi — Équipe de campagne : Énergie (p. 15)\nExtraction documentaire au 19/10/2026, non officielle ; à vérifier.",
-    "source_ids": [
-      "cilab-20261019-p15"
-    ],
+    "bio": "lfi — Équipe de campagne — Énergie\nFonctions recensées à l'automne 2026 ; vérification indépendante à compléter.",
+    "source_ids": [],
     "appointments": [
       {
         "organization": "lfi",
         "scope": "Équipe de campagne",
         "role": "Énergie",
-        "page": 15,
         "date": "2026-10-19"
       }
     ],
@@ -1284,31 +1081,25 @@
     "name": "Bérenger CERNON",
     "party_id": "lfi",
     "role": "Mobilité · Coordinateurs de l’espace « Réseaux de luttes » · Animateurs du réseau des syndicalistes insoumis",
-    "bio": "lfi — Équipe de campagne : Mobilité (p. 15)\nlfi — Mention dans la cartographie : Coordinateurs de l’espace « Réseaux de luttes » (p. 16)\nlfi — Mention dans la cartographie : Animateurs du réseau des syndicalistes insoumis (p. 16)\nExtraction documentaire au 19/10/2026, non officielle ; à vérifier.",
-    "source_ids": [
-      "cilab-20261019-p15",
-      "cilab-20261019-p16"
-    ],
+    "bio": "lfi — Équipe de campagne — Mobilité\nlfi — Mention dans la cartographie — Coordinateurs de l’espace « Réseaux de luttes »\nlfi — Mention dans la cartographie — Animateurs du réseau des syndicalistes insoumis\nFonctions recensées à l'automne 2026 ; vérification indépendante à compléter.",
+    "source_ids": [],
     "appointments": [
       {
         "organization": "lfi",
         "scope": "Équipe de campagne",
         "role": "Mobilité",
-        "page": 15,
         "date": "2026-10-19"
       },
       {
         "organization": "lfi",
         "scope": "Mention dans la cartographie",
         "role": "Coordinateurs de l’espace « Réseaux de luttes »",
-        "page": 16,
         "date": "2026-10-19"
       },
       {
         "organization": "lfi",
         "scope": "Mention dans la cartographie",
         "role": "Animateurs du réseau des syndicalistes insoumis",
-        "page": 16,
         "date": "2026-10-19"
       }
     ],
@@ -1319,16 +1110,13 @@
     "name": "Arash SAEIDI",
     "party_id": "lfi",
     "role": "Mobilité",
-    "bio": "lfi — Équipe de campagne : Mobilité (p. 15)\nExtraction documentaire au 19/10/2026, non officielle ; à vérifier.",
-    "source_ids": [
-      "cilab-20261019-p15"
-    ],
+    "bio": "lfi — Équipe de campagne — Mobilité\nFonctions recensées à l'automne 2026 ; vérification indépendante à compléter.",
+    "source_ids": [],
     "appointments": [
       {
         "organization": "lfi",
         "scope": "Équipe de campagne",
         "role": "Mobilité",
-        "page": 15,
         "date": "2026-10-19"
       }
     ],
@@ -1339,16 +1127,13 @@
     "name": "Sylvain CARRIERE",
     "party_id": "lfi",
     "role": "Mobilité",
-    "bio": "lfi — Équipe de campagne : Mobilité (p. 15)\nExtraction documentaire au 19/10/2026, non officielle ; à vérifier.",
-    "source_ids": [
-      "cilab-20261019-p15"
-    ],
+    "bio": "lfi — Équipe de campagne — Mobilité\nFonctions recensées à l'automne 2026 ; vérification indépendante à compléter.",
+    "source_ids": [],
     "appointments": [
       {
         "organization": "lfi",
         "scope": "Équipe de campagne",
         "role": "Mobilité",
-        "page": 15,
         "date": "2026-10-19"
       }
     ],
@@ -1359,16 +1144,13 @@
     "name": "Martine BILLARD",
     "party_id": "lfi",
     "role": "Animateurs du réseau des luttes écologiques",
-    "bio": "lfi — Mention dans la cartographie : Animateurs du réseau des luttes écologiques (p. 16)\nExtraction documentaire au 19/10/2026, non officielle ; à vérifier.",
-    "source_ids": [
-      "cilab-20261019-p16"
-    ],
+    "bio": "lfi — Mention dans la cartographie — Animateurs du réseau des luttes écologiques\nFonctions recensées à l'automne 2026 ; vérification indépendante à compléter.",
+    "source_ids": [],
     "appointments": [
       {
         "organization": "lfi",
         "scope": "Mention dans la cartographie",
         "role": "Animateurs du réseau des luttes écologiques",
-        "page": 16,
         "date": "2026-10-19"
       }
     ],
@@ -1379,16 +1161,13 @@
     "name": "Brice ALLEMANDOU",
     "party_id": "lfi",
     "role": "Animateurs du réseau des luttes écologiques",
-    "bio": "lfi — Mention dans la cartographie : Animateurs du réseau des luttes écologiques (p. 16)\nExtraction documentaire au 19/10/2026, non officielle ; à vérifier.",
-    "source_ids": [
-      "cilab-20261019-p16"
-    ],
+    "bio": "lfi — Mention dans la cartographie — Animateurs du réseau des luttes écologiques\nFonctions recensées à l'automne 2026 ; vérification indépendante à compléter.",
+    "source_ids": [],
     "appointments": [
       {
         "organization": "lfi",
         "scope": "Mention dans la cartographie",
         "role": "Animateurs du réseau des luttes écologiques",
-        "page": 16,
         "date": "2026-10-19"
       }
     ],
@@ -1399,31 +1178,25 @@
     "name": "Fabien GAY",
     "party_id": "pcf",
     "role": "Directeur de L’Humanité · Industrie",
-    "bio": "pcf — Équipe de campagne : Fonction à préciser (p. 17)\npcf — État-major du parti : Directeur de L’Humanité (p. 17)\npcf — Autres experts associés : Industrie (p. 18)\nExtraction documentaire au 19/10/2026, non officielle ; à vérifier.",
-    "source_ids": [
-      "cilab-20261019-p17",
-      "cilab-20261019-p18"
-    ],
+    "bio": "pcf — Équipe de campagne — Fonction à préciser\npcf — État-major du parti — Directeur de L’Humanité\npcf — Autres experts associés — Industrie\nFonctions recensées à l'automne 2026 ; vérification indépendante à compléter.",
+    "source_ids": [],
     "appointments": [
       {
         "organization": "pcf",
         "scope": "Équipe de campagne",
         "role": "Fonction à préciser",
-        "page": 17,
         "date": "2026-10-19"
       },
       {
         "organization": "pcf",
         "scope": "État-major du parti",
         "role": "Directeur de L’Humanité",
-        "page": 17,
         "date": "2026-10-19"
       },
       {
         "organization": "pcf",
         "scope": "Autres experts associés",
         "role": "Industrie",
-        "page": 18,
         "date": "2026-10-19"
       }
     ],
@@ -1434,16 +1207,13 @@
     "name": "Amar BELLAL",
     "party_id": "pcf",
     "role": "Écologie",
-    "bio": "pcf — Secrétaires nationaux thématiques : Écologie (p. 17)\nExtraction documentaire au 19/10/2026, non officielle ; à vérifier.",
-    "source_ids": [
-      "cilab-20261019-p17"
-    ],
+    "bio": "pcf — Secrétaires nationaux thématiques — Écologie\nFonctions recensées à l'automne 2026 ; vérification indépendante à compléter.",
+    "source_ids": [],
     "appointments": [
       {
         "organization": "pcf",
         "scope": "Secrétaires nationaux thématiques",
         "role": "Écologie",
-        "page": 17,
         "date": "2026-10-19"
       }
     ],
@@ -1454,16 +1224,13 @@
     "name": "Valérie GONCALVES",
     "party_id": "pcf",
     "role": "Énergie",
-    "bio": "pcf — Autres experts associés : Énergie (p. 18)\nExtraction documentaire au 19/10/2026, non officielle ; à vérifier.",
-    "source_ids": [
-      "cilab-20261019-p18"
-    ],
+    "bio": "pcf — Autres experts associés — Énergie\nFonctions recensées à l'automne 2026 ; vérification indépendante à compléter.",
+    "source_ids": [],
     "appointments": [
       {
         "organization": "pcf",
         "scope": "Autres experts associés",
         "role": "Énergie",
-        "page": 18,
         "date": "2026-10-19"
       }
     ],
@@ -1474,16 +1241,13 @@
     "name": "Jacques BAUDRIER",
     "party_id": "pcf",
     "role": "Mobilité",
-    "bio": "pcf — Autres experts associés : Mobilité (p. 18)\nExtraction documentaire au 19/10/2026, non officielle ; à vérifier.",
-    "source_ids": [
-      "cilab-20261019-p18"
-    ],
+    "bio": "pcf — Autres experts associés — Mobilité\nFonctions recensées à l'automne 2026 ; vérification indépendante à compléter.",
+    "source_ids": [],
     "appointments": [
       {
         "organization": "pcf",
         "scope": "Autres experts associés",
         "role": "Mobilité",
-        "page": 18,
         "date": "2026-10-19"
       }
     ],
@@ -1494,23 +1258,19 @@
     "name": "Yamina SAHEB",
     "party_id": "lfi",
     "role": "Membres · Énergie",
-    "bio": "Les Écologistes — Équipe de campagne : Membres (p. 19)\nLes Écologistes — Experts associés : Énergie (p. 19)\nExtraction documentaire au 19/10/2026, non officielle ; à vérifier.",
-    "source_ids": [
-      "cilab-20261019-p19"
-    ],
+    "bio": "Les Écologistes — Équipe de campagne — Membres\nLes Écologistes — Experts associés — Énergie\nFonctions recensées à l'automne 2026 ; vérification indépendante à compléter.",
+    "source_ids": [],
     "appointments": [
       {
         "organization": "Les Écologistes",
         "scope": "Équipe de campagne",
         "role": "Membres",
-        "page": 19,
         "date": "2026-10-19"
       },
       {
         "organization": "Les Écologistes",
         "scope": "Experts associés",
         "role": "Énergie",
-        "page": 19,
         "date": "2026-10-19"
       }
     ],
@@ -1521,16 +1281,13 @@
     "name": "Frédéric BENHAIM",
     "party_id": "lfi",
     "role": "Massification, Accueil, Relation adhérent et Outils numériques",
-    "bio": "Les Écologistes — État-major du parti : Massification, Accueil, Relation adhérent et Outils numériques (p. 19)\nExtraction documentaire au 19/10/2026, non officielle ; à vérifier.",
-    "source_ids": [
-      "cilab-20261019-p19"
-    ],
+    "bio": "Les Écologistes — État-major du parti — Massification, Accueil, Relation adhérent et Outils numériques\nFonctions recensées à l'automne 2026 ; vérification indépendante à compléter.",
+    "source_ids": [],
     "appointments": [
       {
         "organization": "Les Écologistes",
         "scope": "État-major du parti",
         "role": "Massification, Accueil, Relation adhérent et Outils numériques",
-        "page": 19,
         "date": "2026-10-19"
       }
     ],
@@ -1541,16 +1298,13 @@
     "name": "Julie LAERNOES",
     "party_id": "lfi",
     "role": "Énergie",
-    "bio": "Les Écologistes — Experts associés : Énergie (p. 19)\nExtraction documentaire au 19/10/2026, non officielle ; à vérifier.",
-    "source_ids": [
-      "cilab-20261019-p19"
-    ],
+    "bio": "Les Écologistes — Experts associés — Énergie\nFonctions recensées à l'automne 2026 ; vérification indépendante à compléter.",
+    "source_ids": [],
     "appointments": [
       {
         "organization": "Les Écologistes",
         "scope": "Experts associés",
         "role": "Énergie",
-        "page": 19,
         "date": "2026-10-19"
       }
     ],
@@ -1561,16 +1315,13 @@
     "name": "Karima DELLI",
     "party_id": "lfi",
     "role": "Mobilité",
-    "bio": "Les Écologistes — Experts associés : Mobilité (p. 19)\nExtraction documentaire au 19/10/2026, non officielle ; à vérifier.",
-    "source_ids": [
-      "cilab-20261019-p19"
-    ],
+    "bio": "Les Écologistes — Experts associés — Mobilité\nFonctions recensées à l'automne 2026 ; vérification indépendante à compléter.",
+    "source_ids": [],
     "appointments": [
       {
         "organization": "Les Écologistes",
         "scope": "Experts associés",
         "role": "Mobilité",
-        "page": 19,
         "date": "2026-10-19"
       }
     ],
@@ -1581,16 +1332,13 @@
     "name": "Charles FOURNIER",
     "party_id": "lfi",
     "role": "Économie/industrie",
-    "bio": "Les Écologistes — Experts associés : Économie/industrie (p. 19)\nExtraction documentaire au 19/10/2026, non officielle ; à vérifier.",
-    "source_ids": [
-      "cilab-20261019-p19"
-    ],
+    "bio": "Les Écologistes — Experts associés — Économie/industrie\nFonctions recensées à l'automne 2026 ; vérification indépendante à compléter.",
+    "source_ids": [],
     "appointments": [
       {
         "organization": "Les Écologistes",
         "scope": "Experts associés",
         "role": "Économie/industrie",
-        "page": 19,
         "date": "2026-10-19"
       }
     ],
@@ -1601,16 +1349,13 @@
     "name": "Yannick JADOT",
     "party_id": "ps",
     "role": "Responsable des « 100 premiers jours de la révolution écologique »",
-    "bio": "Place publique — Équipe de campagne : Responsable des « 100 premiers jours de la révolution écologique » (p. 20)\nExtraction documentaire au 19/10/2026, non officielle ; à vérifier.",
-    "source_ids": [
-      "cilab-20261019-p20"
-    ],
+    "bio": "Place publique — Équipe de campagne — Responsable des « 100 premiers jours de la révolution écologique »\nFonctions recensées à l'automne 2026 ; vérification indépendante à compléter.",
+    "source_ids": [],
     "appointments": [
       {
         "organization": "Place publique",
         "scope": "Équipe de campagne",
         "role": "Responsable des « 100 premiers jours de la révolution écologique »",
-        "page": 20,
         "date": "2026-10-19"
       }
     ],
@@ -1621,16 +1366,13 @@
     "name": "Thomas PELLERIN-CARLIN",
     "party_id": "ps",
     "role": "Énergie-Environnement-Mobilité",
-    "bio": "Place publique — Équipe de campagne : Énergie-Environnement-Mobilité (p. 20)\nExtraction documentaire au 19/10/2026, non officielle ; à vérifier.",
-    "source_ids": [
-      "cilab-20261019-p20"
-    ],
+    "bio": "Place publique — Équipe de campagne — Énergie-Environnement-Mobilité\nFonctions recensées à l'automne 2026 ; vérification indépendante à compléter.",
+    "source_ids": [],
     "appointments": [
       {
         "organization": "Place publique",
         "scope": "Équipe de campagne",
         "role": "Énergie-Environnement-Mobilité",
-        "page": 20,
         "date": "2026-10-19"
       }
     ],
@@ -1641,24 +1383,19 @@
     "name": "Hélène SUPPLISSON",
     "party_id": "ps",
     "role": "Énergie-Environnement-Mobilité · Responsables du CTN « révolution écologique » (dont transports)",
-    "bio": "Place publique — Équipe de campagne : Énergie-Environnement-Mobilité (p. 20)\nPlace publique — Mention dans la cartographie : Responsables du CTN « révolution écologique » (dont transports) (p. 21)\nExtraction documentaire au 19/10/2026, non officielle ; à vérifier.",
-    "source_ids": [
-      "cilab-20261019-p20",
-      "cilab-20261019-p21"
-    ],
+    "bio": "Place publique — Équipe de campagne — Énergie-Environnement-Mobilité\nPlace publique — Mention dans la cartographie — Responsables du CTN « révolution écologique » (dont transports)\nFonctions recensées à l'automne 2026 ; vérification indépendante à compléter.",
+    "source_ids": [],
     "appointments": [
       {
         "organization": "Place publique",
         "scope": "Équipe de campagne",
         "role": "Énergie-Environnement-Mobilité",
-        "page": 20,
         "date": "2026-10-19"
       },
       {
         "organization": "Place publique",
         "scope": "Mention dans la cartographie",
         "role": "Responsables du CTN « révolution écologique » (dont transports)",
-        "page": 21,
         "date": "2026-10-19"
       }
     ],
@@ -1669,24 +1406,19 @@
     "name": "Marie SIMÉON-PERRIN",
     "party_id": "ps",
     "role": "Responsables du CTN « révolution énergétique, technologique et industrielle »",
-    "bio": "Place publique — Équipe de campagne : Fonction à préciser (p. 20)\nPlace publique — Mention dans la cartographie : Responsables du CTN « révolution énergétique, technologique et industrielle » (p. 21)\nExtraction documentaire au 19/10/2026, non officielle ; à vérifier.",
-    "source_ids": [
-      "cilab-20261019-p20",
-      "cilab-20261019-p21"
-    ],
+    "bio": "Place publique — Équipe de campagne — Fonction à préciser\nPlace publique — Mention dans la cartographie — Responsables du CTN « révolution énergétique, technologique et industrielle »\nFonctions recensées à l'automne 2026 ; vérification indépendante à compléter.",
+    "source_ids": [],
     "appointments": [
       {
         "organization": "Place publique",
         "scope": "Équipe de campagne",
         "role": "Fonction à préciser",
-        "page": 20,
         "date": "2026-10-19"
       },
       {
         "organization": "Place publique",
         "scope": "Mention dans la cartographie",
         "role": "Responsables du CTN « révolution énergétique, technologique et industrielle »",
-        "page": 21,
         "date": "2026-10-19"
       }
     ],
@@ -1697,16 +1429,13 @@
     "name": "Gildas GUGUEN",
     "party_id": "ps",
     "role": "Responsables du CTN « révolution écologique » (dont transports)",
-    "bio": "Place publique — Mention dans la cartographie : Responsables du CTN « révolution écologique » (dont transports) (p. 21)\nExtraction documentaire au 19/10/2026, non officielle ; à vérifier.",
-    "source_ids": [
-      "cilab-20261019-p21"
-    ],
+    "bio": "Place publique — Mention dans la cartographie — Responsables du CTN « révolution écologique » (dont transports)\nFonctions recensées à l'automne 2026 ; vérification indépendante à compléter.",
+    "source_ids": [],
     "appointments": [
       {
         "organization": "Place publique",
         "scope": "Mention dans la cartographie",
         "role": "Responsables du CTN « révolution écologique » (dont transports)",
-        "page": 21,
         "date": "2026-10-19"
       }
     ],
@@ -1717,16 +1446,13 @@
     "name": "Jérôme SADDIER",
     "party_id": "ps",
     "role": "Co-présidents du Conseil économique, social, environnemental et culturel",
-    "bio": "PS — État-major du parti : Co-présidents du Conseil économique, social, environnemental et culturel (p. 21)\nExtraction documentaire au 19/10/2026, non officielle ; à vérifier.",
-    "source_ids": [
-      "cilab-20261019-p21"
-    ],
+    "bio": "PS — État-major du parti — Co-présidents du Conseil économique, social, environnemental et culturel\nFonctions recensées à l'automne 2026 ; vérification indépendante à compléter.",
+    "source_ids": [],
     "appointments": [
       {
         "organization": "PS",
         "scope": "État-major du parti",
         "role": "Co-présidents du Conseil économique, social, environnemental et culturel",
-        "page": 21,
         "date": "2026-10-19"
       }
     ],
@@ -1737,16 +1463,13 @@
     "name": "David ROS",
     "party_id": "ps",
     "role": "Numérique et Intelligence artificielle",
-    "bio": "PS — Mention dans la cartographie : Numérique et Intelligence artificielle (p. 22)\nExtraction documentaire au 19/10/2026, non officielle ; à vérifier.",
-    "source_ids": [
-      "cilab-20261019-p22"
-    ],
+    "bio": "PS — Mention dans la cartographie — Numérique et Intelligence artificielle\nFonctions recensées à l'automne 2026 ; vérification indépendante à compléter.",
+    "source_ids": [],
     "appointments": [
       {
         "organization": "PS",
         "scope": "Mention dans la cartographie",
         "role": "Numérique et Intelligence artificielle",
-        "page": 22,
         "date": "2026-10-19"
       }
     ],
@@ -1757,16 +1480,13 @@
     "name": "Christophe CLERGEAU",
     "party_id": "ps",
     "role": "Transitions écologiques, énergétiques et industrielles",
-    "bio": "PS — Mention dans la cartographie : Transitions écologiques, énergétiques et industrielles (p. 22)\nExtraction documentaire au 19/10/2026, non officielle ; à vérifier.",
-    "source_ids": [
-      "cilab-20261019-p22"
-    ],
+    "bio": "PS — Mention dans la cartographie — Transitions écologiques, énergétiques et industrielles\nFonctions recensées à l'automne 2026 ; vérification indépendante à compléter.",
+    "source_ids": [],
     "appointments": [
       {
         "organization": "PS",
         "scope": "Mention dans la cartographie",
         "role": "Transitions écologiques, énergétiques et industrielles",
-        "page": 22,
         "date": "2026-10-19"
       }
     ],
@@ -1777,16 +1497,13 @@
     "name": "Jean-Baptiste BAUD",
     "party_id": "ps",
     "role": "Délégué thématique aux transports",
-    "bio": "PS — Mention dans la cartographie : Délégué thématique aux transports (p. 22)\nExtraction documentaire au 19/10/2026, non officielle ; à vérifier.",
-    "source_ids": [
-      "cilab-20261019-p22"
-    ],
+    "bio": "PS — Mention dans la cartographie — Délégué thématique aux transports\nFonctions recensées à l'automne 2026 ; vérification indépendante à compléter.",
+    "source_ids": [],
     "appointments": [
       {
         "organization": "PS",
         "scope": "Mention dans la cartographie",
         "role": "Délégué thématique aux transports",
-        "page": 22,
         "date": "2026-10-19"
       }
     ],
@@ -1797,16 +1514,13 @@
     "name": "Alain DELMESTRE",
     "party_id": "ps",
     "role": "Délégué thématique à l’énergie",
-    "bio": "PS — Mention dans la cartographie : Délégué thématique à l’énergie (p. 22)\nExtraction documentaire au 19/10/2026, non officielle ; à vérifier.",
-    "source_ids": [
-      "cilab-20261019-p22"
-    ],
+    "bio": "PS — Mention dans la cartographie — Délégué thématique à l’énergie\nFonctions recensées à l'automne 2026 ; vérification indépendante à compléter.",
+    "source_ids": [],
     "appointments": [
       {
         "organization": "PS",
         "scope": "Mention dans la cartographie",
         "role": "Délégué thématique à l’énergie",
-        "page": 22,
         "date": "2026-10-19"
       }
     ],
