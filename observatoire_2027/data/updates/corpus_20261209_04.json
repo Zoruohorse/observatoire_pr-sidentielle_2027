@@ -28,7 +28,7 @@
       "url_original": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE15564",
       "found_at": "2026-12-08T13:18:09.551609",
       "category": "question parlementaire — éolien en mer",
-      "decision": "Ressource nouvelle examinée ; expressions et/ou analyse documentaires ajoutées si pertinentes, attribution limitée à ce que dit le texte.",
+      "decision": "Ressource nouvelle examinée ; expressions et/ou analyse documentaires ajoutées si pertinentes, attribution limitée à ce que dit le texte. Date explicitement établie : question du 2 juin 2026, réponse du 8 décembre 2026.",
       "is_reviewed": true,
       "previously_indexed": false,
       "historical": false,
@@ -496,7 +496,7 @@
       "url_original": "https://www.facebook.com/reel/29045963301726429/",
       "found_at": "2026-11-19T10:29:52.551630",
       "category": "expression individuelle — ZAN",
-      "decision": "Ressource nouvelle examinée ; expressions et/ou analyse documentaires ajoutées si pertinentes, attribution limitée à ce que dit le texte.",
+      "decision": "Ressource nouvelle examinée ; expressions et/ou analyse documentaires ajoutées si pertinentes, attribution limitée à ce que dit le texte. Affiliation LFI confirmée dans le rattachement parlementaire officiel.",
       "is_reviewed": true,
       "previously_indexed": false,
       "historical": false,
@@ -1414,7 +1414,7 @@
       "url_original": "https://www.lalettre.fr/fr/politique_lobbying/2026/09/25/la-fronde-anti-data-centers-s-organise-en-france-pour-peser-dans-le-debat-public,110883783-art",
       "found_at": "2026-09-25T06:34:15.406759",
       "category": "enquête sur oppositions aux data centers et coalition associative",
-      "decision": "Ressource nouvelle examinée ; expressions et/ou analyse documentaires ajoutées si pertinentes, attribution limitée à ce que dit le texte.",
+      "decision": "Ressource nouvelle examinée ; expressions et/ou analyse documentaires ajoutées si pertinentes, attribution limitée à ce que dit le texte. Amendement parlementaire n° CS1239 retrouvé : déposé le 20 mars 2025, rejeté le 26 mars 2025 ; référence officielle complémentaire ajoutée.",
       "is_reviewed": true,
       "previously_indexed": false,
       "historical": false,
@@ -1735,14 +1735,14 @@
       "title": "Question écrite n° 15564 :",
       "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE15564",
       "publisher": "assemblee-nationale.fr",
-      "date": "",
+      "date": "2026-06-02",
       "found_at": "2026-12-08T13:18:09.551609",
       "source_row": 3,
       "batch": 4,
       "event_group": "lot4-3",
       "kind": "question parlementaire — éolien en mer",
       "provenance": "plateforme primaire",
-      "summary": "Ressource nouvelle examinée ; expressions et/ou analyse documentaires ajoutées si pertinentes, attribution limitée à ce que dit le texte.",
+      "summary": "Question publiée le 2 juin 2026 et réponse gouvernementale publiée le 8 décembre 2026 ; ne pas confondre les deux événements.",
       "content_characters": 6285,
       "truncated_in_export": false
     },
@@ -2385,6 +2385,21 @@
       "summary": "Ressource nouvelle examinée ; expressions et/ou analyse documentaires ajoutées si pertinentes, attribution limitée à ce que dit le texte.",
       "content_characters": 6710,
       "truncated_in_export": false
+    },
+    {
+      "id": "cb4-amdt-2025-cs1239",
+      "title": "Amendement CS1239 : moratoire sur certains grands centres de données (rejeté)",
+      "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/0481/CSVIEECO/1239",
+      "publisher": "Assemblée nationale",
+      "date": "2025-03-20",
+      "found_at": "2026-12-09",
+      "source_row": null,
+      "batch": 4,
+      "kind": "amendement parlementaire officiel",
+      "provenance": "source primaire officielle",
+      "summary": "Déposé le 20 mars 2025 par Hendrik Davi, cosigné par Lisa Belluco, rejeté le 26 mars 2025. Seuil de 2 000 m² ou 2 MW. Le texte mentionne un travail avec La Quadrature du Net et Le Nuage sous nos pieds.",
+      "content_characters": 0,
+      "truncated_in_export": false
     }
   ],
   "positions": [
@@ -2425,13 +2440,13 @@
       "party_id": "lfi",
       "actor_id": null,
       "origin_organization": "",
-      "date": "2026-12-08",
-      "date_basis": "date d’extraction du Smartfolder (prise de parole présumée)",
-      "date_inferred": true,
+      "date": "2026-06-02",
+      "date_basis": "publication de la question écrite au Journal officiel du 2 juin 2026 (réponse distincte publiée le 8 décembre 2026)",
+      "date_inferred": false,
       "scope": "institutionnelle",
       "orientation": "demande de clarification",
       "proposal": "Questionner le Gouvernement sur les mesures concrètes pour les appels d’offres, les emplois et l’exécution des objectifs éoliens en mer.",
-      "arguments": "",
+      "arguments": " Réponse gouvernementale du 8 décembre 2026 distincte de la prise de position de Clémence Guetté.",
       "quote": "",
       "quote_status": "aucun verbatim direct contrôlé",
       "source_ids": [
@@ -2739,7 +2754,7 @@
       "actor_label": "Claire Lejeune",
       "party_id": "lfi",
       "actor_id": null,
-      "origin_organization": "Les Écologistes",
+      "origin_organization": "La France insoumise",
       "date": "2026-11-19",
       "date_basis": "date d’extraction du Smartfolder (prise de parole présumée)",
       "date_inferred": true,
@@ -2967,17 +2982,18 @@
       "party_id": "lfi",
       "actor_id": null,
       "origin_organization": "Groupe Écologiste et social",
-      "date": "2026-09-25",
-      "date_basis": "date d’extraction du Smartfolder (prise de parole présumée)",
-      "date_inferred": true,
+      "date": "2025-03-20",
+      "date_basis": "dépôt de l’amendement n° CS1239 le 20 mars 2025, rejeté le 26 mars 2025 (Assemblée nationale)",
+      "date_inferred": false,
       "scope": "institutionnelle",
       "orientation": "moratoire",
-      "proposal": "Amendement de moratoire déposé dans le cadre d’un débat législatif ; le texte de presse indique son rejet.",
-      "arguments": "Source secondaire sous abonnement. Leur affiliation exacte ne se déduit pas de leur appartenance au groupe parlementaire ; référence au regroupement de navigation LFI–Écologistes uniquement.",
+      "proposal": "Amendement de moratoire sur les centres de données à partir de 2 000 m² ou de 2 MW, proposé le 20 mars 2025 puis rejeté le 26 mars 2025.",
+      "arguments": "Source secondaire sous abonnement. Leur affiliation exacte ne se déduit pas de leur appartenance au groupe parlementaire ; référence au regroupement de navigation LFI–Écologistes uniquement. Amendement historique de 2025, rejeté le 26 mars 2025 : ne pas le présenter comme texte en vigueur ni comme nouvelle proposition 2026.",
       "quote": "",
       "quote_status": "aucun verbatim direct contrôlé",
       "source_ids": [
-        "cb4-77e073cc-5e8c-4fbf-b8c6-951fb7977fa1"
+        "cb4-77e073cc-5e8c-4fbf-b8c6-951fb7977fa1",
+        "cb4-amdt-2025-cs1239"
       ],
       "theme_ids": [
         "data-centers-et-ia",
@@ -3392,7 +3408,7 @@
       "date": "2026-12-09",
       "status": "analyse-documentee",
       "author": "Observatoire — synthèse différenciée du quatrième Smartfolder",
-      "body": "CONSTATS DOCUMENTÉS — Clémence Guetté interroge le Gouvernement sur l’écart entre objectifs d’éolien en mer, emplois constatés et calendrier industriel. Cette question parlementaire se distingue du programme maritime propre à LFI déjà documenté au troisième lot.\n\nIMPLICATIONS RTE — Surveiller les échéances d’appels d’offres, les calendriers de construction et les effets de décalage sur le plan de développement des raccordements.\n\nMÉTHODE — Les trajectoires, emplois et GW cités dans la question sont attribués à la parlementaire sans confirmation chiffrée indépendante.",
+      "body": "CONSTATS DOCUMENTÉS — Clémence Guetté interroge le Gouvernement sur l’écart entre objectifs d’éolien en mer, emplois constatés et calendrier industriel. Cette question parlementaire se distingue du programme maritime propre à LFI déjà documenté au troisième lot.\n\nIMPLICATIONS RTE — Surveiller les échéances d’appels d’offres, les calendriers de construction et les effets de décalage sur le plan de développement des raccordements.\n\nMÉTHODE — Les trajectoires, emplois et GW cités dans la question sont attribués à la parlementaire sans confirmation chiffrée indépendante.\n\nDATES — Question publiée le 2 juin 2026 ; réponse gouvernementale le 8 décembre 2026 (AO10 évoqué à hauteur d’environ 10 GW). Ces deux dates ne sont pas interchangeables.",
       "theme_ids": [
         "eolien-en-mer",
         "ppe-et-snbc",
@@ -3518,7 +3534,7 @@
       "date": "2026-12-09",
       "status": "analyse-documentee",
       "author": "Observatoire — synthèse différenciée du quatrième Smartfolder",
-      "body": "CONSTATS DOCUMENTÉS — Un communiqué RN nomme Alexandre Loubet et Pierre Meurin comme coordinateurs de pôles thématiques ; Gabriel Attal annonce Agnès Pannier-Runacher et Paul Midy comme pilotes du projet ; l’équipe des porte-parole de Bruno Retailleau est coordonnée par Othman Nasrou. Les références explicites de Laisney aux scénarios RTE et négaWatt relèvent d’une inspiration revendiquée, non d’un mandat ou d’une relation de conseil.\n\nIMPLICATIONS RTE — Identifier les interlocuteurs en charge des programmes avant leur publication, sans leur attribuer une influence mesurée ou une prise de position personnelle non exprimée.\n\nMÉTHODE — Relations formelles liées exclusivement à des annonces publiques explicites ; aucun lien causal inféré sur les prises de décision.",
+      "body": "CONSTATS DOCUMENTÉS — Un communiqué RN nomme Alexandre Loubet et Pierre Meurin comme coordinateurs de pôles thématiques ; Gabriel Attal annonce Agnès Pannier-Runacher et Paul Midy comme pilotes du projet ; l’équipe des porte-parole de Bruno Retailleau est coordonnée par Othman Nasrou. Les références explicites de Laisney aux scénarios RTE et négaWatt relèvent d’une inspiration revendiquée, non d’un mandat ou d’une relation de conseil.\n\nIMPLICATIONS RTE — Identifier les interlocuteurs en charge des programmes avant leur publication, sans leur attribuer une influence mesurée ou une prise de position personnelle non exprimée.\n\nMÉTHODE — Relations formelles liées exclusivement à des annonces publiques explicites ; aucun lien causal inféré sur les prises de décision.\n\nCOMPLÉMENT DOCUMENTÉ — Hendrik Davi et Lisa Belluco ont cosigné le 20 mars 2025 un amendement relatif aux data centers, rejeté le 26 mars 2025. Cette collaboration parlementaire ne démontre pas une influence sur les programmes 2027.",
       "theme_ids": [
         "gouvernance-des-operateurs",
         "ppe-et-snbc"
@@ -3535,7 +3551,8 @@
         "cb4-6446039d-7ef5-43ca-a378-6542f060bfff",
         "cb3-8d9faaf1-0be5-4880-a115-7552ec0bb650",
         "cb3-e2d2add4-810e-4d26-a199-2ac4b0fd1d31",
-        "cb3-d8cdd197-52de-4760-84ea-759a1092d726"
+        "cb3-d8cdd197-52de-4760-84ea-759a1092d726",
+        "cb4-amdt-2025-cs1239"
       ],
       "source_batch": "presidentielle-energie-4"
     },
@@ -3803,6 +3820,18 @@
         "cb3-d8cdd197-52de-4760-84ea-759a1092d726"
       ],
       "evidence": "Article de Public Sénat présentant l’équipe du candidat LR."
+    },
+    {
+      "id": "cb4-rel-davi-belluco",
+      "from_id": "lfi-hendrik-davi",
+      "to_id": "lfi-lisa-belluco",
+      "type": "Cosignataires d’un amendement parlementaire sur les data centers (2025)",
+      "date": "2025-03-20",
+      "status": "verified",
+      "source_ids": [
+        "cb4-amdt-2025-cs1239"
+      ],
+      "evidence": "Co-signature publiée par l’Assemblée nationale ; lien de collaboration législative, pas preuve d’influence sur une campagne."
     }
   ],
   "actor_updates": [
@@ -3826,6 +3855,30 @@
       "source_ids": [
         "cb4-ccb3c43f-329b-4aba-b458-86ba2bf871f1"
       ]
+    },
+    {
+      "id": "lfi-hendrik-davi",
+      "name": "Hendrik Davi",
+      "party_id": "lfi",
+      "origin_organization": "Groupe Écologiste et social",
+      "role": "Député du groupe Écologiste et social ; auteur de l’amendement CS1239 du 20 mars 2025",
+      "bio": "A déposé avec Lisa Belluco un amendement sur les data centers, rejeté en commission le 26 mars 2025. La catégorie LFI–Écologistes est un regroupement de navigation et non un parti d’appartenance.",
+      "status": "fonction-publique-documentee",
+      "source_ids": [
+        "cb4-amdt-2025-cs1239"
+      ]
+    },
+    {
+      "id": "lfi-lisa-belluco",
+      "name": "Lisa Belluco",
+      "party_id": "lfi",
+      "origin_organization": "Groupe Écologiste et social",
+      "role": "Députée du groupe Écologiste et social ; cosignataire de l’amendement CS1239 en 2025",
+      "bio": "Cosignataire de l’amendement CS1239 sur les data centers, rejeté en commission le 26 mars 2025. La catégorie LFI–Écologistes est un regroupement de navigation et non un parti d’appartenance.",
+      "status": "fonction-publique-documentee",
+      "source_ids": [
+        "cb4-amdt-2025-cs1239"
+      ]
     }
   ],
   "source_augmentations": [],
@@ -3839,8 +3892,9 @@
     "analyses": 10,
     "impacts": 6,
     "signals": 5,
-    "relations_verified": 5,
+    "relations_verified": 6,
     "source_merges": 0,
-    "truncated_excel_content_cells": 7
+    "truncated_excel_content_cells": 7,
+    "official_primary_sources_complementary": 1
   }
 }
