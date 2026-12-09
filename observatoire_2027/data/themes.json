@@ -284,5 +284,38 @@
       "Industrie et transports",
       "Ménages"
     ]
+  },
+  {
+    "id": "ia-et-souverainete-numerique",
+    "name": "IA et souveraineté numérique",
+    "family": "demande",
+    "axes": [
+      "Gouvernance des données et capacités de calcul",
+      "Souveraineté industrielle",
+      "Coût et financement de l'IA",
+      "Sobriété et demande électrique"
+    ]
+  },
+  {
+    "id": "hydrogene-et-electrolyse",
+    "name": "Hydrogène et électrolyse",
+    "family": "demande",
+    "axes": [
+      "Capacités d'électrolyse",
+      "Raccordement des projets",
+      "Flexibilité industrielle",
+      "Économie et soutiens publics"
+    ]
+  },
+  {
+    "id": "ressources-en-eau",
+    "name": "Ressources en eau",
+    "family": "transition",
+    "axes": [
+      "Conflits d’usage",
+      "Consommation des data centers",
+      "Refroidissement et récupération de chaleur",
+      "Adaptation territoriale"
+    ]
   }
 ]
