@@ -4333,10 +4333,10 @@
     {
       "id": "cb-expr-081-2",
       "title": "Yannick Jadot — En désaccord avec l’approche du nucléaire de Glucksmann malgré son soutien de campagne : divergence interne au r",
-      "party_id": "ps",
+      "party_id": "lfi",
       "actor_id": null,
       "actor_label": "Yannick Jadot",
-      "origin_organization": "Place publique",
+      "origin_organization": "Les Écologistes",
       "theme_ids": [
         "nucleaire"
       ],
@@ -4344,7 +4344,7 @@
       "scope": "individuelle",
       "orientation": "sortie progressive",
       "proposal": "En désaccord avec l’approche du nucléaire de Glucksmann malgré son soutien de campagne : divergence interne au regroupement, non synthèse de doctrine.",
-      "arguments": "Expression individualisée issue de l'export Curebot, ligne 81. La qualification « individuelle » détermine sa portée politique ; ne pas extrapoler à un programme de coalition.",
+      "arguments": "Expression individualisée issue de l'export Curebot, ligne 81. La qualification « individuelle » détermine sa portée politique ; ne pas extrapoler à un programme de coalition. Affiliation : Les Écologistes. La comparaison avec Raphaël Glucksmann ne transforme pas Yannick Jadot en membre du PS/Place publique.",
       "quote": "Tournons la page du nucléaire",
       "quote_status": "exact-extrait",
       "source_ids": [
