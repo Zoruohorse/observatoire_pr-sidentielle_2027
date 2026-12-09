@@ -4,13 +4,13 @@ Site statique consacré aux orientations politiques en matière d’énergie, d�
 
 ## Corpus disponible (9 décembre 2026)
 
-- **22 thématiques**, **10 entrées politiques** (dont les regroupements éditoriaux PS – Place publique et LFI – Les Écologistes).
-- **100 ressources** de l’export Curebot « Présidentielle – Énergie », chacune qualifiée, référencée et documentée dans un audit nominatif.
-- **69 expressions politiques** distinctes, classées par proposition et non par article ; **33 extraits textuels littéraux** et **9 expressions recoupées sur des sources primaires publiques**.
-- **15 analyses transversales**, **8 hypothèses d'impacts RTE**, **7 signaux de veille**.
+- **26 thématiques**, **10 entrées politiques** (dont les regroupements éditoriaux PS – Place publique et LFI – Les Écologistes).
+- **133 ressources** issues de deux exports Curebot « Présidentielle – Énergie », chacune qualifiée, référencée et documentée dans un audit nominatif.
+- **108 expressions politiques** distinctes, classées par proposition et non par article ; **61 extraits textuels littéraux** et **9 expressions recoupées sur des sources primaires publiques**.
+- **25 analyses transversales**, **14 hypothèses d'impacts RTE**, **12 signaux de veille**.
 - Autres références publiques : sites officiels des mouvements et des équipes politiques. Les références aux documents de travail non citables ont été exclues du catalogue public.
 
-Le corpus consolidé et son journal d'audit sont dans `data/updates/corpus_20261209.json`. Le premier jet de 28 positions et 22 sources provisoires a été retiré pour éviter les doublons. Les données de l'interface sont assemblées dans `src/data.js`, sans dupliquer les positions dans les fichiers de base.
+Les deux corpus et journaux d'audit se trouvent dans `data/updates/corpus_20261209.json` (lot 1) et `data/updates/corpus_20261209_02.json` (lot 2). Le premier jet de 28 positions et 22 sources provisoires a été retiré pour éviter les doublons. Les données de l'interface sont assemblées dans `src/data.js`, sans dupliquer les positions dans les fichiers de base.
 
 **Chronologie :** en l’absence de date d’expression explicitement identifiée, la date d’extraction de Curebot est utilisée comme **date présumée**, sans être présentée comme une date de déclaration vérifiée. Le champ `date_basis` documente cette règle.
 
@@ -28,7 +28,8 @@ Ouvrir http://localhost:8000. Ne pas ouvrir `index.html` directement : les modul
 
 ## Sources et méthodologie
 
-- `docs/analyse_100_articles_20261209.md` : 15 analyses, convergence/divergence, limites et méthode.
+- `docs/analyse_100_articles_20261209.md` : analyses du premier lot de 100 sources.
+- `docs/analyse_33_articles_20261209.md` : lecture ligne par ligne et 10 analyses du deuxième lot de 33 sources.
 - `data/updates/corpus_20261209.json` : sources, expressions, audit ligne par ligne, analyses et scénarios.
 - `docs/modele-donnees.md` : modèles JSON de référence.
 - `scripts/validate.py` : contrôle des identifiants, dates, références croisées, extraits et complétude du corpus.
@@ -47,3 +48,12 @@ Ouvrir http://localhost:8000. Ne pas ouvrir `index.html` directement : les modul
 ## Publication et confidentialité
 
 Le dépôt et les pages GitHub publics **ne constituent pas un hébergement interne authentifié**. N'y intégrer aucune note non autorisée, donnée personnelle non publique ou contenu stratégique confidentiel RTE. Les éléments d'analyse interne nécessitent une validation institutionnelle préalable.
+
+## Nouveautés du deuxième export (9 décembre 2026)
+
+- **33 ressources nouvelles**, sans doublon d’URL avec le premier Smartfolder, dont deux archives historiques (2021 et 2022) conservées exclusivement pour le contexte.
+- **39 nouvelles expressions qualifiées** ; plusieurs reprises (AFP/Challenges, canicule et climatisation) ont été regroupées au niveau de la prise de position et rattachées à plusieurs sources.
+- **Quatre nouvelles thématiques** : adaptation climatique, climatisation et demande de froid, géothermie et chaleur renouvelable, prix des carburants et substitution électrique.
+- Les **28 citations supplémentaires** sont des extraits littéralement présents dans l’export, pas des vérifications indépendantes des discours ou vidéos d’origine.
+- Les annonces de lois ou de moratoires sont étiquetées **propositions** ; les plans régionaux ne sont pas assimilés à des programmes de parti, et les interventions d’acteurs économiques ne sont pas des doctrines politiques.
+- Les deux exports disposent d’un audit ligne par ligne et d’une validation de références croisées.
