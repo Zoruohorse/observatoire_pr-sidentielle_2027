@@ -120,8 +120,8 @@ else:
 path4 = root / "updates" / "corpus_20261209_04.json"
 if path4.exists():
     batch4 = json.loads(path4.read_text(encoding="utf-8"))
-    expected4 = {"audit":95, "sources":42, "positions":32, "analyses":10,
-                 "impacts":6, "signals":5, "relations":5}
+    expected4 = {"audit":95, "sources":43, "positions":32, "analyses":10,
+                 "impacts":6, "signals":5, "relations":6}
     for key, expected in expected4.items():
         if len(batch4.get(key, [])) != expected:
             errors.append(f"Quatrième lot : {key} {len(batch4.get(key, []))} au lieu de {expected}")
@@ -149,7 +149,7 @@ if path4.exists():
     for x in batch4.get("source_augmentations", []):
         if x.get("source_id") not in all_source_ids or any(pid not in all_position_ids for pid in x.get("position_ids", [])):
             errors.append(f"Quatrième lot : fusion de sources invalide : {x}.")
-    if len(batch4.get("actor_updates", [])) != 2:
+    if len(batch4.get("actor_updates", [])) != 4:
         errors.append("Quatrième lot : mises à jour des acteurs incomplètes.")
     for x in batch4.get("sources", []):
         url = x.get("url", "")
