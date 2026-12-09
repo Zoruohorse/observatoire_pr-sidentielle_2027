@@ -166,5 +166,29 @@
     "publisher": "CiLab",
     "summary": "Cartographie documentaire non officielle. Référence à la page 23 ; fonctions à vérifier auprès des organisations.",
     "status": "document de référence"
+  },
+  {
+    "id": "lfh-officiel-20261209",
+    "title": "La France Humaniste — site officiel",
+    "url": "https://lafrancehumaniste.fr/",
+    "publisher": "La France Humaniste",
+    "date": "2026-12-09",
+    "summary": "Site consulté le 9 décembre : fondateur et candidat Dominique de Villepin ; aucun référent sectoriel nommé dans cette source."
+  },
+  {
+    "id": "ne-equipe-20261209",
+    "title": "Nouvelle Énergie — L’équipe",
+    "url": "https://www.unenouvelleenergie.fr/decouvrir-notre-parti/lequipe/",
+    "publisher": "Nouvelle Énergie",
+    "date": "2026-12-09",
+    "summary": "Organigramme officiel consulté le 9 décembre : président, coordinateur du projet et responsable du projet et des groupes de travail."
+  },
+  {
+    "id": "ne-industrie-20261204",
+    "title": "Intervention de David Lisnard devant France Industrie",
+    "url": "https://www.unenouvelleenergie.fr/face-a-france-industrie-david-lisnard-presente-ses-propositions-pour-refaire-de-la-france-une-grande-puissance-industrielle/",
+    "publisher": "Nouvelle Énergie",
+    "date": "2026-12-04",
+    "summary": "Compte rendu officiel de l’intervention du 2 décembre sur la réindustrialisation et la politique énergétique."
   }
 ]
