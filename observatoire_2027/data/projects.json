@@ -1,0 +1,212 @@
+[
+  {
+    "id": "fos-jonquieres",
+    "name": "Fos–Jonquières",
+    "type": "reseau-rte",
+    "area": "Bouches-du-Rhône / Gard",
+    "description": "Nouvelle liaison 400 kV Feuillane–Jonquières-Saint-Vincent, au sein du programme d’électrification Fos–Berre–Provence.",
+    "official_url": "https://www.rte-france.com/projets/nos-projets/programme-electrification-fos-berre-provence-2030",
+    "keywords": [
+      "Fos–Jonquières",
+      "Feuillane–Jonquières-Saint-Vincent"
+    ],
+    "position_ids": [],
+    "source_ids": []
+  },
+  {
+    "id": "landes-de-gascogne",
+    "name": "Landes de Gascogne",
+    "type": "reseau-rte",
+    "area": "Lot-et-Garonne / Landes",
+    "description": "Création d’un poste électrique et d’une liaison aérienne 400 kV vers le futur poste d’Argelouse ; ne pas confondre avec l’interconnexion Golfe de Gascogne.",
+    "official_url": "https://www.rte-france.com/projets/nos-projets/landes-de-gascogne",
+    "keywords": [
+      "Landes de Gascogne"
+    ],
+    "position_ids": [],
+    "source_ids": []
+  },
+  {
+    "id": "golfe-de-gascogne",
+    "name": "Golfe de Gascogne",
+    "type": "reseau-rte",
+    "area": "France / Espagne",
+    "description": "Interconnexion électrique transfrontalière par liaison sous-marine et souterraine, portée par RTE et son partenaire espagnol.",
+    "official_url": "https://www.rte-france.com/projets/nos-projets/golfe-de-gascogne",
+    "keywords": [
+      "Golfe de Gascogne"
+    ],
+    "position_ids": [],
+    "source_ids": []
+  },
+  {
+    "id": "gila",
+    "name": "GiLA — Gironde–Loire-Atlantique",
+    "type": "reseau-rte",
+    "area": "Gironde / Loire-Atlantique",
+    "description": "Projet de nouvel axe électrique sous-marin et souterrain entre la Gironde et la Loire-Atlantique.",
+    "official_url": "https://www.rte-france.com/actualites/2026-10-02-gila-campagne-etude-mer",
+    "keywords": [
+      "GiLA",
+      "Gironde–Loire-Atlantique"
+    ],
+    "position_ids": [],
+    "source_ids": []
+  },
+  {
+    "id": "amiens-petit-caux",
+    "name": "Amiens–Petit-Caux",
+    "type": "reseau-rte",
+    "area": "Somme / Seine-Maritime",
+    "description": "Projet de création d’une ligne électrique aérienne 400 kV reliant les régions Normandie et Hauts-de-France.",
+    "official_url": "https://www.rte-france.com/projets/nos-projets/creation-ligne-electrique-amiens-petitcaux",
+    "keywords": [
+      "Amiens–Petit-Caux"
+    ],
+    "position_ids": [],
+    "source_ids": []
+  },
+  {
+    "id": "eguzon-marmagne",
+    "name": "Éguzon–Marmagne",
+    "type": "reseau-rte",
+    "area": "Indre / Cher",
+    "description": "Renforcement du réseau de Centre-Val de Loire par une ligne 400 kV entre les postes d’Éguzon et de Marmagne.",
+    "official_url": "https://www.rte-france.com/projets/nos-projets/eguzon-marmagne",
+    "keywords": [
+      "Éguzon–Marmagne"
+    ],
+    "position_ids": [],
+    "source_ids": []
+  },
+  {
+    "id": "chaingy-dambron",
+    "name": "Chaingy–Dambron",
+    "type": "reseau-rte",
+    "area": "Loiret / Eure-et-Loir",
+    "description": "Restructuration du réseau électrique entre Chaingy et Dambron.",
+    "official_url": "https://www.rte-france.com/projets/nos-projets/restructuration-reseau-electrique-entre-chaingy-dambron",
+    "keywords": [
+      "Chaingy–Dambron"
+    ],
+    "position_ids": [],
+    "source_ids": []
+  },
+  {
+    "id": "celtic-interconnector",
+    "name": "Celtic Interconnector",
+    "type": "reseau-rte",
+    "area": "Bretagne / Irlande",
+    "description": "Interconnexion électrique France–Irlande conduite avec EirGrid.",
+    "official_url": "https://www.rte-france.com/projets/nos-projets/celtic-interconnector",
+    "keywords": [
+      "Celtic Interconnector"
+    ],
+    "position_ids": [],
+    "source_ids": []
+  },
+  {
+    "id": "dc-chateauroux",
+    "name": "Châteauroux — Étrechet / Ozans",
+    "type": "data-center",
+    "area": "Indre",
+    "description": "Projet de campus de calcul près de Châteauroux, à distinguer d’un engagement présidentiel général sur les data centers.",
+    "official_url": null,
+    "keywords": [
+      "Châteauroux",
+      "Étrechet",
+      "Ozans"
+    ],
+    "position_ids": [
+      "cb4-expr-021-1"
+    ],
+    "source_ids": [
+      "cb4-29684bf9-192c-4730-9ed2-60b5b0bf70db"
+    ]
+  },
+  {
+    "id": "dc-dunkerque-loon-plage",
+    "name": "Dunkerque / Loon-Plage",
+    "type": "data-center",
+    "area": "Nord",
+    "description": "Deux sites distincts sur le littoral dunkerquois, répertoriés séparément dans le dispositif d’implantation accélérée.",
+    "official_url": "https://www.services-rte.com/fr/decouvrez-nos-offres-de-service/raccorder-une-installation-au-RPT.html",
+    "keywords": [
+      "Dunkerque",
+      "Loon-Plage"
+    ],
+    "position_ids": [],
+    "source_ids": []
+  },
+  {
+    "id": "dc-bosquel",
+    "name": "Le Bosquel",
+    "type": "data-center",
+    "area": "Somme",
+    "description": "Site de projet de centre de données figurant dans le dispositif national d’implantation accélérée.",
+    "official_url": "https://www.services-rte.com/fr/decouvrez-nos-offres-de-service/raccorder-une-installation-au-RPT.html",
+    "keywords": [
+      "Le Bosquel",
+      "Bosquel"
+    ],
+    "position_ids": [],
+    "source_ids": []
+  },
+  {
+    "id": "dc-escaudain",
+    "name": "Escaudain",
+    "type": "data-center",
+    "area": "Nord",
+    "description": "Site de projet de centre de données figurant dans le dispositif national d’implantation accélérée.",
+    "official_url": "https://www.services-rte.com/fr/decouvrez-nos-offres-de-service/raccorder-une-installation-au-RPT.html",
+    "keywords": [
+      "Escaudain"
+    ],
+    "position_ids": [],
+    "source_ids": []
+  },
+  {
+    "id": "dc-fouju",
+    "name": "Fouju",
+    "type": "data-center",
+    "area": "Seine-et-Marne",
+    "description": "Projet de campus IA et data center ; une expression documentée des Écologistes porte explicitement sur ce site.",
+    "official_url": "https://www.services-rte.com/fr/decouvrez-nos-offres-de-service/raccorder-une-installation-au-RPT.html",
+    "keywords": [
+      "Fouju"
+    ],
+    "position_ids": [
+      "cb4-expr-089-2"
+    ],
+    "source_ids": [
+      "cb4-2ad36ce0-5054-45f8-9f23-b667a12e6dec"
+    ]
+  },
+  {
+    "id": "dc-poulainville",
+    "name": "Poulainville",
+    "type": "data-center",
+    "area": "Somme",
+    "description": "Site de projet de centre de données ajouté au dispositif d’implantation accélérée en juillet 2026.",
+    "official_url": "https://www.services-rte.com/fr/decouvrez-nos-offres-de-service/raccorder-une-installation-au-RPT.html",
+    "keywords": [
+      "Poulainville"
+    ],
+    "position_ids": [],
+    "source_ids": []
+  },
+  {
+    "id": "dc-montereau",
+    "name": "Montereau",
+    "type": "data-center",
+    "area": "Seine-et-Marne",
+    "description": "Site de projet de centre de données répertorié dans le dispositif national d’implantation accélérée.",
+    "official_url": "https://www.services-rte.com/fr/decouvrez-nos-offres-de-service/raccorder-une-installation-au-RPT.html",
+    "keywords": [
+      "Montereau",
+      "Vernou-la-Celle-sur-Seine"
+    ],
+    "position_ids": [],
+    "source_ids": []
+  }
+]
