@@ -240,5 +240,49 @@
       "Calendrier",
       "Financement"
     ]
+  },
+  {
+    "id": "adaptation-climatique",
+    "name": "Adaptation au changement climatique",
+    "family": "transition",
+    "axes": [
+      "Bâtiments et chaleur",
+      "Fonds publics",
+      "Résilience territoriale",
+      "Équipements de santé"
+    ]
+  },
+  {
+    "id": "climatisation-et-froid",
+    "name": "Climatisation et demande de froid",
+    "family": "demande",
+    "axes": [
+      "Climatisation ciblée ou généralisée",
+      "Pic électrique estival",
+      "Rénovation et sobriété",
+      "Coût et financement"
+    ]
+  },
+  {
+    "id": "geoenergie-geothermie",
+    "name": "Géothermie et chaleur renouvelable",
+    "family": "production",
+    "axes": [
+      "Investissements",
+      "Réseaux de chaleur",
+      "Applications locales",
+      "Électricité et chaleur"
+    ]
+  },
+  {
+    "id": "prix-des-carburants",
+    "name": "Prix des carburants et substitution électrique",
+    "family": "economie",
+    "axes": [
+      "Taxes et soutien",
+      "Électrification",
+      "Industrie et transports",
+      "Ménages"
+    ]
   }
 ]
