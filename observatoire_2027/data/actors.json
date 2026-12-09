@@ -111,7 +111,8 @@
     "source_ids": [
       "cilab-20261019-p3",
       "cilab-20261019-p4",
-      "cilab-20261019-p6"
+      "cilab-20261019-p6",
+      "curebot-20261209-l40"
     ],
     "appointments": [
       {
@@ -937,7 +938,8 @@
     "role": "Responsable du pôle économie et finances · Énergie",
     "bio": "rn — Équipe de campagne : Responsable du pôle économie et finances (p. 12)\nrn — Équipe de campagne : Énergie (p. 12)\nExtraction documentaire au 19/10/2026, non officielle ; à vérifier.",
     "source_ids": [
-      "cilab-20261019-p12"
+      "cilab-20261019-p12",
+      "curebot-20261209-l69"
     ],
     "appointments": [
       {
@@ -964,7 +966,8 @@
     "role": "Énergie",
     "bio": "rn — Équipe de campagne : Énergie (p. 12)\nExtraction documentaire au 19/10/2026, non officielle ; à vérifier.",
     "source_ids": [
-      "cilab-20261019-p12"
+      "cilab-20261019-p12",
+      "curebot-20261209-l46"
     ],
     "appointments": [
       {
@@ -1853,5 +1856,155 @@
       "ne-equipe-20261209"
     ],
     "status": "Fonction documentée par source officielle"
+  },
+  {
+    "id": "lr-bruno-retailleau",
+    "name": "Bruno Retailleau",
+    "party_id": "lr",
+    "role": "Expression sectorielle documentée",
+    "bio": "Personnalité identifiée dans le corpus Curebot ; fonction exacte à préciser.",
+    "source_ids": [
+      "curebot-20261209-l3"
+    ]
+  },
+  {
+    "id": "lfi-manuel-bompard",
+    "name": "Manuel Bompard",
+    "party_id": "lfi",
+    "role": "Expression sectorielle documentée",
+    "bio": "Personnalité identifiée dans le corpus Curebot ; fonction exacte à préciser.",
+    "source_ids": [
+      "curebot-20261209-l17"
+    ]
+  },
+  {
+    "id": "renaissance-maud-bregeon",
+    "name": "Maud Bregeon",
+    "party_id": "renaissance",
+    "role": "Expression sectorielle documentée",
+    "bio": "Personnalité identifiée dans le corpus Curebot ; fonction exacte à préciser.",
+    "source_ids": [
+      "curebot-20261209-l34"
+    ]
+  },
+  {
+    "id": "horizons-sylvain-berrios",
+    "name": "Sylvain Berrios",
+    "party_id": "horizons",
+    "role": "Expression sectorielle documentée",
+    "bio": "Personnalité identifiée dans le corpus Curebot ; fonction exacte à préciser.",
+    "source_ids": [
+      "curebot-20261209-l38"
+    ]
+  },
+  {
+    "id": "lfi-cyrielle-chatelain",
+    "name": "Cyrielle Chatelain",
+    "party_id": "lfi",
+    "role": "Expression sectorielle documentée",
+    "bio": "Personnalité identifiée dans le corpus Curebot ; fonction exacte à préciser.",
+    "source_ids": [
+      "curebot-20261209-l42"
+    ]
+  },
+  {
+    "id": "ps-karim-benbrahim",
+    "name": "Karim Benbrahim",
+    "party_id": "ps",
+    "role": "Expression sectorielle documentée",
+    "bio": "Personnalité identifiée dans le corpus Curebot ; fonction exacte à préciser.",
+    "source_ids": [
+      "curebot-20261209-l44"
+    ]
+  },
+  {
+    "id": "horizons-christophe-bechu",
+    "name": "Christophe Béchu",
+    "party_id": "horizons",
+    "role": "Expression sectorielle documentée",
+    "bio": "Personnalité identifiée dans le corpus Curebot ; fonction exacte à préciser.",
+    "source_ids": [
+      "curebot-20261209-l50"
+    ]
+  },
+  {
+    "id": "horizons-edouard-philippe",
+    "name": "Édouard Philippe",
+    "party_id": "horizons",
+    "role": "Expression sectorielle documentée",
+    "bio": "Personnalité identifiée dans le corpus Curebot ; fonction exacte à préciser.",
+    "source_ids": [
+      "curebot-20261209-l54"
+    ]
+  },
+  {
+    "id": "renaissance-gabriel-attal",
+    "name": "Gabriel Attal",
+    "party_id": "renaissance",
+    "role": "Expression sectorielle documentée",
+    "bio": "Personnalité identifiée dans le corpus Curebot ; fonction exacte à préciser.",
+    "source_ids": [
+      "curebot-20261209-l58"
+    ]
+  },
+  {
+    "id": "lr-francois-xavier-bellamy",
+    "name": "François-Xavier Bellamy",
+    "party_id": "lr",
+    "role": "Expression sectorielle documentée",
+    "bio": "Personnalité identifiée dans le corpus Curebot ; fonction exacte à préciser.",
+    "source_ids": [
+      "curebot-20261209-l62"
+    ]
+  },
+  {
+    "id": "pcf-ian-brossat",
+    "name": "Ian Brossat",
+    "party_id": "pcf",
+    "role": "Expression sectorielle documentée",
+    "bio": "Personnalité identifiée dans le corpus Curebot ; fonction exacte à préciser.",
+    "source_ids": [
+      "curebot-20261209-l71"
+    ]
+  },
+  {
+    "id": "ps-aurore-lalucq",
+    "name": "Aurore Lalucq",
+    "party_id": "ps",
+    "role": "Expression sectorielle documentée",
+    "bio": "Personnalité identifiée dans le corpus Curebot ; fonction exacte à préciser.",
+    "source_ids": [
+      "curebot-20261209-l72"
+    ]
+  },
+  {
+    "id": "pcf-fabien-roussel",
+    "name": "Fabien Roussel",
+    "party_id": "pcf",
+    "role": "Expression sectorielle documentée",
+    "bio": "Personnalité identifiée dans le corpus Curebot ; fonction exacte à préciser.",
+    "source_ids": [
+      "curebot-20261209-l84"
+    ]
+  },
+  {
+    "id": "ps-philippe-brun",
+    "name": "Philippe Brun",
+    "party_id": "ps",
+    "role": "Expression sectorielle documentée",
+    "bio": "Personnalité identifiée dans le corpus Curebot ; fonction exacte à préciser.",
+    "source_ids": [
+      "curebot-20261209-l88"
+    ]
+  },
+  {
+    "id": "lfi-marine-tondelier",
+    "name": "Marine Tondelier",
+    "party_id": "lfi",
+    "role": "Expression sectorielle documentée",
+    "bio": "Personnalité identifiée dans le corpus Curebot ; fonction exacte à préciser.",
+    "source_ids": [
+      "curebot-20261209-l97"
+    ]
   }
 ]
