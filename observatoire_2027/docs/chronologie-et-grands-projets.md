@@ -1,0 +1,40 @@
+# Chronologie des expressions et suivi des grands projets
+
+Mise à jour : 9 décembre 2026.
+
+## Chronologie : unité statistique
+
+Le graphique représente **des expressions politiques distinctes**, non des articles de presse, des URL ou des citations secondaires. L'alimentation s'appuie sur le référentiel consolidé `positions` ; les compléments d'articles rattachés par `source_augmentations` n'ajoutent pas de nouvelles observations.
+
+- L'unité est l'identifiant canonique `canonical_expression_id`, puis `expression_key`, puis `id`. La détection des reprises s'effectue à l'import des lots : des positions distinctes qui expriment réellement deux propositions distinctes restent comptées séparément.
+- Les observations sans `party_id` sont exclues de ce **diagramme des expressions des formations politiques** ; elles restent disponibles dans le catalogue et les analyses.
+- L'abscisse agrège les dates en trimestre (défaut) ou mois. Les intervalles sans prise de parole sont conservés.
+- L'ordonnée correspond au nombre d'expressions distinctes. Les couleurs représentent soit les forces politiques du catalogue, soit la thématique principale du corpus.
+- En découpage thématique, une expression multithématique n'est affectée qu'une fois : au **premier thème dans `theme_ids`**, sauf lorsqu'un filtre thématique explicite est sélectionné. Les filtres de thématiques recherchent néanmoins dans toute la liste `theme_ids`.
+- Les regroupements PS–Place publique et LFI–Écologistes correspondent aux entrées communes du site : les barres n'établissent ni fusion juridique ni doctrine unifiée. Les organisations d'origine restent renseignées dans les fiches d'expression.
+- La date d'extraction est utilisée par défaut comme date **présumée** d'expression si aucun élément de la source ne précise une date. L'option « Dates explicites uniquement » exclut ces enregistrements.
+- Au clic ou au clavier, un segment révèle les expressions correspondantes avec accès à leurs références. Le total d'une barre est la somme des groupes, sans recompter les reprises médiatiques.
+
+Le graphique est produit par `src/timeline.js`, sans dépendance de visualisation externe.
+
+## Grands projets : périmètre et méthode
+
+La thématique `grands-projets` présente deux catégories de fiches indépendantes définies dans `data/projects.json` :
+
+**Projets de réseau RTE (8)** : Fos–Jonquières, Landes de Gascogne, Golfe de Gascogne, GiLA, Amiens–Petit-Caux, Éguzon–Marmagne, Chaingy–Dambron et Celtic Interconnector.
+
+**Data centers (7 entrées territoriales)** : Châteauroux / Étrechet, Dunkerque / Loon-Plage, Le Bosquel, Escaudain, Fouju, Poulainville et Montereau. Dunkerque et Loon-Plage sont **deux sites différents** regroupés dans l'interface, pas un site unique. Landes de Gascogne n'est pas le projet Golfe de Gascogne.
+
+Une prise de position est rattachée à une fiche par un `position_id` **seulement lorsqu'elle mentionne explicitement le projet**. Les propos sur le nucléaire, l'éolien, les data centers ou le raccordement en général ne sont pas attribués à un projet local par rapprochement thématique. L'absence de position sur une fiche n'est pas une preuve d'absence de position dans la réalité.
+
+Au lancement de ce module, les associations explicites des corpus sont limitées à :
+- Châteauroux / Étrechet : prise de position de Bruno Retailleau `cb4-expr-021-1` ;
+- Fouju : prise de position des Écologistes `cb4-expr-089-2`.
+
+Les descriptions des projets RTE renvoient à des pages officielles RTE. Les fiches de data centers fast-track renvoient au portail RTE de raccordement lorsque le site y figure. Les sources propres à chaque déclaration sont conservées dans les lots documentaires ; elles ne sont pas remplacées par ces informations de cadrage.
+
+Pour chaque futur Smartfolder, vérifier la mention nominative de chaque projet et enrichir `data/projects.json` uniquement après examen de l'article, en ajoutant la référence de la position et de sa source. Le script `scripts/validate.py` contrôle les identifiants, les types, les sources et la présence du nom ou d'un alias du projet dans l'expression.
+
+## Lisibilité des analyses
+
+Le texte des analyses a été conservé. Le style `text-align: justify; text-align-last: left;` justifie les paragraphes sans aligner la dernière ligne à droite. Les sources restent dépliables par défaut et situées après les expressions associées.
