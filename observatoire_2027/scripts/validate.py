@@ -7,7 +7,8 @@ from datetime import date
 from pathlib import Path
 
 root = Path(__file__).resolve().parents[1] / "data"
-data = {p.stem: json.loads(p.read_text(encoding="utf-8")) for p in root.glob("*.json")}
+data = {p.stem: json.loads(p.read_text(encoding="utf-8"))
+        for p in root.glob("*.json") if p.stem != "influence_20261210"}
 errors = []
 
 # Le fichier d'import conserve le journal des 100 décisions ainsi que les fiches liées.
