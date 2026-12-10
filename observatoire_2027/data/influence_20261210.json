@@ -1,0 +1,2183 @@
+{
+  "generated_at": "2026-12-10",
+  "title": "Réseau sectoriel et alliances politiques 2027",
+  "publication_rule": "Sources publiques seulement. Les informations du document de travail confidentiel transmis ne sont pas publiées, citées ni considérées suffisantes pour établir une relation.",
+  "sources": [
+    {
+      "id": "infl-source-attal",
+      "url": "https://attalpresident.fr/mon-equipe",
+      "title": "Équipe de campagne et ambassadeurs thématiques de Gabriel Attal",
+      "publisher": "Équipe Gabriel Attal",
+      "date": "2026-09-21",
+      "kind": "organisation-politique",
+      "provenance": "source-publique",
+      "summary": "Référence publique indépendante du document de travail transmis."
+    },
+    {
+      "id": "infl-source-lfi",
+      "url": "https://lafranceinsoumise.fr/lfi-comment-ca-marche/",
+      "title": "Organisation des espaces thématiques et du programme de La France insoumise",
+      "publisher": "La France insoumise",
+      "date": null,
+      "kind": "organisation-politique",
+      "provenance": "source-publique",
+      "summary": "Référence publique indépendante du document de travail transmis."
+    },
+    {
+      "id": "infl-source-lfi-climat",
+      "url": "https://lafranceinsoumise.fr/2026/09/09/fete-de-lhumanite-2026-lfi/",
+      "title": "Claire Lejeune, planification écologique de l’Institut La Boétie",
+      "publisher": "La France insoumise",
+      "date": "2026-09-09",
+      "kind": "organisation-politique",
+      "provenance": "source-publique",
+      "summary": "Référence publique indépendante du document de travail transmis."
+    },
+    {
+      "id": "infl-source-coalition",
+      "url": "https://melenchon2027.fr/programme/les-accords-de-coalition/",
+      "title": "Accord de coalition annoncé entre LFI et Les Écologistes",
+      "publisher": "Campagne Mélenchon 2027",
+      "date": "2026-11-30",
+      "kind": "organisation-politique",
+      "provenance": "source-publique",
+      "summary": "Référence publique indépendante du document de travail transmis."
+    },
+    {
+      "id": "infl-source-coalitionvote",
+      "url": "https://lcp.fr/actualites/presidentielle-legislatives-ukraine-6e-republique-ce-que-contient-l-accord-entre-les",
+      "title": "Contenu de l’accord de coalition et consultation des adhérents écologistes",
+      "publisher": "LCP",
+      "date": "2026-12-01",
+      "kind": "organisation-politique",
+      "provenance": "source-publique",
+      "summary": "Référence publique indépendante du document de travail transmis."
+    },
+    {
+      "id": "infl-source-eco",
+      "url": "https://commissions.lesecologistes.fr/posts/7dJa1w33vdATZDNKU9rNMa/tribune-la-relance-du-nucleaire-une-erreur-strategique-dans-la-lutte-pour-le-climat",
+      "title": "Tribune des Écologistes contre la relance du nucléaire, premiers signataires et commission",
+      "publisher": "Les Écologistes",
+      "date": "2024-02-03",
+      "kind": "organisation-politique",
+      "provenance": "source-publique",
+      "summary": "Référence publique indépendante du document de travail transmis."
+    },
+    {
+      "id": "infl-source-gluck",
+      "url": "https://www.publicsenat.fr/actualites/politique/document-lorganigramme-de-campagne-complet-de-raphael-glucksmann-olivier-faure-membre-du-comite-politique",
+      "title": "Organigramme de la campagne présidentielle de Raphaël Glucksmann",
+      "publisher": "Public Sénat",
+      "date": "2026-11-06",
+      "kind": "organisation-politique",
+      "provenance": "source-publique",
+      "summary": "Référence publique indépendante du document de travail transmis."
+    },
+    {
+      "id": "infl-source-gluck-lcp",
+      "url": "https://lcp.fr/actualites/equipe-de-campagne-de-raphael-glucksmann-apres-les-divisions-de-la-primaire-l-heure-du",
+      "title": "Équipe de campagne commune PS–Place publique de Raphaël Glucksmann",
+      "publisher": "LCP",
+      "date": "2026-11-05",
+      "kind": "organisation-politique",
+      "provenance": "source-publique",
+      "summary": "Référence publique indépendante du document de travail transmis."
+    },
+    {
+      "id": "infl-source-pp",
+      "url": "https://place-publique.eu/trombinoscope",
+      "title": "Responsabilités publiques des membres de Place publique",
+      "publisher": "Place publique",
+      "date": null,
+      "kind": "organisation-politique",
+      "provenance": "source-publique",
+      "summary": "Référence publique indépendante du document de travail transmis."
+    },
+    {
+      "id": "infl-source-pp-industry",
+      "url": "https://place-publique.eu/wp-content/uploads/2025/10/PP_programme_lareole_2025.pdf",
+      "title": "Programme de La Réole : révolution énergétique et réindustrialisation verte",
+      "publisher": "Place publique",
+      "date": "2025-10-04",
+      "kind": "organisation-politique",
+      "provenance": "source-publique",
+      "summary": "Référence publique indépendante du document de travail transmis."
+    },
+    {
+      "id": "infl-source-ps-energy",
+      "url": "https://parti-socialiste.fr/communiques-de-presse/le-gouvernement-plombe-le-developpement-du-photovoltaique/",
+      "title": "Olivier Faure et Alain Delmestre : communiqué commun sur le photovoltaïque",
+      "publisher": "Parti socialiste",
+      "date": "2025-02-20",
+      "kind": "organisation-politique",
+      "provenance": "source-publique",
+      "summary": "Référence publique indépendante du document de travail transmis."
+    },
+    {
+      "id": "infl-source-ps-project",
+      "url": "https://parti-socialiste.fr/actualites/libertes-cheries-etat-de-droit/",
+      "title": "Chloé Ridel, coordinatrice nationale du projet socialiste",
+      "publisher": "Parti socialiste",
+      "date": "2026-11-30",
+      "kind": "organisation-politique",
+      "provenance": "source-publique",
+      "summary": "Référence publique indépendante du document de travail transmis."
+    },
+    {
+      "id": "infl-source-lr",
+      "url": "https://republicains.fr/actualites/2026/01/16/nomination-de-nos-secretaires-nationaux/",
+      "title": "Nominations des secrétaires nationaux LR, énergie, environnement, industrie et IA",
+      "publisher": "Les Républicains",
+      "date": "2026-01-16",
+      "kind": "organisation-politique",
+      "provenance": "source-publique",
+      "summary": "Référence publique indépendante du document de travail transmis."
+    },
+    {
+      "id": "infl-source-rn",
+      "url": "https://rassemblementnational.fr/post/communique-de-presse-de-julien-sanchez-directeur-de-campagne-de-marine-le-pen-3",
+      "title": "Nominations des référents industrie-énergie et transports de Marine Le Pen",
+      "publisher": "Rassemblement national",
+      "date": "2026-11-05",
+      "kind": "organisation-politique",
+      "provenance": "source-publique",
+      "summary": "Référence publique indépendante du document de travail transmis."
+    },
+    {
+      "id": "infl-source-horizons",
+      "url": "https://www.edouardphilippe.fr/a-propos",
+      "title": "Équipe d’Édouard Philippe : membres du groupe Grandes transitions",
+      "publisher": "Avec Édouard 2027",
+      "date": null,
+      "kind": "organisation-politique",
+      "provenance": "source-publique",
+      "summary": "Référence publique indépendante du document de travail transmis."
+    },
+    {
+      "id": "infl-source-horizons-energy",
+      "url": "https://energies.newstank.fr/article/view/452825/presidentielle-2027-henri-alfandari-charge-pole-programme-energie-edouard.html",
+      "title": "Henri Alfandari, chargé du pôle programme énergie d’Édouard Philippe",
+      "publisher": "News Tank Énergies",
+      "date": "2026-09-09",
+      "kind": "organisation-politique",
+      "provenance": "source-publique",
+      "summary": "Référence publique indépendante du document de travail transmis."
+    },
+    {
+      "id": "infl-source-pcf",
+      "url": "https://www.pcf.fr/commission_ecologie",
+      "title": "Commission écologie du PCF, responsabilité d’Amar Bellal",
+      "publisher": "PCF",
+      "date": null,
+      "kind": "organisation-politique",
+      "provenance": "source-publique",
+      "summary": "Référence publique indépendante du document de travail transmis."
+    },
+    {
+      "id": "infl-source-pcf-campaign",
+      "url": "https://www.pcf.fr/bagneux_comite_de_soutien_roussel_coup_envoi",
+      "title": "Ian Brossat directeur de campagne de Fabien Roussel",
+      "publisher": "PCF",
+      "date": "2026-12-02",
+      "kind": "organisation-politique",
+      "provenance": "source-publique",
+      "summary": "Référence publique indépendante du document de travail transmis."
+    },
+    {
+      "id": "infl-source-jadot",
+      "url": "https://www.publicsenat.fr/actualites/politique/apres-la-main-tendue-de-tondelier-a-melenchon-yannick-jadot-annonce-quitter-les-ecologistes",
+      "title": "Départ de Yannick Jadot des Écologistes et soutien à Raphaël Glucksmann",
+      "publisher": "Public Sénat",
+      "date": "2026-11-20",
+      "kind": "organisation-politique",
+      "provenance": "source-publique",
+      "summary": "Référence publique indépendante du document de travail transmis."
+    },
+    {
+      "id": "infl-source-ne",
+      "url": "https://www.unenouvelleenergie.fr/questions/qui-soutient-david-lisnard/",
+      "title": "Hervé Novelli responsable du projet de Nouvelle Énergie",
+      "publisher": "Nouvelle Énergie",
+      "date": "2026-11-27",
+      "kind": "organisation-politique",
+      "provenance": "source-publique",
+      "summary": "Référence publique indépendante du document de travail transmis."
+    },
+    {
+      "id": "infl-source-lfi-campaign",
+      "url": "https://www.saper-vedere.eu/presidentielle/p/equipes-campagne/",
+      "title": "Équipes des campagnes 2027, direction de campagne LFI",
+      "publisher": "Saper Vedere",
+      "date": "2026-11-20",
+      "kind": "organisation-politique",
+      "provenance": "source-publique",
+      "summary": "Référence publique indépendante du document de travail transmis."
+    }
+  ],
+  "actor_updates": [
+    {
+      "id": "renaissance-gabriel-attal",
+      "name": "Gabriel Attal",
+      "party_id": "renaissance",
+      "origin_organization": "Renaissance",
+      "role": "Candidat présidentiel",
+      "bio": "Fonction référencée dans une source publique datée ; ne présume pas d’une influence personnelle sur les décisions.",
+      "status": "fonction-publique-documentee",
+      "actor_kind": "personne",
+      "source_ids": [
+        "infl-source-attal"
+      ]
+    },
+    {
+      "id": "renaissance-jean-luc-fugit",
+      "name": "Jean-Luc Fugit",
+      "party_id": "renaissance",
+      "origin_organization": "Renaissance",
+      "role": "Ambassadeur thématique Énergie",
+      "bio": "Fonction référencée dans une source publique datée ; ne présume pas d’une influence personnelle sur les décisions.",
+      "status": "fonction-publique-documentee",
+      "actor_kind": "personne",
+      "source_ids": [
+        "infl-source-attal"
+      ]
+    },
+    {
+      "id": "renaissance-alexis-martinez",
+      "name": "Alexis Martinez",
+      "party_id": "renaissance",
+      "origin_organization": "Renaissance",
+      "role": "Ambassadeur thématique Énergie",
+      "bio": "Fonction référencée dans une source publique datée ; ne présume pas d’une influence personnelle sur les décisions.",
+      "status": "fonction-publique-documentee",
+      "actor_kind": "personne",
+      "source_ids": [
+        "infl-source-attal"
+      ]
+    },
+    {
+      "id": "renaissance-sandrine-le-feur",
+      "name": "Sandrine Le Feur",
+      "party_id": "renaissance",
+      "origin_organization": "Renaissance",
+      "role": "Responsable du pôle Production et transformation écologique",
+      "bio": "Fonction référencée dans une source publique datée ; ne présume pas d’une influence personnelle sur les décisions.",
+      "status": "fonction-publique-documentee",
+      "actor_kind": "personne",
+      "source_ids": [
+        "infl-source-attal"
+      ]
+    },
+    {
+      "id": "renaissance-stephanie-yon-courtin",
+      "name": "Stéphanie Yon-Courtin",
+      "party_id": "renaissance",
+      "origin_organization": "Renaissance",
+      "role": "Ambassadrice thématique Numérique",
+      "bio": "Fonction référencée dans une source publique datée ; ne présume pas d’une influence personnelle sur les décisions.",
+      "status": "fonction-publique-documentee",
+      "actor_kind": "personne",
+      "source_ids": [
+        "infl-source-attal"
+      ]
+    },
+    {
+      "id": "renaissance-hugo-weber",
+      "name": "Hugo Weber",
+      "party_id": "renaissance",
+      "origin_organization": "Renaissance",
+      "role": "Ambassadeur thématique Numérique",
+      "bio": "Fonction référencée dans une source publique datée ; ne présume pas d’une influence personnelle sur les décisions.",
+      "status": "fonction-publique-documentee",
+      "actor_kind": "personne",
+      "source_ids": [
+        "infl-source-attal"
+      ]
+    },
+    {
+      "id": "renaissance-nathalie-coggia",
+      "name": "Nathalie Coggia",
+      "party_id": "renaissance",
+      "origin_organization": "Renaissance",
+      "role": "Ambassadrice Eau, Forêt, Mer et Écosystèmes naturels",
+      "bio": "Fonction référencée dans une source publique datée ; ne présume pas d’une influence personnelle sur les décisions.",
+      "status": "fonction-publique-documentee",
+      "actor_kind": "personne",
+      "source_ids": [
+        "infl-source-attal"
+      ]
+    },
+    {
+      "id": "renaissance-paul-midy",
+      "name": "Paul Midy",
+      "party_id": "renaissance",
+      "origin_organization": "Renaissance",
+      "role": "Co-responsable du programme et ambassadeur Intelligence artificielle",
+      "bio": "Fonction référencée dans une source publique datée ; ne présume pas d’une influence personnelle sur les décisions.",
+      "status": "fonction-publique-documentee",
+      "actor_kind": "personne",
+      "source_ids": [
+        "infl-source-attal"
+      ]
+    },
+    {
+      "id": "horizons-edouard-philippe",
+      "name": "Édouard Philippe",
+      "party_id": "horizons",
+      "origin_organization": "Horizons",
+      "role": "Candidat présidentiel",
+      "bio": "Fonction référencée dans une source publique datée ; ne présume pas d’une influence personnelle sur les décisions.",
+      "status": "fonction-publique-documentee",
+      "actor_kind": "personne",
+      "source_ids": [
+        "infl-source-horizons"
+      ]
+    },
+    {
+      "id": "horizons-henri-alfandari",
+      "name": "Henri Alfandari",
+      "party_id": "horizons",
+      "origin_organization": "Horizons",
+      "role": "Pôle programme énergie ; membre de l’équipe « Grandes transitions »",
+      "bio": "Fonction référencée dans une source publique datée ; ne présume pas d’une influence personnelle sur les décisions.",
+      "status": "fonction-publique-documentee",
+      "actor_kind": "personne",
+      "source_ids": [
+        "infl-source-horizons"
+      ]
+    },
+    {
+      "id": "horizons-anne-cecile-violland",
+      "name": "Anne-Cécile Violland",
+      "party_id": "horizons",
+      "origin_organization": "Horizons",
+      "role": "Membre de l’équipe « Grandes transitions »",
+      "bio": "Fonction référencée dans une source publique datée ; ne présume pas d’une influence personnelle sur les décisions.",
+      "status": "fonction-publique-documentee",
+      "actor_kind": "personne",
+      "source_ids": [
+        "infl-source-horizons"
+      ]
+    },
+    {
+      "id": "horizons-yann-wehrling",
+      "name": "Yann Wehrling",
+      "party_id": "horizons",
+      "origin_organization": "Horizons",
+      "role": "Membre de l’équipe « Grandes transitions » ; élu transition écologique",
+      "bio": "Fonction référencée dans une source publique datée ; ne présume pas d’une influence personnelle sur les décisions.",
+      "status": "fonction-publique-documentee",
+      "actor_kind": "personne",
+      "source_ids": [
+        "infl-source-horizons"
+      ]
+    },
+    {
+      "id": "horizons-berangere-abba",
+      "name": "Bérangère Abba",
+      "party_id": "horizons",
+      "origin_organization": "Horizons",
+      "role": "Membre de l’équipe « Grandes transitions »",
+      "bio": "Fonction référencée dans une source publique datée ; ne présume pas d’une influence personnelle sur les décisions.",
+      "status": "fonction-publique-documentee",
+      "actor_kind": "personne",
+      "source_ids": [
+        "infl-source-horizons"
+      ]
+    },
+    {
+      "id": "horizons-edouard-roblot",
+      "name": "Édouard Roblot",
+      "party_id": "horizons",
+      "origin_organization": "Horizons",
+      "role": "Membre de l’équipe « Grandes transitions » ; dirigeant du secteur solaire",
+      "bio": "Fonction référencée dans une source publique datée ; ne présume pas d’une influence personnelle sur les décisions.",
+      "status": "fonction-publique-documentee",
+      "actor_kind": "personne",
+      "source_ids": [
+        "infl-source-horizons"
+      ]
+    },
+    {
+      "id": "lr-bruno-retailleau",
+      "name": "Bruno Retailleau",
+      "party_id": "lr",
+      "origin_organization": "Les Républicains",
+      "role": "Président LR et candidat",
+      "bio": "Fonction référencée dans une source publique datée ; ne présume pas d’une influence personnelle sur les décisions.",
+      "status": "fonction-publique-documentee",
+      "actor_kind": "personne",
+      "source_ids": [
+        "infl-source-lr"
+      ]
+    },
+    {
+      "id": "lr-stephane-piednoir",
+      "name": "Stéphane Piednoir",
+      "party_id": "lr",
+      "origin_organization": "Les Républicains",
+      "role": "Secrétaire national LR chargé de l’énergie",
+      "bio": "Fonction référencée dans une source publique datée ; ne présume pas d’une influence personnelle sur les décisions.",
+      "status": "fonction-publique-documentee",
+      "actor_kind": "personne",
+      "source_ids": [
+        "infl-source-lr"
+      ]
+    },
+    {
+      "id": "lr-antoine-vermorel-marques",
+      "name": "Antoine Vermorel-Marques",
+      "party_id": "lr",
+      "origin_organization": "Les Républicains",
+      "role": "Secrétaire national LR chargé de l’environnement",
+      "bio": "Fonction référencée dans une source publique datée ; ne présume pas d’une influence personnelle sur les décisions.",
+      "status": "fonction-publique-documentee",
+      "actor_kind": "personne",
+      "source_ids": [
+        "infl-source-lr"
+      ]
+    },
+    {
+      "id": "lr-edouard-fillias",
+      "name": "Édouard Fillias",
+      "party_id": "lr",
+      "origin_organization": "Les Républicains",
+      "role": "Secrétaire national LR chargé de l’intelligence artificielle",
+      "bio": "Fonction référencée dans une source publique datée ; ne présume pas d’une influence personnelle sur les décisions.",
+      "status": "fonction-publique-documentee",
+      "actor_kind": "personne",
+      "source_ids": [
+        "infl-source-lr"
+      ]
+    },
+    {
+      "id": "lr-cedric-nouvelot",
+      "name": "Cédric Nouvelot",
+      "party_id": "lr",
+      "origin_organization": "Les Républicains",
+      "role": "Secrétaire national LR chargé de l’industrie",
+      "bio": "Fonction référencée dans une source publique datée ; ne présume pas d’une influence personnelle sur les décisions.",
+      "status": "fonction-publique-documentee",
+      "actor_kind": "personne",
+      "source_ids": [
+        "infl-source-lr"
+      ]
+    },
+    {
+      "id": "lr-francois-xavier-ceccoli",
+      "name": "François-Xavier Ceccoli",
+      "party_id": "lr",
+      "origin_organization": "Les Républicains",
+      "role": "Secrétaire national LR chargé de l’économie circulaire et de proximité",
+      "bio": "Fonction référencée dans une source publique datée ; ne présume pas d’une influence personnelle sur les décisions.",
+      "status": "fonction-publique-documentee",
+      "actor_kind": "personne",
+      "source_ids": [
+        "infl-source-lr"
+      ]
+    },
+    {
+      "id": "lr-martin-tronquit",
+      "name": "Martin Tronquit",
+      "party_id": "lr",
+      "origin_organization": "Les Républicains",
+      "role": "Secrétaire national LR chargé des relations avec les think tanks",
+      "bio": "Fonction référencée dans une source publique datée ; ne présume pas d’une influence personnelle sur les décisions.",
+      "status": "fonction-publique-documentee",
+      "actor_kind": "personne",
+      "source_ids": [
+        "infl-source-lr"
+      ]
+    },
+    {
+      "id": "rn-julien-sanchez",
+      "name": "Julien Sanchez",
+      "party_id": "rn",
+      "origin_organization": "Rassemblement national",
+      "role": "Directeur de campagne de Marine Le Pen",
+      "bio": "Fonction référencée dans une source publique datée ; ne présume pas d’une influence personnelle sur les décisions.",
+      "status": "fonction-publique-documentee",
+      "actor_kind": "personne",
+      "source_ids": [
+        "infl-source-rn"
+      ]
+    },
+    {
+      "id": "rn-alexandre-loubet",
+      "name": "Alexandre Loubet",
+      "party_id": "rn",
+      "origin_organization": "Rassemblement national",
+      "role": "Coordinateur du pôle Industrie–Énergie de campagne",
+      "bio": "Fonction référencée dans une source publique datée ; ne présume pas d’une influence personnelle sur les décisions.",
+      "status": "fonction-publique-documentee",
+      "actor_kind": "personne",
+      "source_ids": [
+        "infl-source-rn"
+      ]
+    },
+    {
+      "id": "rn-pierre-meurin",
+      "name": "Pierre Meurin",
+      "party_id": "rn",
+      "origin_organization": "Rassemblement national",
+      "role": "Coordinateur du pôle Transports de campagne",
+      "bio": "Fonction référencée dans une source publique datée ; ne présume pas d’une influence personnelle sur les décisions.",
+      "status": "fonction-publique-documentee",
+      "actor_kind": "personne",
+      "source_ids": [
+        "infl-source-rn"
+      ]
+    },
+    {
+      "id": "org-lfi",
+      "name": "La France insoumise",
+      "party_id": "lfi",
+      "origin_organization": "La France insoumise",
+      "role": "Formation politique — nœud organisationnel, non une personnalité physique",
+      "bio": "Fonction référencée dans une source publique datée ; ne présume pas d’une influence personnelle sur les décisions.",
+      "status": "fonction-publique-documentee",
+      "actor_kind": "organisation",
+      "source_ids": [
+        "infl-source-lfi"
+      ]
+    },
+    {
+      "id": "lfi-jean-luc-melenchon",
+      "name": "Jean-Luc Mélenchon",
+      "party_id": "lfi",
+      "origin_organization": "La France insoumise",
+      "role": "Candidat LFI et co-coordinateur de l’espace Programme",
+      "bio": "Fonction référencée dans une source publique datée ; ne présume pas d’une influence personnelle sur les décisions.",
+      "status": "fonction-publique-documentee",
+      "actor_kind": "personne",
+      "source_ids": [
+        "infl-source-lfi"
+      ]
+    },
+    {
+      "id": "lfi-clemence-guette",
+      "name": "Clémence Guetté",
+      "party_id": "lfi",
+      "origin_organization": "La France insoumise",
+      "role": "Co-coordinatrice de l’espace Programme / Institut La Boétie",
+      "bio": "Fonction référencée dans une source publique datée ; ne présume pas d’une influence personnelle sur les décisions.",
+      "status": "fonction-publique-documentee",
+      "actor_kind": "personne",
+      "source_ids": [
+        "infl-source-lfi"
+      ]
+    },
+    {
+      "id": "lfi-hadrien-clouet",
+      "name": "Hadrien Clouet",
+      "party_id": "lfi",
+      "origin_organization": "La France insoumise",
+      "role": "Animation des groupes thématiques du programme LFI",
+      "bio": "Fonction référencée dans une source publique datée ; ne présume pas d’une influence personnelle sur les décisions.",
+      "status": "fonction-publique-documentee",
+      "actor_kind": "personne",
+      "source_ids": [
+        "infl-source-lfi"
+      ]
+    },
+    {
+      "id": "lfi-alma-dufour",
+      "name": "Alma Dufour",
+      "party_id": "lfi",
+      "origin_organization": "La France insoumise",
+      "role": "Co-coordination de l’espace Communication LFI ; industrie",
+      "bio": "Fonction référencée dans une source publique datée ; ne présume pas d’une influence personnelle sur les décisions.",
+      "status": "fonction-publique-documentee",
+      "actor_kind": "personne",
+      "source_ids": [
+        "infl-source-lfi"
+      ]
+    },
+    {
+      "id": "lfi-antoine-leaument",
+      "name": "Antoine Léaument",
+      "party_id": "lfi",
+      "origin_organization": "La France insoumise",
+      "role": "Co-coordination de l’espace Communication LFI",
+      "bio": "Fonction référencée dans une source publique datée ; ne présume pas d’une influence personnelle sur les décisions.",
+      "status": "fonction-publique-documentee",
+      "actor_kind": "personne",
+      "source_ids": [
+        "infl-source-lfi"
+      ]
+    },
+    {
+      "id": "lfi-aurelie-trouve",
+      "name": "Aurélie Trouvé",
+      "party_id": "lfi",
+      "origin_organization": "La France insoumise",
+      "role": "Co-coordination de l’espace Relations unitaires LFI",
+      "bio": "Fonction référencée dans une source publique datée ; ne présume pas d’une influence personnelle sur les décisions.",
+      "status": "fonction-publique-documentee",
+      "actor_kind": "personne",
+      "source_ids": [
+        "infl-source-lfi"
+      ]
+    },
+    {
+      "id": "lfi-claire-lejeune",
+      "name": "Claire Lejeune",
+      "party_id": "lfi",
+      "origin_organization": "La France insoumise",
+      "role": "Co-responsable du département Planification écologique de l’Institut La Boétie",
+      "bio": "Fonction référencée dans une source publique datée ; ne présume pas d’une influence personnelle sur les décisions.",
+      "status": "fonction-publique-documentee",
+      "actor_kind": "personne",
+      "source_ids": [
+        "infl-source-lfi-climat"
+      ]
+    },
+    {
+      "id": "lfi-manuel-bompard",
+      "name": "Manuel Bompard",
+      "party_id": "lfi",
+      "origin_organization": "La France insoumise",
+      "role": "Coordonnateur LFI ; directeur de campagne Mélenchon 2027",
+      "bio": "Fonction référencée dans une source publique datée ; ne présume pas d’une influence personnelle sur les décisions.",
+      "status": "fonction-publique-documentee",
+      "actor_kind": "personne",
+      "source_ids": [
+        "infl-source-lfi-campaign"
+      ]
+    },
+    {
+      "id": "org-ecologistes",
+      "name": "Les Écologistes",
+      "party_id": "lfi",
+      "origin_organization": "Les Écologistes",
+      "role": "Formation politique — nœud organisationnel, non une personnalité physique",
+      "bio": "Fonction référencée dans une source publique datée ; ne présume pas d’une influence personnelle sur les décisions.",
+      "status": "fonction-publique-documentee",
+      "actor_kind": "organisation",
+      "source_ids": [
+        "infl-source-coalition"
+      ]
+    },
+    {
+      "id": "lfi-marine-tondelier",
+      "name": "Marine Tondelier",
+      "party_id": "lfi",
+      "origin_organization": "Les Écologistes",
+      "role": "Dirigeante des Écologistes ; porteuse de l’accord annoncé avec LFI",
+      "bio": "Fonction référencée dans une source publique datée ; ne présume pas d’une influence personnelle sur les décisions.",
+      "status": "fonction-publique-documentee",
+      "actor_kind": "personne",
+      "source_ids": [
+        "infl-source-coalition"
+      ]
+    },
+    {
+      "id": "lfi-julie-laernoes",
+      "name": "Julie Laernoes",
+      "party_id": "lfi",
+      "origin_organization": "Les Écologistes",
+      "role": "Signataire de la tribune écologiste sur le nucléaire",
+      "bio": "Fonction référencée dans une source publique datée ; ne présume pas d’une influence personnelle sur les décisions.",
+      "status": "fonction-publique-documentee",
+      "actor_kind": "personne",
+      "source_ids": [
+        "infl-source-eco"
+      ]
+    },
+    {
+      "id": "lfi-emeline-joigny",
+      "name": "Émeline Joigny",
+      "party_id": "lfi",
+      "origin_organization": "Les Écologistes",
+      "role": "Co-responsable de la commission Énergie–Climat (à la date de la tribune)",
+      "bio": "Fonction référencée dans une source publique datée ; ne présume pas d’une influence personnelle sur les décisions.",
+      "status": "fonction-publique-documentee",
+      "actor_kind": "personne",
+      "source_ids": [
+        "infl-source-eco"
+      ]
+    },
+    {
+      "id": "lfi-olivier-loubes",
+      "name": "Olivier Loubès",
+      "party_id": "lfi",
+      "origin_organization": "Les Écologistes",
+      "role": "Co-responsable de la commission Énergie–Climat (à la date de la tribune)",
+      "bio": "Fonction référencée dans une source publique datée ; ne présume pas d’une influence personnelle sur les décisions.",
+      "status": "fonction-publique-documentee",
+      "actor_kind": "personne",
+      "source_ids": [
+        "infl-source-eco"
+      ]
+    },
+    {
+      "id": "org-ps",
+      "name": "Parti socialiste",
+      "party_id": "ps",
+      "origin_organization": "Parti socialiste",
+      "role": "Formation politique — nœud organisationnel, non une personnalité physique",
+      "bio": "Fonction référencée dans une source publique datée ; ne présume pas d’une influence personnelle sur les décisions.",
+      "status": "fonction-publique-documentee",
+      "actor_kind": "organisation",
+      "source_ids": [
+        "infl-source-ps-project"
+      ]
+    },
+    {
+      "id": "org-place-publique",
+      "name": "Place publique",
+      "party_id": "ps",
+      "origin_organization": "Place publique",
+      "role": "Formation politique — nœud organisationnel, non une personnalité physique",
+      "bio": "Fonction référencée dans une source publique datée ; ne présume pas d’une influence personnelle sur les décisions.",
+      "status": "fonction-publique-documentee",
+      "actor_kind": "organisation",
+      "source_ids": [
+        "infl-source-pp"
+      ]
+    },
+    {
+      "id": "ps-raphael-glucksmann",
+      "name": "Raphaël Glucksmann",
+      "party_id": "ps",
+      "origin_organization": "Place publique",
+      "role": "Candidat présidentiel issu de Place publique, vainqueur de la primaire",
+      "bio": "Fonction référencée dans une source publique datée ; ne présume pas d’une influence personnelle sur les décisions.",
+      "status": "fonction-publique-documentee",
+      "actor_kind": "personne",
+      "source_ids": [
+        "infl-source-gluck"
+      ]
+    },
+    {
+      "id": "ps-alexandre-ouizille",
+      "name": "Alexandre Ouizille",
+      "party_id": "ps",
+      "origin_organization": "Parti socialiste",
+      "role": "Directeur de campagne de Raphaël Glucksmann",
+      "bio": "Fonction référencée dans une source publique datée ; ne présume pas d’une influence personnelle sur les décisions.",
+      "status": "fonction-publique-documentee",
+      "actor_kind": "personne",
+      "source_ids": [
+        "infl-source-gluck"
+      ]
+    },
+    {
+      "id": "ps-nicolas-mayer-rossignol",
+      "name": "Nicolas Mayer-Rossignol",
+      "party_id": "ps",
+      "origin_organization": "Parti socialiste",
+      "role": "Responsable du pôle projet présidentiel",
+      "bio": "Fonction référencée dans une source publique datée ; ne présume pas d’une influence personnelle sur les décisions.",
+      "status": "fonction-publique-documentee",
+      "actor_kind": "personne",
+      "source_ids": [
+        "infl-source-gluck"
+      ]
+    },
+    {
+      "id": "ps-pierre-jouvet",
+      "name": "Pierre Jouvet",
+      "party_id": "ps",
+      "origin_organization": "Parti socialiste",
+      "role": "Responsable du pôle médias et coordination des porte-parole",
+      "bio": "Fonction référencée dans une source publique datée ; ne présume pas d’une influence personnelle sur les décisions.",
+      "status": "fonction-publique-documentee",
+      "actor_kind": "personne",
+      "source_ids": [
+        "infl-source-gluck"
+      ]
+    },
+    {
+      "id": "ps-boris-vallaud",
+      "name": "Boris Vallaud",
+      "party_id": "ps",
+      "origin_organization": "Parti socialiste",
+      "role": "Conseiller spécial du candidat",
+      "bio": "Fonction référencée dans une source publique datée ; ne présume pas d’une influence personnelle sur les décisions.",
+      "status": "fonction-publique-documentee",
+      "actor_kind": "personne",
+      "source_ids": [
+        "infl-source-gluck"
+      ]
+    },
+    {
+      "id": "ps-aurore-lalucq",
+      "name": "Aurore Lalucq",
+      "party_id": "ps",
+      "origin_organization": "Place publique",
+      "role": "Porte-parole de campagne ; co-présidente de Place publique",
+      "bio": "Fonction référencée dans une source publique datée ; ne présume pas d’une influence personnelle sur les décisions.",
+      "status": "fonction-publique-documentee",
+      "actor_kind": "personne",
+      "source_ids": [
+        "infl-source-gluck"
+      ]
+    },
+    {
+      "id": "ps-aurelien-rousseau",
+      "name": "Aurélien Rousseau",
+      "party_id": "ps",
+      "origin_organization": "Place publique",
+      "role": "Conseiller spécial du candidat",
+      "bio": "Fonction référencée dans une source publique datée ; ne présume pas d’une influence personnelle sur les décisions.",
+      "status": "fonction-publique-documentee",
+      "actor_kind": "personne",
+      "source_ids": [
+        "infl-source-gluck"
+      ]
+    },
+    {
+      "id": "ps-sacha-houlie",
+      "name": "Sacha Houlié",
+      "party_id": "ps",
+      "origin_organization": "Place publique",
+      "role": "Responsable du pôle société civile",
+      "bio": "Fonction référencée dans une source publique datée ; ne présume pas d’une influence personnelle sur les décisions.",
+      "status": "fonction-publique-documentee",
+      "actor_kind": "personne",
+      "source_ids": [
+        "infl-source-gluck"
+      ]
+    },
+    {
+      "id": "ps-remi-cardon",
+      "name": "Rémi Cardon",
+      "party_id": "ps",
+      "origin_organization": "Parti socialiste",
+      "role": "Responsable des outils numériques de campagne",
+      "bio": "Fonction référencée dans une source publique datée ; ne présume pas d’une influence personnelle sur les décisions.",
+      "status": "fonction-publique-documentee",
+      "actor_kind": "personne",
+      "source_ids": [
+        "infl-source-gluck"
+      ]
+    },
+    {
+      "id": "ps-olivier-faure",
+      "name": "Olivier Faure",
+      "party_id": "ps",
+      "origin_organization": "Parti socialiste",
+      "role": "Membre du comité politique de campagne ; premier secrétaire PS",
+      "bio": "Fonction référencée dans une source publique datée ; ne présume pas d’une influence personnelle sur les décisions.",
+      "status": "fonction-publique-documentee",
+      "actor_kind": "personne",
+      "source_ids": [
+        "infl-source-gluck"
+      ]
+    },
+    {
+      "id": "ps-yannick-jadot",
+      "name": "Yannick Jadot",
+      "party_id": "ps",
+      "origin_organization": "Écologiste indépendant, soutien Glucksmann",
+      "role": "Co-responsable du comité politique de campagne ; ancien membre des Écologistes",
+      "bio": "Fonction référencée dans une source publique datée ; ne présume pas d’une influence personnelle sur les décisions.",
+      "status": "fonction-publique-documentee",
+      "actor_kind": "personne",
+      "source_ids": [
+        "infl-source-gluck"
+      ]
+    },
+    {
+      "id": "ps-sandrine-hernandez",
+      "name": "Sandrine Hernandez",
+      "party_id": "ps",
+      "origin_organization": "Place publique",
+      "role": "Co-responsable du pôle mobilisation de campagne",
+      "bio": "Fonction référencée dans une source publique datée ; ne présume pas d’une influence personnelle sur les décisions.",
+      "status": "fonction-publique-documentee",
+      "actor_kind": "personne",
+      "source_ids": [
+        "infl-source-gluck"
+      ]
+    },
+    {
+      "id": "ps-jerome-auslender",
+      "name": "Jérôme Auslender",
+      "party_id": "ps",
+      "origin_organization": "Place publique",
+      "role": "Co-responsable du pôle opinion de campagne",
+      "bio": "Fonction référencée dans une source publique datée ; ne présume pas d’une influence personnelle sur les décisions.",
+      "status": "fonction-publique-documentee",
+      "actor_kind": "personne",
+      "source_ids": [
+        "infl-source-gluck"
+      ]
+    },
+    {
+      "id": "ps-thomas-pellerin-carlin",
+      "name": "Thomas Pellerin-Carlin",
+      "party_id": "ps",
+      "origin_organization": "Place publique",
+      "role": "Membre de l’Assemblée politique nationale de Place publique ; député européen spécialiste énergie–climat",
+      "bio": "Fonction référencée dans une source publique datée ; ne présume pas d’une influence personnelle sur les décisions.",
+      "status": "fonction-publique-documentee",
+      "actor_kind": "personne",
+      "source_ids": [
+        "infl-source-pp"
+      ]
+    },
+    {
+      "id": "ps-helene-supplisson",
+      "name": "Hélène Supplisson",
+      "party_id": "ps",
+      "origin_organization": "Place publique",
+      "role": "Membre de l’Assemblée politique nationale de Place publique",
+      "bio": "Fonction référencée dans une source publique datée ; ne présume pas d’une influence personnelle sur les décisions.",
+      "status": "fonction-publique-documentee",
+      "actor_kind": "personne",
+      "source_ids": [
+        "infl-source-pp"
+      ]
+    },
+    {
+      "id": "ps-marie-simeon-perrin",
+      "name": "Marie Siméon-Perrin",
+      "party_id": "ps",
+      "origin_organization": "Place publique",
+      "role": "Référente du comité thématique Révolution énergétique, technologique et industrielle (2025)",
+      "bio": "Fonction référencée dans une source publique datée ; ne présume pas d’une influence personnelle sur les décisions.",
+      "status": "fonction-publique-documentee",
+      "actor_kind": "personne",
+      "source_ids": [
+        "infl-source-pp-industry"
+      ]
+    },
+    {
+      "id": "ps-alain-delmestre",
+      "name": "Alain Delmestre",
+      "party_id": "ps",
+      "origin_organization": "Parti socialiste",
+      "role": "Secrétaire national PS à la transition énergétique au moment d’une tribune officielle de février 2025",
+      "bio": "Fonction référencée dans une source publique datée ; ne présume pas d’une influence personnelle sur les décisions.",
+      "status": "fonction-publique-documentee",
+      "actor_kind": "personne",
+      "source_ids": [
+        "infl-source-ps-energy"
+      ]
+    },
+    {
+      "id": "ps-chloe-ridel",
+      "name": "Chloé Ridel",
+      "party_id": "ps",
+      "origin_organization": "Parti socialiste",
+      "role": "Coordinatrice nationale du projet socialiste",
+      "bio": "Fonction référencée dans une source publique datée ; ne présume pas d’une influence personnelle sur les décisions.",
+      "status": "fonction-publique-documentee",
+      "actor_kind": "personne",
+      "source_ids": [
+        "infl-source-ps-project"
+      ]
+    },
+    {
+      "id": "org-pcf",
+      "name": "Parti communiste français",
+      "party_id": "pcf",
+      "origin_organization": "Parti communiste français",
+      "role": "Formation politique — nœud organisationnel, non une personnalité physique",
+      "bio": "Fonction référencée dans une source publique datée ; ne présume pas d’une influence personnelle sur les décisions.",
+      "status": "fonction-publique-documentee",
+      "actor_kind": "organisation",
+      "source_ids": [
+        "infl-source-pcf"
+      ]
+    },
+    {
+      "id": "pcf-fabien-roussel",
+      "name": "Fabien Roussel",
+      "party_id": "pcf",
+      "origin_organization": "PCF",
+      "role": "Candidat PCF",
+      "bio": "Fonction référencée dans une source publique datée ; ne présume pas d’une influence personnelle sur les décisions.",
+      "status": "fonction-publique-documentee",
+      "actor_kind": "personne",
+      "source_ids": [
+        "infl-source-pcf-campaign"
+      ]
+    },
+    {
+      "id": "pcf-ian-brossat",
+      "name": "Ian Brossat",
+      "party_id": "pcf",
+      "origin_organization": "PCF",
+      "role": "Directeur de campagne de Fabien Roussel",
+      "bio": "Fonction référencée dans une source publique datée ; ne présume pas d’une influence personnelle sur les décisions.",
+      "status": "fonction-publique-documentee",
+      "actor_kind": "personne",
+      "source_ids": [
+        "infl-source-pcf-campaign"
+      ]
+    },
+    {
+      "id": "pcf-amar-bellal",
+      "name": "Amar Bellal",
+      "party_id": "pcf",
+      "origin_organization": "PCF",
+      "role": "Responsable de la commission écologie du PCF",
+      "bio": "Fonction référencée dans une source publique datée ; ne présume pas d’une influence personnelle sur les décisions.",
+      "status": "fonction-publique-documentee",
+      "actor_kind": "personne",
+      "source_ids": [
+        "infl-source-pcf"
+      ]
+    },
+    {
+      "id": "nouvelle-energie-david-lisnard",
+      "name": "David Lisnard",
+      "party_id": "nouvelle-energie",
+      "origin_organization": "Nouvelle Énergie",
+      "role": "Candidat présidentiel et président de Nouvelle Énergie",
+      "bio": "Fonction référencée dans une source publique datée ; ne présume pas d’une influence personnelle sur les décisions.",
+      "status": "fonction-publique-documentee",
+      "actor_kind": "personne",
+      "source_ids": [
+        "infl-source-ne"
+      ]
+    },
+    {
+      "id": "nouvelle-energie-herve-novelli",
+      "name": "Hervé Novelli",
+      "party_id": "nouvelle-energie",
+      "origin_organization": "Nouvelle Énergie",
+      "role": "Responsable du projet de Nouvelle Énergie",
+      "bio": "Fonction référencée dans une source publique datée ; ne présume pas d’une influence personnelle sur les décisions.",
+      "status": "fonction-publique-documentee",
+      "actor_kind": "personne",
+      "source_ids": [
+        "infl-source-ne"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "id": "infl-001",
+      "from_id": "renaissance-gabriel-attal",
+      "to_id": "renaissance-jean-luc-fugit",
+      "type": "Ambassadeur thématique Énergie",
+      "relationship_kind": "mandat-campagne",
+      "date": "2026-09-21",
+      "status": "verified",
+      "theme_ids": [
+        "nucleaire",
+        "souverainete-energetique",
+        "ppe-et-snbc"
+      ],
+      "source_ids": [
+        "infl-source-attal"
+      ],
+      "evidence_note": "Membre identifié de l’équipe officielle de campagne, sans présumer du poids relatif dans les arbitrages.",
+      "provenance": "source-publique",
+      "source_date": "2026-09-21"
+    },
+    {
+      "id": "infl-002",
+      "from_id": "renaissance-gabriel-attal",
+      "to_id": "renaissance-alexis-martinez",
+      "type": "Ambassadeur thématique Énergie",
+      "relationship_kind": "mandat-campagne",
+      "date": "2026-09-21",
+      "status": "verified",
+      "theme_ids": [
+        "nucleaire",
+        "souverainete-energetique",
+        "ppe-et-snbc"
+      ],
+      "source_ids": [
+        "infl-source-attal"
+      ],
+      "evidence_note": "Membre identifié de l’équipe officielle de campagne, sans présumer du poids relatif dans les arbitrages.",
+      "provenance": "source-publique",
+      "source_date": "2026-09-21"
+    },
+    {
+      "id": "infl-003",
+      "from_id": "renaissance-gabriel-attal",
+      "to_id": "renaissance-sandrine-le-feur",
+      "type": "Responsable du pôle Production et transformation écologique",
+      "relationship_kind": "mandat-campagne",
+      "date": "2026-09-21",
+      "status": "verified",
+      "theme_ids": [
+        "adaptation-climatique",
+        "sobriete",
+        "reindustrialisation",
+        "electrification"
+      ],
+      "source_ids": [
+        "infl-source-attal"
+      ],
+      "evidence_note": "Membre identifié de l’équipe officielle de campagne, sans présumer du poids relatif dans les arbitrages.",
+      "provenance": "source-publique",
+      "source_date": "2026-09-21"
+    },
+    {
+      "id": "infl-004",
+      "from_id": "renaissance-gabriel-attal",
+      "to_id": "renaissance-stephanie-yon-courtin",
+      "type": "Ambassadrice thématique Numérique",
+      "relationship_kind": "mandat-campagne",
+      "date": "2026-09-21",
+      "status": "verified",
+      "theme_ids": [
+        "data-centers-et-ia",
+        "ia-et-souverainete-numerique"
+      ],
+      "source_ids": [
+        "infl-source-attal"
+      ],
+      "evidence_note": "Membre identifié de l’équipe officielle de campagne, sans présumer du poids relatif dans les arbitrages.",
+      "provenance": "source-publique",
+      "source_date": "2026-09-21"
+    },
+    {
+      "id": "infl-005",
+      "from_id": "renaissance-gabriel-attal",
+      "to_id": "renaissance-hugo-weber",
+      "type": "Ambassadeur thématique Numérique",
+      "relationship_kind": "mandat-campagne",
+      "date": "2026-09-21",
+      "status": "verified",
+      "theme_ids": [
+        "data-centers-et-ia",
+        "ia-et-souverainete-numerique"
+      ],
+      "source_ids": [
+        "infl-source-attal"
+      ],
+      "evidence_note": "Membre identifié de l’équipe officielle de campagne, sans présumer du poids relatif dans les arbitrages.",
+      "provenance": "source-publique",
+      "source_date": "2026-09-21"
+    },
+    {
+      "id": "infl-006",
+      "from_id": "renaissance-gabriel-attal",
+      "to_id": "renaissance-nathalie-coggia",
+      "type": "Ambassadrice Eau, Forêt, Mer et Écosystèmes naturels",
+      "relationship_kind": "mandat-campagne",
+      "date": "2026-09-21",
+      "status": "verified",
+      "theme_ids": [
+        "adaptation-climatique",
+        "sobriete"
+      ],
+      "source_ids": [
+        "infl-source-attal"
+      ],
+      "evidence_note": "Membre identifié de l’équipe officielle de campagne, sans présumer du poids relatif dans les arbitrages.",
+      "provenance": "source-publique",
+      "source_date": "2026-09-21"
+    },
+    {
+      "id": "infl-007",
+      "from_id": "renaissance-gabriel-attal",
+      "to_id": "renaissance-paul-midy",
+      "type": "Co-responsable du programme et ambassadeur Intelligence artificielle",
+      "relationship_kind": "mandat-campagne",
+      "date": "2026-09-21",
+      "status": "verified",
+      "theme_ids": [
+        "data-centers-et-ia",
+        "ia-et-souverainete-numerique"
+      ],
+      "source_ids": [
+        "infl-source-attal"
+      ],
+      "evidence_note": "Membre identifié de l’équipe officielle de campagne, sans présumer du poids relatif dans les arbitrages.",
+      "provenance": "source-publique",
+      "source_date": "2026-09-21"
+    },
+    {
+      "id": "infl-008",
+      "from_id": "horizons-edouard-philippe",
+      "to_id": "horizons-henri-alfandari",
+      "type": "Chargé du pôle programme énergie",
+      "relationship_kind": "mandat-campagne",
+      "date": null,
+      "status": "verified",
+      "theme_ids": [
+        "nucleaire",
+        "souverainete-energetique",
+        "ppe-et-snbc"
+      ],
+      "source_ids": [
+        "infl-source-horizons",
+        "infl-source-horizons-energy"
+      ],
+      "evidence_note": "Appartenance à l’équipe publiée sur le site officiel ; sauf Henri Alfandari, il ne s’agit pas d’une nomination comme rédacteur d’un programme spécifique.",
+      "provenance": "source-publique",
+      "source_date": null
+    },
+    {
+      "id": "infl-009",
+      "from_id": "horizons-edouard-philippe",
+      "to_id": "horizons-anne-cecile-violland",
+      "type": "Présence dans l’équipe « Grandes transitions »",
+      "relationship_kind": "mandat-campagne",
+      "date": null,
+      "status": "verified",
+      "theme_ids": [
+        "adaptation-climatique",
+        "sobriete"
+      ],
+      "source_ids": [
+        "infl-source-horizons"
+      ],
+      "evidence_note": "Appartenance à l’équipe publiée sur le site officiel ; sauf Henri Alfandari, il ne s’agit pas d’une nomination comme rédacteur d’un programme spécifique.",
+      "provenance": "source-publique",
+      "source_date": null
+    },
+    {
+      "id": "infl-010",
+      "from_id": "horizons-edouard-philippe",
+      "to_id": "horizons-yann-wehrling",
+      "type": "Présence dans l’équipe « Grandes transitions »",
+      "relationship_kind": "mandat-campagne",
+      "date": null,
+      "status": "verified",
+      "theme_ids": [
+        "adaptation-climatique",
+        "ppe-et-snbc"
+      ],
+      "source_ids": [
+        "infl-source-horizons"
+      ],
+      "evidence_note": "Appartenance à l’équipe publiée sur le site officiel ; sauf Henri Alfandari, il ne s’agit pas d’une nomination comme rédacteur d’un programme spécifique.",
+      "provenance": "source-publique",
+      "source_date": null
+    },
+    {
+      "id": "infl-011",
+      "from_id": "horizons-edouard-philippe",
+      "to_id": "horizons-berangere-abba",
+      "type": "Présence dans l’équipe « Grandes transitions »",
+      "relationship_kind": "mandat-campagne",
+      "date": null,
+      "status": "verified",
+      "theme_ids": [
+        "adaptation-climatique",
+        "sobriete"
+      ],
+      "source_ids": [
+        "infl-source-horizons"
+      ],
+      "evidence_note": "Appartenance à l’équipe publiée sur le site officiel ; sauf Henri Alfandari, il ne s’agit pas d’une nomination comme rédacteur d’un programme spécifique.",
+      "provenance": "source-publique",
+      "source_date": null
+    },
+    {
+      "id": "infl-012",
+      "from_id": "horizons-edouard-philippe",
+      "to_id": "horizons-edouard-roblot",
+      "type": "Présence dans l’équipe « Grandes transitions »",
+      "relationship_kind": "mandat-campagne",
+      "date": null,
+      "status": "verified",
+      "theme_ids": [
+        "photovoltaique",
+        "reindustrialisation"
+      ],
+      "source_ids": [
+        "infl-source-horizons"
+      ],
+      "evidence_note": "Appartenance à l’équipe publiée sur le site officiel ; sauf Henri Alfandari, il ne s’agit pas d’une nomination comme rédacteur d’un programme spécifique.",
+      "provenance": "source-publique",
+      "source_date": null
+    },
+    {
+      "id": "infl-013",
+      "from_id": "lr-bruno-retailleau",
+      "to_id": "lr-stephane-piednoir",
+      "type": "Secrétaire national LR chargé de l’énergie",
+      "relationship_kind": "mandat-partisan",
+      "date": "2026-01-16",
+      "status": "verified",
+      "theme_ids": [
+        "nucleaire",
+        "souverainete-energetique",
+        "ppe-et-snbc"
+      ],
+      "source_ids": [
+        "infl-source-lr"
+      ],
+      "evidence_note": "Nomination à une fonction interne aux Républicains, non à la direction de campagne présidentielle.",
+      "provenance": "source-publique",
+      "source_date": "2026-01-16"
+    },
+    {
+      "id": "infl-014",
+      "from_id": "lr-bruno-retailleau",
+      "to_id": "lr-antoine-vermorel-marques",
+      "type": "Secrétaire national LR chargé de l’environnement",
+      "relationship_kind": "mandat-partisan",
+      "date": "2026-01-16",
+      "status": "verified",
+      "theme_ids": [
+        "adaptation-climatique",
+        "sobriete"
+      ],
+      "source_ids": [
+        "infl-source-lr"
+      ],
+      "evidence_note": "Nomination à une fonction interne aux Républicains, non à la direction de campagne présidentielle.",
+      "provenance": "source-publique",
+      "source_date": "2026-01-16"
+    },
+    {
+      "id": "infl-015",
+      "from_id": "lr-bruno-retailleau",
+      "to_id": "lr-edouard-fillias",
+      "type": "Secrétaire national LR chargé de l’intelligence artificielle",
+      "relationship_kind": "mandat-partisan",
+      "date": "2026-01-16",
+      "status": "verified",
+      "theme_ids": [
+        "data-centers-et-ia",
+        "ia-et-souverainete-numerique"
+      ],
+      "source_ids": [
+        "infl-source-lr"
+      ],
+      "evidence_note": "Nomination à une fonction interne aux Républicains, non à la direction de campagne présidentielle.",
+      "provenance": "source-publique",
+      "source_date": "2026-01-16"
+    },
+    {
+      "id": "infl-016",
+      "from_id": "lr-bruno-retailleau",
+      "to_id": "lr-cedric-nouvelot",
+      "type": "Secrétaire national LR chargé de l’industrie",
+      "relationship_kind": "mandat-partisan",
+      "date": "2026-01-16",
+      "status": "verified",
+      "theme_ids": [
+        "reindustrialisation",
+        "electrification"
+      ],
+      "source_ids": [
+        "infl-source-lr"
+      ],
+      "evidence_note": "Nomination à une fonction interne aux Républicains, non à la direction de campagne présidentielle.",
+      "provenance": "source-publique",
+      "source_date": "2026-01-16"
+    },
+    {
+      "id": "infl-017",
+      "from_id": "lr-bruno-retailleau",
+      "to_id": "lr-francois-xavier-ceccoli",
+      "type": "Secrétaire national LR chargé de l’économie circulaire et de proximité",
+      "relationship_kind": "mandat-partisan",
+      "date": "2026-01-16",
+      "status": "verified",
+      "theme_ids": [
+        "reindustrialisation",
+        "electrification"
+      ],
+      "source_ids": [
+        "infl-source-lr"
+      ],
+      "evidence_note": "Nomination à une fonction interne aux Républicains, non à la direction de campagne présidentielle.",
+      "provenance": "source-publique",
+      "source_date": "2026-01-16"
+    },
+    {
+      "id": "infl-018",
+      "from_id": "lr-bruno-retailleau",
+      "to_id": "lr-martin-tronquit",
+      "type": "Secrétaire national LR chargé des relations avec les think tanks",
+      "relationship_kind": "mandat-partisan",
+      "date": "2026-01-16",
+      "status": "verified",
+      "theme_ids": [
+        "adaptation-climatique",
+        "ppe-et-snbc"
+      ],
+      "source_ids": [
+        "infl-source-lr"
+      ],
+      "evidence_note": "Nomination à une fonction interne aux Républicains, non à la direction de campagne présidentielle.",
+      "provenance": "source-publique",
+      "source_date": "2026-01-16"
+    },
+    {
+      "id": "infl-019",
+      "from_id": "rn-julien-sanchez",
+      "to_id": "rn-alexandre-loubet",
+      "type": "Coordinateur du pôle Industrie–Énergie de campagne",
+      "relationship_kind": "nomination-publique",
+      "date": "2026-11-05",
+      "status": "verified",
+      "theme_ids": [
+        "reindustrialisation",
+        "electrification",
+        "nucleaire",
+        "souverainete-energetique",
+        "ppe-et-snbc"
+      ],
+      "source_ids": [
+        "infl-source-rn"
+      ],
+      "evidence_note": "Communiqué signé par Julien Sanchez, directeur de campagne ; complète les liens déjà existants depuis Marine Le Pen.",
+      "provenance": "source-publique",
+      "source_date": "2026-11-05"
+    },
+    {
+      "id": "infl-020",
+      "from_id": "rn-julien-sanchez",
+      "to_id": "rn-pierre-meurin",
+      "type": "Coordinateur du pôle Transports de campagne",
+      "relationship_kind": "nomination-publique",
+      "date": "2026-11-05",
+      "status": "verified",
+      "theme_ids": [
+        "mobilite-electrique",
+        "electrification"
+      ],
+      "source_ids": [
+        "infl-source-rn"
+      ],
+      "evidence_note": "Communiqué signé par Julien Sanchez, directeur de campagne ; complète les liens déjà existants depuis Marine Le Pen.",
+      "provenance": "source-publique",
+      "source_date": "2026-11-05"
+    },
+    {
+      "id": "infl-021",
+      "from_id": "org-lfi",
+      "to_id": "lfi-clemence-guette",
+      "type": "Co-coordinatrice de l’espace Programme / Institut La Boétie",
+      "relationship_kind": "responsabilite-partisane",
+      "date": null,
+      "status": "verified",
+      "theme_ids": [
+        "adaptation-climatique",
+        "ppe-et-snbc",
+        "nucleaire",
+        "souverainete-energetique",
+        "ppe-et-snbc"
+      ],
+      "source_ids": [
+        "infl-source-lfi"
+      ],
+      "evidence_note": "Responsabilité au sein du mouvement ou de son institut ; participation directe à la campagne présidentielle non déduite.",
+      "provenance": "source-publique",
+      "source_date": null
+    },
+    {
+      "id": "infl-022",
+      "from_id": "org-lfi",
+      "to_id": "lfi-hadrien-clouet",
+      "type": "Animation des groupes thématiques du programme LFI",
+      "relationship_kind": "responsabilite-partisane",
+      "date": null,
+      "status": "verified",
+      "theme_ids": [
+        "adaptation-climatique",
+        "ppe-et-snbc"
+      ],
+      "source_ids": [
+        "infl-source-lfi"
+      ],
+      "evidence_note": "Responsabilité au sein du mouvement ou de son institut ; participation directe à la campagne présidentielle non déduite.",
+      "provenance": "source-publique",
+      "source_date": null
+    },
+    {
+      "id": "infl-023",
+      "from_id": "org-lfi",
+      "to_id": "lfi-alma-dufour",
+      "type": "Co-coordination de l’espace Communication LFI ; industrie",
+      "relationship_kind": "responsabilite-partisane",
+      "date": null,
+      "status": "verified",
+      "theme_ids": [
+        "reindustrialisation",
+        "electrification"
+      ],
+      "source_ids": [
+        "infl-source-lfi"
+      ],
+      "evidence_note": "Responsabilité au sein du mouvement ou de son institut ; participation directe à la campagne présidentielle non déduite.",
+      "provenance": "source-publique",
+      "source_date": null
+    },
+    {
+      "id": "infl-024",
+      "from_id": "org-lfi",
+      "to_id": "lfi-antoine-leaument",
+      "type": "Co-coordination de l’espace Communication LFI",
+      "relationship_kind": "responsabilite-partisane",
+      "date": null,
+      "status": "verified",
+      "theme_ids": [
+        "data-centers-et-ia",
+        "ia-et-souverainete-numerique"
+      ],
+      "source_ids": [
+        "infl-source-lfi"
+      ],
+      "evidence_note": "Responsabilité au sein du mouvement ou de son institut ; participation directe à la campagne présidentielle non déduite.",
+      "provenance": "source-publique",
+      "source_date": null
+    },
+    {
+      "id": "infl-025",
+      "from_id": "org-lfi",
+      "to_id": "lfi-aurelie-trouve",
+      "type": "Co-coordination de l’espace Relations unitaires LFI",
+      "relationship_kind": "responsabilite-partisane",
+      "date": null,
+      "status": "verified",
+      "theme_ids": [
+        "adaptation-climatique",
+        "ppe-et-snbc"
+      ],
+      "source_ids": [
+        "infl-source-lfi"
+      ],
+      "evidence_note": "Responsabilité au sein du mouvement ou de son institut ; participation directe à la campagne présidentielle non déduite.",
+      "provenance": "source-publique",
+      "source_date": null
+    },
+    {
+      "id": "infl-026",
+      "from_id": "org-lfi",
+      "to_id": "lfi-claire-lejeune",
+      "type": "Co-responsable du département Planification écologique de l’Institut La Boétie",
+      "relationship_kind": "responsabilite-partisane",
+      "date": null,
+      "status": "verified",
+      "theme_ids": [
+        "adaptation-climatique",
+        "ppe-et-snbc"
+      ],
+      "source_ids": [
+        "infl-source-lfi-climat"
+      ],
+      "evidence_note": "Responsabilité au sein du mouvement ou de son institut ; participation directe à la campagne présidentielle non déduite.",
+      "provenance": "source-publique",
+      "source_date": "2026-09-09"
+    },
+    {
+      "id": "infl-027",
+      "from_id": "org-lfi",
+      "to_id": "lfi-jean-luc-melenchon",
+      "type": "Co-coordinateur de l’espace Programme et Institut La Boétie",
+      "relationship_kind": "responsabilite-partisane",
+      "date": null,
+      "status": "verified",
+      "theme_ids": [
+        "adaptation-climatique",
+        "ppe-et-snbc"
+      ],
+      "source_ids": [
+        "infl-source-lfi"
+      ],
+      "evidence_note": "Responsabilité ou collaboration mentionnée par une source publique ; aucune influence causale n’est inférée.",
+      "provenance": "source-publique",
+      "source_date": null
+    },
+    {
+      "id": "infl-028",
+      "from_id": "lfi-jean-luc-melenchon",
+      "to_id": "lfi-manuel-bompard",
+      "type": "Directeur de campagne présidentielle",
+      "relationship_kind": "mandat-campagne",
+      "date": null,
+      "status": "verified",
+      "theme_ids": [
+        "adaptation-climatique",
+        "ppe-et-snbc"
+      ],
+      "source_ids": [
+        "infl-source-lfi-campaign"
+      ],
+      "evidence_note": "Direction de campagne indiquée dans une cartographie publique d’équipes 2027.",
+      "provenance": "source-publique",
+      "source_date": "2026-11-20"
+    },
+    {
+      "id": "infl-029",
+      "from_id": "org-lfi",
+      "to_id": "org-ecologistes",
+      "type": "Accord de coalition signé/annoncé ; ratification des adhérents écologistes prévue du 10 au 13 décembre",
+      "relationship_kind": "alliance-annoncee",
+      "date": "2026-11-30",
+      "status": "verified",
+      "theme_ids": [
+        "adaptation-climatique",
+        "ppe-et-snbc",
+        "nucleaire",
+        "souverainete-energetique",
+        "ppe-et-snbc"
+      ],
+      "source_ids": [
+        "infl-source-coalition"
+      ],
+      "evidence_note": "Texte de convergence, non fusion des deux formations ; au 10 décembre 2026 la ratification écologiste n'est pas établie.",
+      "provenance": "source-publique",
+      "source_date": "2026-11-30"
+    },
+    {
+      "id": "infl-030",
+      "from_id": "lfi-jean-luc-melenchon",
+      "to_id": "lfi-marine-tondelier",
+      "type": "Accord présidentiel annoncé entre LFI et Les Écologistes (ratification en attente)",
+      "relationship_kind": "alliance-annoncee",
+      "date": "2026-11-30",
+      "status": "verified",
+      "theme_ids": [
+        "adaptation-climatique",
+        "ppe-et-snbc",
+        "nucleaire",
+        "souverainete-energetique",
+        "ppe-et-snbc"
+      ],
+      "source_ids": [
+        "infl-source-coalitionvote"
+      ],
+      "evidence_note": "La relation constate l’annonce publique ; elle n’implique ni approbation définitive des adhérents ni identité totale des programmes.",
+      "provenance": "source-publique",
+      "source_date": "2026-12-01"
+    },
+    {
+      "id": "infl-031",
+      "from_id": "org-ecologistes",
+      "to_id": "lfi-marine-tondelier",
+      "type": "Secrétaire nationale des Écologistes et négociatrice publique de la coalition",
+      "relationship_kind": "responsabilite-partisane",
+      "date": "2026-11-30",
+      "status": "verified",
+      "theme_ids": [
+        "adaptation-climatique",
+        "ppe-et-snbc"
+      ],
+      "source_ids": [
+        "infl-source-coalition"
+      ],
+      "evidence_note": "Responsabilité ou collaboration mentionnée par une source publique ; aucune influence causale n’est inférée.",
+      "provenance": "source-publique",
+      "source_date": "2026-11-30"
+    },
+    {
+      "id": "infl-032",
+      "from_id": "org-ecologistes",
+      "to_id": "lfi-julie-laernoes",
+      "type": "Responsabilité/participation publique à la commission ou à la tribune Énergie–Climat (historique 2024)",
+      "relationship_kind": "fonction-documentee",
+      "date": "2024-02-03",
+      "status": "verified",
+      "theme_ids": [
+        "nucleaire",
+        "souverainete-energetique",
+        "ppe-et-snbc"
+      ],
+      "source_ids": [
+        "infl-source-eco"
+      ],
+      "evidence_note": "Source datée de 2024 : une fonction alors documentée ne prouve pas sa reconduction en décembre 2026.",
+      "provenance": "source-publique",
+      "source_date": "2024-02-03"
+    },
+    {
+      "id": "infl-033",
+      "from_id": "org-ecologistes",
+      "to_id": "lfi-emeline-joigny",
+      "type": "Responsabilité/participation publique à la commission ou à la tribune Énergie–Climat (historique 2024)",
+      "relationship_kind": "fonction-documentee",
+      "date": "2024-02-03",
+      "status": "verified",
+      "theme_ids": [
+        "nucleaire",
+        "souverainete-energetique",
+        "ppe-et-snbc"
+      ],
+      "source_ids": [
+        "infl-source-eco"
+      ],
+      "evidence_note": "Source datée de 2024 : une fonction alors documentée ne prouve pas sa reconduction en décembre 2026.",
+      "provenance": "source-publique",
+      "source_date": "2024-02-03"
+    },
+    {
+      "id": "infl-034",
+      "from_id": "org-ecologistes",
+      "to_id": "lfi-olivier-loubes",
+      "type": "Responsabilité/participation publique à la commission ou à la tribune Énergie–Climat (historique 2024)",
+      "relationship_kind": "fonction-documentee",
+      "date": "2024-02-03",
+      "status": "verified",
+      "theme_ids": [
+        "nucleaire",
+        "souverainete-energetique",
+        "ppe-et-snbc"
+      ],
+      "source_ids": [
+        "infl-source-eco"
+      ],
+      "evidence_note": "Source datée de 2024 : une fonction alors documentée ne prouve pas sa reconduction en décembre 2026.",
+      "provenance": "source-publique",
+      "source_date": "2024-02-03"
+    },
+    {
+      "id": "infl-035",
+      "from_id": "org-ps",
+      "to_id": "org-place-publique",
+      "type": "Campagne présidentielle commune autour de Raphaël Glucksmann, sans fusion des deux partis",
+      "relationship_kind": "campagne-commune",
+      "date": "2026-11-06",
+      "status": "verified",
+      "theme_ids": [
+        "adaptation-climatique",
+        "ppe-et-snbc"
+      ],
+      "source_ids": [
+        "infl-source-gluck"
+      ],
+      "evidence_note": "L’organigramme associe les équipes des deux formations ; il ne signifie pas que tous leurs projets et élus ont des positions identiques.",
+      "provenance": "source-publique",
+      "source_date": "2026-11-06"
+    },
+    {
+      "id": "infl-036",
+      "from_id": "ps-raphael-glucksmann",
+      "to_id": "ps-alexandre-ouizille",
+      "type": "Directeur de campagne de Raphaël Glucksmann",
+      "relationship_kind": "mandat-campagne",
+      "date": "2026-11-06",
+      "status": "verified",
+      "theme_ids": [
+        "adaptation-climatique",
+        "ppe-et-snbc"
+      ],
+      "source_ids": [
+        "infl-source-gluck"
+      ],
+      "evidence_note": "Fonction publiée dans l’organigramme présidentiel du 6 novembre 2026, appartenances PS/Place publique conservées.",
+      "provenance": "source-publique",
+      "source_date": "2026-11-06"
+    },
+    {
+      "id": "infl-037",
+      "from_id": "ps-raphael-glucksmann",
+      "to_id": "ps-nicolas-mayer-rossignol",
+      "type": "Responsable du pôle projet présidentiel",
+      "relationship_kind": "mandat-campagne",
+      "date": "2026-11-06",
+      "status": "verified",
+      "theme_ids": [
+        "adaptation-climatique",
+        "ppe-et-snbc",
+        "reindustrialisation",
+        "electrification"
+      ],
+      "source_ids": [
+        "infl-source-gluck"
+      ],
+      "evidence_note": "Fonction publiée dans l’organigramme présidentiel du 6 novembre 2026, appartenances PS/Place publique conservées.",
+      "provenance": "source-publique",
+      "source_date": "2026-11-06"
+    },
+    {
+      "id": "infl-038",
+      "from_id": "ps-raphael-glucksmann",
+      "to_id": "ps-pierre-jouvet",
+      "type": "Responsable du pôle médias et coordination des porte-parole",
+      "relationship_kind": "mandat-campagne",
+      "date": "2026-11-06",
+      "status": "verified",
+      "theme_ids": [
+        "data-centers-et-ia",
+        "ia-et-souverainete-numerique"
+      ],
+      "source_ids": [
+        "infl-source-gluck"
+      ],
+      "evidence_note": "Fonction publiée dans l’organigramme présidentiel du 6 novembre 2026, appartenances PS/Place publique conservées.",
+      "provenance": "source-publique",
+      "source_date": "2026-11-06"
+    },
+    {
+      "id": "infl-039",
+      "from_id": "ps-raphael-glucksmann",
+      "to_id": "ps-boris-vallaud",
+      "type": "Conseiller spécial du candidat",
+      "relationship_kind": "mandat-campagne",
+      "date": "2026-11-06",
+      "status": "verified",
+      "theme_ids": [
+        "adaptation-climatique",
+        "ppe-et-snbc"
+      ],
+      "source_ids": [
+        "infl-source-gluck"
+      ],
+      "evidence_note": "Fonction publiée dans l’organigramme présidentiel du 6 novembre 2026, appartenances PS/Place publique conservées.",
+      "provenance": "source-publique",
+      "source_date": "2026-11-06"
+    },
+    {
+      "id": "infl-040",
+      "from_id": "ps-raphael-glucksmann",
+      "to_id": "ps-aurore-lalucq",
+      "type": "Porte-parole de campagne ; co-présidente de Place publique",
+      "relationship_kind": "mandat-campagne",
+      "date": "2026-11-06",
+      "status": "verified",
+      "theme_ids": [
+        "reindustrialisation",
+        "electrification"
+      ],
+      "source_ids": [
+        "infl-source-gluck"
+      ],
+      "evidence_note": "Fonction publiée dans l’organigramme présidentiel du 6 novembre 2026, appartenances PS/Place publique conservées.",
+      "provenance": "source-publique",
+      "source_date": "2026-11-06"
+    },
+    {
+      "id": "infl-041",
+      "from_id": "ps-raphael-glucksmann",
+      "to_id": "ps-aurelien-rousseau",
+      "type": "Conseiller spécial du candidat",
+      "relationship_kind": "mandat-campagne",
+      "date": "2026-11-06",
+      "status": "verified",
+      "theme_ids": [
+        "adaptation-climatique",
+        "ppe-et-snbc"
+      ],
+      "source_ids": [
+        "infl-source-gluck"
+      ],
+      "evidence_note": "Fonction publiée dans l’organigramme présidentiel du 6 novembre 2026, appartenances PS/Place publique conservées.",
+      "provenance": "source-publique",
+      "source_date": "2026-11-06"
+    },
+    {
+      "id": "infl-042",
+      "from_id": "ps-raphael-glucksmann",
+      "to_id": "ps-sacha-houlie",
+      "type": "Responsable du pôle société civile",
+      "relationship_kind": "mandat-campagne",
+      "date": "2026-11-06",
+      "status": "verified",
+      "theme_ids": [
+        "adaptation-climatique",
+        "ppe-et-snbc"
+      ],
+      "source_ids": [
+        "infl-source-gluck"
+      ],
+      "evidence_note": "Fonction publiée dans l’organigramme présidentiel du 6 novembre 2026, appartenances PS/Place publique conservées.",
+      "provenance": "source-publique",
+      "source_date": "2026-11-06"
+    },
+    {
+      "id": "infl-043",
+      "from_id": "ps-raphael-glucksmann",
+      "to_id": "ps-remi-cardon",
+      "type": "Responsable des outils numériques de campagne",
+      "relationship_kind": "mandat-campagne",
+      "date": "2026-11-06",
+      "status": "verified",
+      "theme_ids": [
+        "data-centers-et-ia",
+        "ia-et-souverainete-numerique"
+      ],
+      "source_ids": [
+        "infl-source-gluck"
+      ],
+      "evidence_note": "Fonction publiée dans l’organigramme présidentiel du 6 novembre 2026, appartenances PS/Place publique conservées.",
+      "provenance": "source-publique",
+      "source_date": "2026-11-06"
+    },
+    {
+      "id": "infl-044",
+      "from_id": "ps-raphael-glucksmann",
+      "to_id": "ps-olivier-faure",
+      "type": "Membre du comité politique de campagne ; premier secrétaire PS",
+      "relationship_kind": "mandat-campagne",
+      "date": "2026-11-06",
+      "status": "verified",
+      "theme_ids": [
+        "adaptation-climatique",
+        "ppe-et-snbc"
+      ],
+      "source_ids": [
+        "infl-source-gluck"
+      ],
+      "evidence_note": "Fonction publiée dans l’organigramme présidentiel du 6 novembre 2026, appartenances PS/Place publique conservées.",
+      "provenance": "source-publique",
+      "source_date": "2026-11-06"
+    },
+    {
+      "id": "infl-045",
+      "from_id": "ps-raphael-glucksmann",
+      "to_id": "ps-yannick-jadot",
+      "type": "Co-responsable du comité politique de campagne ; ancien membre des Écologistes",
+      "relationship_kind": "mandat-campagne",
+      "date": "2026-11-06",
+      "status": "verified",
+      "theme_ids": [
+        "nucleaire",
+        "souverainete-energetique",
+        "ppe-et-snbc"
+      ],
+      "source_ids": [
+        "infl-source-gluck"
+      ],
+      "evidence_note": "Engagement dans la campagne après rupture avec le parti Les Écologistes ; la position historique de ses interventions demeure associée à leur date et à leur contexte.",
+      "provenance": "source-publique",
+      "source_date": "2026-11-06"
+    },
+    {
+      "id": "infl-046",
+      "from_id": "ps-raphael-glucksmann",
+      "to_id": "ps-sandrine-hernandez",
+      "type": "Co-responsable du pôle mobilisation de campagne",
+      "relationship_kind": "mandat-campagne",
+      "date": "2026-11-06",
+      "status": "verified",
+      "theme_ids": [
+        "adaptation-climatique",
+        "ppe-et-snbc"
+      ],
+      "source_ids": [
+        "infl-source-gluck"
+      ],
+      "evidence_note": "Fonction publiée dans l’organigramme présidentiel du 6 novembre 2026, appartenances PS/Place publique conservées.",
+      "provenance": "source-publique",
+      "source_date": "2026-11-06"
+    },
+    {
+      "id": "infl-047",
+      "from_id": "ps-raphael-glucksmann",
+      "to_id": "ps-jerome-auslender",
+      "type": "Co-responsable du pôle opinion de campagne",
+      "relationship_kind": "mandat-campagne",
+      "date": "2026-11-06",
+      "status": "verified",
+      "theme_ids": [
+        "adaptation-climatique",
+        "ppe-et-snbc"
+      ],
+      "source_ids": [
+        "infl-source-gluck"
+      ],
+      "evidence_note": "Fonction publiée dans l’organigramme présidentiel du 6 novembre 2026, appartenances PS/Place publique conservées.",
+      "provenance": "source-publique",
+      "source_date": "2026-11-06"
+    },
+    {
+      "id": "infl-048",
+      "from_id": "org-place-publique",
+      "to_id": "ps-thomas-pellerin-carlin",
+      "type": "Membre de l’Assemblée politique nationale de Place publique ; député européen spécialiste énergie–climat",
+      "relationship_kind": "fonction-documentee",
+      "date": null,
+      "status": "verified",
+      "theme_ids": [
+        "nucleaire",
+        "souverainete-energetique",
+        "ppe-et-snbc"
+      ],
+      "source_ids": [
+        "infl-source-pp"
+      ],
+      "evidence_note": "Responsabilité interne attestée publiquement ; aucune implication automatique dans la rédaction du programme présidentiel de Glucksmann.",
+      "provenance": "source-publique",
+      "source_date": null
+    },
+    {
+      "id": "infl-049",
+      "from_id": "org-place-publique",
+      "to_id": "ps-helene-supplisson",
+      "type": "Membre de l’Assemblée politique nationale de Place publique",
+      "relationship_kind": "fonction-documentee",
+      "date": null,
+      "status": "verified",
+      "theme_ids": [
+        "adaptation-climatique",
+        "ppe-et-snbc"
+      ],
+      "source_ids": [
+        "infl-source-pp"
+      ],
+      "evidence_note": "Responsabilité interne attestée publiquement ; aucune implication automatique dans la rédaction du programme présidentiel de Glucksmann.",
+      "provenance": "source-publique",
+      "source_date": null
+    },
+    {
+      "id": "infl-050",
+      "from_id": "org-place-publique",
+      "to_id": "ps-marie-simeon-perrin",
+      "type": "Référente du comité thématique Révolution énergétique, technologique et industrielle (2025)",
+      "relationship_kind": "fonction-documentee",
+      "date": "2025-10-04",
+      "status": "verified",
+      "theme_ids": [
+        "reindustrialisation",
+        "electrification",
+        "nucleaire",
+        "souverainete-energetique",
+        "ppe-et-snbc"
+      ],
+      "source_ids": [
+        "infl-source-pp-industry"
+      ],
+      "evidence_note": "Responsabilité interne attestée publiquement ; aucune implication automatique dans la rédaction du programme présidentiel de Glucksmann.",
+      "provenance": "source-publique",
+      "source_date": "2025-10-04"
+    },
+    {
+      "id": "infl-051",
+      "from_id": "ps-olivier-faure",
+      "to_id": "ps-alain-delmestre",
+      "type": "Co-signataires d’une prise de position officielle PS sur la filière photovoltaïque",
+      "relationship_kind": "co-signature",
+      "date": "2025-02-20",
+      "status": "verified",
+      "theme_ids": [
+        "photovoltaique",
+        "reindustrialisation"
+      ],
+      "source_ids": [
+        "infl-source-ps-energy"
+      ],
+      "evidence_note": "Co-signature publique en 2025, ne présume pas d’une responsabilité auprès du candidat Glucksmann en 2026.",
+      "provenance": "source-publique",
+      "source_date": "2025-02-20"
+    },
+    {
+      "id": "infl-052",
+      "from_id": "org-ps",
+      "to_id": "ps-chloe-ridel",
+      "type": "Coordination du projet socialiste (fonction distincte de l’équipe de campagne présidentielle)",
+      "relationship_kind": "fonction-documentee",
+      "date": "2026-11-30",
+      "status": "verified",
+      "theme_ids": [
+        "adaptation-climatique",
+        "ppe-et-snbc"
+      ],
+      "source_ids": [
+        "infl-source-ps-project"
+      ],
+      "evidence_note": "Responsabilité ou collaboration mentionnée par une source publique ; aucune influence causale n’est inférée.",
+      "provenance": "source-publique",
+      "source_date": "2026-11-30"
+    },
+    {
+      "id": "infl-053",
+      "from_id": "org-place-publique",
+      "to_id": "ps-aurore-lalucq",
+      "type": "Co-présidente de Place publique",
+      "relationship_kind": "fonction-documentee",
+      "date": null,
+      "status": "verified",
+      "theme_ids": [
+        "adaptation-climatique",
+        "ppe-et-snbc"
+      ],
+      "source_ids": [
+        "infl-source-pp"
+      ],
+      "evidence_note": "Responsabilité ou collaboration mentionnée par une source publique ; aucune influence causale n’est inférée.",
+      "provenance": "source-publique",
+      "source_date": null
+    },
+    {
+      "id": "infl-054",
+      "from_id": "org-place-publique",
+      "to_id": "ps-raphael-glucksmann",
+      "type": "Co-président de Place publique ; candidat présidentiel PS–Place publique",
+      "relationship_kind": "fonction-documentee",
+      "date": null,
+      "status": "verified",
+      "theme_ids": [
+        "adaptation-climatique",
+        "ppe-et-snbc"
+      ],
+      "source_ids": [
+        "infl-source-pp"
+      ],
+      "evidence_note": "Responsabilité ou collaboration mentionnée par une source publique ; aucune influence causale n’est inférée.",
+      "provenance": "source-publique",
+      "source_date": null
+    },
+    {
+      "id": "infl-055",
+      "from_id": "pcf-fabien-roussel",
+      "to_id": "pcf-ian-brossat",
+      "type": "Directeur de la campagne présidentielle",
+      "relationship_kind": "mandat-campagne",
+      "date": "2026-12-02",
+      "status": "verified",
+      "theme_ids": [
+        "adaptation-climatique",
+        "ppe-et-snbc"
+      ],
+      "source_ids": [
+        "infl-source-pcf-campaign"
+      ],
+      "evidence_note": "Responsabilité ou collaboration mentionnée par une source publique ; aucune influence causale n’est inférée.",
+      "provenance": "source-publique",
+      "source_date": "2026-12-02"
+    },
+    {
+      "id": "infl-056",
+      "from_id": "org-pcf",
+      "to_id": "pcf-amar-bellal",
+      "type": "Responsable de la commission écologie, contributeur à l’élaboration des propositions du PCF",
+      "relationship_kind": "fonction-documentee",
+      "date": null,
+      "status": "verified",
+      "theme_ids": [
+        "adaptation-climatique",
+        "sobriete",
+        "nucleaire",
+        "souverainete-energetique",
+        "ppe-et-snbc"
+      ],
+      "source_ids": [
+        "infl-source-pcf"
+      ],
+      "evidence_note": "Responsabilité ou collaboration mentionnée par une source publique ; aucune influence causale n’est inférée.",
+      "provenance": "source-publique",
+      "source_date": null
+    },
+    {
+      "id": "infl-057",
+      "from_id": "nouvelle-energie-david-lisnard",
+      "to_id": "nouvelle-energie-herve-novelli",
+      "type": "Responsable du projet de Nouvelle Énergie",
+      "relationship_kind": "responsabilite-partisane",
+      "date": "2026-07-22",
+      "status": "verified",
+      "theme_ids": [
+        "reindustrialisation",
+        "electrification"
+      ],
+      "source_ids": [
+        "infl-source-ne"
+      ],
+      "evidence_note": "Responsabilité ou collaboration mentionnée par une source publique ; aucune influence causale n’est inférée.",
+      "provenance": "source-publique",
+      "source_date": "2026-11-27"
+    }
+  ],
+  "metrics": {
+    "added_relations": 57,
+    "public_sources": 21,
+    "actor_updates": 64,
+    "by_kind": {
+      "mandat-campagne": 26,
+      "mandat-partisan": 6,
+      "nomination-publique": 2,
+      "responsabilite-partisane": 9,
+      "alliance-annoncee": 2,
+      "fonction-documentee": 10,
+      "campagne-commune": 1,
+      "co-signature": 1
+    }
+  }
+}
