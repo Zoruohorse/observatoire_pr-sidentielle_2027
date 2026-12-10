@@ -584,7 +584,7 @@
       "name": "Alma Dufour",
       "party_id": "lfi",
       "origin_organization": "La France insoumise",
-      "role": "Co-coordination de l’espace Communication LFI ; industrie",
+      "role": "Co-coordination de l’espace Communication LFI (fonction publique documentée)",
       "bio": "Fonction référencée dans une source publique datée ; ne présume pas d’une influence personnelle sur les décisions.",
       "status": "fonction-publique-documentee",
       "actor_kind": "personne",
@@ -1387,10 +1387,7 @@
       "relationship_kind": "mandat-partisan",
       "date": "2026-01-16",
       "status": "verified",
-      "theme_ids": [
-        "adaptation-climatique",
-        "ppe-et-snbc"
-      ],
+      "theme_ids": [],
       "source_ids": [
         "infl-source-lr"
       ],
@@ -1428,10 +1425,7 @@
       "relationship_kind": "nomination-publique",
       "date": "2026-11-05",
       "status": "verified",
-      "theme_ids": [
-        "mobilite-electrique",
-        "electrification"
-      ],
+      "theme_ids": [],
       "source_ids": [
         "infl-source-rn"
       ],
@@ -1447,13 +1441,7 @@
       "relationship_kind": "responsabilite-partisane",
       "date": null,
       "status": "verified",
-      "theme_ids": [
-        "adaptation-climatique",
-        "ppe-et-snbc",
-        "nucleaire",
-        "souverainete-energetique",
-        "ppe-et-snbc"
-      ],
+      "theme_ids": [],
       "source_ids": [
         "infl-source-lfi"
       ],
@@ -1469,10 +1457,7 @@
       "relationship_kind": "responsabilite-partisane",
       "date": null,
       "status": "verified",
-      "theme_ids": [
-        "adaptation-climatique",
-        "ppe-et-snbc"
-      ],
+      "theme_ids": [],
       "source_ids": [
         "infl-source-lfi"
       ],
@@ -1484,14 +1469,11 @@
       "id": "infl-023",
       "from_id": "org-lfi",
       "to_id": "lfi-alma-dufour",
-      "type": "Co-coordination de l’espace Communication LFI ; industrie",
+      "type": "Co-coordination de l’espace Communication LFI",
       "relationship_kind": "responsabilite-partisane",
       "date": null,
       "status": "verified",
-      "theme_ids": [
-        "reindustrialisation",
-        "electrification"
-      ],
+      "theme_ids": [],
       "source_ids": [
         "infl-source-lfi"
       ],
@@ -1507,10 +1489,7 @@
       "relationship_kind": "responsabilite-partisane",
       "date": null,
       "status": "verified",
-      "theme_ids": [
-        "data-centers-et-ia",
-        "ia-et-souverainete-numerique"
-      ],
+      "theme_ids": [],
       "source_ids": [
         "infl-source-lfi"
       ],
@@ -1545,10 +1524,7 @@
       "relationship_kind": "responsabilite-partisane",
       "date": null,
       "status": "verified",
-      "theme_ids": [
-        "adaptation-climatique",
-        "ppe-et-snbc"
-      ],
+      "theme_ids": [],
       "source_ids": [
         "infl-source-lfi-climat"
       ],
@@ -1564,10 +1540,7 @@
       "relationship_kind": "responsabilite-partisane",
       "date": null,
       "status": "verified",
-      "theme_ids": [
-        "adaptation-climatique",
-        "ppe-et-snbc"
-      ],
+      "theme_ids": [],
       "source_ids": [
         "infl-source-lfi"
       ],
@@ -1583,10 +1556,7 @@
       "relationship_kind": "mandat-campagne",
       "date": null,
       "status": "verified",
-      "theme_ids": [
-        "adaptation-climatique",
-        "ppe-et-snbc"
-      ],
+      "theme_ids": [],
       "source_ids": [
         "infl-source-lfi-campaign"
       ],
@@ -1598,7 +1568,7 @@
       "id": "infl-029",
       "from_id": "org-lfi",
       "to_id": "org-ecologistes",
-      "type": "Accord de coalition signé/annoncé ; ratification des adhérents écologistes prévue du 10 au 13 décembre",
+      "type": "Accord LFI–Écologistes annoncé, soumis au vote des adhérents écologistes du 10 au 13 décembre 2026",
       "relationship_kind": "alliance-annoncee",
       "date": "2026-11-30",
       "status": "verified",
@@ -1606,8 +1576,7 @@
         "adaptation-climatique",
         "ppe-et-snbc",
         "nucleaire",
-        "souverainete-energetique",
-        "ppe-et-snbc"
+        "souverainete-energetique"
       ],
       "source_ids": [
         "infl-source-coalition"
@@ -1628,8 +1597,7 @@
         "adaptation-climatique",
         "ppe-et-snbc",
         "nucleaire",
-        "souverainete-energetique",
-        "ppe-et-snbc"
+        "souverainete-energetique"
       ],
       "source_ids": [
         "infl-source-coalitionvote"
@@ -1725,10 +1693,7 @@
       "relationship_kind": "campagne-commune",
       "date": "2026-11-06",
       "status": "verified",
-      "theme_ids": [
-        "adaptation-climatique",
-        "ppe-et-snbc"
-      ],
+      "theme_ids": [],
       "source_ids": [
         "infl-source-gluck"
       ],
@@ -1744,10 +1709,7 @@
       "relationship_kind": "mandat-campagne",
       "date": "2026-11-06",
       "status": "verified",
-      "theme_ids": [
-        "adaptation-climatique",
-        "ppe-et-snbc"
-      ],
+      "theme_ids": [],
       "source_ids": [
         "infl-source-gluck"
       ],
@@ -1763,12 +1725,7 @@
       "relationship_kind": "mandat-campagne",
       "date": "2026-11-06",
       "status": "verified",
-      "theme_ids": [
-        "adaptation-climatique",
-        "ppe-et-snbc",
-        "reindustrialisation",
-        "electrification"
-      ],
+      "theme_ids": [],
       "source_ids": [
         "infl-source-gluck"
       ],
@@ -1784,10 +1741,7 @@
       "relationship_kind": "mandat-campagne",
       "date": "2026-11-06",
       "status": "verified",
-      "theme_ids": [
-        "data-centers-et-ia",
-        "ia-et-souverainete-numerique"
-      ],
+      "theme_ids": [],
       "source_ids": [
         "infl-source-gluck"
       ],
@@ -1803,10 +1757,7 @@
       "relationship_kind": "mandat-campagne",
       "date": "2026-11-06",
       "status": "verified",
-      "theme_ids": [
-        "adaptation-climatique",
-        "ppe-et-snbc"
-      ],
+      "theme_ids": [],
       "source_ids": [
         "infl-source-gluck"
       ],
@@ -1841,10 +1792,7 @@
       "relationship_kind": "mandat-campagne",
       "date": "2026-11-06",
       "status": "verified",
-      "theme_ids": [
-        "adaptation-climatique",
-        "ppe-et-snbc"
-      ],
+      "theme_ids": [],
       "source_ids": [
         "infl-source-gluck"
       ],
@@ -1860,10 +1808,7 @@
       "relationship_kind": "mandat-campagne",
       "date": "2026-11-06",
       "status": "verified",
-      "theme_ids": [
-        "adaptation-climatique",
-        "ppe-et-snbc"
-      ],
+      "theme_ids": [],
       "source_ids": [
         "infl-source-gluck"
       ],
@@ -1879,10 +1824,7 @@
       "relationship_kind": "mandat-campagne",
       "date": "2026-11-06",
       "status": "verified",
-      "theme_ids": [
-        "data-centers-et-ia",
-        "ia-et-souverainete-numerique"
-      ],
+      "theme_ids": [],
       "source_ids": [
         "infl-source-gluck"
       ],
@@ -1898,10 +1840,7 @@
       "relationship_kind": "mandat-campagne",
       "date": "2026-11-06",
       "status": "verified",
-      "theme_ids": [
-        "adaptation-climatique",
-        "ppe-et-snbc"
-      ],
+      "theme_ids": [],
       "source_ids": [
         "infl-source-gluck"
       ],
@@ -1937,10 +1876,7 @@
       "relationship_kind": "mandat-campagne",
       "date": "2026-11-06",
       "status": "verified",
-      "theme_ids": [
-        "adaptation-climatique",
-        "ppe-et-snbc"
-      ],
+      "theme_ids": [],
       "source_ids": [
         "infl-source-gluck"
       ],
@@ -1956,10 +1892,7 @@
       "relationship_kind": "mandat-campagne",
       "date": "2026-11-06",
       "status": "verified",
-      "theme_ids": [
-        "adaptation-climatique",
-        "ppe-et-snbc"
-      ],
+      "theme_ids": [],
       "source_ids": [
         "infl-source-gluck"
       ],
@@ -2055,10 +1988,7 @@
       "relationship_kind": "fonction-documentee",
       "date": "2026-11-30",
       "status": "verified",
-      "theme_ids": [
-        "adaptation-climatique",
-        "ppe-et-snbc"
-      ],
+      "theme_ids": [],
       "source_ids": [
         "infl-source-ps-project"
       ],
@@ -2112,10 +2042,7 @@
       "relationship_kind": "mandat-campagne",
       "date": "2026-12-02",
       "status": "verified",
-      "theme_ids": [
-        "adaptation-climatique",
-        "ppe-et-snbc"
-      ],
+      "theme_ids": [],
       "source_ids": [
         "infl-source-pcf-campaign"
       ],
@@ -2153,10 +2080,7 @@
       "relationship_kind": "responsabilite-partisane",
       "date": "2026-07-22",
       "status": "verified",
-      "theme_ids": [
-        "reindustrialisation",
-        "electrification"
-      ],
+      "theme_ids": [],
       "source_ids": [
         "infl-source-ne"
       ],
