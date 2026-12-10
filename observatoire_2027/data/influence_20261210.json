@@ -212,6 +212,26 @@
       "kind": "organisation-politique",
       "provenance": "source-publique",
       "summary": "Référence publique indépendante du document de travail transmis."
+    },
+    {
+      "id": "infl-source-pp-team",
+      "url": "https://place-publique.eu/pages/StqQsIhpkTsRX83NHHxa/l-equipe-projet",
+      "title": "Équipe projet : coordination du projet et des comités énergie, industrie, technologie et écologie",
+      "publisher": "Place publique",
+      "date": null,
+      "kind": "organisation-politique",
+      "provenance": "source-publique",
+      "summary": "Sarah Pigeaud coordonne les travaux des comités thématiques ; Alain Podaire suit les comités énergie, technologie, industrie et écologie."
+    },
+    {
+      "id": "infl-source-eco-commission",
+      "url": "https://commissions.lesecologistes.fr/trombinoscope/7SQWVNoUg525kG3Rf6hPM6/energie-et-climat",
+      "title": "Commission Énergie et climat : rôle dans la construction de la doctrine des Écologistes",
+      "publisher": "Les Écologistes",
+      "date": null,
+      "kind": "organisation-politique",
+      "provenance": "source-publique",
+      "summary": "La commission contribue aux propositions énergie/climat et apporte de l'expertise aux élus du parti."
     }
   ],
   "actor_updates": [
@@ -1045,6 +1065,71 @@
       "actor_kind": "personne",
       "source_ids": [
         "infl-source-ne"
+      ]
+    },
+    {
+      "id": "ps-sarah-pigeaud",
+      "name": "Sarah Pigeaud",
+      "party_id": "ps",
+      "origin_organization": "Place publique",
+      "role": "Élue à la commission politique chargée du projet de Place publique ; planification des travaux thématiques",
+      "bio": "Organisation des travaux des comités thématiques nationaux et régionaux, d'après le site de Place publique ; fonction partisane, non nomination par la campagne présidentielle.",
+      "status": "fonction-publique-documentee",
+      "actor_kind": "personne",
+      "source_ids": [
+        "infl-source-pp-team"
+      ]
+    },
+    {
+      "id": "ps-alain-podaire",
+      "name": "Alain Podaire",
+      "party_id": "ps",
+      "origin_organization": "Place publique",
+      "role": "Référent de l'équipe projet pour les comités énergie, industrie, technologie et écologie",
+      "bio": "Mise en cohérence des propositions issues des comités thématiques au sein de Place publique ; ne démontre pas à elle seule une fonction dans la campagne présidentielle.",
+      "status": "fonction-publique-documentee",
+      "actor_kind": "personne",
+      "source_ids": [
+        "infl-source-pp-team"
+      ]
+    },
+    {
+      "id": "lfi-martine-billard",
+      "name": "Martine Billard",
+      "party_id": "lfi",
+      "origin_organization": "La France insoumise",
+      "role": "Animation du Réseau des luttes écologiques de LFI",
+      "bio": "Identifiée par l'organisation publique de LFI parmi les personnes animant son réseau de luttes écologiques.",
+      "status": "fonction-publique-documentee",
+      "actor_kind": "personne",
+      "source_ids": [
+        "infl-source-lfi"
+      ]
+    },
+    {
+      "id": "lfi-brice-allemandou",
+      "name": "Brice Allemandou",
+      "party_id": "lfi",
+      "origin_organization": "La France insoumise",
+      "role": "Animation du Réseau des luttes écologiques de LFI",
+      "bio": "Identifié par l'organisation publique de LFI parmi les personnes animant son réseau de luttes écologiques.",
+      "status": "fonction-publique-documentee",
+      "actor_kind": "personne",
+      "source_ids": [
+        "infl-source-lfi"
+      ]
+    },
+    {
+      "id": "org-ecologistes-commission-energie",
+      "name": "Commission Énergie et climat des Écologistes",
+      "party_id": "lfi",
+      "origin_organization": "Les Écologistes",
+      "role": "Commission du parti qui contribue à sa doctrine et aux propositions énergétiques",
+      "bio": "Organe thématique documenté sur le site officiel des commissions des Écologistes. N'a pas vocation à représenter les choix de campagne de LFI.",
+      "status": "fonction-publique-documentee",
+      "actor_kind": "organisation",
+      "source_ids": [
+        "infl-source-eco-commission"
       ]
     }
   ],
@@ -2087,19 +2172,115 @@
       "evidence_note": "Responsabilité ou collaboration mentionnée par une source publique ; aucune influence causale n’est inférée.",
       "provenance": "source-publique",
       "source_date": "2026-11-27"
+    },
+    {
+      "id": "infl-058",
+      "from_id": "org-place-publique",
+      "to_id": "ps-sarah-pigeaud",
+      "type": "Coordination du projet de Place publique et des comités thématiques",
+      "relationship_kind": "fonction-documentee",
+      "date": null,
+      "status": "verified",
+      "theme_ids": [],
+      "source_ids": [
+        "infl-source-pp-team"
+      ],
+      "evidence_note": "Rôle organisationnel public ; aucune influence causale sur un candidat ou une décision de campagne n'est déduite.",
+      "provenance": "source-publique",
+      "source_date": null
+    },
+    {
+      "id": "infl-059",
+      "from_id": "org-place-publique",
+      "to_id": "ps-alain-podaire",
+      "type": "Suivi et mise en cohérence des comités énergie, industrie, technologie et écologie",
+      "relationship_kind": "fonction-documentee",
+      "date": null,
+      "status": "verified",
+      "theme_ids": [
+        "reindustrialisation",
+        "ppe-et-snbc",
+        "adaptation-climatique",
+        "ia-et-souverainete-numerique"
+      ],
+      "source_ids": [
+        "infl-source-pp-team"
+      ],
+      "evidence_note": "Rôle organisationnel public ; aucune influence causale sur un candidat ou une décision de campagne n'est déduite.",
+      "provenance": "source-publique",
+      "source_date": null
+    },
+    {
+      "id": "infl-060",
+      "from_id": "org-lfi",
+      "to_id": "lfi-martine-billard",
+      "type": "Animation du Réseau des luttes écologiques",
+      "relationship_kind": "fonction-documentee",
+      "date": null,
+      "status": "verified",
+      "theme_ids": [
+        "adaptation-climatique",
+        "sobriete"
+      ],
+      "source_ids": [
+        "infl-source-lfi"
+      ],
+      "evidence_note": "Rôle organisationnel public ; aucune influence causale sur un candidat ou une décision de campagne n'est déduite.",
+      "provenance": "source-publique",
+      "source_date": null
+    },
+    {
+      "id": "infl-061",
+      "from_id": "org-lfi",
+      "to_id": "lfi-brice-allemandou",
+      "type": "Animation du Réseau des luttes écologiques",
+      "relationship_kind": "fonction-documentee",
+      "date": null,
+      "status": "verified",
+      "theme_ids": [
+        "adaptation-climatique",
+        "sobriete"
+      ],
+      "source_ids": [
+        "infl-source-lfi"
+      ],
+      "evidence_note": "Rôle organisationnel public ; aucune influence causale sur un candidat ou une décision de campagne n'est déduite.",
+      "provenance": "source-publique",
+      "source_date": null
+    },
+    {
+      "id": "infl-062",
+      "from_id": "org-ecologistes",
+      "to_id": "org-ecologistes-commission-energie",
+      "type": "Commission Énergie et climat contribuant à la doctrine des Écologistes",
+      "relationship_kind": "fonction-documentee",
+      "date": null,
+      "status": "verified",
+      "theme_ids": [
+        "nucleaire",
+        "ppe-et-snbc",
+        "eolien-en-mer",
+        "adaptation-climatique"
+      ],
+      "source_ids": [
+        "infl-source-eco-commission"
+      ],
+      "evidence_note": "Rôle organisationnel public ; aucune influence causale sur un candidat ou une décision de campagne n'est déduite.",
+      "provenance": "source-publique",
+      "source_date": null
     }
   ],
   "metrics": {
-    "added_relations": 57,
-    "public_sources": 21,
-    "actor_updates": 64,
+    "added_relations": 62,
+    "public_sources": 23,
+    "actor_updates": 69,
     "by_kind": {
       "mandat-campagne": 26,
       "mandat-partisan": 6,
       "nomination-publique": 2,
       "responsabilite-partisane": 9,
       "alliance-annoncee": 2,
-      "fonction-documentee": 10,
+      "fonction-documentee": 15,
       "campagne-commune": 1,
       "co-signature": 1
     }
