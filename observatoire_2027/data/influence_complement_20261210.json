@@ -37,7 +37,7 @@
       "url": "https://lafranceinsoumise.fr/wp-content/uploads/2025/09/1.-BILAN-Anne%CC%81e-1-E_compressed-1-3.pdf",
       "title": "Travaux législatifs de LFI sur l’énergie et les filières renouvelables",
       "publisher": "La France insoumise",
-      "date": "2025-09-01",
+      "date": null,
       "kind": "source-publique",
       "provenance": "source-externe",
       "summary": "Vérification publique d'un rôle sectoriel ; ce référencement ne prouve pas une influence causale."
@@ -47,7 +47,7 @@
       "url": "https://horizonsleparti.fr/wp-content/uploads/2026/06/HORIZONS-Hors-Serie-2025-Intelligence-Artificielle-Web-01-2-1.pdf",
       "title": "Fatima El Ou asdi, secrétaire nationale Numérique et Innovation d’Horizons",
       "publisher": "Horizons",
-      "date": "2026-06-01",
+      "date": null,
       "kind": "source-publique",
       "provenance": "source-externe",
       "summary": "Vérification publique d'un rôle sectoriel ; ce référencement ne prouve pas une influence causale."
@@ -97,79 +97,13 @@
       "url": "https://horizonsleparti.fr/wp-content/uploads/2026/06/HORIZONS-Hors-Serie-2025-Intelligence-Artificielle-Web-01-2-1.pdf",
       "title": "Christelle Morançais, économie et industrie d’Horizons",
       "publisher": "Horizons",
-      "date": "2026-06-01",
+      "date": null,
       "kind": "source-publique",
       "provenance": "source-externe",
       "summary": "Vérification publique d'un rôle sectoriel ; ce référencement ne prouve pas une influence causale."
     }
   ],
   "actor_updates": [
-    {
-      "id": "lfi-jean-luc-melenchon",
-      "name": "Jean-Luc Mélenchon",
-      "party_id": "lfi",
-      "origin_organization": "La France insoumise",
-      "role": "Candidat LFI",
-      "bio": "Responsabilité sectorielle qualifiée dans la veille ; vérifier la période et ne pas en déduire d’influence effective.",
-      "actor_kind": "personne",
-      "status": "fonction-sectorielle-documentee",
-      "source_ids": []
-    },
-    {
-      "id": "lfi-marine-tondelier",
-      "name": "Marine Tondelier",
-      "party_id": "lfi",
-      "origin_organization": "Les Écologistes",
-      "role": "Dirigeante des Écologistes",
-      "bio": "Responsabilité sectorielle qualifiée dans la veille ; vérifier la période et ne pas en déduire d’influence effective.",
-      "actor_kind": "personne",
-      "status": "fonction-sectorielle-documentee",
-      "source_ids": []
-    },
-    {
-      "id": "org-ecologistes",
-      "name": "Les Écologistes",
-      "party_id": "lfi",
-      "origin_organization": "Les Écologistes",
-      "role": "Organisation politique",
-      "bio": "Responsabilité sectorielle qualifiée dans la veille ; vérifier la période et ne pas en déduire d’influence effective.",
-      "actor_kind": "personne",
-      "status": "fonction-sectorielle-documentee",
-      "source_ids": []
-    },
-    {
-      "id": "org-lfi",
-      "name": "La France insoumise",
-      "party_id": "lfi",
-      "origin_organization": "La France insoumise",
-      "role": "Organisation politique",
-      "bio": "Responsabilité sectorielle qualifiée dans la veille ; vérifier la période et ne pas en déduire d’influence effective.",
-      "actor_kind": "personne",
-      "status": "fonction-sectorielle-documentee",
-      "source_ids": []
-    },
-    {
-      "id": "horizons-edouard-philippe",
-      "name": "Édouard Philippe",
-      "party_id": "horizons",
-      "origin_organization": "Horizons",
-      "role": "Candidat",
-      "bio": "Responsabilité sectorielle qualifiée dans la veille ; vérifier la période et ne pas en déduire d’influence effective.",
-      "actor_kind": "personne",
-      "status": "fonction-sectorielle-documentee",
-      "source_ids": []
-    },
-    {
-      "id": "lr-bruno-retailleau",
-      "name": "Bruno Retailleau",
-      "party_id": "lr",
-      "origin_organization": "Les Républicains",
-      "role": "Candidat",
-      "bio": "Responsabilité sectorielle qualifiée dans la veille ; vérifier la période et ne pas en déduire d’influence effective.",
-      "actor_kind": "personne",
-      "status": "fonction-sectorielle-documentee",
-      "source_ids": []
-    },
     {
       "id": "rn-marine-le-pen",
       "name": "Marine Le Pen",
@@ -182,57 +116,11 @@
       "source_ids": []
     },
     {
-      "id": "ps-raphael-glucksmann",
-      "name": "Raphaël Glucksmann",
-      "party_id": "ps",
-      "origin_organization": "Place publique",
-      "role": "Candidat PS–Place publique",
-      "bio": "Responsabilité sectorielle qualifiée dans la veille ; vérifier la période et ne pas en déduire d’influence effective.",
-      "actor_kind": "personne",
-      "status": "fonction-sectorielle-documentee",
-      "source_ids": []
-    },
-    {
-      "id": "org-place-publique",
-      "name": "Place publique",
-      "party_id": "ps",
-      "origin_organization": "Place publique",
-      "role": "Organisation politique",
-      "bio": "Responsabilité sectorielle qualifiée dans la veille ; vérifier la période et ne pas en déduire d’influence effective.",
-      "actor_kind": "personne",
-      "status": "fonction-sectorielle-documentee",
-      "source_ids": []
-    },
-    {
-      "id": "org-pcf",
-      "name": "Parti communiste français",
-      "party_id": "pcf",
-      "origin_organization": "PCF",
-      "role": "Organisation politique",
-      "bio": "Responsabilité sectorielle qualifiée dans la veille ; vérifier la période et ne pas en déduire d’influence effective.",
-      "actor_kind": "personne",
-      "status": "fonction-sectorielle-documentee",
-      "source_ids": []
-    },
-    {
       "id": "lfi-cedric-villani",
       "name": "Cédric Villani",
       "party_id": "lfi",
       "origin_organization": "Les Écologistes",
       "role": "Président du conseil scientifique de campagne",
-      "bio": "Responsabilité sectorielle qualifiée dans la veille ; vérifier la période et ne pas en déduire d’influence effective.",
-      "actor_kind": "personne",
-      "status": "fonction-sectorielle-documentee",
-      "source_ids": [
-        "infl2-source-tondelier-sciences"
-      ]
-    },
-    {
-      "id": "lfi-yamina-saheb",
-      "name": "Yamina Saheb",
-      "party_id": "lfi",
-      "origin_organization": "Les Écologistes",
-      "role": "Membre du conseil scientifique, spécialiste énergie et sobriété",
       "bio": "Responsabilité sectorielle qualifiée dans la veille ; vérifier la période et ne pas en déduire d’influence effective.",
       "actor_kind": "personne",
       "status": "fonction-sectorielle-documentee",
@@ -280,58 +168,6 @@
       ]
     },
     {
-      "id": "lfi-angelique-huguin",
-      "name": "Angélique Huguin",
-      "party_id": "lfi",
-      "origin_organization": "La France insoumise",
-      "role": "Co-animateur du groupe thématique Énergie de LFI",
-      "bio": "Responsabilité sectorielle qualifiée dans la veille ; vérifier la période et ne pas en déduire d’influence effective.",
-      "actor_kind": "personne",
-      "status": "fonction-sectorielle-documentee",
-      "source_ids": [
-        "infl2-source-lfi-energy"
-      ]
-    },
-    {
-      "id": "lfi-jean-marie-brom",
-      "name": "Jean-Marie Brom",
-      "party_id": "lfi",
-      "origin_organization": "La France insoumise",
-      "role": "Co-animateur du groupe thématique Énergie de LFI",
-      "bio": "Responsabilité sectorielle qualifiée dans la veille ; vérifier la période et ne pas en déduire d’influence effective.",
-      "actor_kind": "personne",
-      "status": "fonction-sectorielle-documentee",
-      "source_ids": [
-        "infl2-source-lfi-energy"
-      ]
-    },
-    {
-      "id": "lfi-maxime-laisney",
-      "name": "Maxime Laisney",
-      "party_id": "lfi",
-      "origin_organization": "La France insoumise",
-      "role": "Personnalité identifiée sur la verticale énergie de LFI",
-      "bio": "Responsabilité sectorielle qualifiée dans la veille ; vérifier la période et ne pas en déduire d’influence effective.",
-      "actor_kind": "personne",
-      "status": "fonction-sectorielle-documentee",
-      "source_ids": [
-        "infl2-source-polyfact"
-      ]
-    },
-    {
-      "id": "lfi-alma-dufour",
-      "name": "Alma Dufour",
-      "party_id": "lfi",
-      "origin_organization": "La France insoumise",
-      "role": "Personnalité identifiée sur la verticale énergie de LFI",
-      "bio": "Responsabilité sectorielle qualifiée dans la veille ; vérifier la période et ne pas en déduire d’influence effective.",
-      "actor_kind": "personne",
-      "status": "fonction-sectorielle-documentee",
-      "source_ids": [
-        "infl2-source-polyfact"
-      ]
-    },
-    {
       "id": "lfi-matthias-tavel",
       "name": "Matthias Tavel",
       "party_id": "lfi",
@@ -342,32 +178,6 @@
       "status": "fonction-sectorielle-documentee",
       "source_ids": [
         "infl2-source-lfi-energy-assembly"
-      ]
-    },
-    {
-      "id": "horizons-fatima-el-ouasdi",
-      "name": "Fatima El Ou asdi",
-      "party_id": "horizons",
-      "origin_organization": "Horizons",
-      "role": "Secrétaire nationale Horizons Numérique et Innovation",
-      "bio": "Responsabilité sectorielle qualifiée dans la veille ; vérifier la période et ne pas en déduire d’influence effective.",
-      "actor_kind": "personne",
-      "status": "fonction-sectorielle-documentee",
-      "source_ids": [
-        "infl2-source-horizons-ia"
-      ]
-    },
-    {
-      "id": "horizons-christelle-morancais",
-      "name": "Christelle Morançais",
-      "party_id": "horizons",
-      "origin_organization": "Horizons",
-      "role": "Secrétaire nationale Horizons Économie et Industrie",
-      "bio": "Responsabilité sectorielle qualifiée dans la veille ; vérifier la période et ne pas en déduire d’influence effective.",
-      "actor_kind": "personne",
-      "status": "fonction-sectorielle-documentee",
-      "source_ids": [
-        "infl2-source-horizons-industry"
       ]
     },
     {
@@ -397,73 +207,8 @@
       ]
     },
     {
-      "id": "horizons-christophe-bechu",
-      "name": "Christophe Béchu",
-      "party_id": "horizons",
-      "origin_organization": "Horizons",
-      "role": "Personnalité recensée autour du candidat sur la verticale énergie",
-      "bio": "Responsabilité sectorielle qualifiée dans la veille ; vérifier la période et ne pas en déduire d’influence effective.",
-      "actor_kind": "personne",
-      "status": "fonction-sectorielle-documentee",
-      "source_ids": [
-        "infl2-source-polyfact"
-      ]
-    },
-    {
-      "id": "lr-laetitia-puyfaucher",
-      "name": "Laetitia Puyfaucher",
-      "party_id": "lr",
-      "origin_organization": "Les Républicains",
-      "role": "Personnalité recensée sur la verticale énergie du candidat LR",
-      "bio": "Responsabilité sectorielle qualifiée dans la veille ; vérifier la période et ne pas en déduire d’influence effective.",
-      "actor_kind": "personne",
-      "status": "fonction-sectorielle-documentee",
-      "source_ids": [
-        "infl2-source-polyfact"
-      ]
-    },
-    {
-      "id": "lr-andre-merlin",
-      "name": "André Merlin",
-      "party_id": "lr",
-      "origin_organization": "Les Républicains",
-      "role": "Personnalité recensée sur la verticale énergie du candidat LR",
-      "bio": "Responsabilité sectorielle qualifiée dans la veille ; vérifier la période et ne pas en déduire d’influence effective.",
-      "actor_kind": "personne",
-      "status": "fonction-sectorielle-documentee",
-      "source_ids": [
-        "infl2-source-polyfact"
-      ]
-    },
-    {
-      "id": "lr-philippe-charlez",
-      "name": "Philippe Charlez",
-      "party_id": "lr",
-      "origin_organization": "Les Républicains",
-      "role": "Personnalité recensée sur la verticale énergie du candidat LR",
-      "bio": "Responsabilité sectorielle qualifiée dans la veille ; vérifier la période et ne pas en déduire d’influence effective.",
-      "actor_kind": "personne",
-      "status": "fonction-sectorielle-documentee",
-      "source_ids": [
-        "infl2-source-polyfact"
-      ]
-    },
-    {
       "id": "lr-julien-aubert",
       "name": "Julien Aubert",
-      "party_id": "lr",
-      "origin_organization": "Les Républicains",
-      "role": "Personnalité recensée sur la verticale énergie du candidat LR",
-      "bio": "Responsabilité sectorielle qualifiée dans la veille ; vérifier la période et ne pas en déduire d’influence effective.",
-      "actor_kind": "personne",
-      "status": "fonction-sectorielle-documentee",
-      "source_ids": [
-        "infl2-source-polyfact"
-      ]
-    },
-    {
-      "id": "lr-francois-xavier-bellamy",
-      "name": "François-Xavier Bellamy",
       "party_id": "lr",
       "origin_organization": "Les Républicains",
       "role": "Personnalité recensée sur la verticale énergie du candidat LR",
@@ -480,45 +225,6 @@
       "party_id": "lr",
       "origin_organization": "Les Républicains",
       "role": "Personnalité recensée sur la verticale énergie du candidat LR",
-      "bio": "Responsabilité sectorielle qualifiée dans la veille ; vérifier la période et ne pas en déduire d’influence effective.",
-      "actor_kind": "personne",
-      "status": "fonction-sectorielle-documentee",
-      "source_ids": [
-        "infl2-source-polyfact"
-      ]
-    },
-    {
-      "id": "rn-jean-philippe-tanguy",
-      "name": "Jean-Philippe Tanguy",
-      "party_id": "rn",
-      "origin_organization": "Rassemblement national",
-      "role": "Personnalité de la verticale énergie du RN",
-      "bio": "Responsabilité sectorielle qualifiée dans la veille ; vérifier la période et ne pas en déduire d’influence effective.",
-      "actor_kind": "personne",
-      "status": "fonction-sectorielle-documentee",
-      "source_ids": [
-        "infl2-source-polyfact"
-      ]
-    },
-    {
-      "id": "rn-maxime-amblard",
-      "name": "Maxime Amblard",
-      "party_id": "rn",
-      "origin_organization": "Rassemblement national",
-      "role": "Personnalité de la verticale énergie du RN",
-      "bio": "Responsabilité sectorielle qualifiée dans la veille ; vérifier la période et ne pas en déduire d’influence effective.",
-      "actor_kind": "personne",
-      "status": "fonction-sectorielle-documentee",
-      "source_ids": [
-        "infl2-source-polyfact"
-      ]
-    },
-    {
-      "id": "rn-ambroise-de-rancourt",
-      "name": "Ambroise de Rancourt",
-      "party_id": "rn",
-      "origin_organization": "Rassemblement national",
-      "role": "Personnalité de la verticale énergie du RN",
       "bio": "Responsabilité sectorielle qualifiée dans la veille ; vérifier la période et ne pas en déduire d’influence effective.",
       "actor_kind": "personne",
       "status": "fonction-sectorielle-documentee",
@@ -553,71 +259,6 @@
       ]
     },
     {
-      "id": "ps-marie-simeon-perrin",
-      "name": "Marie Siméon-Perrin",
-      "party_id": "ps",
-      "origin_organization": "Place publique",
-      "role": "Personnalité de la verticale énergie de Raphaël Glucksmann",
-      "bio": "Responsabilité sectorielle qualifiée dans la veille ; vérifier la période et ne pas en déduire d’influence effective.",
-      "actor_kind": "personne",
-      "status": "fonction-sectorielle-documentee",
-      "source_ids": [
-        "infl2-source-polyfact"
-      ]
-    },
-    {
-      "id": "ps-thomas-pellerin-carlin",
-      "name": "Thomas Pellerin-Carlin",
-      "party_id": "ps",
-      "origin_organization": "Place publique",
-      "role": "Personnalité de la verticale énergie de Raphaël Glucksmann",
-      "bio": "Responsabilité sectorielle qualifiée dans la veille ; vérifier la période et ne pas en déduire d’influence effective.",
-      "actor_kind": "personne",
-      "status": "fonction-sectorielle-documentee",
-      "source_ids": [
-        "infl2-source-polyfact"
-      ]
-    },
-    {
-      "id": "ps-alain-delmestre",
-      "name": "Alain Delmestre",
-      "party_id": "ps",
-      "origin_organization": "Parti socialiste",
-      "role": "Personnalité de la verticale énergie de Raphaël Glucksmann",
-      "bio": "Responsabilité sectorielle qualifiée dans la veille ; vérifier la période et ne pas en déduire d’influence effective.",
-      "actor_kind": "personne",
-      "status": "fonction-sectorielle-documentee",
-      "source_ids": [
-        "infl2-source-polyfact"
-      ]
-    },
-    {
-      "id": "pcf-valerie-goncalves",
-      "name": "Valérie Gonçalves",
-      "party_id": "pcf",
-      "origin_organization": "PCF",
-      "role": "Animatrice de la commission Énergie du PCF en 2025",
-      "bio": "Responsabilité sectorielle qualifiée dans la veille ; vérifier la période et ne pas en déduire d’influence effective.",
-      "actor_kind": "personne",
-      "status": "fonction-sectorielle-documentee",
-      "source_ids": [
-        "infl2-source-pcf-energy"
-      ]
-    },
-    {
-      "id": "pcf-jacques-baudrier",
-      "name": "Jacques Baudrier",
-      "party_id": "pcf",
-      "origin_organization": "PCF",
-      "role": "Contact/animateur de la commission Mobilités du PCF",
-      "bio": "Responsabilité sectorielle qualifiée dans la veille ; vérifier la période et ne pas en déduire d’influence effective.",
-      "actor_kind": "personne",
-      "status": "fonction-sectorielle-documentee",
-      "source_ids": [
-        "infl2-source-pcf-mobilite"
-      ]
-    },
-    {
       "id": "horizons-pierre-emmanuel-saint-esprit",
       "name": "Pierre-Emmanuel Saint-Esprit",
       "party_id": "horizons",
@@ -640,17 +281,6 @@
       "source_ids": []
     },
     {
-      "id": "lr-francois-henimann",
-      "name": "François Henimann",
-      "party_id": "lr",
-      "origin_organization": "Les Républicains",
-      "role": "Expert énergie associé à confirmer",
-      "bio": "Responsabilité sectorielle qualifiée dans la veille ; vérifier la période et ne pas en déduire d’influence effective.",
-      "actor_kind": "personne",
-      "status": "fonction-sectorielle-documentee",
-      "source_ids": []
-    },
-    {
       "id": "lr-raphael-vial",
       "name": "Raphaël Vial",
       "party_id": "lr",
@@ -667,61 +297,6 @@
       "party_id": "lfi",
       "origin_organization": "La France insoumise",
       "role": "Économie et chiffrage programmatiques à confirmer",
-      "bio": "Responsabilité sectorielle qualifiée dans la veille ; vérifier la période et ne pas en déduire d’influence effective.",
-      "actor_kind": "personne",
-      "status": "fonction-sectorielle-documentee",
-      "source_ids": []
-    },
-    {
-      "id": "lfi-karima-delli",
-      "name": "Karima Delli",
-      "party_id": "lfi",
-      "origin_organization": "Les Écologistes",
-      "role": "Mobilité associée au programme à confirmer",
-      "bio": "Responsabilité sectorielle qualifiée dans la veille ; vérifier la période et ne pas en déduire d’influence effective.",
-      "actor_kind": "personne",
-      "status": "fonction-sectorielle-documentee",
-      "source_ids": []
-    },
-    {
-      "id": "lfi-charles-fournier",
-      "name": "Charles Fournier",
-      "party_id": "lfi",
-      "origin_organization": "Les Écologistes",
-      "role": "Économie et industrie associées au projet à confirmer",
-      "bio": "Responsabilité sectorielle qualifiée dans la veille ; vérifier la période et ne pas en déduire d’influence effective.",
-      "actor_kind": "personne",
-      "status": "fonction-sectorielle-documentee",
-      "source_ids": []
-    },
-    {
-      "id": "ps-gildas-guguen",
-      "name": "Gildas Gug(u)en",
-      "party_id": "ps",
-      "origin_organization": "Place publique",
-      "role": "Commission révolution écologique à confirmer",
-      "bio": "Responsabilité sectorielle qualifiée dans la veille ; vérifier la période et ne pas en déduire d’influence effective.",
-      "actor_kind": "personne",
-      "status": "fonction-sectorielle-documentee",
-      "source_ids": []
-    },
-    {
-      "id": "ps-helene-supplisson",
-      "name": "Hélène Supplisson",
-      "party_id": "ps",
-      "origin_organization": "Place publique",
-      "role": "Commission révolution écologique à confirmer",
-      "bio": "Responsabilité sectorielle qualifiée dans la veille ; vérifier la période et ne pas en déduire d’influence effective.",
-      "actor_kind": "personne",
-      "status": "fonction-sectorielle-documentee",
-      "source_ids": []
-    },
-    {
-      "id": "pcf-fabien-gay",
-      "name": "Fabien Gay",
-      "party_id": "pcf",
-      "origin_organization": "PCF",
-      "role": "Expert industrie associé à confirmer",
       "bio": "Responsabilité sectorielle qualifiée dans la veille ; vérifier la période et ne pas en déduire d’influence effective.",
       "actor_kind": "personne",
       "status": "fonction-sectorielle-documentee",
@@ -891,7 +466,7 @@
       "to_id": "lfi-matthias-tavel",
       "type": "Chef de file parlementaire sur les enjeux de programmation énergétique et d’éolien en mer (2025)",
       "relationship_kind": "action-parlementaire",
-      "date": "2025-09-01",
+      "date": null,
       "status": "verified",
       "source_ids": [
         "infl2-source-lfi-energy-assembly"
@@ -1526,7 +1101,7 @@
     "new_verified": 32,
     "new_pending": 10,
     "sources": 10,
-    "actor_updates": 51
+    "actor_updates": 16
   },
   "validation_rule": "Publier les relations vérifiées avec leurs références publiques ; conserver les hypothèses à confirmer séparément, sans document interne attaché ni citation privée."
 }
