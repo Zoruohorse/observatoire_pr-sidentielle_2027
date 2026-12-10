@@ -232,6 +232,26 @@
       "kind": "organisation-politique",
       "provenance": "source-publique",
       "summary": "La commission contribue aux propositions énergie/climat et apporte de l'expertise aux élus du parti."
+    },
+    {
+      "id": "infl-source-reconquete-org",
+      "url": "https://www.parti-reconquete.fr/",
+      "title": "Éric Zemmour et Sarah Knafo : direction publique de Reconquête",
+      "publisher": "Reconquête",
+      "date": null,
+      "kind": "organisation-politique",
+      "provenance": "source-publique",
+      "summary": "Site du parti : Éric Zemmour, fondateur, Sarah Knafo, cofondatrice et secrétaire générale."
+    },
+    {
+      "id": "infl-source-lfh-org",
+      "url": "https://lafrancehumaniste.fr/mentions-legales.html",
+      "title": "La France Humaniste : Benoît Jimenez président de l'association",
+      "publisher": "La France Humaniste",
+      "date": null,
+      "kind": "organisation-politique",
+      "provenance": "source-publique",
+      "summary": "Les mentions légales confirment la présidence de l'association. Le site présente le mouvement fondé par Dominique de Villepin."
     }
   ],
   "actor_updates": [
@@ -1130,6 +1150,84 @@
       "actor_kind": "organisation",
       "source_ids": [
         "infl-source-eco-commission"
+      ]
+    },
+    {
+      "id": "org-reconquete",
+      "name": "RECONQUÊTE !",
+      "party_id": "reconquete",
+      "origin_organization": "Reconquête",
+      "role": "Organisation politique",
+      "actor_kind": "organisation",
+      "bio": "Fonction attestée par le site officiel de l'organisation ; aucune expertise sectorielle ni fonction de conseil politique ne sont présumées.",
+      "status": "fonction-publique-documentee",
+      "source_ids": [
+        "infl-source-reconquete-org"
+      ]
+    },
+    {
+      "id": "reconquete-eric-zemmour",
+      "name": "Éric Zemmour",
+      "party_id": "reconquete",
+      "origin_organization": "Reconquête",
+      "role": "Fondateur de Reconquête",
+      "actor_kind": "personne",
+      "bio": "Fonction attestée par le site officiel de l'organisation ; aucune expertise sectorielle ni fonction de conseil politique ne sont présumées.",
+      "status": "fonction-publique-documentee",
+      "source_ids": [
+        "infl-source-reconquete-org"
+      ]
+    },
+    {
+      "id": "reconquete-sarah-knafo",
+      "name": "Sarah Knafo",
+      "party_id": "reconquete",
+      "origin_organization": "Reconquête",
+      "role": "Cofondatrice et secrétaire générale de Reconquête",
+      "actor_kind": "personne",
+      "bio": "Fonction attestée par le site officiel de l'organisation ; aucune expertise sectorielle ni fonction de conseil politique ne sont présumées.",
+      "status": "fonction-publique-documentee",
+      "source_ids": [
+        "infl-source-reconquete-org"
+      ]
+    },
+    {
+      "id": "org-france-humaniste",
+      "name": "La France Humaniste",
+      "party_id": "la-france-humaniste",
+      "origin_organization": "La France Humaniste",
+      "role": "Association et mouvement politique",
+      "actor_kind": "organisation",
+      "bio": "Fonction attestée par le site officiel de l'organisation ; aucune expertise sectorielle ni fonction de conseil politique ne sont présumées.",
+      "status": "fonction-publique-documentee",
+      "source_ids": [
+        "infl-source-lfh-org"
+      ]
+    },
+    {
+      "id": "la-france-humaniste-dominique-de-villepin",
+      "name": "Dominique de Villepin",
+      "party_id": "la-france-humaniste",
+      "origin_organization": "La France Humaniste",
+      "role": "Fondateur du mouvement La France Humaniste",
+      "actor_kind": "personne",
+      "bio": "Fonction attestée par le site officiel de l'organisation ; aucune expertise sectorielle ni fonction de conseil politique ne sont présumées.",
+      "status": "fonction-publique-documentee",
+      "source_ids": [
+        "infl-source-lfh-org"
+      ]
+    },
+    {
+      "id": "la-france-humaniste-benoit-jimenez",
+      "name": "Benoît Jimenez",
+      "party_id": "la-france-humaniste",
+      "origin_organization": "La France Humaniste",
+      "role": "Président de l'association La France Humaniste",
+      "actor_kind": "personne",
+      "bio": "Fonction attestée par le site officiel de l'organisation ; aucune expertise sectorielle ni fonction de conseil politique ne sont présumées.",
+      "status": "fonction-publique-documentee",
+      "source_ids": [
+        "infl-source-lfh-org"
       ]
     }
   ],
@@ -2268,19 +2366,83 @@
       "evidence_note": "Rôle organisationnel public ; aucune influence causale sur un candidat ou une décision de campagne n'est déduite.",
       "provenance": "source-publique",
       "source_date": null
+    },
+    {
+      "id": "infl-063",
+      "from_id": "org-reconquete",
+      "to_id": "reconquete-eric-zemmour",
+      "type": "Fondateur du mouvement Reconquête",
+      "relationship_kind": "fonction-documentee",
+      "date": null,
+      "status": "verified",
+      "theme_ids": [],
+      "source_ids": [
+        "infl-source-reconquete-org"
+      ],
+      "evidence_note": "Rôle organisationnel officiellement annoncé ; aucun mandat sectoriel énergie/IA ni rôle au sein d’une équipe présidentielle n'en est déduit.",
+      "provenance": "source-publique",
+      "source_date": null
+    },
+    {
+      "id": "infl-064",
+      "from_id": "org-reconquete",
+      "to_id": "reconquete-sarah-knafo",
+      "type": "Cofondatrice et secrétaire générale de Reconquête",
+      "relationship_kind": "fonction-documentee",
+      "date": null,
+      "status": "verified",
+      "theme_ids": [],
+      "source_ids": [
+        "infl-source-reconquete-org"
+      ],
+      "evidence_note": "Rôle organisationnel officiellement annoncé ; aucun mandat sectoriel énergie/IA ni rôle au sein d’une équipe présidentielle n'en est déduit.",
+      "provenance": "source-publique",
+      "source_date": null
+    },
+    {
+      "id": "infl-065",
+      "from_id": "org-france-humaniste",
+      "to_id": "la-france-humaniste-dominique-de-villepin",
+      "type": "Fondateur du mouvement La France Humaniste",
+      "relationship_kind": "fonction-documentee",
+      "date": null,
+      "status": "verified",
+      "theme_ids": [],
+      "source_ids": [
+        "infl-source-lfh-org"
+      ],
+      "evidence_note": "Rôle organisationnel officiellement annoncé ; aucun mandat sectoriel énergie/IA ni rôle au sein d’une équipe présidentielle n'en est déduit.",
+      "provenance": "source-publique",
+      "source_date": null
+    },
+    {
+      "id": "infl-066",
+      "from_id": "org-france-humaniste",
+      "to_id": "la-france-humaniste-benoit-jimenez",
+      "type": "Président de l'association La France Humaniste",
+      "relationship_kind": "fonction-documentee",
+      "date": null,
+      "status": "verified",
+      "theme_ids": [],
+      "source_ids": [
+        "infl-source-lfh-org"
+      ],
+      "evidence_note": "Rôle organisationnel officiellement annoncé ; aucun mandat sectoriel énergie/IA ni rôle au sein d’une équipe présidentielle n'en est déduit.",
+      "provenance": "source-publique",
+      "source_date": null
     }
   ],
   "metrics": {
-    "added_relations": 62,
-    "public_sources": 23,
-    "actor_updates": 69,
+    "added_relations": 66,
+    "public_sources": 25,
+    "actor_updates": 75,
     "by_kind": {
       "mandat-campagne": 26,
       "mandat-partisan": 6,
       "nomination-publique": 2,
       "responsabilite-partisane": 9,
       "alliance-annoncee": 2,
-      "fonction-documentee": 15,
+      "fonction-documentee": 19,
       "campagne-commune": 1,
       "co-signature": 1
     }
