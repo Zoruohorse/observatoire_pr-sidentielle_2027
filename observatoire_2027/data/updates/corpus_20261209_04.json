@@ -3835,7 +3835,12 @@
       "source_ids": [
         "cb4-amdt-2025-cs1239"
       ],
-      "evidence": "Co-signature publiée par l’Assemblée nationale ; lien de collaboration législative, pas preuve d’influence sur une campagne."
+      "evidence": "Co-signature publiée par l’Assemblée nationale ; lien de collaboration législative, pas preuve d’influence sur une campagne.",
+      "theme_ids": [
+        "data-centers-et-ia",
+        "zan"
+      ],
+      "evidence_note": "Co-signature d’un amendement sur les centres de données en mars 2025, sans preuve de collaboration au programme présidentiel."
     }
   ],
   "actor_updates": [
