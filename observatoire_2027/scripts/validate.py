@@ -161,6 +161,47 @@ if path4.exists():
 else:
     errors.append("Quatrième lot introuvable : corpus_20261209_04.json.")
 
+
+# Réseaux d'influence : source publique obligatoire, catégories vérifiées, provenance du secteur.
+influence_path = root / "influence_20261210.json"
+influence = {}
+if influence_path.exists():
+    influence = json.loads(influence_path.read_text(encoding="utf-8"))
+    for kind, expected in (("sources", 21), ("actor_updates", 64), ("relations", 57)):
+        if len(influence.get(kind, [])) != expected:
+            errors.append(f"Réseaux d'influence : {kind} {len(influence.get(kind, []))}, attendu {expected}.")
+    for group in ("sources", "relations"):
+        data[group] += influence.get(group, [])
+    public_source_ids = {source.get("id") for source in influence.get("sources", [])}
+    all_source_ids = {source.get("id") for source in data["sources"]}
+    all_theme_ids = {theme.get("id") for theme in data["themes"]}
+    for source in influence.get("sources", []):
+        if not str(source.get("url") or "").startswith("https://"):
+            errors.append(f"Source d'influence non publique : {source.get('id')}.")
+    for actor in influence.get("actor_updates", []):
+        if not actor.get("name") or not actor.get("party_id"):
+            errors.append(f"Acteur du réseau incomplet : {actor.get('id')}.")
+        for sid in actor.get("source_ids", []):
+            if sid not in all_source_ids:
+                errors.append(f"Acteur d'influence sans source publique existante : {actor.get('id')} / {sid}.")
+    for relation in influence.get("relations", []):
+        ref = relation.get("id", "?")
+        if relation.get("status") != "verified" or not relation.get("evidence_note"):
+            errors.append(f"Relation {ref} non qualifiée.")
+        if not relation.get("relationship_kind"):
+            errors.append(f"Relation {ref} sans catégorie documentaire.")
+        if not relation.get("source_ids") or any(sid not in public_source_ids for sid in relation.get("source_ids", [])):
+            errors.append(f"Relation {ref} sans source publique du registre d'influence.")
+        if any(tid not in all_theme_ids for tid in relation.get("theme_ids", [])):
+            errors.append(f"Relation {ref}: thématique inconnue.")
+        if not relation.get("from_id") or not relation.get("to_id"):
+            errors.append(f"Relation {ref}: extrémités manquantes.")
+    forbidden_tokens = ("cilab-", "citlab-", "20261019 cilab")
+    if any(token in json.dumps(influence, ensure_ascii=False).lower() for token in forbidden_tokens):
+        errors.append("Réseau d'influence : référence à une note non diffusable.")
+else:
+    errors.append("Réseau d'influence public absent : influence_20261210.json.")
+
 # Les fiches de personnalités sont complétées à l'exécution par la jointure
 # des expressions et les mises à jour d'acteurs. Reproduire cet ensemble pour
 # valider les identifiants des relations entre candidats et responsables.
@@ -179,6 +220,9 @@ for x in data["positions"]:
 for bt in (batch3 if path3.exists() else {}, batch4 if path4.exists() else {}):
     for x in bt.get("actor_updates", []):
         runtime_actor_ids.add(x["id"])
+
+for person in influence.get('actor_updates', []):
+    runtime_actor_ids.add(person['id'])
 
 ids = {}
 for group, items in data.items():
@@ -267,5 +311,5 @@ for p in projects:
 if errors:
     print("\n".join(errors))
 else:
-    print("Corpus valide : 328 lignes auditées, 185 expressions, 15 grands projets, relations et références cohérentes.")
+    print("Corpus valide : 328 lignes auditées, 185 expressions, 15 grands projets, 63 relations sourcées et références cohérentes.")
 sys.exit(bool(errors))
