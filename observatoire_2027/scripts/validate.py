@@ -8,7 +8,7 @@ from pathlib import Path
 
 root = Path(__file__).resolve().parents[1] / "data"
 data = {p.stem: json.loads(p.read_text(encoding="utf-8"))
-        for p in root.glob("*.json") if p.stem != "influence_20261210"}
+        for p in root.glob("*.json") if p.stem not in ("influence_20261210", "influence_complement_20261210")}
 errors = []
 
 # Le fichier d'import conserve le journal des 100 décisions ainsi que les fiches liées.
@@ -203,6 +203,42 @@ if influence_path.exists():
 else:
     errors.append("Réseau d'influence public absent : influence_20261210.json.")
 
+
+# Complément sectoriel : seuls les liens recoupés publiquement sont affichés comme vérifiés.
+complement_path = root / "influence_complement_20261210.json"
+complement = {}
+if complement_path.exists():
+    complement = json.loads(complement_path.read_text(encoding="utf-8"))
+    expected = {"sources": 10, "actor_updates": 16, "relations": 42}
+    for key, count in expected.items():
+        if len(complement.get(key, [])) != count:
+            errors.append(f"Complément réseaux : {key} {len(complement.get(key, []))} au lieu de {count}.")
+    if sum(r.get("status") == "verified" for r in complement.get("relations", [])) != 32:
+        errors.append("Complément réseaux : les 32 relations recoupées ont changé.")
+    if sum(r.get("status") == "pending" for r in complement.get("relations", [])) != 10:
+        errors.append("Complément réseaux : les 10 pistes en attente ont changé.")
+    for kind in ("sources", "relations"):
+        data[kind] += complement.get(kind, [])
+    public_ids = {x.get("id") for x in complement.get("sources", [])}
+    for x in complement.get("sources", []):
+        if not str(x.get("url") or "").startswith("https://"):
+            errors.append(f"Complément : URL publique invalide {x.get('id')}.")
+    for x in complement.get("relations", []):
+        st = x.get("status")
+        if st == "verified" and (not x.get("source_ids") or any(sid not in public_ids for sid in x.get("source_ids", []))):
+            errors.append(f"Complément : relation vérifiée sans source publique {x.get('id')}.")
+        if st == "pending" and x.get("source_ids"):
+            errors.append(f"Complément : relation à confirmer présentée avec une référence inexistante {x.get('id')}.")
+        if st not in ("verified", "pending"):
+            errors.append(f"Complément : statut inconnu {x.get('id')}.")
+        if not x.get("publication_level"):
+            errors.append(f"Complément : niveau de publication absent {x.get('id')}.")
+    forbidden = ("cilab-", "citlab-", "20261019 cilab")
+    if any(token in json.dumps(complement, ensure_ascii=False).lower() for token in forbidden):
+        errors.append("Complément réseaux : référence à une note non diffusable.")
+else:
+    errors.append("Complément sectoriel introuvable : influence_complement_20261210.json.")
+
 # Les fiches de personnalités sont complétées à l'exécution par la jointure
 # des expressions et les mises à jour d'acteurs. Reproduire cet ensemble pour
 # valider les identifiants des relations entre candidats et responsables.
@@ -223,6 +259,8 @@ for bt in (batch3 if path3.exists() else {}, batch4 if path4.exists() else {}):
         runtime_actor_ids.add(x["id"])
 
 for person in influence.get('actor_updates', []):
+    runtime_actor_ids.add(person['id'])
+for person in complement.get('actor_updates', []):
     runtime_actor_ids.add(person['id'])
 
 ids = {}
@@ -312,5 +350,5 @@ for p in projects:
 if errors:
     print("\n".join(errors))
 else:
-    print("Corpus valide : 328 lignes auditées, 185 expressions, 15 grands projets, 72 relations sourcées et références cohérentes.")
+    print("Corpus valide : 328 lignes auditées, 185 expressions, 15 grands projets, 104 relations sourcées + 10 pistes à vérifier et références cohérentes.")
 sys.exit(bool(errors))
