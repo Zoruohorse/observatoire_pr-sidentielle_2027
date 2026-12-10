@@ -4,7 +4,7 @@
 
 Le module « Influence » relie les personnes, instances et équipes qui interviennent publiquement dans la conception, la coordination ou la défense de projets politiques relevant de l’**écologie, de l’énergie, du numérique, de l’IA, de la décarbonation et de l’industrie**.
 
-La nouvelle base `data/influence_20261210.json` apporte **66 relations documentées**, **25 références publiques** et **75 entrées d’acteurs ou d’organisations à fusionner**. Elle complète les 6 relations déjà capitalisées dans le quatrième Smartfolder, soit **72 liens documentés dans la version actuelle**. Certaines relations relèvent des équipes présidentielles ; d’autres sont des responsabilités internes aux partis ou des coopérations parlementaires. Ce ne sont **pas 72 preuves d’influence personnelle ou de causalité**.
+La nouvelle base `data/influence_20261210.json` apporte **66 relations documentées**, **25 références publiques** et **75 entrées d’acteurs ou d’organisations à fusionner**. Elle complète les 6 relations déjà capitalisées dans le quatrième Smartfolder, soit **104 liens publics vérifiés** après un complément sectoriel de 32 relations. Certaines relations relèvent des équipes présidentielles ; d’autres sont des responsabilités internes aux partis ou des coopérations parlementaires. Ce ne sont **pas 104 preuves d’influence personnelle ou de causalité**.
 
 La base s’appuie exclusivement sur des références publiques (pages officielles des partis et campagnes, comptes rendus parlementaires, presse documentée). Aucun document de travail non diffusable n’est cité ni stocké dans le catalogue public.
 
@@ -39,9 +39,26 @@ Références : [organigramme de campagne – Public Sénat](https://www.publicse
 - **Reconquête** : fondateur et secrétaire générale ; ces fonctions ne sont pas assimilées à une expertise énergie ou numérique.
 - **La France Humaniste** : fondateur et président de l'association ; aucune responsabilité sectorielle déduite des seules fonctions de direction.
 
-## Lecture et filtres de l’interface
 
-Les relations sont filtrables par **force politique**, **organisation d’origine**, **thématique documentée**, **nature du lien** et **texte recherché**. Les accords entre formations s’affichent à part. Les autres liens sont regroupés par force politique, puis par organisation d’origine.
+## Complément sectoriel du 10 décembre 2026
+
+Une revue approfondie du répertoire des équipes et de leurs responsabilités a conduit à une **vérification indépendante** sur des pages publiques (équipes de candidats, sites de partis et cartographie spécialisée). Ce travail apporte **32 liens supplémentaires corroborés par dix références publiques**, et **dix pistes de travail non encore confirmées**. Le référentiel compte désormais **104 relations vérifiées visibles** ; les dix pistes sont conservées dans `data/influence_complement_20261210.json` avec le statut `pending`, sans apparaître dans les fiches publiques.
+
+Les compléments portent notamment sur :
+- le **conseil scientifique de Marine Tondelier** (Cédric Villani, Yamina Saheb, Pierre-Henri Gouyon), documenté par le site de sa campagne ;
+- la co-animation du **groupe thématique Énergie de LFI** par Angélique Huguin et Jean-Marie Brom, documentée sur Action Populaire ;
+- les acteurs énergie supplémentaires identifiés autour des principaux candidats, **avec le libellé prudent « associé à la verticale énergie »**, sans leur attribuer un mandat de conseiller de campagne lorsque la source ne le confirme pas ;
+- **Fatima El Ouasdi** (numérique et innovation d’Horizons) ;
+- les commissions **Énergie et Mobilités du PCF**, dont Valérie Gonçalves et Jacques Baudrier ;
+- les expertises énergie, décarbonation et industrie de **Place publique**.
+
+Sources publiques de vérification : [conseil scientifique de Marine Tondelier](https://marinetondelier.fr/conseil-scientifique), [groupes thématiques LFI](https://actionpopulaire.fr/groupes-thematiques/), [cartographie publique des acteurs énergie](https://www.polyfact.com/carto-secteurs/energie), [publications Horizons sur l’IA](https://horizonsleparti.fr/wp-content/uploads/2026/06/HORIZONS-Hors-Serie-2025-Intelligence-Artificielle-Web-01-2-1.pdf), [commission Mobilités PCF](https://www.pcf.fr/commission_mobilite), [programme Place publique](https://place-publique.eu/wp-content/uploads/2025/10/PP_programme_lareole_2025.pdf).
+
+**Précaution :** plusieurs fiches de la base initiale comportaient déjà le nom et le domaine de compétence de ces personnes, sans relation vérifiée. Le complément ajoute des liens manquants sans écraser leurs rôles spécifiques lorsqu'ils étaient mieux documentés. Les dix pistes non corroborées ne sont pas publiées comme établies.
+
+## Présentation actuelle de l’interface
+
+Les liens vérifiés sont présentés sous forme de **cartes simples**, regroupées en **dix sections repliables par force politique**, avec les sources accessibles au clic. L’interface ne propose plus le tableau de bord dense à cinq filtres.
 
 Les sources sont accessibles depuis chaque relation dans une section repliable. Les dates historiques restent affichées. Les organisations figurent dans les réseaux mais sont retirées de la liste « Personnalités », pour ne pas se faire passer pour des individus.
 
