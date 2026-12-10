@@ -1,0 +1,1532 @@
+{
+  "generated_at": "2026-12-10",
+  "title": "Complément de vérification du réseau énergétique et écologique",
+  "sources": [
+    {
+      "id": "infl2-source-polyfact",
+      "url": "https://www.polyfact.com/carto-secteurs/energie",
+      "title": "Cartographie publique des acteurs énergie par équipe présidentielle",
+      "publisher": "Polyfact",
+      "date": null,
+      "kind": "source-publique",
+      "provenance": "source-externe",
+      "summary": "Vérification publique d'un rôle sectoriel ; ce référencement ne prouve pas une influence causale."
+    },
+    {
+      "id": "infl2-source-tondelier-sciences",
+      "url": "https://marinetondelier.fr/conseil-scientifique",
+      "title": "Conseil scientifique de la campagne de Marine Tondelier",
+      "publisher": "Marine Tondelier",
+      "date": "2026-04-21",
+      "kind": "source-publique",
+      "provenance": "source-externe",
+      "summary": "Vérification publique d'un rôle sectoriel ; ce référencement ne prouve pas une influence causale."
+    },
+    {
+      "id": "infl2-source-lfi-energy",
+      "url": "https://actionpopulaire.fr/groupes-thematiques/",
+      "title": "Groupes thématiques de l’espace Programme LFI : animation du groupe Énergie",
+      "publisher": "La France insoumise",
+      "date": null,
+      "kind": "source-publique",
+      "provenance": "source-externe",
+      "summary": "Vérification publique d'un rôle sectoriel ; ce référencement ne prouve pas une influence causale."
+    },
+    {
+      "id": "infl2-source-lfi-energy-assembly",
+      "url": "https://lafranceinsoumise.fr/wp-content/uploads/2025/09/1.-BILAN-Anne%CC%81e-1-E_compressed-1-3.pdf",
+      "title": "Travaux législatifs de LFI sur l’énergie et les filières renouvelables",
+      "publisher": "La France insoumise",
+      "date": "2025-09-01",
+      "kind": "source-publique",
+      "provenance": "source-externe",
+      "summary": "Vérification publique d'un rôle sectoriel ; ce référencement ne prouve pas une influence causale."
+    },
+    {
+      "id": "infl2-source-horizons-ia",
+      "url": "https://horizonsleparti.fr/wp-content/uploads/2026/06/HORIZONS-Hors-Serie-2025-Intelligence-Artificielle-Web-01-2-1.pdf",
+      "title": "Fatima El Ou asdi, secrétaire nationale Numérique et Innovation d’Horizons",
+      "publisher": "Horizons",
+      "date": "2026-06-01",
+      "kind": "source-publique",
+      "provenance": "source-externe",
+      "summary": "Vérification publique d'un rôle sectoriel ; ce référencement ne prouve pas une influence causale."
+    },
+    {
+      "id": "infl2-source-pcf-energy",
+      "url": "https://ecologie.pcf.fr/2025/01/22/cycle-empreinte2050-le-plan-climat-en-debats/",
+      "title": "Valérie Gonçalves, animatrice de la commission Énergie du PCF",
+      "publisher": "PCF",
+      "date": "2025-01-22",
+      "kind": "source-publique",
+      "provenance": "source-externe",
+      "summary": "Vérification publique d'un rôle sectoriel ; ce référencement ne prouve pas une influence causale."
+    },
+    {
+      "id": "infl2-source-pcf-mobilite",
+      "url": "https://www.pcf.fr/commission_mobilite",
+      "title": "Commission Mobilités du PCF et Jacques Baudrier",
+      "publisher": "PCF",
+      "date": null,
+      "kind": "source-publique",
+      "provenance": "source-externe",
+      "summary": "Vérification publique d'un rôle sectoriel ; ce référencement ne prouve pas une influence causale."
+    },
+    {
+      "id": "infl2-source-eco-aissa",
+      "url": "https://lesecologistes.fr/trombinoscope/4svRR5OllrlVpxfhQMoiqS/aissa-ghalmi",
+      "title": "Aïssa Ghalmi, secrétaire national adjoint au projet",
+      "publisher": "Les Écologistes",
+      "date": null,
+      "kind": "source-publique",
+      "provenance": "source-externe",
+      "summary": "Vérification publique d'un rôle sectoriel ; ce référencement ne prouve pas une influence causale."
+    },
+    {
+      "id": "infl2-source-pp-sector",
+      "url": "https://place-publique.eu/wp-content/uploads/2025/10/PP_programme_lareole_2025.pdf",
+      "title": "Programme Place publique : experts énergie, décarbonation et industrie",
+      "publisher": "Place publique",
+      "date": "2025-10-04",
+      "kind": "source-publique",
+      "provenance": "source-externe",
+      "summary": "Vérification publique d'un rôle sectoriel ; ce référencement ne prouve pas une influence causale."
+    },
+    {
+      "id": "infl2-source-horizons-industry",
+      "url": "https://horizonsleparti.fr/wp-content/uploads/2026/06/HORIZONS-Hors-Serie-2025-Intelligence-Artificielle-Web-01-2-1.pdf",
+      "title": "Christelle Morançais, économie et industrie d’Horizons",
+      "publisher": "Horizons",
+      "date": "2026-06-01",
+      "kind": "source-publique",
+      "provenance": "source-externe",
+      "summary": "Vérification publique d'un rôle sectoriel ; ce référencement ne prouve pas une influence causale."
+    }
+  ],
+  "actor_updates": [
+    {
+      "id": "lfi-jean-luc-melenchon",
+      "name": "Jean-Luc Mélenchon",
+      "party_id": "lfi",
+      "origin_organization": "La France insoumise",
+      "role": "Candidat LFI",
+      "bio": "Responsabilité sectorielle qualifiée dans la veille ; vérifier la période et ne pas en déduire d’influence effective.",
+      "actor_kind": "personne",
+      "status": "fonction-sectorielle-documentee",
+      "source_ids": []
+    },
+    {
+      "id": "lfi-marine-tondelier",
+      "name": "Marine Tondelier",
+      "party_id": "lfi",
+      "origin_organization": "Les Écologistes",
+      "role": "Dirigeante des Écologistes",
+      "bio": "Responsabilité sectorielle qualifiée dans la veille ; vérifier la période et ne pas en déduire d’influence effective.",
+      "actor_kind": "personne",
+      "status": "fonction-sectorielle-documentee",
+      "source_ids": []
+    },
+    {
+      "id": "org-ecologistes",
+      "name": "Les Écologistes",
+      "party_id": "lfi",
+      "origin_organization": "Les Écologistes",
+      "role": "Organisation politique",
+      "bio": "Responsabilité sectorielle qualifiée dans la veille ; vérifier la période et ne pas en déduire d’influence effective.",
+      "actor_kind": "personne",
+      "status": "fonction-sectorielle-documentee",
+      "source_ids": []
+    },
+    {
+      "id": "org-lfi",
+      "name": "La France insoumise",
+      "party_id": "lfi",
+      "origin_organization": "La France insoumise",
+      "role": "Organisation politique",
+      "bio": "Responsabilité sectorielle qualifiée dans la veille ; vérifier la période et ne pas en déduire d’influence effective.",
+      "actor_kind": "personne",
+      "status": "fonction-sectorielle-documentee",
+      "source_ids": []
+    },
+    {
+      "id": "horizons-edouard-philippe",
+      "name": "Édouard Philippe",
+      "party_id": "horizons",
+      "origin_organization": "Horizons",
+      "role": "Candidat",
+      "bio": "Responsabilité sectorielle qualifiée dans la veille ; vérifier la période et ne pas en déduire d’influence effective.",
+      "actor_kind": "personne",
+      "status": "fonction-sectorielle-documentee",
+      "source_ids": []
+    },
+    {
+      "id": "lr-bruno-retailleau",
+      "name": "Bruno Retailleau",
+      "party_id": "lr",
+      "origin_organization": "Les Républicains",
+      "role": "Candidat",
+      "bio": "Responsabilité sectorielle qualifiée dans la veille ; vérifier la période et ne pas en déduire d’influence effective.",
+      "actor_kind": "personne",
+      "status": "fonction-sectorielle-documentee",
+      "source_ids": []
+    },
+    {
+      "id": "rn-marine-le-pen",
+      "name": "Marine Le Pen",
+      "party_id": "rn",
+      "origin_organization": "Rassemblement national",
+      "role": "Candidate",
+      "bio": "Responsabilité sectorielle qualifiée dans la veille ; vérifier la période et ne pas en déduire d’influence effective.",
+      "actor_kind": "personne",
+      "status": "fonction-sectorielle-documentee",
+      "source_ids": []
+    },
+    {
+      "id": "ps-raphael-glucksmann",
+      "name": "Raphaël Glucksmann",
+      "party_id": "ps",
+      "origin_organization": "Place publique",
+      "role": "Candidat PS–Place publique",
+      "bio": "Responsabilité sectorielle qualifiée dans la veille ; vérifier la période et ne pas en déduire d’influence effective.",
+      "actor_kind": "personne",
+      "status": "fonction-sectorielle-documentee",
+      "source_ids": []
+    },
+    {
+      "id": "org-place-publique",
+      "name": "Place publique",
+      "party_id": "ps",
+      "origin_organization": "Place publique",
+      "role": "Organisation politique",
+      "bio": "Responsabilité sectorielle qualifiée dans la veille ; vérifier la période et ne pas en déduire d’influence effective.",
+      "actor_kind": "personne",
+      "status": "fonction-sectorielle-documentee",
+      "source_ids": []
+    },
+    {
+      "id": "org-pcf",
+      "name": "Parti communiste français",
+      "party_id": "pcf",
+      "origin_organization": "PCF",
+      "role": "Organisation politique",
+      "bio": "Responsabilité sectorielle qualifiée dans la veille ; vérifier la période et ne pas en déduire d’influence effective.",
+      "actor_kind": "personne",
+      "status": "fonction-sectorielle-documentee",
+      "source_ids": []
+    },
+    {
+      "id": "lfi-cedric-villani",
+      "name": "Cédric Villani",
+      "party_id": "lfi",
+      "origin_organization": "Les Écologistes",
+      "role": "Président du conseil scientifique de campagne",
+      "bio": "Responsabilité sectorielle qualifiée dans la veille ; vérifier la période et ne pas en déduire d’influence effective.",
+      "actor_kind": "personne",
+      "status": "fonction-sectorielle-documentee",
+      "source_ids": [
+        "infl2-source-tondelier-sciences"
+      ]
+    },
+    {
+      "id": "lfi-yamina-saheb",
+      "name": "Yamina Saheb",
+      "party_id": "lfi",
+      "origin_organization": "Les Écologistes",
+      "role": "Membre du conseil scientifique, spécialiste énergie et sobriété",
+      "bio": "Responsabilité sectorielle qualifiée dans la veille ; vérifier la période et ne pas en déduire d’influence effective.",
+      "actor_kind": "personne",
+      "status": "fonction-sectorielle-documentee",
+      "source_ids": [
+        "infl2-source-tondelier-sciences"
+      ]
+    },
+    {
+      "id": "lfi-pierre-henri-gouyon",
+      "name": "Pierre-Henri Gouyon",
+      "party_id": "lfi",
+      "origin_organization": "Les Écologistes",
+      "role": "Membre du conseil scientifique, biodiversité",
+      "bio": "Responsabilité sectorielle qualifiée dans la veille ; vérifier la période et ne pas en déduire d’influence effective.",
+      "actor_kind": "personne",
+      "status": "fonction-sectorielle-documentee",
+      "source_ids": [
+        "infl2-source-tondelier-sciences"
+      ]
+    },
+    {
+      "id": "lfi-aissa-ghalmi",
+      "name": "Aïssa Ghalmi",
+      "party_id": "lfi",
+      "origin_organization": "Les Écologistes",
+      "role": "Secrétaire national adjoint au projet des Écologistes",
+      "bio": "Responsabilité sectorielle qualifiée dans la veille ; vérifier la période et ne pas en déduire d’influence effective.",
+      "actor_kind": "personne",
+      "status": "fonction-sectorielle-documentee",
+      "source_ids": [
+        "infl2-source-eco-aissa"
+      ]
+    },
+    {
+      "id": "lfi-groupe-thematique-energie",
+      "name": "Groupe thématique Énergie de LFI",
+      "party_id": "lfi",
+      "origin_organization": "La France insoumise",
+      "role": "Groupe de l’espace Programme travaillant sur le mix et la bifurcation écologique",
+      "bio": "Responsabilité sectorielle qualifiée dans la veille ; vérifier la période et ne pas en déduire d’influence effective.",
+      "actor_kind": "personne",
+      "status": "fonction-sectorielle-documentee",
+      "source_ids": [
+        "infl2-source-lfi-energy"
+      ]
+    },
+    {
+      "id": "lfi-angelique-huguin",
+      "name": "Angélique Huguin",
+      "party_id": "lfi",
+      "origin_organization": "La France insoumise",
+      "role": "Co-animateur du groupe thématique Énergie de LFI",
+      "bio": "Responsabilité sectorielle qualifiée dans la veille ; vérifier la période et ne pas en déduire d’influence effective.",
+      "actor_kind": "personne",
+      "status": "fonction-sectorielle-documentee",
+      "source_ids": [
+        "infl2-source-lfi-energy"
+      ]
+    },
+    {
+      "id": "lfi-jean-marie-brom",
+      "name": "Jean-Marie Brom",
+      "party_id": "lfi",
+      "origin_organization": "La France insoumise",
+      "role": "Co-animateur du groupe thématique Énergie de LFI",
+      "bio": "Responsabilité sectorielle qualifiée dans la veille ; vérifier la période et ne pas en déduire d’influence effective.",
+      "actor_kind": "personne",
+      "status": "fonction-sectorielle-documentee",
+      "source_ids": [
+        "infl2-source-lfi-energy"
+      ]
+    },
+    {
+      "id": "lfi-maxime-laisney",
+      "name": "Maxime Laisney",
+      "party_id": "lfi",
+      "origin_organization": "La France insoumise",
+      "role": "Personnalité identifiée sur la verticale énergie de LFI",
+      "bio": "Responsabilité sectorielle qualifiée dans la veille ; vérifier la période et ne pas en déduire d’influence effective.",
+      "actor_kind": "personne",
+      "status": "fonction-sectorielle-documentee",
+      "source_ids": [
+        "infl2-source-polyfact"
+      ]
+    },
+    {
+      "id": "lfi-alma-dufour",
+      "name": "Alma Dufour",
+      "party_id": "lfi",
+      "origin_organization": "La France insoumise",
+      "role": "Personnalité identifiée sur la verticale énergie de LFI",
+      "bio": "Responsabilité sectorielle qualifiée dans la veille ; vérifier la période et ne pas en déduire d’influence effective.",
+      "actor_kind": "personne",
+      "status": "fonction-sectorielle-documentee",
+      "source_ids": [
+        "infl2-source-polyfact"
+      ]
+    },
+    {
+      "id": "lfi-matthias-tavel",
+      "name": "Matthias Tavel",
+      "party_id": "lfi",
+      "origin_organization": "La France insoumise",
+      "role": "Député LFI impliqué dans les propositions sur l’éolien en mer",
+      "bio": "Responsabilité sectorielle qualifiée dans la veille ; vérifier la période et ne pas en déduire d’influence effective.",
+      "actor_kind": "personne",
+      "status": "fonction-sectorielle-documentee",
+      "source_ids": [
+        "infl2-source-lfi-energy-assembly"
+      ]
+    },
+    {
+      "id": "horizons-fatima-el-ouasdi",
+      "name": "Fatima El Ou asdi",
+      "party_id": "horizons",
+      "origin_organization": "Horizons",
+      "role": "Secrétaire nationale Horizons Numérique et Innovation",
+      "bio": "Responsabilité sectorielle qualifiée dans la veille ; vérifier la période et ne pas en déduire d’influence effective.",
+      "actor_kind": "personne",
+      "status": "fonction-sectorielle-documentee",
+      "source_ids": [
+        "infl2-source-horizons-ia"
+      ]
+    },
+    {
+      "id": "horizons-christelle-morancais",
+      "name": "Christelle Morançais",
+      "party_id": "horizons",
+      "origin_organization": "Horizons",
+      "role": "Secrétaire nationale Horizons Économie et Industrie",
+      "bio": "Responsabilité sectorielle qualifiée dans la veille ; vérifier la période et ne pas en déduire d’influence effective.",
+      "actor_kind": "personne",
+      "status": "fonction-sectorielle-documentee",
+      "source_ids": [
+        "infl2-source-horizons-industry"
+      ]
+    },
+    {
+      "id": "horizons-maud-bregeon",
+      "name": "Maud Bregeon",
+      "party_id": "horizons",
+      "origin_organization": "Horizons",
+      "role": "Personnalité recensée autour du candidat sur la verticale énergie",
+      "bio": "Responsabilité sectorielle qualifiée dans la veille ; vérifier la période et ne pas en déduire d’influence effective.",
+      "actor_kind": "personne",
+      "status": "fonction-sectorielle-documentee",
+      "source_ids": [
+        "infl2-source-polyfact"
+      ]
+    },
+    {
+      "id": "horizons-mathieu-lefevre",
+      "name": "Mathieu Lefèvre",
+      "party_id": "horizons",
+      "origin_organization": "Horizons",
+      "role": "Personnalité recensée autour du candidat sur la verticale énergie",
+      "bio": "Responsabilité sectorielle qualifiée dans la veille ; vérifier la période et ne pas en déduire d’influence effective.",
+      "actor_kind": "personne",
+      "status": "fonction-sectorielle-documentee",
+      "source_ids": [
+        "infl2-source-polyfact"
+      ]
+    },
+    {
+      "id": "horizons-christophe-bechu",
+      "name": "Christophe Béchu",
+      "party_id": "horizons",
+      "origin_organization": "Horizons",
+      "role": "Personnalité recensée autour du candidat sur la verticale énergie",
+      "bio": "Responsabilité sectorielle qualifiée dans la veille ; vérifier la période et ne pas en déduire d’influence effective.",
+      "actor_kind": "personne",
+      "status": "fonction-sectorielle-documentee",
+      "source_ids": [
+        "infl2-source-polyfact"
+      ]
+    },
+    {
+      "id": "lr-laetitia-puyfaucher",
+      "name": "Laetitia Puyfaucher",
+      "party_id": "lr",
+      "origin_organization": "Les Républicains",
+      "role": "Personnalité recensée sur la verticale énergie du candidat LR",
+      "bio": "Responsabilité sectorielle qualifiée dans la veille ; vérifier la période et ne pas en déduire d’influence effective.",
+      "actor_kind": "personne",
+      "status": "fonction-sectorielle-documentee",
+      "source_ids": [
+        "infl2-source-polyfact"
+      ]
+    },
+    {
+      "id": "lr-andre-merlin",
+      "name": "André Merlin",
+      "party_id": "lr",
+      "origin_organization": "Les Républicains",
+      "role": "Personnalité recensée sur la verticale énergie du candidat LR",
+      "bio": "Responsabilité sectorielle qualifiée dans la veille ; vérifier la période et ne pas en déduire d’influence effective.",
+      "actor_kind": "personne",
+      "status": "fonction-sectorielle-documentee",
+      "source_ids": [
+        "infl2-source-polyfact"
+      ]
+    },
+    {
+      "id": "lr-philippe-charlez",
+      "name": "Philippe Charlez",
+      "party_id": "lr",
+      "origin_organization": "Les Républicains",
+      "role": "Personnalité recensée sur la verticale énergie du candidat LR",
+      "bio": "Responsabilité sectorielle qualifiée dans la veille ; vérifier la période et ne pas en déduire d’influence effective.",
+      "actor_kind": "personne",
+      "status": "fonction-sectorielle-documentee",
+      "source_ids": [
+        "infl2-source-polyfact"
+      ]
+    },
+    {
+      "id": "lr-julien-aubert",
+      "name": "Julien Aubert",
+      "party_id": "lr",
+      "origin_organization": "Les Républicains",
+      "role": "Personnalité recensée sur la verticale énergie du candidat LR",
+      "bio": "Responsabilité sectorielle qualifiée dans la veille ; vérifier la période et ne pas en déduire d’influence effective.",
+      "actor_kind": "personne",
+      "status": "fonction-sectorielle-documentee",
+      "source_ids": [
+        "infl2-source-polyfact"
+      ]
+    },
+    {
+      "id": "lr-francois-xavier-bellamy",
+      "name": "François-Xavier Bellamy",
+      "party_id": "lr",
+      "origin_organization": "Les Républicains",
+      "role": "Personnalité recensée sur la verticale énergie du candidat LR",
+      "bio": "Responsabilité sectorielle qualifiée dans la veille ; vérifier la période et ne pas en déduire d’influence effective.",
+      "actor_kind": "personne",
+      "status": "fonction-sectorielle-documentee",
+      "source_ids": [
+        "infl2-source-polyfact"
+      ]
+    },
+    {
+      "id": "lr-agnes-evren",
+      "name": "Agnès Evren",
+      "party_id": "lr",
+      "origin_organization": "Les Républicains",
+      "role": "Personnalité recensée sur la verticale énergie du candidat LR",
+      "bio": "Responsabilité sectorielle qualifiée dans la veille ; vérifier la période et ne pas en déduire d’influence effective.",
+      "actor_kind": "personne",
+      "status": "fonction-sectorielle-documentee",
+      "source_ids": [
+        "infl2-source-polyfact"
+      ]
+    },
+    {
+      "id": "rn-jean-philippe-tanguy",
+      "name": "Jean-Philippe Tanguy",
+      "party_id": "rn",
+      "origin_organization": "Rassemblement national",
+      "role": "Personnalité de la verticale énergie du RN",
+      "bio": "Responsabilité sectorielle qualifiée dans la veille ; vérifier la période et ne pas en déduire d’influence effective.",
+      "actor_kind": "personne",
+      "status": "fonction-sectorielle-documentee",
+      "source_ids": [
+        "infl2-source-polyfact"
+      ]
+    },
+    {
+      "id": "rn-maxime-amblard",
+      "name": "Maxime Amblard",
+      "party_id": "rn",
+      "origin_organization": "Rassemblement national",
+      "role": "Personnalité de la verticale énergie du RN",
+      "bio": "Responsabilité sectorielle qualifiée dans la veille ; vérifier la période et ne pas en déduire d’influence effective.",
+      "actor_kind": "personne",
+      "status": "fonction-sectorielle-documentee",
+      "source_ids": [
+        "infl2-source-polyfact"
+      ]
+    },
+    {
+      "id": "rn-ambroise-de-rancourt",
+      "name": "Ambroise de Rancourt",
+      "party_id": "rn",
+      "origin_organization": "Rassemblement national",
+      "role": "Personnalité de la verticale énergie du RN",
+      "bio": "Responsabilité sectorielle qualifiée dans la veille ; vérifier la période et ne pas en déduire d’influence effective.",
+      "actor_kind": "personne",
+      "status": "fonction-sectorielle-documentee",
+      "source_ids": [
+        "infl2-source-polyfact"
+      ]
+    },
+    {
+      "id": "rn-thomas-menage",
+      "name": "Thomas Ménagé",
+      "party_id": "rn",
+      "origin_organization": "Rassemblement national",
+      "role": "Personnalité de la verticale énergie du RN",
+      "bio": "Responsabilité sectorielle qualifiée dans la veille ; vérifier la période et ne pas en déduire d’influence effective.",
+      "actor_kind": "personne",
+      "status": "fonction-sectorielle-documentee",
+      "source_ids": [
+        "infl2-source-polyfact"
+      ]
+    },
+    {
+      "id": "rn-mathilde-paris",
+      "name": "Mathilde Paris",
+      "party_id": "rn",
+      "origin_organization": "Rassemblement national",
+      "role": "Personnalité de la verticale énergie du RN",
+      "bio": "Responsabilité sectorielle qualifiée dans la veille ; vérifier la période et ne pas en déduire d’influence effective.",
+      "actor_kind": "personne",
+      "status": "fonction-sectorielle-documentee",
+      "source_ids": [
+        "infl2-source-polyfact"
+      ]
+    },
+    {
+      "id": "ps-marie-simeon-perrin",
+      "name": "Marie Siméon-Perrin",
+      "party_id": "ps",
+      "origin_organization": "Place publique",
+      "role": "Personnalité de la verticale énergie de Raphaël Glucksmann",
+      "bio": "Responsabilité sectorielle qualifiée dans la veille ; vérifier la période et ne pas en déduire d’influence effective.",
+      "actor_kind": "personne",
+      "status": "fonction-sectorielle-documentee",
+      "source_ids": [
+        "infl2-source-polyfact"
+      ]
+    },
+    {
+      "id": "ps-thomas-pellerin-carlin",
+      "name": "Thomas Pellerin-Carlin",
+      "party_id": "ps",
+      "origin_organization": "Place publique",
+      "role": "Personnalité de la verticale énergie de Raphaël Glucksmann",
+      "bio": "Responsabilité sectorielle qualifiée dans la veille ; vérifier la période et ne pas en déduire d’influence effective.",
+      "actor_kind": "personne",
+      "status": "fonction-sectorielle-documentee",
+      "source_ids": [
+        "infl2-source-polyfact"
+      ]
+    },
+    {
+      "id": "ps-alain-delmestre",
+      "name": "Alain Delmestre",
+      "party_id": "ps",
+      "origin_organization": "Parti socialiste",
+      "role": "Personnalité de la verticale énergie de Raphaël Glucksmann",
+      "bio": "Responsabilité sectorielle qualifiée dans la veille ; vérifier la période et ne pas en déduire d’influence effective.",
+      "actor_kind": "personne",
+      "status": "fonction-sectorielle-documentee",
+      "source_ids": [
+        "infl2-source-polyfact"
+      ]
+    },
+    {
+      "id": "pcf-valerie-goncalves",
+      "name": "Valérie Gonçalves",
+      "party_id": "pcf",
+      "origin_organization": "PCF",
+      "role": "Animatrice de la commission Énergie du PCF en 2025",
+      "bio": "Responsabilité sectorielle qualifiée dans la veille ; vérifier la période et ne pas en déduire d’influence effective.",
+      "actor_kind": "personne",
+      "status": "fonction-sectorielle-documentee",
+      "source_ids": [
+        "infl2-source-pcf-energy"
+      ]
+    },
+    {
+      "id": "pcf-jacques-baudrier",
+      "name": "Jacques Baudrier",
+      "party_id": "pcf",
+      "origin_organization": "PCF",
+      "role": "Contact/animateur de la commission Mobilités du PCF",
+      "bio": "Responsabilité sectorielle qualifiée dans la veille ; vérifier la période et ne pas en déduire d’influence effective.",
+      "actor_kind": "personne",
+      "status": "fonction-sectorielle-documentee",
+      "source_ids": [
+        "infl2-source-pcf-mobilite"
+      ]
+    },
+    {
+      "id": "horizons-pierre-emmanuel-saint-esprit",
+      "name": "Pierre-Emmanuel Saint-Esprit",
+      "party_id": "horizons",
+      "origin_organization": "Horizons",
+      "role": "Économie circulaire associée à un groupe de travail",
+      "bio": "Responsabilité sectorielle qualifiée dans la veille ; vérifier la période et ne pas en déduire d’influence effective.",
+      "actor_kind": "personne",
+      "status": "fonction-sectorielle-documentee",
+      "source_ids": []
+    },
+    {
+      "id": "horizons-laurene-nicolas",
+      "name": "Laurène Nicolas",
+      "party_id": "horizons",
+      "origin_organization": "Horizons",
+      "role": "Économie circulaire associée à un groupe de travail",
+      "bio": "Responsabilité sectorielle qualifiée dans la veille ; vérifier la période et ne pas en déduire d’influence effective.",
+      "actor_kind": "personne",
+      "status": "fonction-sectorielle-documentee",
+      "source_ids": []
+    },
+    {
+      "id": "lr-francois-henimann",
+      "name": "François Henimann",
+      "party_id": "lr",
+      "origin_organization": "Les Républicains",
+      "role": "Expert énergie associé à confirmer",
+      "bio": "Responsabilité sectorielle qualifiée dans la veille ; vérifier la période et ne pas en déduire d’influence effective.",
+      "actor_kind": "personne",
+      "status": "fonction-sectorielle-documentee",
+      "source_ids": []
+    },
+    {
+      "id": "lr-raphael-vial",
+      "name": "Raphaël Vial",
+      "party_id": "lr",
+      "origin_organization": "Les Républicains",
+      "role": "Expert énergie associé à confirmer",
+      "bio": "Responsabilité sectorielle qualifiée dans la veille ; vérifier la période et ne pas en déduire d’influence effective.",
+      "actor_kind": "personne",
+      "status": "fonction-sectorielle-documentee",
+      "source_ids": []
+    },
+    {
+      "id": "lfi-eric-berr",
+      "name": "Éric Berr",
+      "party_id": "lfi",
+      "origin_organization": "La France insoumise",
+      "role": "Économie et chiffrage programmatiques à confirmer",
+      "bio": "Responsabilité sectorielle qualifiée dans la veille ; vérifier la période et ne pas en déduire d’influence effective.",
+      "actor_kind": "personne",
+      "status": "fonction-sectorielle-documentee",
+      "source_ids": []
+    },
+    {
+      "id": "lfi-karima-delli",
+      "name": "Karima Delli",
+      "party_id": "lfi",
+      "origin_organization": "Les Écologistes",
+      "role": "Mobilité associée au programme à confirmer",
+      "bio": "Responsabilité sectorielle qualifiée dans la veille ; vérifier la période et ne pas en déduire d’influence effective.",
+      "actor_kind": "personne",
+      "status": "fonction-sectorielle-documentee",
+      "source_ids": []
+    },
+    {
+      "id": "lfi-charles-fournier",
+      "name": "Charles Fournier",
+      "party_id": "lfi",
+      "origin_organization": "Les Écologistes",
+      "role": "Économie et industrie associées au projet à confirmer",
+      "bio": "Responsabilité sectorielle qualifiée dans la veille ; vérifier la période et ne pas en déduire d’influence effective.",
+      "actor_kind": "personne",
+      "status": "fonction-sectorielle-documentee",
+      "source_ids": []
+    },
+    {
+      "id": "ps-gildas-guguen",
+      "name": "Gildas Gug(u)en",
+      "party_id": "ps",
+      "origin_organization": "Place publique",
+      "role": "Commission révolution écologique à confirmer",
+      "bio": "Responsabilité sectorielle qualifiée dans la veille ; vérifier la période et ne pas en déduire d’influence effective.",
+      "actor_kind": "personne",
+      "status": "fonction-sectorielle-documentee",
+      "source_ids": []
+    },
+    {
+      "id": "ps-helene-supplisson",
+      "name": "Hélène Supplisson",
+      "party_id": "ps",
+      "origin_organization": "Place publique",
+      "role": "Commission révolution écologique à confirmer",
+      "bio": "Responsabilité sectorielle qualifiée dans la veille ; vérifier la période et ne pas en déduire d’influence effective.",
+      "actor_kind": "personne",
+      "status": "fonction-sectorielle-documentee",
+      "source_ids": []
+    },
+    {
+      "id": "pcf-fabien-gay",
+      "name": "Fabien Gay",
+      "party_id": "pcf",
+      "origin_organization": "PCF",
+      "role": "Expert industrie associé à confirmer",
+      "bio": "Responsabilité sectorielle qualifiée dans la veille ; vérifier la période et ne pas en déduire d’influence effective.",
+      "actor_kind": "personne",
+      "status": "fonction-sectorielle-documentee",
+      "source_ids": []
+    }
+  ],
+  "relations": [
+    {
+      "id": "infl2-001",
+      "from_id": "lfi-marine-tondelier",
+      "to_id": "lfi-cedric-villani",
+      "type": "Président du conseil scientifique de campagne",
+      "relationship_kind": "conseil-scientifique",
+      "date": "2026-04-21",
+      "status": "verified",
+      "source_ids": [
+        "infl2-source-tondelier-sciences"
+      ],
+      "theme_ids": [
+        "ia-et-souverainete-numerique",
+        "data-centers-et-ia",
+        "adaptation-climatique",
+        "sobriete"
+      ],
+      "evidence_note": "Attribution corroborée par une référence publique. La fonction documentée n’est pas assimilable à une influence effective.",
+      "publication_level": "public",
+      "origin_organization": "Les Écologistes"
+    },
+    {
+      "id": "infl2-002",
+      "from_id": "lfi-marine-tondelier",
+      "to_id": "lfi-yamina-saheb",
+      "type": "Membre du conseil scientifique, spécialiste énergie et sobriété",
+      "relationship_kind": "conseil-scientifique",
+      "date": "2026-04-21",
+      "status": "verified",
+      "source_ids": [
+        "infl2-source-tondelier-sciences"
+      ],
+      "theme_ids": [
+        "nucleaire",
+        "ppe-et-snbc",
+        "adaptation-climatique",
+        "sobriete"
+      ],
+      "evidence_note": "Attribution corroborée par une référence publique. La fonction documentée n’est pas assimilable à une influence effective.",
+      "publication_level": "public",
+      "origin_organization": "Les Écologistes"
+    },
+    {
+      "id": "infl2-003",
+      "from_id": "lfi-marine-tondelier",
+      "to_id": "lfi-pierre-henri-gouyon",
+      "type": "Membre du conseil scientifique, biodiversité",
+      "relationship_kind": "conseil-scientifique",
+      "date": "2026-04-21",
+      "status": "verified",
+      "source_ids": [
+        "infl2-source-tondelier-sciences"
+      ],
+      "theme_ids": [
+        "adaptation-climatique",
+        "sobriete"
+      ],
+      "evidence_note": "Attribution corroborée par une référence publique. La fonction documentée n’est pas assimilable à une influence effective.",
+      "publication_level": "public",
+      "origin_organization": "Les Écologistes"
+    },
+    {
+      "id": "infl2-004",
+      "from_id": "org-ecologistes",
+      "to_id": "lfi-aissa-ghalmi",
+      "type": "Responsable du projet du parti, distinct de la direction de campagne",
+      "relationship_kind": "fonction-partisane",
+      "date": null,
+      "status": "verified",
+      "source_ids": [
+        "infl2-source-eco-aissa"
+      ],
+      "theme_ids": [
+        "adaptation-climatique",
+        "sobriete"
+      ],
+      "evidence_note": "Attribution corroborée par une référence publique. La fonction documentée n’est pas assimilable à une influence effective.",
+      "publication_level": "public",
+      "origin_organization": "Les Écologistes"
+    },
+    {
+      "id": "infl2-005",
+      "from_id": "lfi-groupe-thematique-energie",
+      "to_id": "lfi-angelique-huguin",
+      "type": "Co-animation du groupe thématique Énergie",
+      "relationship_kind": "groupe-programmatique",
+      "date": null,
+      "status": "verified",
+      "source_ids": [
+        "infl2-source-lfi-energy"
+      ],
+      "theme_ids": [
+        "nucleaire",
+        "ppe-et-snbc"
+      ],
+      "evidence_note": "Attribution corroborée par une référence publique. La fonction documentée n’est pas assimilable à une influence effective.",
+      "publication_level": "public",
+      "origin_organization": "La France insoumise"
+    },
+    {
+      "id": "infl2-006",
+      "from_id": "lfi-groupe-thematique-energie",
+      "to_id": "lfi-jean-marie-brom",
+      "type": "Co-animation du groupe thématique Énergie",
+      "relationship_kind": "groupe-programmatique",
+      "date": null,
+      "status": "verified",
+      "source_ids": [
+        "infl2-source-lfi-energy"
+      ],
+      "theme_ids": [
+        "nucleaire",
+        "ppe-et-snbc"
+      ],
+      "evidence_note": "Attribution corroborée par une référence publique. La fonction documentée n’est pas assimilable à une influence effective.",
+      "publication_level": "public",
+      "origin_organization": "La France insoumise"
+    },
+    {
+      "id": "infl2-007",
+      "from_id": "lfi-jean-luc-melenchon",
+      "to_id": "lfi-maxime-laisney",
+      "type": "Intervenant de la verticale énergie recensé dans l’équipe politique (statut consultatif à préciser)",
+      "relationship_kind": "association-sectorielle",
+      "date": null,
+      "status": "verified",
+      "source_ids": [
+        "infl2-source-polyfact"
+      ],
+      "theme_ids": [
+        "nucleaire",
+        "ppe-et-snbc"
+      ],
+      "evidence_note": "Attribution corroborée par une référence publique. La fonction documentée n’est pas assimilable à une influence effective.",
+      "publication_level": "public",
+      "origin_organization": "La France insoumise"
+    },
+    {
+      "id": "infl2-008",
+      "from_id": "lfi-jean-luc-melenchon",
+      "to_id": "lfi-alma-dufour",
+      "type": "Intervenant de la verticale énergie recensé dans l’équipe politique (statut consultatif à préciser)",
+      "relationship_kind": "association-sectorielle",
+      "date": null,
+      "status": "verified",
+      "source_ids": [
+        "infl2-source-polyfact"
+      ],
+      "theme_ids": [
+        "nucleaire",
+        "ppe-et-snbc"
+      ],
+      "evidence_note": "Attribution corroborée par une référence publique. La fonction documentée n’est pas assimilable à une influence effective.",
+      "publication_level": "public",
+      "origin_organization": "La France insoumise"
+    },
+    {
+      "id": "infl2-009",
+      "from_id": "org-lfi",
+      "to_id": "lfi-matthias-tavel",
+      "type": "Chef de file parlementaire sur les enjeux de programmation énergétique et d’éolien en mer (2025)",
+      "relationship_kind": "action-parlementaire",
+      "date": "2025-09-01",
+      "status": "verified",
+      "source_ids": [
+        "infl2-source-lfi-energy-assembly"
+      ],
+      "theme_ids": [
+        "eolien-en-mer",
+        "hydraulique"
+      ],
+      "evidence_note": "Attribution corroborée par une référence publique. La fonction documentée n’est pas assimilable à une influence effective.",
+      "publication_level": "public",
+      "origin_organization": "La France insoumise"
+    },
+    {
+      "id": "infl2-010",
+      "from_id": "horizons-edouard-philippe",
+      "to_id": "horizons-fatima-el-ouasdi",
+      "type": "Responsable numérique et innovation du parti Horizons, pas automatiquement de l’équipe de campagne",
+      "relationship_kind": "fonction-partisane",
+      "date": null,
+      "status": "verified",
+      "source_ids": [
+        "infl2-source-horizons-ia"
+      ],
+      "theme_ids": [
+        "ia-et-souverainete-numerique",
+        "data-centers-et-ia"
+      ],
+      "evidence_note": "Attribution corroborée par une référence publique. La fonction documentée n’est pas assimilable à une influence effective.",
+      "publication_level": "public",
+      "origin_organization": "Horizons"
+    },
+    {
+      "id": "infl2-011",
+      "from_id": "horizons-edouard-philippe",
+      "to_id": "horizons-christelle-morancais",
+      "type": "Responsabilité Économie et Industrie au sein du parti Horizons",
+      "relationship_kind": "fonction-partisane",
+      "date": null,
+      "status": "verified",
+      "source_ids": [
+        "infl2-source-horizons-industry"
+      ],
+      "theme_ids": [
+        "reindustrialisation",
+        "electrification"
+      ],
+      "evidence_note": "Attribution corroborée par une référence publique. La fonction documentée n’est pas assimilable à une influence effective.",
+      "publication_level": "public",
+      "origin_organization": "Horizons"
+    },
+    {
+      "id": "infl2-012",
+      "from_id": "horizons-edouard-philippe",
+      "to_id": "horizons-maud-bregeon",
+      "type": "Personnalité associée à la verticale énergie dans une cartographie politique publique",
+      "relationship_kind": "association-sectorielle",
+      "date": null,
+      "status": "verified",
+      "source_ids": [
+        "infl2-source-polyfact"
+      ],
+      "theme_ids": [
+        "nucleaire",
+        "ppe-et-snbc"
+      ],
+      "evidence_note": "Attribution corroborée par une référence publique. La fonction documentée n’est pas assimilable à une influence effective.",
+      "publication_level": "public",
+      "origin_organization": "Horizons"
+    },
+    {
+      "id": "infl2-013",
+      "from_id": "horizons-edouard-philippe",
+      "to_id": "horizons-mathieu-lefevre",
+      "type": "Personnalité associée à la verticale énergie dans une cartographie politique publique",
+      "relationship_kind": "association-sectorielle",
+      "date": null,
+      "status": "verified",
+      "source_ids": [
+        "infl2-source-polyfact"
+      ],
+      "theme_ids": [
+        "nucleaire",
+        "ppe-et-snbc"
+      ],
+      "evidence_note": "Attribution corroborée par une référence publique. La fonction documentée n’est pas assimilable à une influence effective.",
+      "publication_level": "public",
+      "origin_organization": "Horizons"
+    },
+    {
+      "id": "infl2-014",
+      "from_id": "horizons-edouard-philippe",
+      "to_id": "horizons-christophe-bechu",
+      "type": "Personnalité associée à la verticale énergie dans une cartographie politique publique",
+      "relationship_kind": "association-sectorielle",
+      "date": null,
+      "status": "verified",
+      "source_ids": [
+        "infl2-source-polyfact"
+      ],
+      "theme_ids": [
+        "nucleaire",
+        "ppe-et-snbc"
+      ],
+      "evidence_note": "Attribution corroborée par une référence publique. La fonction documentée n’est pas assimilable à une influence effective.",
+      "publication_level": "public",
+      "origin_organization": "Horizons"
+    },
+    {
+      "id": "infl2-015",
+      "from_id": "lr-bruno-retailleau",
+      "to_id": "lr-laetitia-puyfaucher",
+      "type": "Personnalité identifiée autour du candidat sur la verticale énergie",
+      "relationship_kind": "association-sectorielle",
+      "date": null,
+      "status": "verified",
+      "source_ids": [
+        "infl2-source-polyfact"
+      ],
+      "theme_ids": [
+        "nucleaire",
+        "ppe-et-snbc",
+        "adaptation-climatique",
+        "sobriete"
+      ],
+      "evidence_note": "Attribution corroborée par une référence publique. La fonction documentée n’est pas assimilable à une influence effective.",
+      "publication_level": "public",
+      "origin_organization": "Les Républicains"
+    },
+    {
+      "id": "infl2-016",
+      "from_id": "lr-bruno-retailleau",
+      "to_id": "lr-andre-merlin",
+      "type": "Personnalité identifiée autour du candidat sur la verticale énergie",
+      "relationship_kind": "association-sectorielle",
+      "date": null,
+      "status": "verified",
+      "source_ids": [
+        "infl2-source-polyfact"
+      ],
+      "theme_ids": [
+        "nucleaire",
+        "ppe-et-snbc"
+      ],
+      "evidence_note": "Attribution corroborée par une référence publique. La fonction documentée n’est pas assimilable à une influence effective.",
+      "publication_level": "public",
+      "origin_organization": "Les Républicains"
+    },
+    {
+      "id": "infl2-017",
+      "from_id": "lr-bruno-retailleau",
+      "to_id": "lr-philippe-charlez",
+      "type": "Personnalité identifiée autour du candidat sur la verticale énergie",
+      "relationship_kind": "association-sectorielle",
+      "date": null,
+      "status": "verified",
+      "source_ids": [
+        "infl2-source-polyfact"
+      ],
+      "theme_ids": [
+        "nucleaire",
+        "ppe-et-snbc"
+      ],
+      "evidence_note": "Attribution corroborée par une référence publique. La fonction documentée n’est pas assimilable à une influence effective.",
+      "publication_level": "public",
+      "origin_organization": "Les Républicains"
+    },
+    {
+      "id": "infl2-018",
+      "from_id": "lr-bruno-retailleau",
+      "to_id": "lr-julien-aubert",
+      "type": "Personnalité identifiée autour du candidat sur la verticale énergie",
+      "relationship_kind": "association-sectorielle",
+      "date": null,
+      "status": "verified",
+      "source_ids": [
+        "infl2-source-polyfact"
+      ],
+      "theme_ids": [
+        "nucleaire",
+        "ppe-et-snbc"
+      ],
+      "evidence_note": "Attribution corroborée par une référence publique. La fonction documentée n’est pas assimilable à une influence effective.",
+      "publication_level": "public",
+      "origin_organization": "Les Républicains"
+    },
+    {
+      "id": "infl2-019",
+      "from_id": "lr-bruno-retailleau",
+      "to_id": "lr-francois-xavier-bellamy",
+      "type": "Personnalité identifiée autour du candidat sur la verticale énergie",
+      "relationship_kind": "association-sectorielle",
+      "date": null,
+      "status": "verified",
+      "source_ids": [
+        "infl2-source-polyfact"
+      ],
+      "theme_ids": [
+        "nucleaire",
+        "ppe-et-snbc"
+      ],
+      "evidence_note": "Attribution corroborée par une référence publique. La fonction documentée n’est pas assimilable à une influence effective.",
+      "publication_level": "public",
+      "origin_organization": "Les Républicains"
+    },
+    {
+      "id": "infl2-020",
+      "from_id": "lr-bruno-retailleau",
+      "to_id": "lr-agnes-evren",
+      "type": "Personnalité identifiée autour du candidat sur la verticale énergie",
+      "relationship_kind": "association-sectorielle",
+      "date": null,
+      "status": "verified",
+      "source_ids": [
+        "infl2-source-polyfact"
+      ],
+      "theme_ids": [
+        "adaptation-climatique",
+        "sobriete"
+      ],
+      "evidence_note": "Attribution corroborée par une référence publique. La fonction documentée n’est pas assimilable à une influence effective.",
+      "publication_level": "public",
+      "origin_organization": "Les Républicains"
+    },
+    {
+      "id": "infl2-021",
+      "from_id": "rn-marine-le-pen",
+      "to_id": "rn-jean-philippe-tanguy",
+      "type": "Personnalité recensée autour de Marine Le Pen sur la verticale énergie",
+      "relationship_kind": "association-sectorielle",
+      "date": null,
+      "status": "verified",
+      "source_ids": [
+        "infl2-source-polyfact"
+      ],
+      "theme_ids": [
+        "nucleaire",
+        "ppe-et-snbc"
+      ],
+      "evidence_note": "Attribution corroborée par une référence publique. La fonction documentée n’est pas assimilable à une influence effective.",
+      "publication_level": "public",
+      "origin_organization": "Rassemblement national"
+    },
+    {
+      "id": "infl2-022",
+      "from_id": "rn-marine-le-pen",
+      "to_id": "rn-maxime-amblard",
+      "type": "Personnalité recensée autour de Marine Le Pen sur la verticale énergie",
+      "relationship_kind": "association-sectorielle",
+      "date": null,
+      "status": "verified",
+      "source_ids": [
+        "infl2-source-polyfact"
+      ],
+      "theme_ids": [
+        "nucleaire",
+        "ppe-et-snbc"
+      ],
+      "evidence_note": "Attribution corroborée par une référence publique. La fonction documentée n’est pas assimilable à une influence effective.",
+      "publication_level": "public",
+      "origin_organization": "Rassemblement national"
+    },
+    {
+      "id": "infl2-023",
+      "from_id": "rn-marine-le-pen",
+      "to_id": "rn-ambroise-de-rancourt",
+      "type": "Personnalité recensée autour de Marine Le Pen sur la verticale énergie",
+      "relationship_kind": "association-sectorielle",
+      "date": null,
+      "status": "verified",
+      "source_ids": [
+        "infl2-source-polyfact"
+      ],
+      "theme_ids": [
+        "nucleaire",
+        "ppe-et-snbc"
+      ],
+      "evidence_note": "Attribution corroborée par une référence publique. La fonction documentée n’est pas assimilable à une influence effective.",
+      "publication_level": "public",
+      "origin_organization": "Rassemblement national"
+    },
+    {
+      "id": "infl2-024",
+      "from_id": "rn-marine-le-pen",
+      "to_id": "rn-thomas-menage",
+      "type": "Personnalité recensée autour de Marine Le Pen sur la verticale énergie",
+      "relationship_kind": "association-sectorielle",
+      "date": null,
+      "status": "verified",
+      "source_ids": [
+        "infl2-source-polyfact"
+      ],
+      "theme_ids": [
+        "nucleaire",
+        "ppe-et-snbc"
+      ],
+      "evidence_note": "Attribution corroborée par une référence publique. La fonction documentée n’est pas assimilable à une influence effective.",
+      "publication_level": "public",
+      "origin_organization": "Rassemblement national"
+    },
+    {
+      "id": "infl2-025",
+      "from_id": "rn-marine-le-pen",
+      "to_id": "rn-mathilde-paris",
+      "type": "Personnalité recensée autour de Marine Le Pen sur la verticale énergie",
+      "relationship_kind": "association-sectorielle",
+      "date": null,
+      "status": "verified",
+      "source_ids": [
+        "infl2-source-polyfact"
+      ],
+      "theme_ids": [
+        "nucleaire",
+        "ppe-et-snbc"
+      ],
+      "evidence_note": "Attribution corroborée par une référence publique. La fonction documentée n’est pas assimilable à une influence effective.",
+      "publication_level": "public",
+      "origin_organization": "Rassemblement national"
+    },
+    {
+      "id": "infl2-026",
+      "from_id": "ps-raphael-glucksmann",
+      "to_id": "ps-marie-simeon-perrin",
+      "type": "Personnalité identifiée parmi les intervenants énergie de l’équipe politique",
+      "relationship_kind": "association-sectorielle",
+      "date": null,
+      "status": "verified",
+      "source_ids": [
+        "infl2-source-polyfact"
+      ],
+      "theme_ids": [
+        "reindustrialisation",
+        "electrification",
+        "nucleaire",
+        "ppe-et-snbc"
+      ],
+      "evidence_note": "Attribution corroborée par une référence publique. La fonction documentée n’est pas assimilable à une influence effective.",
+      "publication_level": "public",
+      "origin_organization": "Place publique"
+    },
+    {
+      "id": "infl2-027",
+      "from_id": "ps-raphael-glucksmann",
+      "to_id": "ps-thomas-pellerin-carlin",
+      "type": "Personnalité identifiée parmi les intervenants énergie de l’équipe politique",
+      "relationship_kind": "association-sectorielle",
+      "date": null,
+      "status": "verified",
+      "source_ids": [
+        "infl2-source-polyfact"
+      ],
+      "theme_ids": [
+        "nucleaire",
+        "ppe-et-snbc",
+        "adaptation-climatique",
+        "sobriete"
+      ],
+      "evidence_note": "Attribution corroborée par une référence publique. La fonction documentée n’est pas assimilable à une influence effective.",
+      "publication_level": "public",
+      "origin_organization": "Place publique"
+    },
+    {
+      "id": "infl2-028",
+      "from_id": "ps-raphael-glucksmann",
+      "to_id": "ps-alain-delmestre",
+      "type": "Personnalité identifiée parmi les intervenants énergie de l’équipe politique",
+      "relationship_kind": "association-sectorielle",
+      "date": null,
+      "status": "verified",
+      "source_ids": [
+        "infl2-source-polyfact"
+      ],
+      "theme_ids": [
+        "nucleaire",
+        "ppe-et-snbc"
+      ],
+      "evidence_note": "Attribution corroborée par une référence publique. La fonction documentée n’est pas assimilable à une influence effective.",
+      "publication_level": "public",
+      "origin_organization": "Parti socialiste"
+    },
+    {
+      "id": "infl2-029",
+      "from_id": "org-place-publique",
+      "to_id": "ps-marie-simeon-perrin",
+      "type": "Contribution thématique énergie, réindustrialisation ou décarbonation documentée en 2025",
+      "relationship_kind": "travail-thematique",
+      "date": "2025-10-04",
+      "status": "verified",
+      "source_ids": [
+        "infl2-source-pp-sector"
+      ],
+      "theme_ids": [
+        "nucleaire",
+        "ppe-et-snbc",
+        "reindustrialisation",
+        "electrification"
+      ],
+      "evidence_note": "Attribution corroborée par une référence publique. La fonction documentée n’est pas assimilable à une influence effective.",
+      "publication_level": "public",
+      "origin_organization": "Place publique"
+    },
+    {
+      "id": "infl2-030",
+      "from_id": "org-place-publique",
+      "to_id": "ps-thomas-pellerin-carlin",
+      "type": "Contribution thématique énergie, réindustrialisation ou décarbonation documentée en 2025",
+      "relationship_kind": "travail-thematique",
+      "date": "2025-10-04",
+      "status": "verified",
+      "source_ids": [
+        "infl2-source-pp-sector"
+      ],
+      "theme_ids": [
+        "nucleaire",
+        "ppe-et-snbc",
+        "reindustrialisation",
+        "electrification"
+      ],
+      "evidence_note": "Attribution corroborée par une référence publique. La fonction documentée n’est pas assimilable à une influence effective.",
+      "publication_level": "public",
+      "origin_organization": "Place publique"
+    },
+    {
+      "id": "infl2-031",
+      "from_id": "org-pcf",
+      "to_id": "pcf-valerie-goncalves",
+      "type": "Commission Énergie du PCF — responsabilité sectorielle documentée en 2025",
+      "relationship_kind": "fonction-partisane",
+      "date": "2025-01-22",
+      "status": "verified",
+      "source_ids": [
+        "infl2-source-pcf-energy"
+      ],
+      "theme_ids": [
+        "nucleaire",
+        "ppe-et-snbc"
+      ],
+      "evidence_note": "Attribution corroborée par une référence publique. La fonction documentée n’est pas assimilable à une influence effective.",
+      "publication_level": "public",
+      "origin_organization": "PCF"
+    },
+    {
+      "id": "infl2-032",
+      "from_id": "org-pcf",
+      "to_id": "pcf-jacques-baudrier",
+      "type": "Commission Mobilités du PCF",
+      "relationship_kind": "fonction-partisane",
+      "date": null,
+      "status": "verified",
+      "source_ids": [
+        "infl2-source-pcf-mobilite"
+      ],
+      "theme_ids": [
+        "mobilite-electrique",
+        "electrification"
+      ],
+      "evidence_note": "Attribution corroborée par une référence publique. La fonction documentée n’est pas assimilable à une influence effective.",
+      "publication_level": "public",
+      "origin_organization": "PCF"
+    },
+    {
+      "id": "infl2-033",
+      "from_id": "horizons-edouard-philippe",
+      "to_id": "horizons-pierre-emmanuel-saint-esprit",
+      "type": "Économie circulaire associée à un groupe de travail",
+      "relationship_kind": "a-confirmer",
+      "date": null,
+      "status": "pending",
+      "source_ids": [],
+      "theme_ids": [
+        "adaptation-climatique",
+        "sobriete"
+      ],
+      "evidence_note": "Attribution de travail non recoupée par une source publique indépendante ; ne pas afficher parmi les relations vérifiées.",
+      "publication_level": "a-confirmer",
+      "origin_organization": "Horizons"
+    },
+    {
+      "id": "infl2-034",
+      "from_id": "horizons-edouard-philippe",
+      "to_id": "horizons-laurene-nicolas",
+      "type": "Économie circulaire associée à un groupe de travail",
+      "relationship_kind": "a-confirmer",
+      "date": null,
+      "status": "pending",
+      "source_ids": [],
+      "theme_ids": [
+        "adaptation-climatique",
+        "sobriete"
+      ],
+      "evidence_note": "Attribution de travail non recoupée par une source publique indépendante ; ne pas afficher parmi les relations vérifiées.",
+      "publication_level": "a-confirmer",
+      "origin_organization": "Horizons"
+    },
+    {
+      "id": "infl2-035",
+      "from_id": "lr-bruno-retailleau",
+      "to_id": "lr-francois-henimann",
+      "type": "Expert énergie associé à confirmer",
+      "relationship_kind": "a-confirmer",
+      "date": null,
+      "status": "pending",
+      "source_ids": [],
+      "theme_ids": [
+        "nucleaire",
+        "ppe-et-snbc"
+      ],
+      "evidence_note": "Attribution de travail non recoupée par une source publique indépendante ; ne pas afficher parmi les relations vérifiées.",
+      "publication_level": "a-confirmer",
+      "origin_organization": "Les Républicains"
+    },
+    {
+      "id": "infl2-036",
+      "from_id": "lr-bruno-retailleau",
+      "to_id": "lr-raphael-vial",
+      "type": "Expert énergie associé à confirmer",
+      "relationship_kind": "a-confirmer",
+      "date": null,
+      "status": "pending",
+      "source_ids": [],
+      "theme_ids": [
+        "nucleaire",
+        "ppe-et-snbc"
+      ],
+      "evidence_note": "Attribution de travail non recoupée par une source publique indépendante ; ne pas afficher parmi les relations vérifiées.",
+      "publication_level": "a-confirmer",
+      "origin_organization": "Les Républicains"
+    },
+    {
+      "id": "infl2-037",
+      "from_id": "org-lfi",
+      "to_id": "lfi-eric-berr",
+      "type": "Économie et chiffrage programmatiques à confirmer",
+      "relationship_kind": "a-confirmer",
+      "date": null,
+      "status": "pending",
+      "source_ids": [],
+      "theme_ids": [
+        "reindustrialisation",
+        "electrification"
+      ],
+      "evidence_note": "Attribution de travail non recoupée par une source publique indépendante ; ne pas afficher parmi les relations vérifiées.",
+      "publication_level": "a-confirmer",
+      "origin_organization": "La France insoumise"
+    },
+    {
+      "id": "infl2-038",
+      "from_id": "org-ecologistes",
+      "to_id": "lfi-karima-delli",
+      "type": "Mobilité associée au programme à confirmer",
+      "relationship_kind": "a-confirmer",
+      "date": null,
+      "status": "pending",
+      "source_ids": [],
+      "theme_ids": [
+        "mobilite-electrique",
+        "electrification"
+      ],
+      "evidence_note": "Attribution de travail non recoupée par une source publique indépendante ; ne pas afficher parmi les relations vérifiées.",
+      "publication_level": "a-confirmer",
+      "origin_organization": "Les Écologistes"
+    },
+    {
+      "id": "infl2-039",
+      "from_id": "org-ecologistes",
+      "to_id": "lfi-charles-fournier",
+      "type": "Économie et industrie associées au projet à confirmer",
+      "relationship_kind": "a-confirmer",
+      "date": null,
+      "status": "pending",
+      "source_ids": [],
+      "theme_ids": [
+        "reindustrialisation",
+        "electrification"
+      ],
+      "evidence_note": "Attribution de travail non recoupée par une source publique indépendante ; ne pas afficher parmi les relations vérifiées.",
+      "publication_level": "a-confirmer",
+      "origin_organization": "Les Écologistes"
+    },
+    {
+      "id": "infl2-040",
+      "from_id": "org-place-publique",
+      "to_id": "ps-gildas-guguen",
+      "type": "Commission révolution écologique à confirmer",
+      "relationship_kind": "a-confirmer",
+      "date": null,
+      "status": "pending",
+      "source_ids": [],
+      "theme_ids": [
+        "adaptation-climatique",
+        "sobriete"
+      ],
+      "evidence_note": "Attribution de travail non recoupée par une source publique indépendante ; ne pas afficher parmi les relations vérifiées.",
+      "publication_level": "a-confirmer",
+      "origin_organization": "Place publique"
+    },
+    {
+      "id": "infl2-041",
+      "from_id": "org-place-publique",
+      "to_id": "ps-helene-supplisson",
+      "type": "Commission révolution écologique à confirmer",
+      "relationship_kind": "a-confirmer",
+      "date": null,
+      "status": "pending",
+      "source_ids": [],
+      "theme_ids": [
+        "adaptation-climatique",
+        "sobriete"
+      ],
+      "evidence_note": "Attribution de travail non recoupée par une source publique indépendante ; ne pas afficher parmi les relations vérifiées.",
+      "publication_level": "a-confirmer",
+      "origin_organization": "Place publique"
+    },
+    {
+      "id": "infl2-042",
+      "from_id": "org-pcf",
+      "to_id": "pcf-fabien-gay",
+      "type": "Expert industrie associé à confirmer",
+      "relationship_kind": "a-confirmer",
+      "date": null,
+      "status": "pending",
+      "source_ids": [],
+      "theme_ids": [
+        "reindustrialisation",
+        "electrification"
+      ],
+      "evidence_note": "Attribution de travail non recoupée par une source publique indépendante ; ne pas afficher parmi les relations vérifiées.",
+      "publication_level": "a-confirmer",
+      "origin_organization": "PCF"
+    }
+  ],
+  "metrics": {
+    "new_verified": 32,
+    "new_pending": 10,
+    "sources": 10,
+    "actor_updates": 51
+  },
+  "validation_rule": "Publier les relations vérifiées avec leurs références publiques ; conserver les hypothèses à confirmer séparément, sans document interne attaché ni citation privée."
+}
