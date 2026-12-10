@@ -22,8 +22,12 @@ export async function load(){
   if(!influenceResponse.ok)throw Error('Mise à jour des réseaux d’influence manquante : '+influenceResponse.status);
   const influence=await influenceResponse.json();
   if(!Array.isArray(influence.sources)||!Array.isArray(influence.actor_updates)||!Array.isArray(influence.relations))throw Error('Réseaux d’influence : format de données invalide');
+  const complementResponse=await fetch(new URL('../data/influence_complement_20261210.json',import.meta.url),{cache:'no-store'});
+  if(!complementResponse.ok)throw Error('Complément sectoriel du réseau absent : '+complementResponse.status);
+  const complement=await complementResponse.json();
+  if(!Array.isArray(complement.sources)||!Array.isArray(complement.actor_updates)||!Array.isArray(complement.relations))throw Error('Complément du réseau : format de données invalide');
   const legacy=x=>String(x.id||'').startsWith('curebot-20261209-l');
-  data.sources=[...data.sources.filter(x=>!legacy(x)),...batches.flatMap(c=>c.sources),...influence.sources];
+  data.sources=[...data.sources.filter(x=>!legacy(x)),...batches.flatMap(c=>c.sources),...influence.sources,...complement.sources];
   data.positions=[...data.positions.filter(x=>!legacy(x)),...batches.flatMap(c=>c.positions)];
   for(const kind of ['analyses','signals','impacts'])
     data[kind]=[...data[kind],...batches.flatMap(c=>c[kind]||[])];
@@ -41,7 +45,7 @@ export async function load(){
   }
   // Mettre à jour les référents thématiques nommés publiquement sans créer de doublons de profils.
   const actorByName=new Map(data.actors.map(x=>[(x.party_id||'')+'|'+normalizeName(x.name),x]));
-  for(const incoming of [...batches.flatMap(c=>c.actor_updates||[]),...influence.actor_updates]){
+  for(const incoming of [...batches.flatMap(c=>c.actor_updates||[]),...influence.actor_updates,...complement.actor_updates]){
     const key=(incoming.party_id||'')+'|'+normalizeName(incoming.name);
     const existing=actorByName.get(key);
     if(existing){
@@ -73,7 +77,7 @@ export async function load(){
     linked.source_ids=linked.source_ids||[];
     for(const id of position.source_ids||[])if(!linked.source_ids.includes(id))linked.source_ids.push(id);
   }
-  data.relations=[...data.relations,...batches.flatMap(c=>c.relations||[]),...influence.relations];
+  data.relations=[...data.relations,...batches.flatMap(c=>c.relations||[]),...influence.relations,...complement.relations];
   data.audit=batches.flatMap((c,i)=>c.audit.map(item=>({...item,batch_index:i+1,batch_label:'Lot '+(i+1)})));
   if(data.audit.length!==328)throw Error('Journal d’audit incomplet : 328 lignes attendues.');
   data.metrics={
@@ -90,7 +94,9 @@ export async function load(){
     source_merges_across_batches:batches.reduce((n,c)=>n+(c.source_augmentations||[]).length,0),
     cumulative_resource_rows:data.audit.length,
     influence_relations:data.relations.filter(r=>r.status==='verified').length,
-    influence_public_sources:influence.sources.length
+    influence_public_sources:influence.sources.length+complement.sources.length,
+    influence_sectorial_verified:complement.relations.filter(r=>r.status==='verified').length,
+    influence_pending_public_verification:complement.relations.filter(r=>r.status==='pending').length
   };
   return data;
 }
