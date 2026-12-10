@@ -4,7 +4,7 @@
 
 Le module « Influence » relie les personnes, instances et équipes qui interviennent publiquement dans la conception, la coordination ou la défense de projets politiques relevant de l’**écologie, de l’énergie, du numérique, de l’IA, de la décarbonation et de l’industrie**.
 
-La nouvelle base `data/influence_20261210.json` apporte **62 relations documentées**, **23 références publiques** et **69 entrées d’acteurs ou d’organisations à fusionner**. Elle complète les 6 relations déjà capitalisées dans le quatrième Smartfolder, soit **68 liens documentés dans la version actuelle**. Certaines relations relèvent des équipes présidentielles ; d’autres sont des responsabilités internes aux partis ou des coopérations parlementaires. Ce ne sont **pas 68 preuves d’influence personnelle ou de causalité**.
+La nouvelle base `data/influence_20261210.json` apporte **66 relations documentées**, **25 références publiques** et **75 entrées d’acteurs ou d’organisations à fusionner**. Elle complète les 6 relations déjà capitalisées dans le quatrième Smartfolder, soit **72 liens documentés dans la version actuelle**. Certaines relations relèvent des équipes présidentielles ; d’autres sont des responsabilités internes aux partis ou des coopérations parlementaires. Ce ne sont **pas 72 preuves d’influence personnelle ou de causalité**.
 
 La base s’appuie exclusivement sur des références publiques (pages officielles des partis et campagnes, comptes rendus parlementaires, presse documentée). Aucun document de travail non diffusable n’est cité ni stocké dans le catalogue public.
 
@@ -36,6 +36,8 @@ Références : [organigramme de campagne – Public Sénat](https://www.publicse
 - **Rassemblement national / Marine Le Pen** : chaîne de nomination des référents industrie-énergie et transports, selon un communiqué public.
 - **PCF / Fabien Roussel** : direction de campagne et commission écologie du PCF.
 - **Nouvelle Énergie / David Lisnard** : responsabilité du projet du mouvement.
+- **Reconquête** : fondateur et secrétaire générale ; ces fonctions ne sont pas assimilées à une expertise énergie ou numérique.
+- **La France Humaniste** : fondateur et président de l'association ; aucune responsabilité sectorielle déduite des seules fonctions de direction.
 
 ## Lecture et filtres de l’interface
 
