@@ -59,7 +59,7 @@ function network(){
   for(const r of links){if(!groups.has(r.from_id))groups.set(r.from_id,[]);groups.get(r.from_id).push(r);}
   const cards=[...groups].sort(([ia],[ib])=>{const xa=get('actors',ia),xb=get('actors',ib);return Number(xb?.actor_kind==='organisation')-Number(xa?.actor_kind==='organisation')||xa.name.localeCompare(xb.name,'fr');}).map(([id,arr])=>actorCard(id,arr,p.id));
   const open=p.id==='lfi';
-  return `<details class="influence-fold ${partyClass(p.id)}" ${open?'open':''}><summary><span class="influence-fold-heading">${partyLabels[p.id]?`<span class="party-badge">${e(partyLabels[p.id])}</span>`:''}<strong>${e(p.name)}</strong></span><small>${links.length} liens</small></summary><div class="influence-grid">${cards.join('')}</div></details>`;
+  return `<details class="influence-fold ${partyClass(p.id)}" data-party="${e(p.id)}" ${open?'open':''}><summary><span class="influence-fold-heading">${partyLabels[p.id]?`<span class="party-badge">${e(partyLabels[p.id])}</span>`:''}<strong>${e(p.name)}</strong></span><small>${links.length} liens</small></summary><div class="influence-grid">${cards.join('')}</div></details>`;
  }).join('');
  const doc=D.analyses.find(x=>x.id==='cb4-an-rte-negawatt');
  return `<h1>Réseaux d’influence</h1><p class="influence-simple-intro"><strong>${good.length} relations sourcées.</strong> Cliquez sur une formation pour découvrir les responsables et leurs liens. Nominations et collaborations ne prouvent pas à elles seules une influence sur les programmes.</p>${panels}${doc?`<p class="influence-further">${a('analysis',doc.id,'Références intellectuelles et inspirations revendiquées')}</p>`:''}`;
