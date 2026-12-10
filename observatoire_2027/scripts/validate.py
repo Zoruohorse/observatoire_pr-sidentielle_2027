@@ -167,7 +167,7 @@ influence_path = root / "influence_20261210.json"
 influence = {}
 if influence_path.exists():
     influence = json.loads(influence_path.read_text(encoding="utf-8"))
-    for kind, expected in (("sources", 21), ("actor_updates", 64), ("relations", 57)):
+    for kind, expected in (("sources", 23), ("actor_updates", 69), ("relations", 62)):
         if len(influence.get(kind, [])) != expected:
             errors.append(f"Réseaux d'influence : {kind} {len(influence.get(kind, []))}, attendu {expected}.")
     for group in ("sources", "relations"):
@@ -311,5 +311,5 @@ for p in projects:
 if errors:
     print("\n".join(errors))
 else:
-    print("Corpus valide : 328 lignes auditées, 185 expressions, 15 grands projets, 63 relations sourcées et références cohérentes.")
+    print("Corpus valide : 328 lignes auditées, 185 expressions, 15 grands projets, 68 relations sourcées et références cohérentes.")
 sys.exit(bool(errors))
