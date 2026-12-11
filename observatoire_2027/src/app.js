@@ -35,7 +35,7 @@ function editorialBody(x,r){
   const title=found?found[1].trim():'',body=found?found[2].trim():rawBlock;
   if(skip.test(title)||/^(IMPLICATIONS|MÉTHODE|METHODE|LIMITES ET SUIVI)/i.test(title))continue;
   const heading=labelMap.find(([rx])=>rx.test(title))?.[1]||((title&&title.length<70)?title[0]+title.slice(1).toLocaleLowerCase('fr'):'');
-  const phrases=body.split(/(?:\n(?=\s*(?:[-•]|\d+[.)]))|(?<=[.!?])\s+(?=[A-ZÀÂÉÈÊÎÏÔÙÛÇŒ«]))/u).map(v=>v.replace(/^\s*(?:[-•]|\d+[.)])\s*/,'').trim()).filter(Boolean);
+  const phrases=body.split(/(?:\n(?=\s*(?:[-•]|\d+[.)]))|(?<=[.!?])\s+(?=[A-ZÀÂÉÈÊÎÏÔÙÛÇŒ«])|(?<=;)\s+(?=[A-Za-zÀÂÉÈÊÎÏÔÙÛÇŒàâéèêîïôùûçœ]))/u).map(v=>v.replace(/^\s*(?:[-•]|\d+[.)])\s*/,'').trim()).filter(Boolean);
   if(!phrases.length)continue;
   const content=phrases.length>1?'<ul class="editorial-points">'+phrases.map(p=>'<li>'+emphasize(p)+'</li>').join('')+'</ul>':'<p class="editorial-single">'+emphasize(phrases[0])+'</p>';
   result.push('<section class="editorial-block">'+(heading?'<h2>'+e(heading)+'</h2>':'')+content+'</section>');
@@ -49,7 +49,12 @@ const related=(k,field,id)=>D[k].filter(x=>(x[field]||[]).includes(id));const ve
 const matrixPartyHeading=function matrixPartyHeading(p){return `<th class="party-table-heading party-color" data-party="${e(p.id)}"><span class="party-badge">${e(partyLabels[p.id]||'')}</span>${a('party',p.id,p.name)}</th>`;};
 const partyCheckbox=function partyCheckbox(p){return `<label class="party-choice party-color" data-party="${e(p.id)}"><input type="checkbox" data-party="${e(p.id)}" checked> <span class="party-choice-text">${e(p.name)}</span></label>`;};
 function matrix(parties,themes){return `<div class="scroll"><table><thead><tr><th>Thématique</th>${parties.map(p=>matrixPartyHeading(p)).join('')}</tr></thead><tbody>${themes.map(t=>`<tr><th>${a('theme',t.id,(themeIcons[t.id]||'⚡')+' '+t.name)}</th>${parties.map(p=>{const all=partyPositions(p.id,t.id),off=sort(all.filter(official)),groups=new Set(all.map(x=>x.origin_organization).filter(Boolean));const label=off.length?(displayLabel(off[0].orientation)||'À qualifier'):!all.length?'Non documentée':groups.size>1?'Expressions multiples à comparer':all.some(x=>x.scope==='programme'||x.scope==='institutionnelle')?'Proposition à vérifier':'Expressions individuelles';return `<td>${a('cross',p.id+'~'+t.id,label)}<small>${all.length} expression(s)</small></td>`}).join('')}</tr>`).join('')}</tbody></table></div>`}
-const records=function records(k,xs=D[k]){return xs.length?grid(sort(xs).map(x=>card(({parties:'party',analyses:'analysis',sources:'source',actors:'actor',signals:'signal',impacts:'impact'})[k]||k,x.id,x.title||x.name||x.id,k==='actors'?x.role||'Fonction à préciser':k==='analyses'?'Consulter les constats qualifiés et les expressions associées':`${x.date||''} ${displayLabel(x.status)}`))):empty();};
+function analysisPreview(x){
+ const first=String(x.body||x.summary||'').split(/\n\s*\n/)[0].replace(/^\s*[A-ZÉÈÀÊÙÂÎÔÛÇŒ /-]{3,110}\s*[—–]\s*/,'').trim();
+ const cut=first.slice(0,175).replace(/\s+\S*$/,'');
+ return first.length>175?(cut||first.slice(0,175))+'…':first;
+}
+const records=function records(k,xs=D[k]){return xs.length?grid(sort(xs).map(x=>card(({parties:'party',analyses:'analysis',sources:'source',actors:'actor',signals:'signal',impacts:'impact'})[k]||k,x.id,x.title||x.name||x.id,k==='actors'?x.role||'Fonction à préciser':k==='analyses'?analysisPreview(x):`${x.date||''} ${displayLabel(x.status)}`))):empty();};
 const partyHeading=function partyHeading(pid,title,description='',origin=''){const name=partyLabels[pid]||'';return `<div class="party-heading ${partyClass(pid,origin)}" data-party="${e(pid||'')}">${name?`<span class="party-badge">${e(name)}</span>`:''}<h1>${e(title)}</h1>${description?`<p>${e(description)}</p>`:''}</div>`;};
 function partyRoster(pid){
  const positions=D.positions.filter(p=>p.party_id===pid);
@@ -61,7 +66,7 @@ function home(){
  const top=[...D.analyses].filter(x=>x.source_ids?.length).slice(-4).reverse();
  const positions=sort(D.positions.filter(p=>p.status==='verified')).slice(0,4);
  return `<div class="hero"><small>PRÉSIDENTIELLE 2027 · VEILLE STRATÉGIQUE</small><h1>Comprendre l’essentiel, explorer les preuves</h1><p>Accédez d’abord aux analyses qualifiées, puis explorez les déclarations, les partis et les thématiques.</p></div>
- ${section('Analyses qualifiées à la une',grid(top.map(x=>card('analysis',x.id,x.title,'Constats documentés · Expressions et sources associées'))))}
+ ${section('Analyses qualifiées à la une',grid(top.map(x=>card('analysis',x.id,x.title,analysisPreview(x)))))}
  ${positions.length?section('Expressions vérifiées récentes',pos(positions)):''}
  ${section('Explorer l’observatoire',grid([card('themes',null,'Par thématique','Comprendre et comparer les positions sur un enjeu'),card('parties',null,'Par force politique','Analyses, déclarations et personnalités ayant pris position')]))}
  ${section('Outils transversaux',grid(nav.filter(([r])=>['compare','network','timeline','signals','analyses'].includes(r)).map(([r,t])=>card(r,null,t))))}`;
