@@ -253,3 +253,22 @@ main{padding-top:28px}
 @media(max-width:850px){.site-header{flex-direction:column;justify-content:center;gap:13px;min-height:122px;padding:14px 18px 22px}.header-home{position:static;transform:none;align-self:flex-start;padding:7px 12px;font-size:12px}.site-title{max-width:100%;font-size:clamp(19px,4vw,26px)}}
 @media(max-width:600px){.site-header{padding:13px 15px 20px;gap:10px}.site-title small{font-size:10px}.editorial-points li,.editorial-single{font-size:16px;line-height:1.75}.editorial-panel{padding:20px}.influence-fold>.influence-subsections{padding:0 8px 10px}.influence-subfold>.influence-grid{padding:9px;gap:10px}.influence-subfold>summary{padding:12px 11px}.analysis-card h3{font-size:17px}}
 @media print{.header-home{display:none!important}.site-header{min-height:0;padding:12px;text-align:center}.influence-fold,.influence-subfold{break-inside:avoid}}
+
+
+/* Accueil éditorial : une lecture prioritaire, puis trois analyses liées. */
+.home-editorial-layout{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,.82fr);gap:17px;margin-top:12px}
+.home-feature{display:flex;flex-direction:column;align-items:flex-start;gap:12px;padding:clamp(22px,3vw,34px);background:linear-gradient(130deg,#dff2ef,#fff 78%);border:1px solid #b8d7d4;border-top:4px solid #2e7e78;border-radius:16px;color:#234357;min-width:0}
+.home-feature:hover{border-color:#2e7e78;text-decoration:none;box-shadow:0 6px 20px #17365015}
+.home-feature-label{font-size:11px;letter-spacing:.11em;font-weight:800;color:#216b68}
+.home-feature h3{margin:0;font-size:clamp(21px,2.4vw,27px);line-height:1.32;letter-spacing:-.02em;color:#173c4c;overflow-wrap:break-word;hyphens:auto}
+.home-feature p{color:#3f5d69;font-size:15px;line-height:1.75;max-width:65ch}
+.home-feature-proof{font-weight:680;font-size:12px;color:#4f6974}
+.home-feature-read{font-weight:800;color:#1b6870;margin-top:auto;padding-top:10px;font-size:14px}
+.home-feature-side{border-radius:16px;border:1px solid #d6e5e9;background:#fff;padding:19px 21px;min-width:0}
+.home-feature-side>h3{font-size:15px;color:#375469;margin:0 0 8px}
+.home-feature-link{display:block;color:#264657;padding:14px 0;border-top:1px solid #e0e9ed}
+.home-feature-link strong{display:block;font-weight:740;font-size:15px;line-height:1.5;overflow-wrap:break-word;hyphens:auto}
+.home-feature-link small{display:block;color:#66808c;margin-top:5px;font-size:11px}
+.home-feature-link:hover strong{color:#1b6c71}
+@media(max-width:820px){.home-editorial-layout{grid-template-columns:1fr}}
+@media(max-width:600px){.home-feature{padding:21px}.home-feature-side{padding:15px 19px}}
