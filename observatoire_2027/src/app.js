@@ -17,7 +17,7 @@ function editorialBody(x,r){
  if(r==='source'||r==='impact')return '<p class="document-text">'+e(raw)+'</p>';
  const labelMap=[[/^(CONSTATS DOCUMENTÉS|CONSTATS SOURCÉS|FAITS EXTRAITS DES SOURCES)$/i,'Constats documentés'],[/^LECTURE POLITIQUE$/i,'Lecture politique'],[/^À SUIVRE$/i,'À suivre'],[/^DATES$/i,'Dates à distinguer'],[/^COMPLÉMENT DOCUMENTÉ$/i,'Complément documenté']];
  const skip=/^(?:IMPLICATIONS(?:\s*\/\s*HYPOTHÈSES)?(?:\s+POUR RTE|\s+RTE)?|MÉTHODE|METHODE|LIMITES ET SUIVI(?:\s*\/\s*CONSÉQUENCES POSSIBLES POUR RTE)?)$/i;
- const important=/(énergies? renouvelables?|nucléaire|éolien en mer|photovoltaïque|raccordement|data centers?|intelligence artificielle|décarbonation|électrification|moratoire|RTE|négaWatt|PPE3?|SNBC|EPR2?|souveraineté|sobriété|Rassemblement national|Les Écologistes|Place publique|LFI|RN|PS|PCF|LR)/gi;
+ const important=/(?<![\p{L}\p{N}])(énergies? renouvelables?|nucléaire|éolien en mer|photovoltaïque|raccordement|data centers?|intelligence artificielle|décarbonation|électrification|moratoire|RTE|négaWatt|PPE3?|SNBC|EPR2?|souveraineté|sobriété|Rassemblement national|Les Écologistes|Place publique|LFI|RN|PS|PCF|LR)(?![\p{L}\p{N}])/giu;
  const emphasize=(txt)=>{
   important.lastIndex=0;
   let m,last=0,parts='',n=0;
