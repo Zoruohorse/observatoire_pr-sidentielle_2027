@@ -66,9 +66,9 @@ function partyRoster(pid){
 /* Une analyse multi-thématique n'est affichée dans une sélection qu'avec les
  * expressions explicitement rattachées à cette sélection, jamais avec son
  * commentaire transversal complet. */
-const positionMentionsActor=(p,id)=>p.actor_id===id||(p.actor_ids||[]).includes(id);
+const positionMentionsActor=(p,id)=>Boolean(id)&&(p.actor_id===id||(p.actor_ids||[]).includes(id));
 function scopedEvidence(x,context,first,second=''){
- if(!x||!Array.isArray(x.position_ids))return [];
+ if(!x||!first||!Array.isArray(x.position_ids))return [];
  if(context==='theme'&&!(x.theme_ids||[]).includes(first))return [];
  if(context==='party'&&!(x.party_ids||[]).includes(first))return [];
  if(context==='cross'&&(!(x.party_ids||[]).includes(first)||!(x.theme_ids||[]).includes(second)))return [];
