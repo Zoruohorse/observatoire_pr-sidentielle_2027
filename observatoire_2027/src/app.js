@@ -106,14 +106,12 @@ function analysisEvidence(x){
 }
 function home(){
  const top=[...D.analyses].filter(x=>x.source_ids?.length).slice(-4).reverse();
- const positions=sort(D.positions.filter(p=>p.status==='verified')).slice(0,4);
  return `<div class="hero"><small>PRÉSIDENTIELLE 2027 · VEILLE STRATÉGIQUE</small><h1>Comprendre l’essentiel, explorer les preuves</h1><p>Parcourez les partis, les thématiques et les outils d'analyse, puis consultez les synthèses et les sources vérifiables.</p></div>
  ${section('Explorer l’observatoire',grid([card('themes',null,'Par thématique','Comprendre et comparer les positions sur un enjeu'),card('parties',null,'Par force politique','Analyses, déclarations et personnalités ayant pris position')]))}
  ${section('Accès transversaux',grid(nav.filter(([r])=>['compare','network','timeline','signals','analyses'].includes(r)).map(([r,t])=>card(r,null,t))))}
  ${searchPanel()}
  ${section('Ce qui a changé · Dernières expressions documentées',changeFeed())}
- ${section('À la une · Analyses documentées',featuredAnalyses(top))}
- ${positions.length?section('Dernières déclarations vérifiées',pos(positions)):''}`;
+ ${section('À la une · Analyses documentées',featuredAnalyses(top))}`;
 }
 function compare(){return `<h1>Comparateur politique</h1><p>La matrice affiche la dernière expression officielle vérifiée disponible, et non une doctrine consolidée automatiquement.</p><div class="compare-filters"><details class="disclosure filter-panel" open><summary>Forces politiques</summary><div class="disclosure-content checks">${D.parties.map(p=>partyCheckbox(p)).join('')}</div></details><details class="disclosure filter-panel" open><summary>Thématiques</summary><div class="disclosure-content checks">${D.themes.map((t,i)=>`<label><input type="checkbox" data-theme="${e(t.id)}" ${i<5?'checked':''}> ${e(t.name)}</label>`).join('')}</div></details></div><div id="matrix"></div>`}
 function sourceBrowser(){
