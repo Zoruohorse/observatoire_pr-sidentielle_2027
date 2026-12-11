@@ -302,3 +302,18 @@ main{padding-top:28px}
 .evidence-links a{font-size:12px;padding:7px 11px;background:white;border:1px solid #cbdcde;border-radius:8px}
 .analysis-evidence summary{cursor:pointer;font-weight:700;font-size:13px}.analysis-evidence li{margin:9px 0;font-size:13px}
 @media(max-width:600px){.search-panel{padding:16px}.change-item{grid-template-columns:1fr;gap:3px;padding:15px}.search-controls select{flex:1 1 100%}}
+
+/* Actualités : même langage visuel que les cartes thématiques et politiques. */
+.changes-feed.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr));gap:16px;margin-top:16px;border:0;border-radius:0;overflow:visible;background:transparent}
+.change-card.card{display:flex;flex-direction:column;align-items:flex-start;gap:10px;min-height:290px;padding:22px;border:1px solid var(--party-accent,#b9d8d1);border-top:4px solid var(--party-accent,#377b76);border-radius:15px;background:linear-gradient(145deg,var(--party-tint,#eaf5f3),#fff 80%);box-shadow:0 3px 12px #20384908;min-width:0}
+.change-card.card:hover{border-color:var(--party-accent,#377b76);transform:translateY(-3px);box-shadow:0 10px 24px #20384915}
+.change-top{display:flex;width:100%;align-items:center;justify-content:space-between;gap:9px;flex-wrap:wrap}
+.change-card .change-date{font-size:12px;padding:0;color:#516b78;font-weight:700}
+.change-icon{width:43px;height:43px;display:grid;place-items:center;border-radius:11px;background:var(--party-tint,#eaf5f3);font-size:23px;border:1px solid var(--party-accent,#377b76)}
+.change-card .change-tag{font-size:10px;color:var(--party-accent,#236e72);font-weight:800;letter-spacing:.06em}
+.change-card h3{margin:0;font-size:17px;line-height:1.45;display:block;overflow-wrap:anywhere}
+.change-card h3 a{color:#193d50;text-decoration:none}.change-card h3 a:hover{text-decoration:underline;color:var(--party-accent,#236e72)}
+.change-card .change-actor{margin:0;font-size:13px;color:#526b77}
+.change-card .change-evidence{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:12px;border-top:1px solid #dce7e9;width:100%;font-size:12px;line-height:1.5}
+.change-card .change-previous{display:block;width:100%;font-weight:700;color:var(--party-accent,#236e72)}
+@media(max-width:600px){.change-card.card{min-height:0;padding:19px}}
