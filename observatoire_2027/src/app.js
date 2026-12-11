@@ -62,11 +62,17 @@ function partyRoster(pid){
  const actors=D.actors.filter(a=>a.party_id===pid&&a.actor_kind!=='organisation'&&actorIds.has(a.id)).sort((a,b)=>a.name.localeCompare(b.name,'fr'));
  return `<div class="party-people">${actors.length?`<p class="muted">${actors.length} personnalités ayant une expression documentée dans l’observatoire. Les autres profils restent conservés dans la base.</p>${grid(actors.map(a=>card('actor',a.id,a.name,a.role)))}`:empty('Aucune personnalité associée à une expression documentée pour cette formation.')}</div>`;
 }
+function featuredAnalyses(xs){
+ const [lead,...related]=xs;
+ if(!lead)return '<p class="muted">Aucune analyse disponible à ce stade.</p>';
+ const sourceCount=(lead.source_ids||[]).length,positionCount=(lead.position_ids||[]).length;
+ return `<div class="home-editorial-layout"><a href="${link('analysis',lead.id)}" class="home-feature"><span class="home-feature-label">ANALYSE DOCUMENTÉE</span><h3>${e(lead.title)}</h3><p>${e(analysisPreview(lead))}</p><span class="home-feature-proof">${positionCount} expression(s) reliée(s) · ${sourceCount} source(s) associée(s)</span><span class="home-feature-read">Explorer les constats et les preuves <span aria-hidden="true">→</span></span></a><aside class="home-feature-side" aria-label="Autres analyses qualifiées"><h3>À explorer également</h3>${related.map(x=>`<a href="${link('analysis',x.id)}" class="home-feature-link"><strong>${e(x.title)}</strong><small>${(x.source_ids||[]).length} source(s) associée(s)</small></a>`).join('')}</aside></div>`;
+}
 function home(){
  const top=[...D.analyses].filter(x=>x.source_ids?.length).slice(-4).reverse();
  const positions=sort(D.positions.filter(p=>p.status==='verified')).slice(0,4);
  return `<div class="hero"><small>PRÉSIDENTIELLE 2027 · VEILLE STRATÉGIQUE</small><h1>Comprendre l’essentiel, explorer les preuves</h1><p>Accédez d’abord aux analyses qualifiées, puis explorez les déclarations, les partis et les thématiques.</p></div>
- ${section('Analyses qualifiées à la une',grid(top.map(x=>card('analysis',x.id,x.title,analysisPreview(x)))))}
+ ${section('Analyses qualifiées à la une',featuredAnalyses(top))}
  ${positions.length?section('Expressions vérifiées récentes',pos(positions)):''}
  ${section('Explorer l’observatoire',grid([card('themes',null,'Par thématique','Comprendre et comparer les positions sur un enjeu'),card('parties',null,'Par force politique','Analyses, déclarations et personnalités ayant pris position')]))}
  ${section('Outils transversaux',grid(nav.filter(([r])=>['compare','network','timeline','signals','analyses'].includes(r)).map(([r,t])=>card(r,null,t))))}`;
