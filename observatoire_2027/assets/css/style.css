@@ -317,3 +317,21 @@ main{padding-top:28px}
 .change-card .change-evidence{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:12px;border-top:1px solid #dce7e9;width:100%;font-size:12px;line-height:1.5}
 .change-card .change-previous{display:block;width:100%;font-weight:700;color:var(--party-accent,#236e72)}
 @media(max-width:600px){.change-card.card{min-height:0;padding:19px}}
+
+/* Synthèses strictement contextualisées : accès compact aux preuves de la sélection. */
+.analysis-scope-card.card{min-height:145px;border-top:3px solid #337c83;background:linear-gradient(145deg,#edf7f6,#fff 79%);display:flex;flex-direction:column;justify-content:center;gap:12px}
+.analysis-scope-card h3{margin:0;font-size:16px;line-height:1.55}.analysis-scope-card small{line-height:1.45}
+.analysis-scope-label{font-size:10px;font-weight:800;letter-spacing:.07em;color:#277478;text-transform:uppercase}
+.scope-context{padding:10px 16px;border:1px solid #c8dfe0;border-radius:10px;background:#eff8f7}
+.scope-observations{margin:0;padding-left:22px}.scope-observations li{margin:12px 0;line-height:1.65}
+.scope-observations small{color:#667c87}.scope-global-link{margin:26px 0 0;font-size:13px;color:#57717e}
+.actor-details{margin:18px 0 25px;padding:17px 20px;border:1px solid #d5e5e9;border-radius:12px;background:#f8fbfc}
+.analysis-evidence{overflow:hidden}
+.analysis-evidence>summary{cursor:pointer;list-style:none;padding:17px 18px;font-size:15px;font-weight:800;color:#245e67;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.analysis-evidence>summary::-webkit-details-marker{display:none}
+.analysis-evidence>summary::after{content:"+";font-size:22px;line-height:1}
+.analysis-evidence[open]>summary::after{content:"−"}
+.analysis-evidence>summary:focus-visible{outline:2px solid #2e7e78;outline-offset:-3px}
+.analysis-evidence-content{padding:0 18px 18px}
+.associated-expressions{margin-top:20px}
+@media print{.analysis-evidence,.analysis-scope-card{break-inside:avoid}}
