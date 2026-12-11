@@ -1,20 +1,22 @@
 # Observatoire présidentiel 2027 — énergie
 
-Site statique consacré aux orientations politiques en matière d’énergie, d’électricité et d’infrastructures. Navigation par **thème** ou **force politique**, complétée par comparateur, profils, chronologie, sources, analyses, signaux et implications possibles pour RTE. L'interface n'est ni un document officiel ni une expertise indépendante des chiffres repris par les responsables politiques.
+Site statique consacré aux orientations politiques en matière d’énergie, d’électricité et d’infrastructures. Navigation priorisant les **analyses et expressions documentées**, puis l'entrée **thématique** ou par **force politique**. Le comparateur, les réseaux d'influence, la chronologie et les signaux restent accessibles depuis l'accueil ; les personnalités sont consultables depuis leur formation politique. Les sources et les implications RTE restent conservées en données. L'interface n'est ni un document officiel ni une expertise indépendante des chiffres repris par les responsables politiques.
 
-## Corpus disponible (9 décembre 2026)
+## Corpus disponible (11 décembre 2026)
 
 - **29 thématiques**, **10 entrées politiques** (dont les regroupements éditoriaux PS – Place publique et LFI – Les Écologistes).
-- **233 ressources** issues de trois exports Curebot « Présidentielle – Énergie », chacune qualifiée, référencée et documentée dans un audit nominatif.
-- **153 expressions politiques** distinctes, classées par proposition et non par article ; **98 extraits textuels littéraux** et **9 expressions recoupées sur des sources primaires publiques**.
-- **40 analyses transversales**, **23 hypothèses d'impacts RTE**, **19 signaux de veille**.
+- **328 ressources** issues de quatre exports Curebot « Présidentielle – Énergie », chacune qualifiée, référencée et documentée dans un audit nominatif.
+- **185 expressions politiques** distinctes, classées par proposition et non par article. Les données conservent les extraits littéraux et leurs statuts de vérification respectifs.
+- **50 analyses transversales**, **29 hypothèses d'impacts RTE**, **24 signaux de veille**, ainsi que **104 relations d'influence documentées** (les autres pistes non corroborées sont conservées séparément).
 - Autres références publiques : sites officiels des mouvements et des équipes politiques. Les références aux documents de travail non citables ont été exclues du catalogue public.
 
-Les trois corpus et journaux d'audit se trouvent dans `data/updates/corpus_20261209.json` (lot 1), `data/updates/corpus_20261209_02.json` (lot 2) et `data/updates/corpus_20261209_03.json` (lot 3). Le premier jet de 28 positions et 22 sources provisoires a été retiré pour éviter les doublons. Les données de l'interface sont assemblées dans `src/data.js`, sans dupliquer les positions dans les fichiers de base.
+Les quatre corpus et journaux d'audit se trouvent dans `data/updates/corpus_20261209.json` (lot 1), `data/updates/corpus_20261209_02.json` (lot 2), `data/updates/corpus_20261209_03.json` (lot 3) et `data/updates/corpus_20261209_04.json` (lot 4). Le premier jet de 28 positions et 22 sources provisoires a été retiré pour éviter les doublons. Les données de l'interface sont assemblées dans `src/data.js`, sans dupliquer les positions dans les fichiers de base.
 
 **Chronologie :** en l’absence de date d’expression explicitement identifiée, la date d’extraction de Curebot est utilisée comme **date présumée**, sans être présentée comme une date de déclaration vérifiée. Le champ `date_basis` documente cette règle.
 
 **Statut des preuves :** `verified` signifie qu'un extrait est présent dans une source primaire fournie ; `pending` signifie attribution ou correspondance avec la source originale à confirmer. Un extrait reproduit dans la presse ou une note intermédiaire peut être littéralement exact sans être une déclaration originalement vérifiée. Aucune position personnelle ne devient automatiquement une doctrine commune des organisations regroupées.
+
+La refonte UX du 11 décembre 2026 est décrite dans [l'architecture de navigation et de présentation](docs/architecture-ux-20261211.md), notamment les profils dynamiques au sein des partis et les deux niveaux d'accordéon du réseau d'influence.
 
 ## Consulter le site localement
 
