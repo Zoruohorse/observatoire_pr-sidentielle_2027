@@ -80,9 +80,9 @@ function wireSearch(){
  const input=document.querySelector('#globalSearch'),type=document.querySelector('#globalType'),out=document.querySelector('#globalResults');
  if(!input||!type||!out)return;
  const types={positions:['position','Expression'],analyses:['analysis','Analyse'],actors:['actor','Acteur'],parties:['party','Parti'],themes:['theme','Thématique'],sources:['source','Source']};
- const normalize=v=>String(v||'').normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').toLowerCase();
+ const normalize=v=>String(v||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
  const update=()=>{
-  const q=normalize(input.value).trim(),terms=q.split(/\\s+/).filter(Boolean);
+  const q=normalize(input.value).trim(),terms=q.split(/\s+/).filter(Boolean);
   if(!terms.length){out.innerHTML='<p class="muted">Saisissez un terme pour afficher les résultats.</p>';return;}
   const results=[];
   for(const [kind,[route,label]] of Object.entries(types)){
