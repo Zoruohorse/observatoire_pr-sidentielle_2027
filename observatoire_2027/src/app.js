@@ -62,6 +62,46 @@ function partyRoster(pid){
  const actors=D.actors.filter(a=>a.party_id===pid&&a.actor_kind!=='organisation'&&actorIds.has(a.id)).sort((a,b)=>a.name.localeCompare(b.name,'fr'));
  return `<div class="party-people">${actors.length?`<p class="muted">${actors.length} personnalités ayant une expression documentée dans l’observatoire. Les autres profils restent conservés dans la base.</p>${grid(actors.map(a=>card('actor',a.id,a.name,a.role)))}`:empty('Aucune personnalité associée à une expression documentée pour cette formation.')}</div>`;
 }
+
+/* Une analyse multi-thématique n'est affichée dans une sélection qu'avec les
+ * expressions explicitement rattachées à cette sélection, jamais avec son
+ * commentaire transversal complet. */
+const positionMentionsActor=(p,id)=>p.actor_id===id||(p.actor_ids||[]).includes(id);
+function scopedEvidence(x,context,first,second=''){
+ if(!x||!Array.isArray(x.position_ids))return [];
+ if(context==='theme'&&!(x.theme_ids||[]).includes(first))return [];
+ if(context==='party'&&!(x.party_ids||[]).includes(first))return [];
+ if(context==='cross'&&(!(x.party_ids||[]).includes(first)||!(x.theme_ids||[]).includes(second)))return [];
+ const ps=x.position_ids.map(id=>get('positions',id)).filter(Boolean);
+ return ps.filter(p=>context==='theme'?(p.theme_ids||[]).includes(first):
+  context==='party'?p.party_id===first:
+  context==='actor'?positionMentionsActor(p,first)&&(x.actor_ids||[]).includes(first)||context==='actor'&&positionMentionsActor(p,first):
+  context==='cross'?p.party_id===first&&(p.theme_ids||[]).includes(second):false);
+}
+function scopedAnalysisCards(context,first,second=''){
+ const values=D.analyses.map(x=>({x,positions:scopedEvidence(x,context,first,second)})).filter(v=>v.positions.length);
+ if(!values.length)return '';
+ return grid(values.map(({x,positions})=>{
+  const scope=context==='cross'?['cross',first,second,x.id]:[context,first,x.id];
+  const count=[...new Set(positions.flatMap(p=>p.source_ids||[]))].length;
+  return `<a href="${link('analysis-scope',scope.join('~'))}" class="card analysis-card analysis-scope-card"><span class="analysis-scope-label">Analyse reliée à la sélection</span><h3>${e(x.title)} <span class="arrow" aria-hidden="true">→</span></h3><small>${positions.length} expression(s) directement associée(s) · ${count} référence(s) dans ces expressions</small></a>`;
+ }));
+}
+function scopedAnalysisDetail(id){
+ const [context,first,part3,part4]=id.split('~');
+ const second=context==='cross'?part3:'';
+ const x=get('analyses',context==='cross'?part4:part3);
+ if(!x||!['theme','party','actor','cross'].includes(context))return '';
+ const positions=scopedEvidence(x,context,first,second);
+ if(!positions.length)return '';
+ const label=context==='theme'?name('themes',first):context==='party'?name('parties',first):context==='actor'?name('actors',first):name('parties',first)+' · '+name('themes',second);
+ const ids=[...new Set(positions.flatMap(p=>p.source_ids||[]))];
+ return `<h1>${e(x.title)}</h1><p class="scope-context">Sélection : <strong>${e(label)}</strong></p><p class="muted">Cette vue n'affiche que les expressions directement reliées à la sélection. Les autres partis et thématiques traités dans l'analyse globale sont exclus de ce périmètre.</p>
+ ${section('Éléments documentés dans cette sélection',`<div class="panel"><ul class="scope-observations">${sort(positions).map(p=>`<li>${a('position',p.id,p.proposal||p.title||'Expression documentée')} <small>· ${e(p.date||'Date non renseignée')}</small></li>`).join('')}</ul></div>`)}
+ ${section('Expressions et sources du périmètre',pos(positions))}
+ ${ids.length?disclosure('Références mobilisées ('+ids.length+')',citationLinks(ids),'associated-sources'):''}
+ <p class="scope-global-link">L'analyse complète contient d'autres périmètres : ${a('analysis',x.id,'consulter la version transversale')}.</p>`;
+}
 function featuredAnalyses(xs){
  const [lead]=xs;
  if(!lead)return '<p class="muted">Aucune analyse disponible à ce stade.</p>';
@@ -102,7 +142,7 @@ function wireSearch(){
 function analysisEvidence(x){
  const positions=(x.position_ids||[]).map(id=>get('positions',id)).filter(Boolean);
  const sources=(x.source_ids||[]).map(id=>get('sources',id)).filter(Boolean);
- return `<div class="analysis-evidence"><h2>Vérifier les éléments de l'analyse</h2><p>${positions.length} expression(s) reliée(s) · ${sources.length} source(s) associée(s). Les références permettent de consulter les documents à l'origine de la synthèse, sans présumer que toutes les interprétations sont établies.</p>${sources.length?`<div class="evidence-links">${citationLinks(sources.map(v=>v.id))}</div>`:'<p class="muted">Aucune source associée dans les données.</p>'}${positions.length?`<details><summary>Voir les expressions mobilisées (${positions.length})</summary><ul>${positions.map(p=>`<li>${a('position',p.id,p.title||p.proposal)} · ${e(p.date||'Date non renseignée')}</li>`).join('')}</ul></details>`:''}</div>`;
+ return `<details class="analysis-evidence"><summary>Vérifier les éléments d'analyse (${sources.length} source(s), ${positions.length} expression(s))</summary><div class="analysis-evidence-content"><p>Les références permettent de consulter les documents à l'origine de la synthèse, sans présumer que toutes les interprétations sont établies.</p>${sources.length?`<div class="evidence-links">${citationLinks(sources.map(v=>v.id))}</div>`:'<p class="muted">Aucune source associée dans les données.</p>'}${positions.length?`<details class="associated-positions"><summary>Voir les expressions associées (${positions.length})</summary><ul>${positions.map(p=>`<li>${a('position',p.id,p.title||p.proposal)} · ${e(p.date||'Date non renseignée')}</li>`).join('')}</ul></details>`:''}</div></details>`;
 }
 function home(){
  const top=[...D.analyses].filter(x=>x.source_ids?.length).slice(-4).reverse();
