@@ -63,19 +63,19 @@ function partyRoster(pid){
  return `<div class="party-people">${actors.length?`<p class="muted">${actors.length} personnalités ayant une expression documentée dans l’observatoire. Les autres profils restent conservés dans la base.</p>${grid(actors.map(a=>card('actor',a.id,a.name,a.role)))}`:empty('Aucune personnalité associée à une expression documentée pour cette formation.')}</div>`;
 }
 function featuredAnalyses(xs){
- const [lead,...related]=xs;
+ const [lead]=xs;
  if(!lead)return '<p class="muted">Aucune analyse disponible à ce stade.</p>';
  const sourceCount=(lead.source_ids||[]).length,positionCount=(lead.position_ids||[]).length;
- return `<div class="home-editorial-layout"><a href="${link('analysis',lead.id)}" class="home-feature"><span class="home-feature-label">ANALYSE DOCUMENTÉE</span><h3>${e(lead.title)}</h3><p>${e(analysisPreview(lead))}</p><span class="home-feature-proof">${positionCount} expression(s) reliée(s) · ${sourceCount} source(s) associée(s)</span><span class="home-feature-read">Explorer les constats et les preuves <span aria-hidden="true">→</span></span></a><aside class="home-feature-side" aria-label="Autres analyses qualifiées"><h3>À explorer également</h3>${related.map(x=>`<a href="${link('analysis',x.id)}" class="home-feature-link"><strong>${e(x.title)}</strong><small>${(x.source_ids||[]).length} source(s) associée(s)</small></a>`).join('')}</aside></div>`;
+ return `<div class="home-editorial-layout home-editorial-single"><a href="${link('analysis',lead.id)}" class="home-feature"><span class="home-feature-label">ANALYSE DOCUMENTÉE</span><h3>${e(lead.title)}</h3><p>${e(analysisPreview(lead))}</p><span class="home-feature-proof">${positionCount} expression(s) reliée(s) · ${sourceCount} source(s) associée(s)</span><span class="home-feature-read">Explorer les constats et les preuves <span aria-hidden="true">→</span></span></a></div><p class="home-all-analyses"><a href="${link('analyses')}">Voir toutes les analyses →</a></p>`;
 }
 function home(){
  const top=[...D.analyses].filter(x=>x.source_ids?.length).slice(-4).reverse();
  const positions=sort(D.positions.filter(p=>p.status==='verified')).slice(0,4);
- return `<div class="hero"><small>PRÉSIDENTIELLE 2027 · VEILLE STRATÉGIQUE</small><h1>Comprendre l’essentiel, explorer les preuves</h1><p>Accédez d’abord aux analyses qualifiées, puis explorez les déclarations, les partis et les thématiques.</p></div>
- ${section('Analyses qualifiées à la une',featuredAnalyses(top))}
- ${positions.length?section('Expressions vérifiées récentes',pos(positions)):''}
+ return `<div class="hero"><small>PRÉSIDENTIELLE 2027 · VEILLE STRATÉGIQUE</small><h1>Comprendre l’essentiel, explorer les preuves</h1><p>Parcourez les partis, les thématiques et les outils d'analyse, puis consultez les synthèses et les sources vérifiables.</p></div>
  ${section('Explorer l’observatoire',grid([card('themes',null,'Par thématique','Comprendre et comparer les positions sur un enjeu'),card('parties',null,'Par force politique','Analyses, déclarations et personnalités ayant pris position')]))}
- ${section('Outils transversaux',grid(nav.filter(([r])=>['compare','network','timeline','signals','analyses'].includes(r)).map(([r,t])=>card(r,null,t))))}`;
+ ${section('Accès transversaux',grid(nav.filter(([r])=>['compare','network','timeline','signals','analyses'].includes(r)).map(([r,t])=>card(r,null,t))))}
+ ${section('À la une · Analyses documentées',featuredAnalyses(top))}
+ ${positions.length?section('Dernières déclarations vérifiées',pos(positions)):''}`;
 }
 function compare(){return `<h1>Comparateur politique</h1><p>La matrice affiche la dernière expression officielle vérifiée disponible, et non une doctrine consolidée automatiquement.</p><div class="compare-filters"><details class="disclosure filter-panel" open><summary>Forces politiques</summary><div class="disclosure-content checks">${D.parties.map(p=>partyCheckbox(p)).join('')}</div></details><details class="disclosure filter-panel" open><summary>Thématiques</summary><div class="disclosure-content checks">${D.themes.map((t,i)=>`<label><input type="checkbox" data-theme="${e(t.id)}" ${i<5?'checked':''}> ${e(t.name)}</label>`).join('')}</div></details></div><div id="matrix"></div>`}
 function sourceBrowser(){
