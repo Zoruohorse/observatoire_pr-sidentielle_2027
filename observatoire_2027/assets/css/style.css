@@ -250,7 +250,7 @@ main{padding-top:28px}
 .influence-subfold .influence-head h2{font-size:16px}
 .influence-subfold .influence-edge{padding:12px 12px 12px 24px}
 /* Mobile : l'accès accueil reste très visible mais ne chevauche pas le titre. */
-@media(max-width:850px){.site-header{flex-direction:column;justify-content:center;gap:13px;min-height:122px;padding:14px 18px 22px}.header-home{position:static;transform:none;align-self:flex-start;padding:7px 12px;font-size:12px}.site-title{max-width:100%;font-size:clamp(19px,4vw,26px)}}
+@media(max-width:1120px){.site-header{flex-direction:column;justify-content:center;gap:13px;min-height:122px;padding:14px 18px 22px}.header-home{position:static;transform:none;align-self:flex-start;padding:7px 12px;font-size:12px}.site-title{max-width:100%;font-size:clamp(19px,4vw,26px)}}
 @media(max-width:600px){.site-header{padding:13px 15px 20px;gap:10px}.site-title small{font-size:10px}.editorial-points li,.editorial-single{font-size:16px;line-height:1.75}.editorial-panel{padding:20px}.influence-fold>.influence-subsections{padding:0 8px 10px}.influence-subfold>.influence-grid{padding:9px;gap:10px}.influence-subfold>summary{padding:12px 11px}.analysis-card h3{font-size:17px}}
 @media print{.header-home{display:none!important}.site-header{min-height:0;padding:12px;text-align:center}.influence-fold,.influence-subfold{break-inside:avoid}}
 
