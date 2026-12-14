@@ -296,15 +296,7 @@ function positionDetailTitle(p){
 }
 function positionEvidence(p){
  const ids=(p.source_ids||[]).filter(id=>get('sources',id));
- const verified=p.status==='verified';
- const desc=p.date_basis||(p.date_inferred?"Date d'extraction utilisée à titre provisoire":"Fondement de la date non indiqué dans le corpus");
- const note=String(p.arguments||'').trim();
- return `<details class="analysis-evidence detail-evidence"><summary>Vérifier cette prise de position (${ids.length} ${ids.length===1?'source':'sources'})</summary><div class="analysis-evidence-content">
-  <p>${verified?'Cette expression est marquée « vérifiée » dans le corpus.':'L’attribution de cette expression reste à confirmer dans le corpus ; le résumé ne constitue pas un verbatim authentifié.'}</p>
-  <dl class="detail-audit-grid"><div><dt>Date utilisée</dt><dd>${e(p.date||'Non renseignée')}</dd></div><div><dt>Fondement de la date</dt><dd>${e(desc)}</dd></div><div><dt>Portée de l’expression</dt><dd>${e(p.scope||'Non précisée')} ${verified?'(qualification du corpus)':'(qualification provisoire)'}</dd></div><div><dt>Orientation déclarée</dt><dd>${e(displayLabel(p.orientation)||'Non précisée')}</dd></div>${p.source_row?`<div><dt>Ligne du corpus d’origine</dt><dd>${e(p.source_row)}</dd></div>`:''}</dl>
-  ${note?`<p class="detail-editorial-note"><strong>Note de qualification :</strong> ${e(note)}</p>`:''}
-  <div class="detail-source-list"><strong>Sources associées</strong><div class="evidence-links">${citationLinks(ids)}</div></div>
- </div></details>`;
+ return `<details class="analysis-evidence detail-evidence"><summary>Consulter les sources (${ids.length})</summary><div class="analysis-evidence-content"><div class="detail-source-list"><div class="evidence-links">${citationLinks(ids)}</div></div></div></details>`;
 }
 function positionEditorialPage(p){
  const verified=p.status==='verified';
