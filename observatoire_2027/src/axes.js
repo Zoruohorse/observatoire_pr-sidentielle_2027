@@ -61,9 +61,9 @@ export function axisMatches(data,themeId,axis){
  const kind=axisRuleType(axis),rule=patterns[normalize(axis)];
  if(kind==='manual')return {kind,positions:[]};
  const positions=data.positions.filter(p=>{
-  if(p.status!=='verified'||!(p.source_ids||[]).length||!(p.theme_ids||[]).includes(themeId))return false;
+  if(!['verified','pending'].includes(p.status)||!(p.source_ids||[]).length||!(p.theme_ids||[]).includes(themeId))return false;
   if(kind==='metadata')return Boolean(p.party_id&&p.date);
   return rule.test(normalize([p.proposal,p.quote].filter(Boolean).join(' ')));
- }).sort((a,b)=>String(b.date||'').localeCompare(String(a.date||'')));
- return {kind,positions};
+ }).sort((a,b)=>(a.status==='verified'?0:1)-(b.status==='verified'?0:1)||String(b.date||'').localeCompare(String(a.date||'')));
+ return {kind,positions,verifiedCount:positions.filter(p=>p.status==='verified').length};
 }
