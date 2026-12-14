@@ -39,3 +39,21 @@ Pour chaque futur Smartfolder, vérifier la mention nominative de chaque projet 
 ## Lisibilité des analyses
 
 Le texte des analyses a été conservé. Le style `text-align: justify; text-align-last: left;` justifie les paragraphes sans aligner la dernière ligne à droite. Les sources restent dépliables par défaut et situées après les expressions associées.
+
+## Cartographie externe Golfe de Gascogne — sélection documentaire du 14 décembre 2026
+
+La cartographie [Golfe de Gascogne](https://zoruohorse.github.io/cartographies_Gascogne/) fournit un corpus structuré et documenté jusqu'au **7 décembre 2026**. L'examen a couvert les acteurs, les positions, les relations, les preuves, les sources, la chronologie, les faits, les griefs, les mises à jour et les audits de qualification.
+
+**Décision éditoriale :** compléter exclusivement la fiche `golfe-de-gascogne` de `data/projects.json` au moyen du champ `documentary_context`, sans créer de nouvelle expression politique ni rattacher artificiellement un candidat ou un parti à des oppositions de communes ou d'associations. Le champ `position_ids` reste inchangé.
+
+La sélection comporte quatre repères documentaires — capacité et longueur, taux global communiqué le 29 octobre 2026, calendrier prévisionnel, financement régulatoire — et trois sujets de vigilance : opposition au tracé landais, procédures administratives, critiques environnementales. Chaque élément renvoie aux sources citées par la cartographie.
+
+**Précautions de qualification :**
+- Avancement de 70 % : communiqué le **29 octobre 2026**, non taux actualisé au 14 décembre.
+- Mise en service en 2028 : prévision RTE ; calendrier des stations INELFE distinct de l'exploitation.
+- Budget CRE 2023 : estimation régulatoire, et non coût final constaté. Le prêt BEI ne se confond pas avec la subvention européenne.
+- Seignosse, Stop THT 40 et les recours locaux : éléments contextuels, sans attribution à un parti présidentiel.
+- Avis CNPN d'août 2022 antérieur à la DUP de septembre 2023. Aucune causalité établie dans le corpus entre le chantier et les événements concernant le nématode du pin ou le cétacé échoué.
+- Absence d'une nouvelle décision juridictionnelle : constat limité au corpus daté du 7 décembre, non affirmation générale pour les jours suivants.
+
+Aucune autre fiche projet n'a été modifiée. Les repères apparaissent dans une section indépendante ; les oppositions et contentieux sont repliés par défaut. Les expressions politiques restent distinctes et ne sont ajoutées que si des prises de position nominatives sont directement documentées.
