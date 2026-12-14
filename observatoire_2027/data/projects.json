@@ -37,7 +37,116 @@
       "Golfe de Gascogne"
     ],
     "position_ids": [],
-    "source_ids": []
+    "source_ids": [],
+    "documentary_context": {
+      "as_of": "2026-12-07",
+      "origin_title": "Cartographie documentaire Golfe de Gascogne",
+      "origin_url": "https://zoruohorse.github.io/cartographies_Gascogne/",
+      "introduction": "Repères techniques et points de vigilance provenant de la cartographie documentaire spécialisée. Ils ne constituent pas des prises de position de candidats à la présidentielle de 2027.",
+      "facts": [
+        {
+          "label": "Liaison et capacité nominale",
+          "value": "2 × 1 000 MW",
+          "detail": "Deux liaisons HVDC entre Cubnezais et Gatika ; environ 400 km, dont près de 300 km en mer.",
+          "references": [
+            {
+              "label": "INELFE — projet",
+              "url": "https://www.inelfe.eu/fr/projets/golfe-de-gascogne"
+            }
+          ]
+        },
+        {
+          "label": "Avancement communiqué",
+          "value": "70 %",
+          "detail": "Taux global annoncé par Red Eléctrica le 29 octobre 2026, et non pourcentage de tous les câbles posés. Aucun taux plus récent établi dans la cartographie au 7 décembre.",
+          "references": [
+            {
+              "label": "Red Eléctrica — 29/10/2026",
+              "url": "https://www.ree.es/es/sala-de-prensa/actualidad/nota-de-prensa-interconexiones/2026/10/red-electrica-inicia-tendido-cable-subterraneo-interconexion-francia-golfo-bizkaia"
+            }
+          ]
+        },
+        {
+          "label": "Mise en service annoncée",
+          "value": "Début 2028 (prévision)",
+          "detail": "Objectif communiqué par RTE, conditionné à la fin des travaux et aux essais. Les jalons de stations présentés par INELFE diffèrent : aucune date ferme d'exploitation n'est établie.",
+          "references": [
+            {
+              "label": "RTE — état du projet",
+              "url": "https://www.rte-france.com/projets/nos-projets/golfe-de-gascogne"
+            },
+            {
+              "label": "INELFE — calendrier",
+              "url": "https://www.inelfe.eu/fr/projets/golfe-de-gascogne"
+            }
+          ]
+        },
+        {
+          "label": "Budget prévisionnel de référence (2023)",
+          "value": "2,85 Md€ + 0,25 Md€ de risque",
+          "detail": "Référence régulatoire de mars 2023, pas coût final réalisé. Subvention européenne de 578 M€ distincte des prêts BEI annoncés jusqu'à 1,6 Md€.",
+          "references": [
+            {
+              "label": "CRE / CNMC — financement",
+              "url": "https://www.cre.fr/actualites/toute-lactualite/la-cre-et-la-cnmc-parviennent-a-un-accord-sur-la-repartition-du-financement-du-projet-d-interconnexion-electrique-entre-la-france-et-l-espagne-com.html"
+            },
+            {
+              "label": "BEI — prêts, 16/06/2025",
+              "url": "https://www.eib.org/fr/press/all/2025-241-eib-supports-with-eur1-6-bn-the-strategic-bay-of-biscay-electricity-interconnection-between-spain-and-france"
+            }
+          ]
+        }
+      ],
+      "watchpoints": [
+        {
+          "title": "Opposition locale au tracé",
+          "description": "La commune de Seignosse conteste le tracé landais et défend une variante le long de l'A63 ; le collectif Stop THT 40 s'oppose également au tracé. Ce sont des positions locales ou associatives, sans attribution à une formation présidentielle.",
+          "references": [
+            {
+              "label": "Ville de Seignosse",
+              "url": "https://www.seignosse.fr/article/projet-dinterconnexion-electrique-tht-toutes-les-informations-0"
+            },
+            {
+              "label": "Vert — 23/10/2025",
+              "url": "https://vert.eco/energie/une-catastrophe-environnementale-dans-les-landes-le-projet-franco-espagnol-de-ligne-a-tres-haute-tension-met-le-feu-aux-poudres/"
+            }
+          ]
+        },
+        {
+          "title": "Contentieux administratifs : étapes à distinguer",
+          "description": "DUP française du 22 septembre 2023 ; recours contentieux distincts. Seignosse indique qu'un dossier d'appel environnemental a été transmis au Conseil d'État le 8 juillet 2025. La cartographie n'établit aucune nouvelle décision sur cet appel au 7 décembre 2026.",
+          "references": [
+            {
+              "label": "RTE — DUP",
+              "url": "https://www.rte-france.com/actualites/interconnexion-electrique-france-espagne-projet-golfe-gascogne-declare-utilite-publique"
+            },
+            {
+              "label": "CRE — référés",
+              "url": "https://www.cre.fr/actualites/toute-lactualite/l-energie-du-droit-numero-71.html"
+            },
+            {
+              "label": "Ville de Seignosse — procédures",
+              "url": "https://www.seignosse.fr/article/projet-dinterconnexion-electrique-tht-toutes-les-informations-0"
+            }
+          ]
+        },
+        {
+          "title": "Arguments environnementaux : éviter les causalités inférées",
+          "description": "Le CNPN a rendu en août 2022 un avis consultatif défavorable sur le dossier espèces protégées, avant les autorisations ultérieures. Les interrogations liées au nématode du pin ou à l'échouage d'un cétacé ne démontrent pas un lien causal avec le chantier.",
+          "references": [
+            {
+              "label": "CNPN — avis 22/08/2022",
+              "url": "https://www.avis-biodiversite.developpement-durable.gouv.fr/IMG/pdf/2022-06-13f-00724_interco_elect_fr_espagne_golfe_de_gascogne_33_avis_du_08_22.pdf"
+            },
+            {
+              "label": "Cartographie Golfe de Gascogne",
+              "url": "https://zoruohorse.github.io/cartographies_Gascogne/"
+            }
+          ]
+        }
+      ],
+      "caveat": "Source : cartographie Golfe de Gascogne (état documentaire au 7 décembre 2026). Les dates de prise de position, les déclarations des collectifs et les décisions de justice sont distinguées ; aucune position de candidat ou de parti n'est déduite des recours locaux."
+    }
   },
   {
     "id": "gila",
