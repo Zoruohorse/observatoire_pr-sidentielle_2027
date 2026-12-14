@@ -376,3 +376,9 @@ main{padding-top:28px}
 .axis-method{margin:18px 0;padding:15px 20px;border:1px solid #d1e2e4;background:#f8fbfc;border-radius:12px}
 .axis-method>div{padding-top:10px;color:#405f6e;font-size:13px;line-height:1.65}
 @media(max-width:600px){.scope-date{margin-left:0}.axis-card.card{padding:16px}}
+
+.axis-verification{display:inline-block;font-size:10px;font-weight:780;letter-spacing:.015em;padding:3px 7px;border-radius:6px;margin:0 6px 6px 0}
+.axis-verification[data-status="verified"]{background:#e2f1e7;color:#246c48}
+.axis-verification[data-status="pending"]{background:#f6eee0;color:#7a5925}
+.axis-card .axis-items li>a{display:block;margin-top:3px}
+.header-home{font-family:inherit;cursor:pointer}
