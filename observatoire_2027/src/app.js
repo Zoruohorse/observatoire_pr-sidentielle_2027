@@ -261,15 +261,35 @@ function network(){
  const doc=D.analyses.find(x=>x.id==='cb4-an-rte-negawatt');
  return `<h1>Réseaux d’influence</h1><p class="influence-simple-intro"><strong>${good.length} relations sourcées.</strong> Ouvrez un parti, puis une catégorie pour consulter les liens. Les nominations et collaborations ne prouvent pas à elles seules une influence sur les programmes.</p>${panels}${doc?`<p class="influence-further">${a('analysis',doc.id,'Références intellectuelles et inspirations revendiquées')}</p>`:''}`;
 }
+
+/* Sources propres à une fiche projet : ne pas les transformer en expressions politiques. */
+function projectReferenceLinks(refs=[]){
+ const links=refs.map(ref=>{const url=safeUrl(ref.url);return url?`<a href="${e(url)}" target="_blank" rel="noopener noreferrer">${e(ref.label||'Source')} ↗</a>`:''}).filter(Boolean);
+ return links.length?`<div class="project-research-sources">${links.join('')}</div>`:'';
+}
+function projectDocumentaryContext(p){
+ const c=p.documentary_context;
+ if(!c)return '';
+ const facts=(c.facts||[]).map(x=>`<article class="project-research-fact"><span class="project-research-label">${e(x.label)}</span><strong>${e(x.value)}</strong><p>${e(x.detail)}</p>${projectReferenceLinks(x.references)}</article>`).join('');
+ const points=(c.watchpoints||[]).map(x=>`<article class="project-research-vigilance"><h3>${e(x.title)}</h3><p>${e(x.description)}</p>${projectReferenceLinks(x.references)}</article>`).join('');
+ const origin=safeUrl(c.origin_url);
+ return `<section class="project-research" aria-label="Repères documentés issus de la cartographie Golfe de Gascogne">
+  <div class="project-research-heading"><div><h2>Repères documentés sur le projet</h2><p class="project-research-date">État du corpus source : ${e(c.as_of||'date non précisée')}</p></div>${origin?`<a href="${e(origin)}" target="_blank" rel="noopener noreferrer" class="project-research-link">Consulter la cartographie source ↗</a>`:''}</div>
+  <p class="project-research-intro">${e(c.introduction||'')}</p>
+  <div class="project-research-grid">${facts}</div>
+  ${points?`<details class="project-research-fold"><summary>Oppositions locales, contentieux et points de vigilance (${(c.watchpoints||[]).length})</summary><div class="project-research-watchpoints">${points}</div></details>`:''}
+  ${c.caveat?`<p class="project-research-caveat">${e(c.caveat)}</p>`:''}
+ </section>`;
+}
 function projectBrowser(){
-const rows=(type)=>D.projects.filter(p=>p.type===type).map(p=>{const n=(p.position_ids||[]).filter(id=>get('positions',id)).length;return `<a class="project-card" href="${link('project',p.id)}"><span class="project-card-top"><span class="project-kind">${p.type==='reseau-rte'?'Projet de réseau RTE':'Site de data center'}</span><span class="project-evidence ${n?'has-evidence':''}">${n?n+' expression(s) explicitement liées':'Aucune expression nominative'}</span></span><h3>${e(p.name)} <span aria-hidden="true">→</span></h3><p>${e(p.area||'')}</p><small>${e(p.description||'')}</small></a>`}).join('');
+const rows=(type)=>D.projects.filter(p=>p.type===type).map(p=>{const n=(p.position_ids||[]).filter(id=>get('positions',id)).length;return `<a class="project-card" href="${link('project',p.id)}"><span class="project-card-top"><span class="project-kind">${p.type==='reseau-rte'?'Projet de réseau RTE':'Site de data center'}</span><span class="project-evidence ${n?'has-evidence':''}">${n?n+' expression(s) explicitement liées':'Aucune expression nominative'}</span></span>${p.documentary_context?'<span class="project-research-available">Repères documentaires complémentaires</span>':''}<h3>${e(p.name)} <span aria-hidden="true">→</span></h3><p>${e(p.area||'')}</p><small>${e(p.description||'')}</small></a>`}).join('');
 return `<p class="project-intro">Suivi des prises de position des candidats, équipes de campagne et formations sur des projets nommément identifiés. <strong>Une déclaration générale sur le nucléaire, les data centers ou les lignes électriques n'est pas assimilée à une position sur un projet particulier.</strong></p><div class="project-heading"><h2>Projets du réseau de transport RTE</h2><span>8 projets</span></div><div class="projects-grid">${rows('reseau-rte')}</div><div class="project-heading"><h2>Sites de data centers</h2><span>7 entrées territoriales</span></div><div class="projects-grid">${rows('data-center')}</div><p class="muted project-note">Dunkerque et Loon-Plage sont deux sites distincts regroupés ici pour la navigation territoriale. Landes de Gascogne et Golfe de Gascogne sont deux projets différents. Les fiches sans expression nominative restent ouvertes à la veille.</p>`;
 }
 function projectDetail(p){
 const posIds=(p.position_ids||[]).filter(id=>get('positions',id));
 const availableSources=(p.source_ids||[]).filter(id=>get('sources',id));
 const official=safeUrl(p.official_url);
-return `<nav class="project-back">${a('theme','grands-projets','← Tous les grands projets')}</nav><div class="project-profile"><span class="project-kind">${p.type==='reseau-rte'?'Réseau de transport RTE':'Site de data center'}</span><h1>${e(p.name)}</h1><p class="project-area">${e(p.area||'Localisation à préciser')}</p><p>${e(p.description||'')}</p>${official?`<a href="${e(official)}" target="_blank" rel="noopener noreferrer" class="project-official">Consulter la référence institutionnelle ↗</a>`:''}</div>${section('Expressions politiques concernant ce projet',posIds.length?pos(posIds.map(id=>get('positions',id))):empty('Aucune expression politique explicitement attribuable à ce projet dans les quatre Smartfolders. Cela ne signifie ni soutien ni opposition des formations politiques.'))}${availableSources.length?disclosure('Sources associées ('+availableSources.length+')',docs(availableSources),'associated-sources'):''}<div class="project-tip">Les positions générales sur les infrastructures restent consultables dans les autres thématiques, sans attribution automatique à ce projet.</div>`;
+return `<nav class="project-back">${a('theme','grands-projets','← Tous les grands projets')}</nav><div class="project-profile"><span class="project-kind">${p.type==='reseau-rte'?'Réseau de transport RTE':'Site de data center'}</span><h1>${e(p.name)}</h1><p class="project-area">${e(p.area||'Localisation à préciser')}</p><p>${e(p.description||'')}</p>${official?`<a href="${e(official)}" target="_blank" rel="noopener noreferrer" class="project-official">Consulter la référence institutionnelle ↗</a>`:''}</div>${projectDocumentaryContext(p)}${section('Expressions politiques concernant ce projet',posIds.length?pos(posIds.map(id=>get('positions',id))):empty('Aucune expression politique explicitement attribuable à ce projet dans les quatre Smartfolders. Cela ne signifie ni soutien ni opposition des formations politiques.'))}${availableSources.length?disclosure('Sources associées ('+availableSources.length+')',docs(availableSources),'associated-sources'):''}<div class="project-tip">Les positions générales sur les infrastructures restent consultables dans les autres thématiques, sans attribution automatique à ce projet.</div>`;
 }
 
 /* Navigation interne : les clics créent de vraies entrées d'historique.
