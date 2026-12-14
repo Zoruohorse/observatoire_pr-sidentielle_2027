@@ -109,7 +109,18 @@ function partyRoster(pid){
 /* Une analyse multi-thématique n'est affichée dans une sélection qu'avec les
  * expressions explicitement rattachées à cette sélection, jamais avec son
  * commentaire transversal complet. */
-const positionMentionsActor=(p,id)=>Boolean(id)&&(p.actor_id===id||(p.actor_ids||[]).includes(id));
+/* Un auteur explicitement nommé peut être relié à sa fiche si le nom ET la formation
+ * coïncident exactement, en l'absence de tout identifiant d'auteur conflictuel. */
+const normalizePersonName=v=>String(v||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLocaleLowerCase('fr').replace(/[’‘]/g,"'").replace(/[\s._–—-]+/g,' ').trim();
+const positionMentionsActor=(p,id)=>{
+ if(!id||!p)return false;
+ if(p.actor_id===id||(p.actor_ids||[]).includes(id))return true;
+ if(p.actor_id||(p.actor_ids||[]).length)return false;
+ const a=get('actors',id);
+ return Boolean(a&&a.actor_kind!=='organisation'&&a.party_id===p.party_id&&
+ normalizePersonName(a.name).split(' ').length>=2&&
+ normalizePersonName(a.name)===normalizePersonName(p.actor_label));
+};
 function scopedEvidence(x,context,first,second=''){
  if(!x||!first||!Array.isArray(x.position_ids))return [];
  if(context==='theme'&&!(x.theme_ids||[]).includes(first))return [];
@@ -263,6 +274,79 @@ function network(){
 }
 
 /* Sources propres à une fiche projet : ne pas les transformer en expressions politiques. */
+
+/* Une fiche doit lire comme une analyse : proposition d'abord, statut et sources
+ * consultables à la demande. Les expressions originales ne sont pas enrichies
+ * par des interprétations non étayées. */
+function positionStatementPoints(p){
+ const raw=String(p.proposal||p.title||'').trim();
+ if(!raw)return [];
+ const pieces=raw.split(/;\s+|\s+et\s+(?=(?:conteste|réaffirme|refuse|demande|défend|soutient|propose|souhaite|appelle|préconise|critique|rejette|annonce|réclame|privilégie|conditionne)\b)/iu).map(v=>v.trim()).filter(Boolean);
+ return (pieces.length>1&&pieces.length<5?pieces:[raw]).map(t=>t.charAt(0).toLocaleUpperCase('fr')+t.slice(1));
+}
+function positionDetailTitle(p){
+ return String(p.proposal||p.title||'Prise de position').trim();
+}
+function positionEvidence(p){
+ const ids=(p.source_ids||[]).filter(id=>get('sources',id));
+ const verified=p.status==='verified';
+ const desc=p.date_basis||(p.date_inferred?"Date d'extraction utilisée à titre provisoire":"Fondement de la date non indiqué dans le corpus");
+ const note=String(p.arguments||'').trim();
+ return `<details class="analysis-evidence detail-evidence"><summary>Vérifier cette prise de position (${ids.length} ${ids.length===1?'source':'sources'})</summary><div class="analysis-evidence-content">
+  <p>${verified?'Cette expression est marquée « vérifiée » dans le corpus.':'L’attribution de cette expression reste à confirmer dans le corpus ; le résumé ne constitue pas un verbatim authentifié.'}</p>
+  <dl class="detail-audit-grid"><div><dt>Date utilisée</dt><dd>${e(p.date||'Non renseignée')}</dd></div><div><dt>Fondement de la date</dt><dd>${e(desc)}</dd></div><div><dt>Portée de l’expression</dt><dd>${e(p.scope||'Non précisée')} ${verified?'(qualification du corpus)':'(qualification provisoire)'}</dd></div><div><dt>Orientation déclarée</dt><dd>${e(displayLabel(p.orientation)||'Non précisée')}</dd></div>${p.source_row?`<div><dt>Ligne du corpus d’origine</dt><dd>${e(p.source_row)}</dd></div>`:''}</dl>
+  ${note?`<p class="detail-editorial-note"><strong>Note de qualification :</strong> ${e(note)}</p>`:''}
+  <div class="detail-source-list"><strong>Sources associées</strong><div class="evidence-links">${citationLinks(ids)}</div></div>
+ </div></details>`;
+}
+function positionEditorialPage(p){
+ const verified=p.status==='verified';
+ const speaker=String(p.actor_label||actor(p)||'Auteur non renseigné');
+ const org=p.origin_organization||'';
+ const items=positionStatementPoints(p);
+ const tags=(p.theme_ids||[]).map(t=>get('themes',t)).filter(Boolean);
+ const badge=`<span class="scope-origin ${partyClass(p.party_id,org)}" data-party="${e(p.party_id||'')}"><span class="party-badge">${e(partyLabels[p.party_id]||'—')}</span><span class="scope-party-name">${e(org||name('parties',p.party_id))}</span></span>`;
+ const meta=`<div class="detail-attribution">${badge}<strong class="detail-speaker">${e(speaker)}</strong><span class="detail-status" data-status="${e(p.status||'pending')}">${verified?'Expression vérifiée':'À confirmer'}</span><span class="detail-date">${p.date?e(p.date):'Date non renseignée'}${p.date_inferred?' · extraction présumée':''}</span></div>`;
+ const points=items.length?`<ul class="editorial-points">${items.map(t=>`<li>${e(t)}</li>`).join('')}</ul>`:'<p class="muted">Aucune proposition renseignée dans le corpus.</p>';
+ const quote=p.quote?`<section class="editorial-block detail-quote-block"><h2>${verified?'Verbatim documenté':'Extrait retranscrit dans le corpus'}</h2><blockquote>${e(p.quote)}</blockquote>${!verified?'<p class="detail-caution">Formulation non encore recoupée avec la source primaire.</p>':''}</section>`:'';
+ const analyses=D.analyses.filter(x=>(x.position_ids||[]).includes(p.id));
+ return `<h1 class="detail-editorial-title">${e(positionDetailTitle(p))}</h1>
+ <article class="panel editorial-panel documented-profile position-editorial-panel">
+ ${meta}${analysisCategories(p.theme_ids||[])}
+ <section class="editorial-block"><h2>${verified?'Constats documentés':'Position rapportée dans le corpus'}</h2>${points}</section>
+ ${quote}
+ ${positionEvidence(p)}
+ </article>
+ ${analyses.length?section('Analyses associées à cette expression',records('analyses',analyses)):''}`;
+}
+function actorEvidence(x,expressions){
+ const ids=[...new Set([...(x.source_ids||[]),...expressions.flatMap(p=>p.source_ids||[])])].filter(id=>get('sources',id));
+ const status=String(x.status||'Non précisé');
+ return `<details class="analysis-evidence detail-evidence"><summary>Vérifier les éléments de ce profil (${ids.length} ${ids.length===1?'source':'sources'})</summary><div class="analysis-evidence-content">
+ <p>Les fonctions recensées proviennent du référentiel des acteurs. Elles ne constituent pas une certification indépendante des nominations ou des responsabilités actuelles.</p>
+ <dl class="detail-audit-grid"><div><dt>Statut du profil</dt><dd>${e(status)}</dd></div><div><dt>Prises de parole directement attribuées</dt><dd>${expressions.length}</dd></div></dl>
+ ${x.bio?`<p class="detail-editorial-note"><strong>Informations et réserves du corpus :</strong> ${e(x.bio)}</p>`:''}
+ <div class="detail-source-list"><strong>Sources disponibles pour ce profil ou ses expressions</strong><div class="evidence-links">${citationLinks(ids)}</div></div>
+ </div></details>`;
+}
+function actorEditorialPage(x){
+ const expressions=sort(D.positions.filter(p=>positionMentionsActor(p,x.id)));
+ const analyses=scopedAnalysisCards('actor',x.id);
+ const appointments=Array.isArray(x.appointments)?x.appointments:[];
+ const roleLines=appointments.length?appointments.map(a=>[a.scope,a.role,a.organization&&a.organization!==x.party_id?a.organization:'',a.date||''].filter(Boolean).join(' · ')):(x.role?[x.role]:[]);
+ const origin=x.appointments?.[0]?.organization||x.origin_organization||'';
+ const partyBadge=x.party_id?`<span class="scope-origin ${partyClass(x.party_id,origin)}" data-party="${e(x.party_id)}"><span class="party-badge">${e(partyLabels[x.party_id]||'—')}</span><span class="scope-party-name">${e(name('parties',x.party_id))}</span></span>`:'';
+ const roles=roleLines.length?`<ul class="editorial-points">${roleLines.map(v=>`<li>${e(v)}</li>`).join('')}</ul>`:'<p class="muted">Aucune fonction détaillée dans le référentiel.</p>';
+ const statements=expressions.length?`<ul class="editorial-points actor-statement-list">${expressions.map(p=>`<li>${a('position',p.id,p.proposal||p.title||'Prise de parole')}${p.date?`<span class="actor-statement-date">${e(p.date)}${p.date_inferred?' (extraction)':''}</span>`:''}<span class="detail-status" data-status="${e(p.status)}">${p.status==='verified'?'Vérifiée':'À confirmer'}</span></li>`).join('')}</ul>`:'<p class="detail-no-evidence">Aucune prise de parole explicitement attribuée à cette personnalité dans le corpus. Aucune position politique ne peut en être déduite.</p>';
+ return `<h1 class="detail-editorial-title">${e(x.name)}</h1>
+ <article class="panel editorial-panel documented-profile actor-editorial-panel">
+ <div class="detail-attribution">${partyBadge}<strong class="detail-speaker">${e(x.role||'Personnalité répertoriée')}</strong><span class="detail-status" data-status="${e(x.status==='à vérifier'?'pending':'verified')}">${e(x.status||'Statut non précisé')}</span></div>
+ ${roleLines.length?`<section class="editorial-block"><h2>Fonctions recensées dans le corpus</h2>${roles}</section>`:''}
+ <section class="editorial-block"><h2>Prises de parole directement attribuées (${expressions.length})</h2>${statements}</section>
+ ${actorEvidence(x,expressions)}
+ </article>
+ ${analyses?section('Analyses explicitement associées',analyses):''}`;
+}
 function projectReferenceLinks(refs=[]){
  const links=refs.map(ref=>{const url=safeUrl(ref.url);return url?`<a href="${e(url)}" target="_blank" rel="noopener noreferrer">${e(ref.label||'Source')} ↗</a>`:''}).filter(Boolean);
  return links.length?`<div class="project-research-sources">${links.join('')}</div>`:'';
@@ -325,7 +409,7 @@ function configureNavigation(){
   }
  });
 }
-function render(){const [r='home',id='']=location.hash.slice(1).split('/').map(decodeURIComponent);let html='';const heading=t=>`<h1>${e(t)}</h1>`;const analysesFor=(field,id)=>records('analyses',related('analyses',field,id));if(r==='home'||!r)html=home();else if(r==='themes')html=heading('Entrée thématique')+Object.entries(Object.groupBy?Object.groupBy(D.themes,t=>t.family):D.themes.reduce((o,t)=>((o[t.family]??=[]).push(t),o),{})).map(([f,ts])=>section(familyNames[f]||f,grid(ts.map(t=>card('theme',t.id,t.name))))).join('');else if(r==='parties')html=heading('Forces politiques')+records('parties');else if(r==='actors'){location.hash='#parties';return;}else if(r==='theme'){const t=get('themes',id);if(t){const analyses=scopedAnalysisCards('theme',id);html=heading((themeIcons[t.id]||'⚡')+' '+t.name)+(id==='grands-projets'?projectBrowser():'')+(analyses?section('Synthèses et analyses',analyses):'')+section('Comparaison interpartis',matrix(D.parties,[t]))+section('Axes de comparaison',axesBrowser(t))+section('Expressions documentées',pos(related('positions','theme_ids',id)));}}else if(r==='party'){const p=get('parties',id);if(p){const analyses=scopedAnalysisCards('party',id);html=partyHeading(p.id,p.name,'Expressions vérifiées, analyses explicitement rattachées et acteurs documentés')+section('Expressions documentées',pos(D.positions.filter(x=>x.party_id===id)))+(analyses?section('Doctrine et analyses',analyses):'')+disclosure('Personnalités ayant pris position ('+D.actors.filter(a=>a.party_id===id&&a.actor_kind!=='organisation'&&D.positions.some(p=>p.party_id===id&&(p.actor_id===a.id||p.actor_ids?.includes(a.id)))).length+')',partyRoster(id),'party-people-disclosure')+section('Comparaison par thématique',matrix([p],D.themes));}}else if(r==='cross'){const [p,t]=id.split('~');const xs=partyPositions(p,t);const analyses=scopedAnalysisCards('cross',p,t);html=partyHeading(p,name('parties',p)+' · '+name('themes',t),'Comparaison des expressions et analyses')+section('Expressions officielles vérifiées',pos(xs.filter(official)))+section('Autres expressions et nuances',pos(xs.filter(x=>!official(x))))+(analyses?section('Synthèses et analyses de cette sélection',analyses):'');}else if(r==='actor'){const x=get('actors',id);if(x){const analyses=scopedAnalysisCards('actor',id);html=partyHeading(x.party_id,x.name,x.role,x.appointments?.[0]?.organization)+section('Expressions documentées',pos(D.positions.filter(p=>positionMentionsActor(p,id))))+`<div class="actor-details"><p>${e(x.role)} · ${x.party_id?a('party',x.party_id,name('parties',x.party_id)):'Personnalité extérieure aux forces politiques suivies'}</p><p style="white-space:pre-line">${e(x.bio)}</p>${docs(x.source_ids)}</div>`+(analyses?section('Doctrine et analyses',analyses):'');}}else if(r==='analysis-scope')html=scopedAnalysisDetail(id);else if(r==='compare')html=compare();else if(r==='network')html=network();else if(r==='timeline')html=timelinePage(D,e);else if(r==='project'){const p=get('projects',id);if(p)html=projectDetail(p);}else if(r==='sources')html=heading('Corpus documentaire et dédoublonnage')+sourceBrowser();else if(['signals','analyses','impacts'].includes(r))html=heading(nav.find(x=>x[0]===r)?.[1]||'Implications RTE')+records(r);else if(r==='position'){const x=get('positions',id);if(x)html=heading(expressionTitle(x))+`<div class="panel"><p>${e(x.date||'Date de déclaration non établie')}${x.date_inferred?' · Date d’extraction présumée':' · Date explicitement documentée'} · ${e(x.scope)} · ${e(x.status==='verified'?'Extrait vérifié dans la source primaire':'Attribution à confirmer')}</p><p>${x.party_id?a('party',x.party_id,actor(x)):e(actor(x))}${x.origin_organization?' · Organisation d’origine : '+e(x.origin_organization):''}</p><p>${e(displayLabel(x.orientation))} · ${e(x.proposal)}</p><p>${e(x.arguments)}</p>${x.quote?'<blockquote>'+e(x.quote)+'</blockquote>':'<p class="muted">Aucun verbatim exact disponible dans l’export.</p>'}<p>${(x.theme_ids||[]).map(t=>a('theme',t,name('themes',t))).join(' · ')}</p></div>`+section('Sources',docs(x.source_ids))+section('Analyses',analysesFor('position_ids',id));}else{const k={analysis:'analyses',signal:'signals',impact:'impacts',source:'sources'}[r];const x=k&&get(k,id);if(x){const url=safeUrl(x.url);html=heading(r==='analysis'?analysisTitle(x):x.title||x.name)+`<div class="panel ${r==='analysis'||r==='signal'?'editorial-panel':''}">${r==='analysis'?'':`<p>${e(x.date||'Date de publication non établie')} · ${e(x.author||x.publisher||'Auteur non renseigné')}${x.status?' · '+e(displayLabel(x.status)):''}</p>`}${r==='source'?'<p class="muted">Catégorie : '+e(x.kind||'non précisée')+' · Provenance : '+e(x.provenance||'à qualifier')+' · Collecte : '+e(x.found_at?.slice(0,10)||'non précisée')+' · Ligne du Smartfolder : '+e(x.source_row||'non applicable')+'</p>':''}${r==='analysis'?analysisCategories(x.theme_ids||[]):''}${editorialBody(x,r)}${r==='analysis'?analysisEvidence(x):''}${r==='source'?'<p class="muted">'+e(D.audit.find(y=>y.source_id===id)?.decision||'')+'</p>':''}${url?`<a href="${e(url)}" target="_blank" rel="noopener noreferrer">Source originale ↗</a>`:''}</div>`+(r==='analysis'?disclosure('Voir les expressions associées',pos(D.positions.filter(p=>x.position_ids?.includes(p.id))),'associated-expressions'):section('Expressions associées',pos(D.positions.filter(p=>x.position_ids?.includes(p.id)||p.source_ids?.includes(id)))))+(r==='analysis'?'':disclosure('Sources associées ('+new Set(x.source_ids||[]).size+')',docs(x.source_ids),'associated-sources'));}}
+function render(){const [r='home',id='']=location.hash.slice(1).split('/').map(decodeURIComponent);let html='';const heading=t=>`<h1>${e(t)}</h1>`;const analysesFor=(field,id)=>records('analyses',related('analyses',field,id));if(r==='home'||!r)html=home();else if(r==='themes')html=heading('Entrée thématique')+Object.entries(Object.groupBy?Object.groupBy(D.themes,t=>t.family):D.themes.reduce((o,t)=>((o[t.family]??=[]).push(t),o),{})).map(([f,ts])=>section(familyNames[f]||f,grid(ts.map(t=>card('theme',t.id,t.name))))).join('');else if(r==='parties')html=heading('Forces politiques')+records('parties');else if(r==='actors'){location.hash='#parties';return;}else if(r==='theme'){const t=get('themes',id);if(t){const analyses=scopedAnalysisCards('theme',id);html=heading((themeIcons[t.id]||'⚡')+' '+t.name)+(id==='grands-projets'?projectBrowser():'')+(analyses?section('Synthèses et analyses',analyses):'')+section('Comparaison interpartis',matrix(D.parties,[t]))+section('Axes de comparaison',axesBrowser(t))+section('Expressions documentées',pos(related('positions','theme_ids',id)));}}else if(r==='party'){const p=get('parties',id);if(p){const analyses=scopedAnalysisCards('party',id);html=partyHeading(p.id,p.name,'Expressions vérifiées, analyses explicitement rattachées et acteurs documentés')+section('Expressions documentées',pos(D.positions.filter(x=>x.party_id===id)))+(analyses?section('Doctrine et analyses',analyses):'')+disclosure('Personnalités ayant pris position ('+D.actors.filter(a=>a.party_id===id&&a.actor_kind!=='organisation'&&D.positions.some(p=>p.party_id===id&&(p.actor_id===a.id||p.actor_ids?.includes(a.id)))).length+')',partyRoster(id),'party-people-disclosure')+section('Comparaison par thématique',matrix([p],D.themes));}}else if(r==='cross'){const [p,t]=id.split('~');const xs=partyPositions(p,t);const analyses=scopedAnalysisCards('cross',p,t);html=partyHeading(p,name('parties',p)+' · '+name('themes',t),'Comparaison des expressions et analyses')+section('Expressions officielles vérifiées',pos(xs.filter(official)))+section('Autres expressions et nuances',pos(xs.filter(x=>!official(x))))+(analyses?section('Synthèses et analyses de cette sélection',analyses):'');}else if(r==='actor'){const x=get('actors',id);if(x)html=actorEditorialPage(x);}else if(r==='analysis-scope')html=scopedAnalysisDetail(id);else if(r==='compare')html=compare();else if(r==='network')html=network();else if(r==='timeline')html=timelinePage(D,e);else if(r==='project'){const p=get('projects',id);if(p)html=projectDetail(p);}else if(r==='sources')html=heading('Corpus documentaire et dédoublonnage')+sourceBrowser();else if(['signals','analyses','impacts'].includes(r))html=heading(nav.find(x=>x[0]===r)?.[1]||'Implications RTE')+records(r);else if(r==='position'){const x=get('positions',id);if(x)html=positionEditorialPage(x);}else{const k={analysis:'analyses',signal:'signals',impact:'impacts',source:'sources'}[r];const x=k&&get(k,id);if(x){const url=safeUrl(x.url);html=heading(r==='analysis'?analysisTitle(x):x.title||x.name)+`<div class="panel ${r==='analysis'||r==='signal'?'editorial-panel':''}">${r==='analysis'?'':`<p>${e(x.date||'Date de publication non établie')} · ${e(x.author||x.publisher||'Auteur non renseigné')}${x.status?' · '+e(displayLabel(x.status)):''}</p>`}${r==='source'?'<p class="muted">Catégorie : '+e(x.kind||'non précisée')+' · Provenance : '+e(x.provenance||'à qualifier')+' · Collecte : '+e(x.found_at?.slice(0,10)||'non précisée')+' · Ligne du Smartfolder : '+e(x.source_row||'non applicable')+'</p>':''}${r==='analysis'?analysisCategories(x.theme_ids||[]):''}${editorialBody(x,r)}${r==='analysis'?analysisEvidence(x):''}${r==='source'?'<p class="muted">'+e(D.audit.find(y=>y.source_id===id)?.decision||'')+'</p>':''}${url?`<a href="${e(url)}" target="_blank" rel="noopener noreferrer">Source originale ↗</a>`:''}</div>`+(r==='analysis'?disclosure('Voir les expressions associées',pos(D.positions.filter(p=>x.position_ids?.includes(p.id))),'associated-expressions'):section('Expressions associées',pos(D.positions.filter(p=>x.position_ids?.includes(p.id)||p.source_ids?.includes(id)))))+(r==='analysis'?'':disclosure('Sources associées ('+new Set(x.source_ids||[]).size+')',docs(x.source_ids),'associated-sources'));}}
 app.innerHTML=html||empty('Fiche introuvable.');if(r==='home'||!r)wireSearch();const sourceSearch=document.querySelector('#sourceSearch'),sourceKind=document.querySelector('#sourceKind');if(sourceSearch&&sourceKind){const apply=()=>{let q=sourceSearch.value.toLocaleLowerCase('fr'),kind=sourceKind.value,total=0;document.querySelectorAll('.source-result').forEach(el=>{const yes=(!kind||el.dataset.kind===kind)&&el.textContent.toLocaleLowerCase('fr').includes(q);el.hidden=!yes;if(yes)total++});document.querySelector('#sourceCount').textContent=total+' sources affichées';};sourceSearch.addEventListener('input',apply);sourceKind.addEventListener('change',apply)}if(r==='compare'){const update=()=>document.querySelector('#matrix').innerHTML=matrix(D.parties.filter(p=>document.querySelector(`input[data-party="${p.id}"]`).checked),D.themes.filter(t=>document.querySelector(`[data-theme="${t.id}"]`).checked));app.querySelectorAll('input').forEach(x=>x.addEventListener('change',update));update()}if(r==='timeline')wireTimeline(D,e,pos);updateBackNavigation();}
 
 try{D=await load();configureNavigation();window.addEventListener('hashchange',()=>{render();window.scrollTo(0,0)});window.addEventListener('popstate',()=>{render();window.scrollTo(0,0)});render()}catch(err){app.textContent='Impossible de charger le corpus : '+err.message+' . Utilisez un serveur HTTP local ou un hébergement statique.'}
