@@ -824,13 +824,131 @@
     "name": "Montereau",
     "type": "data-center",
     "area": "Seine-et-Marne",
-    "description": "Site de projet de centre de données répertorié dans le dispositif national d’implantation accélérée.",
-    "official_url": "https://www.services-rte.com/fr/decouvrez-nos-offres-de-service/raccorder-une-installation-au-RPT.html",
+    "description": "Projet EDF–OpCore sur l’ancienne centrale thermique de Montereau, située à Vernou-la-Celle-sur-Seine et La Grande-Paroisse ; bail signé début mai 2026 selon EDF, sans permis ni raccordement opérationnel établis dans le référentiel du 9 novembre.",
+    "official_url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/edf-et-opcore-s-engagent-pour-le-developpement-d-un-centre-de-donnees-de-grande-puissance-sur-le-site-de-l-ancienne-centrale-thermique-de-montereau-vallee-de-la-seine-seine-et-marne",
     "keywords": [
       "Montereau",
       "Vernou-la-Celle-sur-Seine"
     ],
     "position_ids": [],
-    "source_ids": []
+    "source_ids": [],
+    "documentary_context": {
+      "as_of": "2026-11-09",
+      "origin_title": "Cartographie EDF–OpCore — Montereau",
+      "origin_url": "https://zoruohorse.github.io/cartographies_montereau/",
+      "introduction": "Projet de réemploi d'une ancienne emprise énergétique par OpCore. Les négociations commerciales de 2025, la signature du bail en 2026, le dispositif Fast Track et les autorisations administratives constituent des étapes distinctes.",
+      "facts": [
+        {
+          "label": "Implantation réelle",
+          "value": "Vernou-la-Celle-sur-Seine et La Grande-Paroisse",
+          "detail": "Ancienne centrale EDF dite de Montereau. Montereau-Fault-Yonne participe au dialogue territorial mais ne porte pas le foncier du projet. Les 20,6 ha évoqués en 2025 désignent le terrain proposé, pas une surface bâtie définitive.",
+          "references": [
+            {
+              "label": "EDF — localisation du projet",
+              "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/edf-et-opcore-s-engagent-pour-le-developpement-d-un-centre-de-donnees-de-grande-puissance-sur-le-site-de-l-ancienne-centrale-thermique-de-montereau-vallee-de-la-seine-seine-et-marne"
+            },
+            {
+              "label": "Déclaration des trois maires",
+              "url": "https://fr.linkedin.com/posts/james-ch%C3%A9ron-086000192_datacenter-montereau-num%C3%A9rique-activity-7302660747619168258-RF0E"
+            }
+          ]
+        },
+        {
+          "label": "Porteurs et investissement annoncés",
+          "value": "EDF / OpCore · environ 4 Md€",
+          "detail": "OpCore réunit le groupe iliad et des fonds gérés par InfraVia. Les négociations exclusives ont été annoncées le 17 novembre 2025. Les 4 Md€ sont un investissement annoncé, non des dépenses réalisées.",
+          "references": [
+            {
+              "label": "EDF — communiqué du 17 novembre 2025",
+              "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/edf-et-opcore-s-engagent-pour-le-developpement-d-un-centre-de-donnees-de-grande-puissance-sur-le-site-de-l-ancienne-centrale-thermique-de-montereau-vallee-de-la-seine-seine-et-marne"
+            }
+          ]
+        },
+        {
+          "label": "Avancement foncier",
+          "value": "Bail signé début mai 2026 selon EDF",
+          "detail": "Information communiquée dans une présentation EDF du 29 mai 2026. Le jour exact et les clauses ne sont pas publiés. Cette signature dépasse le stade des seules négociations, sans établir de permis ni de raccordement opérationnel.",
+          "references": [
+            {
+              "label": "EDF / Institut Paris Region — présentation de mai",
+              "url": "https://www.institutparisregion.fr/fileadmin/DataStorage/SavoirFaire/NosTravaux/Amenagement/webinairesDataCenters/2/7_EDF_strategie_DC.pdf"
+            }
+          ]
+        },
+        {
+          "label": "Puissance du campus",
+          "value": "Plusieurs centaines de MW annoncées",
+          "detail": "Aucun chiffre unique et définitif de puissance IT ou de capacité contractualisée n'est identifié. Le classement Fast Track ne prouve pas une pré-réservation de 700 MW propre au site ni une mise sous tension.",
+          "references": [
+            {
+              "label": "EDF — puissance annoncée",
+              "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/edf-et-opcore-s-engagent-pour-le-developpement-d-un-centre-de-donnees-de-grande-puissance-sur-le-site-de-l-ancienne-centrale-thermique-de-montereau-vallee-de-la-seine-seine-et-marne"
+            },
+            {
+              "label": "RTE — fonctionnement Fast Track",
+              "url": "https://www.services-rte.com/fr/decouvrez-nos-offres-de-service/raccorder-une-installation-au-RPT.html"
+            }
+          ]
+        },
+        {
+          "label": "Première phase envisagée",
+          "value": "2027 (objectif annoncé en 2025)",
+          "detail": "Le calendrier du communiqué initial est prévisionnel. Aucune mise en service constatée, ni autorisation de construction définitive, n'est établie dans les ressources consolidées au 9 novembre 2026.",
+          "references": [
+            {
+              "label": "EDF — échéance initiale",
+              "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/edf-et-opcore-s-engagent-pour-le-developpement-d-un-centre-de-donnees-de-grande-puissance-sur-le-site-de-l-ancienne-centrale-thermique-de-montereau-vallee-de-la-seine-seine-et-marne"
+            }
+          ]
+        }
+      ],
+      "watchpoints": [
+        {
+          "title": "Bail foncier ne vaut pas permis ni mise sous tension",
+          "description": "La signature immobilière rapportée par EDF en mai 2026 n'établit ni la délivrance d'un permis de construire, ni un chantier, ni la livraison du raccordement. Ne pas s'arrêter aux articles de 2025 évoquant seulement des négociations.",
+          "references": [
+            {
+              "label": "EDF / Institut Paris Region — bail",
+              "url": "https://www.institutparisregion.fr/fileadmin/DataStorage/SavoirFaire/NosTravaux/Amenagement/webinairesDataCenters/2/7_EDF_strategie_DC.pdf"
+            }
+          ]
+        },
+        {
+          "title": "Soutiens municipaux assortis de conditions",
+          "description": "James Chéron, Emmanuel Ledoux et Alain Momon soutiennent le principe de reconversion en demandant concertation, respect de l'environnement et priorité à l'emploi local. Aucun collectif local d'opposition spécifiquement au site Montereau n'est documenté, sans que cela prouve un consensus.",
+          "references": [
+            {
+              "label": "Évasion FM — prises de position des trois maires",
+              "url": "https://www.evasionfm.com/un-projet-de-centre-de-donnees-sur-le-territoire-de-montereau-fault-yonne"
+            }
+          ]
+        },
+        {
+          "title": "Chaleur récupérée, eau et emploi : engagements non réalisés",
+          "description": "Une valorisation locale de la chaleur est envisagée ; les prévisions portent sur environ 100 emplois directs selon la ville et plusieurs centaines directs et indirects selon EDF. Aucun volume de chaleur livré, consommation d'eau annuelle mesurée ou bilan de recrutements n'est établi.",
+          "references": [
+            {
+              "label": "Ville de Montereau — bulletin d'information",
+              "url": "https://www.ville-montereau77.fr/app/uploads/1/2025/12/1087.pdf"
+            },
+            {
+              "label": "EDF — emplois projetés",
+              "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/edf-et-opcore-s-engagent-pour-le-developpement-d-un-centre-de-donnees-de-grande-puissance-sur-le-site-de-l-ancienne-centrale-thermique-de-montereau-vallee-de-la-seine-seine-et-marne"
+            }
+          ]
+        },
+        {
+          "title": "Oppositions d'autres sites non transposables",
+          "description": "Arnaud Saint-Martin critique les méga-data centers et notamment Fouju mais juge plutôt pertinente la réutilisation d'une friche ; aucune opposition directe à Montereau ne ressort de cette source. Jean-Louis Thiériot s'exprime plus favorablement sur les data centers locaux.",
+          "references": [
+            {
+              "label": "actu.fr — deux députés, deux appréciations",
+              "url": "https://actu.fr/societe/data-center-en-seine-et-marne-2-4-une-chance-ou-une-imposture-deux-deputes-sopposent_63494422.html"
+            }
+          ]
+        }
+      ],
+      "caveat": "État documentaire au 9 novembre 2026. Bail EDF–OpCore indiqué dans une présentation EDF du 29 mai, sans lecture des clauses contractuelles. Aucune expression politique de l'observatoire ne peut être rattachée nominativement au projet Montereau. Les propos des élus locaux sont documentés uniquement dans le contexte du projet."
+    }
   }
 ]
