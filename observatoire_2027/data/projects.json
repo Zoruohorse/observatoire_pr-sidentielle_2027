@@ -359,8 +359,8 @@
     "name": "Châteauroux — Étrechet / Ozans",
     "type": "data-center",
     "area": "Indre",
-    "description": "Projet de campus de calcul près de Châteauroux, à distinguer d’un engagement présidentiel général sur les data centers.",
-    "official_url": null,
+    "description": "Projet de campus Google à Ozans–Étrechet près de Châteauroux, avec raccordement RTE progressif. À l'état documentaire du 7 décembre 2026, concertation préalable en cours et aucune décision finale d'investissement ou de mise en service établie.",
+    "official_url": "https://www.concertation-centrededonnees-ozans.fr/fr/le-projet/le-projet-en-bref",
     "keywords": [
       "Châteauroux",
       "Étrechet",
@@ -371,7 +371,149 @@
     ],
     "source_ids": [
       "cb4-29684bf9-192c-4730-9ed2-60b5b0bf70db"
-    ]
+    ],
+    "documentary_context": {
+      "as_of": "2026-12-07",
+      "origin_title": "Cartographie Google Ozans — Châteauroux",
+      "origin_url": "https://zoruohorse.github.io/cartographies_chateauroux/",
+      "introduction": "Repères de projet issus de la cartographie documentaire spécialisée. Le campus Google à Ozans et le raccordement du site doivent être distingués du renforcement RTE Éguzon–Marmagne et d'une prospection distincte à Villedieu-sur-Indre.",
+      "facts": [
+        {
+          "label": "Porteurs et localisation",
+          "value": "Google / Tricolore Computing / Violet Computing",
+          "detail": "Implantation envisagée dans la ZAC d'Ozans à Étrechet. RTE est maître d'ouvrage des raccordements, et non exploitant du data center. Les différentes pièces évoquent 195, environ 200 ou 212 hectares selon leur périmètre, sans prouver une artificialisation intégrale.",
+          "references": [
+            {
+              "label": "Google et RTE — présentation du projet",
+              "url": "https://www.concertation-centrededonnees-ozans.fr/fr/le-projet/le-projet-en-bref"
+            },
+            {
+              "label": "Le Parisien — divergence de surfaces",
+              "url": "https://www.leparisien.fr/indre-36/zizanie-autour-dun-projet-de-data-center-google-pres-de-chateauroux-la-maire-detrechet-demissionne-29-09-2026-3YC5UQEO7FBCJIFPE7HGLAVW4U.php"
+            }
+          ]
+        },
+        {
+          "label": "Premier raccordement envisagé",
+          "value": "120 MW à 225 kV",
+          "detail": "Premier bâtiment annoncé d'environ 30 000 m² à l'horizon 2030, sous réserve des décisions et des travaux. Puissance de raccordement prévue, pas consommation actuelle.",
+          "references": [
+            {
+              "label": "Google / RTE — projet en bref",
+              "url": "https://www.concertation-centrededonnees-ozans.fr/fr/le-projet/le-projet-en-bref"
+            }
+          ]
+        },
+        {
+          "label": "Montée en puissance envisagée",
+          "value": "300 MW, puis jusqu'à 1 200 MW à 400 kV",
+          "detail": "Développement possible sur 6 à 8 bâtiments sur 10 à 20 ans. Ces capacités restent conditionnelles : ni 1,2 GW ni la future ligne régionale Éguzon–Marmagne ne doivent être présentés comme une alimentation déjà disponible.",
+          "references": [
+            {
+              "label": "Google / RTE — phasage électrique",
+              "url": "https://www.concertation-centrededonnees-ozans.fr/fr/le-projet/le-projet-en-bref"
+            },
+            {
+              "label": "RTE — concertation Éguzon–Marmagne",
+              "url": "https://www.rte-france.com/actualites/2026-09-29-cp-eguzon-marmagne-concertation"
+            }
+          ]
+        },
+        {
+          "label": "Concertation préalable CNDP",
+          "value": "2 novembre 2026 – 10 janvier 2027",
+          "detail": "Calendrier initial fixé par la CNDP. Au 7 décembre, la réunion d'ouverture avait eu lieu et des demandes de suspension étaient formulées ; ni suspension, ni clôture anticipée, ni validation définitive du projet établies.",
+          "references": [
+            {
+              "label": "Légifrance / CNDP — décision 2026/85",
+              "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000054984361"
+            },
+            {
+              "label": "ICI Berry — demande de suspension",
+              "url": "https://www.ici.fr/centre-val-de-loire/indre-36/etrechet/data-center-de-google-dans-l-indre-les-opposants-envisagent-une-action-en-justice-pour-suspendre-la-concertation-5823082"
+            }
+          ]
+        },
+        {
+          "label": "Partenariat énergétique envisagé",
+          "value": "MoU Google–Engie, 13 novembre 2026",
+          "detail": "Accord de principe pour étudier renouvelables, stockage, flexibilité et récupération de chaleur fatale. Aucun contrat final de fourniture, volume de chaleur valorisée ni installation énergétique réalisée n'est établi par ce MoU.",
+          "references": [
+            {
+              "label": "Engie — communiqué du 13 novembre",
+              "url": "https://www.webdisclosure.fr/press-release/engie-epa-engi-engie-et-google-sassocient-pour-developper-les-solutions-energetiques-dun-projet-de-data-center-envisage-pres-de-chateauroux-en-france-62Q0h9Q3Re7"
+            },
+            {
+              "label": "DCmag — chaleur fatale conditionnelle",
+              "url": "https://dcmag.fr/google-a-etrechet-promet-de-valoriser-la-chaleur-fatale-des-serveurs-pour-les-reseaux-de-chaleur-locaux-notre-analyse/"
+            }
+          ]
+        }
+      ],
+      "watchpoints": [
+        {
+          "title": "Demande de suspension : ne pas annoncer un recours déjà déposé",
+          "description": "Le 2 décembre, sept citoyens ont mandaté un cabinet d'avocats pour demander une suspension de la concertation aux garants et à la CNDP. Une action devant le tribunal administratif était seulement envisagée ; le dossier du 7 décembre n'établit ni sa saisine ni une suspension prononcée.",
+          "references": [
+            {
+              "label": "ICI Berry — 2 décembre 2026",
+              "url": "https://www.ici.fr/centre-val-de-loire/indre-36/etrechet/data-center-de-google-dans-l-indre-les-opposants-envisagent-une-action-en-justice-pour-suspendre-la-concertation-5823082"
+            },
+            {
+              "label": "La Nouvelle République — collectifs",
+              "url": "https://www.lanouvellerepublique.fr/chateauroux/data-center-a-ozans-face-au-manque-de-reponses-de-google-des-collectifs-demandent-la-suspension-de-la-concertation-1795780502"
+            }
+          ]
+        },
+        {
+          "title": "Oppositions politiques et territoriales : positions distinctes",
+          "description": "François Bonneau, président de Région, déclare ne pas soutenir le projet « en l'état ». Des militants et élus écologistes ainsi que LFI Indre contestent le campus, tandis que Gil Avérous défend les retombées locales ; Bruno Retailleau est également cité comme favorable. Ces déclarations individuelles ou locales ne constituent pas automatiquement les programmes nationaux des formations.",
+          "references": [
+            {
+              "label": "Le Figaro — François Bonneau",
+              "url": "https://www.lefigaro.fr/flash-eco/la-region-centre-val-de-loire-critique-le-projet-de-centre-de-donnees-google-20260921"
+            },
+            {
+              "label": "Le Monde — mobilisation écologiste",
+              "url": "https://www.lemonde.fr/economie/article/2026/05/30/a-chateauroux-la-contestation-contre-le-projet-de-data-center-de-google-s-organise_6695249_3234.html"
+            },
+            {
+              "label": "La Nouvelle République — Bruno Retailleau",
+              "url": "https://www.lanouvellerepublique.fr/chateauroux/bruno-retailleau-encense-gil-averous-et-defend-le-projet-de-data-center-google-dans-l-indre-1795636254"
+            }
+          ]
+        },
+        {
+          "title": "Artificialisation, emploi et souveraineté : des chiffres débattus",
+          "description": "Les surfaces foncières varient suivant les documents. Le chiffre de 1 500 emplois pérennes avancé localement par Gil Avérous n'était pas confirmé par Google dans le reportage cité. Les préoccupations sur les ressources en eau, le bruit et la souveraineté sont documentées ; aucune conclusion technique définitive ne peut être tirée de ces seuls témoignages.",
+          "references": [
+            {
+              "label": "RFI — estimation d'emplois non confirmée",
+              "url": "https://www.rfi.fr/fr/podcasts/reportage-france/20260929-la-contestation-s-organise-contre-le-projet-de-centre-de-donn%C3%A9es-g%C3%A9ant-de-google-pr%C3%A9s-de-ch%C3%A2teauroux"
+            },
+            {
+              "label": "L’Écho du Berry — réunion d'ouverture",
+              "url": "https://www.echoduberry.fr/actualite-38071-chateauroux-data-center-google-a-ozans-700-personnes-et-beaucoup-de-questions-lors-d-une-premiere-reunion-publique"
+            }
+          ]
+        },
+        {
+          "title": "Éviter l'amalgame avec les autres projets électriques ou numériques",
+          "description": "La liaison RTE Éguzon–Marmagne possède sa propre concertation. Les informations sur une prospection de Google à Villedieu-sur-Indre portent sur un autre site, sans décision finale d'investissement établie. Ne pas additionner ses capacités évoquées aux MW d'Ozans.",
+          "references": [
+            {
+              "label": "RTE — Éguzon–Marmagne",
+              "url": "https://www.rte-france.com/actualites/2026-09-29-cp-eguzon-marmagne-concertation"
+            },
+            {
+              "label": "France 3 — Villedieu-sur-Indre",
+              "url": "https://france3-regions.franceinfo.fr/centre-val-de-loire/indre/chateauroux/un-autre-data-center-geant-de-google-en-projet-dans-l-indre-3454697.html"
+            }
+          ]
+        }
+      ],
+      "caveat": "État documentaire au 7 décembre 2026. La concertation CNDP n'est ni une autorisation du site ni une décision d'investissement ; les MW décrivent des étapes prévisionnelles et non la consommation constatée. La prise de position de Bruno Retailleau déjà liée au projet reste « à confirmer » ; les autres avis demeurent des éléments de contexte sans nouvelles expressions inventées."
+    }
   },
   {
     "id": "dc-dunkerque-loon-plage",
@@ -419,8 +561,8 @@
     "name": "Fouju",
     "type": "data-center",
     "area": "Seine-et-Marne",
-    "description": "Projet de campus IA et data center ; une expression documentée des Écologistes porte explicitement sur ce site.",
-    "official_url": "https://www.services-rte.com/fr/decouvrez-nos-offres-de-service/raccorder-une-installation-au-RPT.html",
+    "description": "Campus IA de Fouju en Seine-et-Marne et son raccordement au réseau RTE : développement échelonné, autorisations de première phase et contentieux associatifs. Les capacités annoncées sont des projections, pas une consommation effective.",
+    "official_url": "https://www.debatpublic.fr/datacenters-et-infrastructure-de-raccordement-au-reseau-electrique-campus-ia-fouju-7813",
     "keywords": [
       "Fouju"
     ],
@@ -429,7 +571,141 @@
     ],
     "source_ids": [
       "cb4-2ad36ce0-5054-45f8-9f23-b667a12e6dec"
-    ]
+    ],
+    "documentary_context": {
+      "as_of": "2026-12-07",
+      "origin_title": "Cartographie des acteurs — Campus IA Fouju",
+      "origin_url": "https://zoruohorse.github.io/cartographies_Fouju/",
+      "introduction": "Dossier factuel établi à partir de la cartographie spécialisée. Les informations techniques, les actes préfectoraux, les arguments du porteur et les oppositions locales sont distingués des expressions politiques vérifiées dans l'observatoire.",
+      "facts": [
+        {
+          "label": "Porteurs et raccordement",
+          "value": "Campus IA / RTE",
+          "detail": "La CNDP présente Campus IA comme une société associant MGX, Bpifrance, Nvidia et Mistral AI. RTE intervient sur les ouvrages de raccordement ; cette présentation ne certifie pas les pourcentages d'actionnariat rapportés par la presse.",
+          "references": [
+            {
+              "label": "CNDP — projet Campus IA",
+              "url": "https://www.debatpublic.fr/datacenters-et-infrastructure-de-raccordement-au-reseau-electrique-campus-ia-fouju-7813"
+            }
+          ]
+        },
+        {
+          "label": "Dimensionnement à terme",
+          "value": "1,4 GW envisagés",
+          "detail": "Ordre de grandeur du développement complet sur environ 70 hectares dans le dossier CNDP. Il ne correspond ni à une puissance installée et exploitée ni à l'énergie annuelle consommée. Les annonces de 88 à 90 ha couvrent d'autres périmètres.",
+          "references": [
+            {
+              "label": "CNDP — dimensions et raccordement",
+              "url": "https://www.debatpublic.fr/datacenters-et-infrastructure-de-raccordement-au-reseau-electrique-campus-ia-fouju-7813"
+            }
+          ]
+        },
+        {
+          "label": "Raccordement contractualisé",
+          "value": "700 MW annoncés au 30 juillet 2026",
+          "detail": "Chiffre indiqué par le Gouvernement au Sénat : puissance contractualisée avec RTE et non livraison électrique déjà effective. Une montée en puissance de 240 MW fin 2027, 700 MW fin 2029 et 1,4 GW à terme est avancée dans la presse, sous réserve de réalisation.",
+          "references": [
+            {
+              "label": "Sénat — réponse gouvernementale",
+              "url": "https://www.senat.fr/questions/base/2026/qSEQ260508929.html"
+            },
+            {
+              "label": "JeChange — phasage annoncé",
+              "url": "https://www.jechange.fr/energie/electricite/news/data-center-fouju-1-4-gw-futur-1er-consommateur-electricite-france-epr"
+            }
+          ]
+        },
+        {
+          "label": "Autorisations administratives",
+          "value": "Arrêtés du 29 juillet 2026",
+          "detail": "Autorisations environnementales et ICPE relatives au campus et à plusieurs installations de première phase, distinctes de la validation de toutes les phases futures. L'enquête publique s'est achevée fin mai avec un avis favorable de commission ; les recours demeurent possibles.",
+          "references": [
+            {
+              "label": "Préfecture de Seine-et-Marne — décisions",
+              "url": "https://www.seine-et-marne.gouv.fr/layout/set/print/Publications/Enquetes-publiques/FOUJU-PROJET-CAMPUS-IA/DECISIONS"
+            },
+            {
+              "label": "Préfecture — rapport de commission",
+              "url": "https://www.seine-et-marne.gouv.fr/Publications/Enquetes-publiques/FOUJU-PROJET-CAMPUS-IA/RAPPORT-DE-LA-COMMISSION-D-ENQUETE"
+            }
+          ]
+        },
+        {
+          "label": "État des travaux et calendrier",
+          "value": "Préparation engagée ; premières phases annoncées en 2028",
+          "detail": "Travaux préparatoires signalés depuis août 2026. Premiers data centers annoncés pour 2028, campus complet présenté à l'horizon 2038 : calendriers prévisionnels, sans attestation de mise en service des bâtiments.",
+          "references": [
+            {
+              "label": "Communauté de communes — CNDP / calendrier",
+              "url": "https://www.debatpublic.fr/datacenters-et-infrastructure-de-raccordement-au-reseau-electrique-campus-ia-fouju-7813"
+            },
+            {
+              "label": "Entretien avec le porteur — novembre 2026",
+              "url": "https://actu.fr/ile-de-france/fouju_77195/data-centers-geants-en-seine-et-marne-il-ny-aura-pas-dilot-de-chaleur-le-president-de-campus-ia-defend-son-projet_65047970.html"
+            }
+          ]
+        }
+      ],
+      "watchpoints": [
+        {
+          "title": "Recours associatifs : autorisations contestées, pas annulées",
+          "description": "Six recours ont été annoncés comme déposés fin septembre 2026 contre des décisions d'urbanisme, de raccordement et d'environnement. Aucun jugement au fond annulant le projet n'est établi dans le corpus du 7 décembre ; un recours supplémentaire contre le permis restait annoncé, non confirmé.",
+          "references": [
+            {
+              "label": "La Tribune — six recours",
+              "url": "https://www.latribune.fr/article/tech/intelligence-artificielle/15018356776384/plus-grand-datacenter-deurope-pourquoi-le-projet-en-seine-et-marne-choque-les-associations"
+            },
+            {
+              "label": "FNE 77 — droit de réponse",
+              "url": "https://fne77.fr/wp-content/uploads/2026/11/droit-de-reponse-Rep-DC-Fouju-112026.pdf"
+            }
+          ]
+        },
+        {
+          "title": "Fioul de secours et classement Seveso : interrogation parlementaire",
+          "description": "La sénatrice Marianne Margaté a interrogé le Gouvernement le 12 novembre 2026 sur les stocks de fioul et le fractionnement des exploitants du campus. Il s'agit d'une demande de contrôle, pas d'un constat judiciaire ou administratif de violation des règles Seveso.",
+          "references": [
+            {
+              "label": "Sénat — question écrite n° 10668",
+              "url": "https://intranet.senat.fr/questions/base/2026/qSEQ261110668.html"
+            }
+          ]
+        },
+        {
+          "title": "Souveraineté et récupération de chaleur : engagements à démontrer",
+          "description": "La gouvernance capitalistique, les droits de veto, la destination des capacités de calcul et la valorisation de chaleur font débat. Le porteur évoque des études de débouchés vers Crisenoy et Melun ; FNE 77 en conteste les hypothèses. Aucun volume de chaleur livré ni convention d'utilisation définitive n'est établi.",
+          "references": [
+            {
+              "label": "Porteur — entretien du 9 novembre",
+              "url": "https://actu.fr/ile-de-france/fouju_77195/data-centers-geants-en-seine-et-marne-il-ny-aura-pas-dilot-de-chaleur-le-president-de-campus-ia-defend-son-projet_65047970.html"
+            },
+            {
+              "label": "FNE 77 — droit de réponse",
+              "url": "https://fne77.fr/wp-content/uploads/2026/11/droit-de-reponse-Rep-DC-Fouju-112026.pdf"
+            }
+          ]
+        },
+        {
+          "title": "Prises de position politiques : ne pas généraliser à une coalition",
+          "description": "Des députés dont Arnaud Saint-Martin (LFI), Ersilia Soudais (LFI) et Cyrielle Chatelain (Écologistes) expriment des critiques du projet ou de son modèle énergétique. Les arguments et périmètres diffèrent. La fiche de l'observatoire conserve séparément la prise de position institutionnelle déjà recensée des Écologistes, sans créer de doctrine nationale supplémentaire.",
+          "references": [
+            {
+              "label": "Arnaud Saint-Martin — entretien",
+              "url": "https://actu.fr/societe/data-center-en-seine-et-marne-2-4-une-chance-ou-une-imposture-deux-deputes-sopposent_63494422.html"
+            },
+            {
+              "label": "Ersilia Soudais — Assemblée nationale",
+              "url": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/cion-dvp/l17cion-dvp2526063_compte-rendu"
+            },
+            {
+              "label": "Les Écologistes — communiqué Fouju",
+              "url": "https://lesecologistes.fr/posts/HMFHzVb8vhQ56vJ50MiZw/fouju-la-fuite-en-avant-des-data-centers-doit-s-arreter"
+            }
+          ]
+        }
+      ],
+      "caveat": "État documentaire au 7 décembre 2026. Les engagements économiques, énergétiques et environnementaux annoncés ne sont pas assimilés à des résultats. Les demandes de recours, avis, décisions préfectorales et discours politiques sont des catégories distinctes ; la prise de position des Écologistes déjà reliée au projet conserve son statut d'attribution initial."
+    }
   },
   {
     "id": "dc-poulainville",
