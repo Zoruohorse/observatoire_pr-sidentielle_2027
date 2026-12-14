@@ -105,3 +105,38 @@ Les 195, ~200 et 212 hectares ne sont pas un chiffre homogène d'artificialisati
 - L'avis d'une autorité indépendante, l'autorisation préfectorale, la déclaration d'un promoteur, la demande d'un collectif et l'expression politique ne sont pas interchangeables.
 - L'absence de jugement, de suspension ou de permis définitif désigne **l'absence d'élément établi dans les corpus au 7 décembre**, non une assertion sur toute l'actualité ultérieure.
 - Les cartes et points de vigilance suivent le module de présentation créé pour Golfe de Gascogne, ces derniers étant refermés par défaut.
+
+## Poulainville, Montereau et Escaudain — intégration documentaire du 14 décembre 2026
+
+**Sources examinées :** [cartographie Poulainville](https://zoruohorse.github.io/cartographies_poulainville/), [cartographie Montereau](https://zoruohorse.github.io/cartographies_montereau/) et [cartographie Escaudain](https://zoruohorse.github.io/cartographies_Escaudain/). Leurs référentiels `data/meta.json` indiquent tous une **dernière consolidation du 9 novembre 2026**.
+
+La sélection a été réalisée après examen des tableaux d'acteurs, déclarations, preuves, sources, relations et chronologie ainsi que des contenus éditoriaux et des audits disponibles. Les sources sans URL exploitable, les interprétations non étayées et les reprises nationales non spécifiques au projet ont été exclues.
+
+### Poulainville — `dc-poulainville`
+
+- **Quatre repères :** liquidation de l'ancienne Ÿnsect/ŸnFarm ; pré-réservation RTE de **700 MW depuis le 31 juillet 2026** (neuf mois au maximum, prorogeables sous conditions) ; absence d'exploitant définitivement documenté ; projections de 100–200 emplois initiaux puis 300–400 à terme par Amiens Métropole.
+- **Quatre vigilances :** critique du modèle régional des méga-data centers par Les Écologistes Hauts-de-France citant Poulainville le 6 novembre ; avis nuancés de Léon Deffontaines et Rémi Cardon ; interrogations sur le refroidissement, l'eau et l'électricité ; critique de la liquidation Ÿnsect par François Ruffin qui **ne constitue pas** une opposition au futur data center.
+- Le lien institutionnel renvoie à la communication **RTE relative au site**, et non à sa page Fast Track générique.
+- **Aucun opérateur de data center n'est désigné par inférence :** Mistral AI et Eclairion ne sont que des pistes ou signaux faibles du référentiel ; aucune opposition locale formelle n'y est établie.
+
+### Montereau — `dc-montereau`
+
+- **Cinq repères :** implantation sur l'ex-centrale de **Vernou-la-Celle-sur-Seine et La Grande-Paroisse** ; EDF et OpCore (iliad/InfraVia), environ **4 Md€ envisagés** ; bail signé **début mai 2026 selon une présentation EDF du 29 mai** ; puissance décrite seulement comme « plusieurs centaines de MW » ; première phase annoncée en 2025 pour 2027, sans réalisation constatée au 9 novembre 2026.
+- **Quatre vigilances :** le bail ne vaut ni permis ni mise sous tension ; soutien des trois maires assorti d'exigences d'emploi et de concertation ; retombées chaleur, eau, emplois à qualifier ; critiques nationales portant principalement sur Fouju à ne pas attribuer automatiquement au projet Montereau.
+- Le lien institutionnel renvoie au **communiqué EDF de novembre 2025**. La référence du bail est la présentation EDF publiée par l'Institut Paris Region.
+- La friche de **20,6 ha** est l'emprise de l'appel à manifestation d'intérêt 2025, pas la superficie définitive bâtie. Aucun collectif local opposé nommément au site Montereau n'est identifié dans le corpus.
+
+### Escaudain — `dc-escaudain`
+
+- **Cinq repères :** projet Data4/Brookfield/BT Immo de quatre data centers ; **700 MW bruts à terme** ; annonce Data4 de **5 Md€** contre montant de **10 Md€ évoqué par l'agglomération**, périmètres non conciliés ; surfaces de **33/36/38 ha** selon l'objet mesuré ; enquête publique sur la modification n° 3 du **PLUi programmée du 10 novembre au 10 décembre 2026** dans le corpus du 9 novembre.
+- **Quatre vigilances :** performances projetées (eau, PUE, biodiversité) non mesurées ; 2 400 emplois régionaux prévisionnels et projet de formation ; soutien historique de Bruno Saligot lorsqu'il était maire et absence de position personnelle établie de sa successeure Catherine Mercier-Dhennain ; absence de collectif local d'opposition spécifiquement identifié dans le corpus, sans présumer du consensus.
+- Le lien institutionnel renvoie à la **page dédiée au campus Data4 de La Porte du Hainaut**, et non à la documentation générique du raccordement RTE.
+- La consultation PLUi ne vaut pas autorisation d'exploitation. Les contestations d'autres projets du Douaisis ne sont pas transposées à Escaudain.
+
+### Non-duplication, limites et périmètre
+
+Les trois fiches ont été enrichies exclusivement dans `data/projects.json` via `documentary_context`, déjà interprété par l'application et doté d'un accordéon « Oppositions locales, contentieux et points de vigilance » fermé par défaut. Les **12 autres fiches de projets demeurent inchangées**.
+
+**Aucune nouvelle expression politique ni relation partis/projets n'a été créée :** les prises de position locales, régionales ou générales sont conservées comme contexte sourcé tant que leur qualification dans le corpus présidentiel n'est pas établie. Il serait incorrect de transformer des critiques de l'ancienne Ÿnsect, de Fouju ou d'autres data centers en oppositions formelles à Poulainville, Montereau ou Escaudain.
+
+Les dates d'arrêté documentaire **9 novembre 2026** ne sont pas des validations indépendantes au jour d'intégration, le **14 décembre 2026**. Les dossiers pourront être réexaminés ultérieurement si de nouvelles sources probantes apparaissent.
