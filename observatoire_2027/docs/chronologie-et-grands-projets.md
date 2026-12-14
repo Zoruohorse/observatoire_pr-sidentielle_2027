@@ -57,3 +57,17 @@ La sélection comporte quatre repères documentaires — capacité et longueur, 
 - Absence d'une nouvelle décision juridictionnelle : constat limité au corpus daté du 7 décembre, non affirmation générale pour les jours suivants.
 
 Aucune autre fiche projet n'a été modifiée. Les repères apparaissent dans une section indépendante ; les oppositions et contentieux sont repliés par défaut. Les expressions politiques restent distinctes et ne sont ajoutées que si des prises de position nominatives sont directement documentées.
+
+## Cartographie externe Fos–Jonquières — sélection du 14 décembre 2026
+
+**Source :** [Zoruohorse/cartographies_Fos](https://github.com/Zoruohorse/cartographies_Fos), corpus consolidé jusqu'au **7 décembre 2026**. L'examen a couvert les acteurs, les expressions, les sources et preuves, les liens, la chronologie, les audits de qualification et les contenus descriptifs. Le référentiel contient des **sources historiques dont la preuve ou l'URL est absente** : ne pas les réutiliser comme éléments établis.
+
+**Décision éditoriale :** compléter exclusivement `data/projects.json`, fiche `fos-jonquieres`, au moyen du champ `documentary_context`, en réutilisant le module d'affichage déjà créé pour Golfe de Gascogne. Les autres projets restent inchangés.
+
+**Cinq repères sourcés :** double circuit aérien 400 kV ; enquête ouverte le 9 novembre et prorogée par arrêté du 3 décembre jusqu'au 23 décembre 2026 à 16h30 ; plus de 6 GW de demandes industrielles exprimées sur Fos–Berre (et non capacité de cette ligne) ; coûts comparatifs de l'aérien et du souterrain estimés par RTE et contestés ; délibération CRE 2026-203 relative à 2 500 MW supplémentaires et 406,1 M€ pour **l'ensemble des ouvrages mutualisés** de Fos-Lavéra, non pour la seule liaison.
+
+**Quatre vigilances documentées :** avis défavorable du Parc de Camargue rapporté au 4 décembre (texte intégral de l'acte non relu dans la cartographie) ; propos d'Édouard Philippe du 6 novembre demandant examen des alternatives au tracé aérien ; divergences de responsables politiques locaux ou nationaux dont Emmanuel Taché, Delphine Batho et François de Canson ; contributions à l'enquête et absence de représentativité statistique ou d'autorisation déjà délivrée.
+
+**Rattachement de deux expressions existantes, sans création d'expressions :** `cb4-expr-083-1` (Nora Mebarek, PS) et `cb4-expr-083-2` (Nicolas Koukas, PCF), rattachées à l'unique source `cb4-60c710ba-0fc0-4299-857b-f0690fbdf23e` qui vise explicitement la ligne THT aérienne en pays d'Arles. Leur statut **`pending` reste inchangé**, la date d'expression étant inférée de la collecte et aucun verbatim direct n'ayant été contrôlé. L'alias `ligne THT aérienne en pays d’Arles` est enregistré pour justifier l'association nominative dans la validation des fiches projets. Ce rattachement ne constitue pas un programme national commun PS–PCF.
+
+**Précautions :** enquête publique ≠ DUP ; avis environnemental et rapports associatifs ≠ autorisation ; opposition au tracé aérien ≠ opposition à la décarbonation ni à tout raccordement ; dates de publication manquantes non reconstruites ; estimation de coût RTE ≠ coût final ; avis et contributions au registre ≠ sondage. Les 16 assertions historiques sans preuve, 120 relations non documentées et 36 extraits anciens sans URL répertoriés dans le journal de lacunes de la cartographie Fos ne sont pas importés dans l'observatoire.
