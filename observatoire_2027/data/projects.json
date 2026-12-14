@@ -712,13 +712,112 @@
     "name": "Poulainville",
     "type": "data-center",
     "area": "Somme",
-    "description": "Site de projet de centre de données ajouté au dispositif d’implantation accélérée en juillet 2026.",
-    "official_url": "https://www.services-rte.com/fr/decouvrez-nos-offres-de-service/raccorder-une-installation-au-RPT.html",
+    "description": "Friche de l’ancienne usine Ÿnsect envisagée pour un data center ou gigacalculateur ; 700 MW pré-réservés auprès de RTE depuis juillet 2026, sans exploitant définitif établi dans le corpus du 9 novembre 2026.",
+    "official_url": "https://services-rte.org/fr/actualites/validation-par-l-Etat-d-un-nouveau-site-fast-track-a-Poulainville.html",
     "keywords": [
       "Poulainville"
     ],
     "position_ids": [],
-    "source_ids": []
+    "source_ids": [],
+    "documentary_context": {
+      "as_of": "2026-11-09",
+      "origin_title": "Cartographie documentaire Poulainville",
+      "origin_url": "https://zoruohorse.github.io/cartographies_poulainville/",
+      "introduction": "Reconversion industrielle en cours d'étude sur l'ancienne friche Ÿnsect. La pré-réservation du réseau, la désignation d'un opérateur, les emplois annoncés et les oppositions politiques sont des informations de nature distincte.",
+      "facts": [
+        {
+          "label": "Reconversion du site",
+          "value": "Ancienne usine Ÿnsect / ŸnFarm",
+          "detail": "L'activité d'ŸnFarm s'est achevée après la liquidation d'Ÿnsect le 1er décembre 2025. En 2026, le data center est une piste de réemploi du site, pas un ouvrage autorisé ou en fonctionnement.",
+          "references": [
+            {
+              "label": "Amiens Métropole — fin d'Ÿnsect",
+              "url": "https://www.amiens.fr/Actualites/Fin-d-Ynsect-penser-a-l-avenir-des-salaries-et-du-site"
+            }
+          ]
+        },
+        {
+          "label": "Puissance pré-réservée par RTE",
+          "value": "700 MW depuis le 31 juillet 2026",
+          "detail": "Pré-réservation Fast Track de neuf mois au maximum, prorogeable trois mois sous condition. Ni raccordement livré, ni MW IT installés, ni convention finale de raccordement démontrée.",
+          "references": [
+            {
+              "label": "RTE — annonce de pré-réservation",
+              "url": "https://services-rte.org/fr/actualites/validation-par-l-Etat-d-un-nouveau-site-fast-track-a-Poulainville.html"
+            }
+          ]
+        },
+        {
+          "label": "Exploitant définitif",
+          "value": "Non établi au 9 novembre 2026",
+          "detail": "Mistral AI était évoqué comme piste par la presse, sans confirmation. Une offre d'emploi d'Eclairion localisée à Poulainville ne prouve pas l'attribution de l'ancienne usine.",
+          "references": [
+            {
+              "label": "Courrier Picard — hypothèse Mistral AI",
+              "url": "https://www.courrier-picard.fr/id720726/article/2026-05-27/et-si-mistral-ai-implantait-un-data-center-sur-le-site-dynsect-poulainville"
+            },
+            {
+              "label": "MEDEF Somme — absence de confirmation",
+              "url": "https://www.medef-connect.fr/fr/blog/article/la-revue-de-presse-344"
+            }
+          ]
+        },
+        {
+          "label": "Emplois annoncés par Amiens Métropole",
+          "value": "100–200, puis 300–400 à terme",
+          "detail": "Prévisions présentées par Frédéric Fauvet au conseil du 24 septembre et rapportées en octobre 2026 ; pas des emplois déjà créés. L'accompagnement des anciens salariés d'Ÿnsect relève d'un autre dossier.",
+          "references": [
+            {
+              "label": "Amiens Métropole — reconversion envisagée",
+              "url": "https://www.amiens.fr/Actualites/Le-point-sur-Y-nsect-et-Tiamat"
+            }
+          ]
+        }
+      ],
+      "watchpoints": [
+        {
+          "title": "Critique régionale des Écologistes, pas opposition locale prouvée",
+          "description": "Les Écologistes Hauts-de-France citent Poulainville dans leur critique des méga-data centers publiée le 6 novembre 2026 et soutiennent une demande de moratoire. Aucun collectif ni recours propre à la friche de Poulainville n'est documenté.",
+          "references": [
+            {
+              "label": "Les Écologistes Hauts-de-France",
+              "url": "https://lesecologisteshdf.fr/2026/11/06/mobilisation-contre-les-datacenters-du-week-end-du-7-8-novembre/"
+            }
+          ]
+        },
+        {
+          "title": "Avis d'élus nuancés",
+          "description": "Léon Deffontaines accueille favorablement la reconversion tout en souhaitant des technologies françaises ou européennes. Rémi Cardon la juge un moindre mal mais préférerait une autre industrie. Ces deux avis ne constituent pas une opposition organisée au projet.",
+          "references": [
+            {
+              "label": "ICI Picardie — prises de position locales",
+              "url": "https://www.ici.fr/hauts-de-france/somme-80/poulainville/raccordement-electrique-jusqu-a-700-mw-l-ancien-site-ynsect-a-amiens-accueillera-t-il-un-data-center-4421566"
+            }
+          ]
+        },
+        {
+          "title": "Eau, électricité et refroidissement non dimensionnés",
+          "description": "Hadrien Godard a exprimé des réserves sur les besoins potentiels en eau et en électricité. Aucune étude hydrique du futur exploitant ni consommation annuelle constatée n'est disponible dans le corpus.",
+          "references": [
+            {
+              "label": "France 3 — enjeux énergétiques",
+              "url": "https://france3-regions.franceinfo.fr/hauts-de-france/somme/amiens/reconversion-de-l-ancien-site-d-ynsect-une-activite-a-forte-consommation-d-energie-pourrait-bientot-s-y-installer-3398347.html"
+            }
+          ]
+        },
+        {
+          "title": "Critique d'Ÿnsect à ne pas attribuer au futur data center",
+          "description": "La question de François Ruffin concernant la liquidation et les aides publiques à Ÿnsect ne démontre aucune opposition personnelle à un éventuel data center sur la friche.",
+          "references": [
+            {
+              "label": "Assemblée nationale — question n° 11974",
+              "url": "https://questions.assemblee-nationale.fr/q17/17-11974QE.htm"
+            }
+          ]
+        }
+      ],
+      "caveat": "État documentaire de la cartographie au 9 novembre 2026. Aucune expression déjà présente dans l'observatoire ne peut être rattachée nominativement à Poulainville. La critique écologiste est régionale, sans collectif local identifié. Absence d'information dans le corpus ne vaut pas certitude sur l'évolution ultérieure."
+    }
   },
   {
     "id": "dc-montereau",
