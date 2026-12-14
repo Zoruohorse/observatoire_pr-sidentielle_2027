@@ -8,10 +8,150 @@
     "official_url": "https://www.rte-france.com/projets/nos-projets/programme-electrification-fos-berre-provence-2030",
     "keywords": [
       "Fos–Jonquières",
-      "Feuillane–Jonquières-Saint-Vincent"
+      "Feuillane–Jonquières-Saint-Vincent",
+      "ligne THT aérienne en pays d’Arles"
     ],
-    "position_ids": [],
-    "source_ids": []
+    "position_ids": [
+      "cb4-expr-083-1",
+      "cb4-expr-083-2"
+    ],
+    "source_ids": [
+      "cb4-60c710ba-0fc0-4299-857b-f0690fbdf23e"
+    ],
+    "documentary_context": {
+      "as_of": "2026-12-07",
+      "origin_title": "Cartographie documentaire Fos–Jonquières",
+      "origin_url": "https://github.com/Zoruohorse/cartographies_Fos",
+      "introduction": "Synthèse sélective de la cartographie Fos : faits techniques, procédure d'enquête et débats territoriaux. Les opinions d'élus sont distinguées des décisions administratives et des doctrines nationales des partis.",
+      "facts": [
+        {
+          "label": "Nature du projet",
+          "value": "Deux circuits aériens de 400 kV",
+          "detail": "Liaison Feuillane (secteur de Fos)–Jonquières-Saint-Vincent, inscrite dans le programme de renforcement électrique Fos–Berre. Projet soumis aux autorisations, et non ouvrage déjà réalisé.",
+          "references": [
+            {
+              "label": "RTE — dossier et enquête publique",
+              "url": "https://www.rte-france.com/actualites/creation-ligne-aerienne-400-000-volts-entre-fos-sur-mer-jonquieres-saint-vincent-enquete"
+            },
+            {
+              "label": "RTE — programme Fos–Berre",
+              "url": "https://www.rte-france.com/projets/nos-projets/programme-electrification-fos-berre-provence-2030"
+            }
+          ]
+        },
+        {
+          "label": "Enquête publique au 7 décembre",
+          "value": "Du 9 novembre au 23 décembre 2026",
+          "detail": "Prorogation par arrêté interpréfectoral du 3 décembre ; clôture annoncée le 23 décembre à 16 h 30. La réunion du 16 décembre à Arles était programmée dans le corpus ; elle ne constitue pas un résultat déjà constaté. Ni DUP ni autorisation de travaux acquise au 7 décembre.",
+          "references": [
+            {
+              "label": "Préfecture du Gard — prorogation",
+              "url": "https://www.gard.gouv.fr/publications/enquetes-publiques/enquetes-publiques-publiees-en-2026/fos-sur-mer-et-jonquieres-saint-vincent-creation-dune-ligne-electrique-aerienne-2-circuits-400000"
+            },
+            {
+              "label": "Registre officiel — réunions",
+              "url": "https://www.registre-numerique.fr/dup-creation-ligne-aerienne-feuillane-jonquieres/reunions"
+            }
+          ]
+        },
+        {
+          "label": "Demandes industrielles sur Fos–Berre",
+          "value": "Plus de 6 GW exprimés",
+          "detail": "Volume de demandes de raccordement évoqué par RTE pour la zone industrielle élargie ; ne correspond ni à la puissance de cette seule ligne ni à une consommation électrique effective.",
+          "references": [
+            {
+              "label": "RTE — programme régional",
+              "url": "https://www.rte-france.com/projets/nos-projets/programme-electrification-fos-berre-provence-2030"
+            }
+          ]
+        },
+        {
+          "label": "Scénarios aérien et souterrain",
+          "value": "≈ 400 M€ contre 3,5–3,6 Md€",
+          "detail": "Estimations attribuées à RTE pour l'aérien et l'enfouissement à capacité comparable ; RTE envisage une échéance plus tardive (2035) pour l'alternative enterrée. Les opposants contestent les méthodes et périmètres de cette comparaison. Aucun coût final certifié.",
+          "references": [
+            {
+              "label": "Franceinfo / ICI — 9 novembre 2026",
+              "url": "https://www.franceinfo.fr/environnement/biodiversite/projet-de-ligne-tres-haute-tension-en-camargue-l-enterrer-couterait-10-a-12-fois-plus-cher-previent-rte_8274218.html"
+            },
+            {
+              "label": "Maritima — arguments du collectif",
+              "url": "https://maritima.fr/actualites/environnement/fos-sur-mer/16654/ligne-tht-entre-jonquieres-et-fos-sur-mer-cette-enquete-publique-est-loccasion-de-faire-eclater-la-verite"
+            }
+          ]
+        },
+        {
+          "label": "Mutualisation des raccordements Fos-Lavéra",
+          "value": "2 500 MW supplémentaires d’ici fin 2029",
+          "detail": "Délibération CRE n° 2026-203 : 406,1 M€ de coût prévisionnel pour l'ensemble des ouvrages mutualisés, comprenant notamment Feuillane–Jonquières. Ne pas assimiler ces 406,1 M€ au coût propre de la ligne ni les 2 500 MW à sa capacité nominale.",
+          "references": [
+            {
+              "label": "CRE — délibération 2026-203",
+              "url": "https://www.cre.fr/fileadmin/Documents/Deliberations/2026/261008_2026-203_Zone_de_mutualisation_Fos-sur-Mer.pdf"
+            }
+          ]
+        }
+      ],
+      "watchpoints": [
+        {
+          "title": "Avis environnemental du Parc naturel régional de Camargue",
+          "description": "Un avis défavorable adopté à l'unanimité le 4 décembre est rapporté par la presse, avec mention d'un acte indexé CS_2026_055. Le texte intégral de cet acte n'a pas été relu dans la cartographie : ne pas confondre cet avis avec une décision de l'autorité chargée d'autoriser la ligne.",
+          "references": [
+            {
+              "label": "Objectif Sud — compte rendu",
+              "url": "https://www.objectifsud.fr/actualites/arles-le-parc-de-camargue-dans-la-tourmente-173239.php"
+            },
+            {
+              "label": "Parc de Camargue — actes",
+              "url": "https://www.parc-camargue.fr/actes-administratifs.html"
+            }
+          ]
+        },
+        {
+          "title": "Édouard Philippe : demande d'étude des alternatives, pas rejet de l'électrification",
+          "description": "Lors de son déplacement à Arles le 6 novembre 2026, le candidat à la présidentielle demande d'étudier sérieusement les alternatives au tracé aérien pour préserver la Camargue. La cartographie ne lui attribue ni un refus général de la ligne électrique ni un soutien au tracé proposé. Prise de parole individuelle, non programme national d'Horizons.",
+          "references": [
+            {
+              "label": "La Provence — 6 novembre 2026",
+              "url": "https://www.laprovence.com/article/politique/1099039128661414/edouard-philippe-a-arles-sur-la-ligne-tht-il-faut-etudier-les-alternatives-envisageables-la-camargue-le-vaut?id=1099039128661414"
+            }
+          ]
+        },
+        {
+          "title": "Oppositions territoriales et soutiens conditionnels à distinguer",
+          "description": "Emmanuel Taché (député RN) déclare s'opposer à la solution aérienne ; Delphine Batho demande une variante enterrée. François de Canson, président de la Région Sud, défend la concrétisation de l'ouvrage tout en évoquant d'éventuels aménagements. Ces positions ne valent pas doctrine nationale de leurs formations ; distinguer la critique du tracé de l'opposition à tout renforcement du réseau.",
+          "references": [
+            {
+              "label": "La Provence — Emmanuel Taché",
+              "url": "https://www.laprovence.com/article/region/9924375395619214/ligne-tht-le-depute-emmanuel-tache-s-est-entretenu-avec-la-ministre-deleguee-chargee-de-l-energie?id=9924375395619214"
+            },
+            {
+              "label": "GoMet — Delphine Batho",
+              "url": "https://gomet.net/delphine-batho-ge-le-gouvernement-nentend-pas-ce-que-dit-un-territoire/"
+            },
+            {
+              "label": "Mesinfos — François de Canson",
+              "url": "https://mesinfos.fr/provence-alpes-cote-d-azur/francois-de-canson-president-de-region-lyceens-nous-sommes-la-pour-vous-342718.html"
+            }
+          ]
+        },
+        {
+          "title": "Mobilisation et participation : ne pas déduire un résultat de l'enquête",
+          "description": "La cartographie rapporte plus de 1 700 contributions au 2 décembre, à partir de décomptes de presse. Il ne s'agit ni d'un sondage représentatif ni d'individus uniques. Les avis des collectivités, des associations, des filières agricoles et du monde industriel doivent être distingués du futur rapport de la commission d'enquête et d'une décision de DUP.",
+          "references": [
+            {
+              "label": "La Provence — contributions et prorogation",
+              "url": "https://www.laprovence.com/article/societe/2323186820751115/ligne-tht-entre-le-gard-et-fos-sur-mer-lenquete-publique-devrait-etre-prolongee-jusquau-23-decembre?id=2323186820751115"
+            },
+            {
+              "label": "Préfecture du Gard — procédure",
+              "url": "https://www.gard.gouv.fr/publications/enquetes-publiques/enquetes-publiques-publiees-en-2026/fos-sur-mer-et-jonquieres-saint-vincent-creation-dune-ligne-electrique-aerienne-2-circuits-400000"
+            }
+          ]
+        }
+      ],
+      "caveat": "Cartographie source actualisée au 7 décembre 2026. Deux expressions déjà présentes dans l'observatoire, relatives à Nora Mebarek (PS) et Nicolas Koukas (PCF), sont rattachées à ce projet sans modification de leur statut « à confirmer ». Les autres propos des responsables politiques présentés ici relèvent du contexte documentaire et ne sont pas ajoutés comme expressions vérifiées. Plusieurs relations et affirmations historiques du référentiel source demeurent sans preuves qualifiées."
+    }
   },
   {
     "id": "landes-de-gascogne",
