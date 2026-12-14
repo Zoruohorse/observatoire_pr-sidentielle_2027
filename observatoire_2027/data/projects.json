@@ -548,13 +548,151 @@
     "name": "Escaudain",
     "type": "data-center",
     "area": "Nord",
-    "description": "Site de projet de centre de données figurant dans le dispositif national d’implantation accélérée.",
-    "official_url": "https://www.services-rte.com/fr/decouvrez-nos-offres-de-service/raccorder-une-installation-au-RPT.html",
+    "description": "Campus Data4 envisagé sur l'ancienne friche des Soufflantes à Escaudain : quatre data centers, objectif de 700 MW bruts et modification du PLUi en instruction au dernier état documentaire du 9 novembre 2026.",
+    "official_url": "https://www.agglo-porteduhainaut.fr/campus-data-centers/",
     "keywords": [
       "Escaudain"
     ],
     "position_ids": [],
-    "source_ids": []
+    "source_ids": [],
+    "documentary_context": {
+      "as_of": "2026-11-09",
+      "origin_title": "Cartographie du campus de data centers d’Escaudain",
+      "origin_url": "https://zoruohorse.github.io/cartographies_Escaudain/",
+      "introduction": "Projet Data4 de reconversion de la friche des Soufflantes. Les montants, puissances, surfaces et objectifs environnementaux doivent être rapportés à leur périmètre et distingués des autorisations ou résultats déjà acquis.",
+      "facts": [
+        {
+          "label": "Porteurs et programme",
+          "value": "Data4, Brookfield et BT Immo · 4 data centers",
+          "detail": "Consortium sélectionné pour le site des Soufflantes. Les porteurs prévoient quatre centres de données et une première mise en service à partir de 2030 selon la collectivité ; il ne s'agit pas de bâtiments en fonctionnement.",
+          "references": [
+            {
+              "label": "Data4 — présentation du campus",
+              "url": "https://www.data4group.com/ia/a-escaudain-data4-lance-son-plus-grand-campus-de-data-centers-en-france-pour-accompagner-lessor-de-lia-en-europe/"
+            },
+            {
+              "label": "La Porte du Hainaut — projet",
+              "url": "https://www.agglo-porteduhainaut.fr/campus-data-centers/"
+            }
+          ]
+        },
+        {
+          "label": "Puissance brute visée à terme",
+          "value": "700 MW",
+          "detail": "Objectif de capacité brute du site, distinct de la puissance informatique MW IT et de la capacité déjà livrée par le réseau. La sélection du projet ne signifie pas la mise en service électrique du campus.",
+          "references": [
+            {
+              "label": "La Porte du Hainaut — caractéristiques",
+              "url": "https://www.agglo-porteduhainaut.fr/campus-data-centers/"
+            }
+          ]
+        },
+        {
+          "label": "Deux périmètres d'investissement annoncés",
+          "value": "5 Md€ par Data4 ; 10 Md€ évoqués par la collectivité",
+          "detail": "Data4 annonce 5 Md€ en juin 2026 ; La Porte du Hainaut évoque 10 Md€ pour un périmètre impliquant Brookfield et Data4 qui n'est pas détaillé. Ces montants ne sont ni des coûts comparables établis ni des dépenses constatées.",
+          "references": [
+            {
+              "label": "Data4 — communiqué de juin 2026",
+              "url": "https://www.data4group.com/wp-content/uploads/2026/06/CP_Data4_Annonce_Campus_Escaudain_VF.pdf"
+            },
+            {
+              "label": "La Porte du Hainaut — consolidation",
+              "url": "https://www.agglo-porteduhainaut.fr/consolidation-du-projet-de-campus-numerique-a-escaudain/"
+            }
+          ]
+        },
+        {
+          "label": "Surfaces de référence",
+          "value": "33 / 36 / 38 hectares",
+          "detail": "Le campus annoncé par Data4 couvre environ 33 ha, la zone visée par la modification du PLUi environ 36 ha, et la friche historique environ 38 ha. Ces périmètres ne décrivent pas une artificialisation identique.",
+          "references": [
+            {
+              "label": "La Porte du Hainaut — modification du PLUi",
+              "url": "https://www.agglo-porteduhainaut.fr/concertation-soufflantes/"
+            },
+            {
+              "label": "La Porte du Hainaut — ancienne friche",
+              "url": "https://www.agglo-porteduhainaut.fr/campus-data-centers/"
+            }
+          ]
+        },
+        {
+          "label": "Enquête publique PLUi programmée",
+          "value": "10 novembre – 10 décembre 2026",
+          "detail": "Enquête annoncée sur l'ouverture à l'urbanisation des Soufflantes, après concertation du 4 mai au 4 juin. Au 9 novembre, l'enquête n'était pas commencée : le référentiel ne documente pas ses conclusions ni une autorisation d'exploitation définitive.",
+          "references": [
+            {
+              "label": "La Porte du Hainaut — avis d'enquête",
+              "url": "https://www.agglo-porteduhainaut.fr/enquete-publique-les-soufflantes/"
+            },
+            {
+              "label": "La Porte du Hainaut — concertation",
+              "url": "https://www.agglo-porteduhainaut.fr/concertation-soufflantes/"
+            }
+          ]
+        }
+      ],
+      "watchpoints": [
+        {
+          "title": "Objectifs environnementaux non mesurés en exploitation",
+          "description": "La collectivité annonce environ 2 000 m³ d'eau par an, un PUE de l'ordre de 1,2, une réserve naturelle de 6 ha et la plantation de 2 500 arbres. Il s'agit d'objectifs ou d'engagements, non de performances observées sur un campus déjà exploité.",
+          "references": [
+            {
+              "label": "La Porte du Hainaut — engagements annoncés",
+              "url": "https://www.agglo-porteduhainaut.fr/campus-data-centers/"
+            }
+          ]
+        },
+        {
+          "title": "Emplois et formation : projections des porteurs",
+          "description": "Data4 annonce 2 400 emplois pérennes à terme à l'échelle régionale et un pôle de formation « Data4 Pour Tous ». Ce ne sont pas 2 400 emplois directs déjà créés sur site ; les partenariats académiques détaillés ne sont pas établis dans le corpus.",
+          "references": [
+            {
+              "label": "Data4 — annonces d'emploi",
+              "url": "https://www.data4group.com/wp-content/uploads/2026/06/CP_Data4_Annonce_Campus_Escaudain_VF.pdf"
+            },
+            {
+              "label": "Data4 — pôle de formation",
+              "url": "https://www.data4group.com/ia/a-escaudain-data4-lance-son-plus-grand-campus-de-data-centers-en-france-pour-accompagner-lessor-de-lia-en-europe/"
+            }
+          ]
+        },
+        {
+          "title": "Changement de maire et attributions politiques",
+          "description": "Aymeric Robin, président de La Porte du Hainaut, soutient la reconversion des Soufflantes ; Bruno Saligot soutenait le campus comme maire en décembre 2025 mais a quitté ce mandat en mars 2026. Aucune position personnelle de la nouvelle maire Catherine Mercier-Dhennain sur le projet n'est établie dans les sources examinées.",
+          "references": [
+            {
+              "label": "Data4 — déclaration du partenariat",
+              "url": "https://www.data4group.com/wp-content/uploads/2026/06/CP_Data4_Annonce_Campus_Escaudain_VF.pdf"
+            },
+            {
+              "label": "France 3 — déclaration historique de Bruno Saligot",
+              "url": "https://france3-regions.franceinfo.fr/hauts-de-france/nord-0/valenciennes/2400-emplois-crees-a-terme-un-data-center-pour-relancer-l-emploi-et-la-filiere-numerique-a-escaudain-3266747.html"
+            },
+            {
+              "label": "Ministère de l’Intérieur — scrutin 2026",
+              "url": "https://www.resultats-elections.interieur.gouv.fr/municipales2026/ensemble_geographique/32/59/59205/"
+            }
+          ]
+        },
+        {
+          "title": "Opposition locale non établie et projets régionaux distincts",
+          "description": "Aucun collectif local formellement opposé au seul projet d'Escaudain n'est identifié dans le corpus. Une enquête sur la sélection du consortium n'est pas une opposition militante. Les mobilisations contre d'autres data centers dans le Douaisis ne sont pas transférables à Escaudain.",
+          "references": [
+            {
+              "label": "Mediacités — sélection du consortium",
+              "url": "https://www.mediacites.fr/enquete/lille/2026/06/19/data-centers-comment-data4-a-decroche-le-pompon-lacces-aux-700-megawatts-de-la-friche-usinor-a-escaudain/"
+            },
+            {
+              "label": "La Porte du Hainaut — procédure propre aux Soufflantes",
+              "url": "https://www.agglo-porteduhainaut.fr/enquete-publique-les-soufflantes/"
+            }
+          ]
+        }
+      ],
+      "caveat": "Référentiel arrêté au 9 novembre 2026, avant l'enquête PLUi alors programmée. Les puissances et investissements sont des objectifs, non des capacités ou dépenses réalisées. Aucun opposant local formel et aucune expression présidentielle explicitement attribuée à Escaudain ne sont identifiés dans ce corpus ; ce constat ne démontre pas une acceptabilité unanime."
+    }
   },
   {
     "id": "dc-fouju",
