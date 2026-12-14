@@ -334,6 +334,31 @@ for p in projects:
         errors.append(f"Projet RTE {project_id}: référence publique officielle absente.")
     if p.get("official_url") and not str(p["official_url"]).startswith("https://"):
         errors.append(f"Projet {project_id}: URL institutionnelle invalide.")
+    # Les repères externes d'un projet sont distincts des prises de position politiques.
+    context = p.get("documentary_context")
+    if context is not None:
+        if not isinstance(context, dict) or not str(context.get("origin_url") or "").startswith("https://"):
+            errors.append(f"Projet {project_id}: origine de la cartographie non qualifiée.")
+        else:
+            try:
+                date.fromisoformat(context.get("as_of", ""))
+            except (TypeError, ValueError):
+                errors.append(f"Projet {project_id}: date du corpus documentaire invalide.")
+            for group, required in (("facts", ("label", "value", "detail")),
+                                    ("watchpoints", ("title", "description"))):
+                entries = context.get(group, [])
+                if not isinstance(entries, list):
+                    errors.append(f"Projet {project_id}: catégorie documentaire {group} invalide.")
+                    continue
+                for index, entry in enumerate(entries, start=1):
+                    if not isinstance(entry, dict) or any(not entry.get(k) for k in required):
+                        errors.append(f"Projet {project_id}: entrée {group}/{index} incomplète.")
+                        continue
+                    refs = entry.get("references", [])
+                    if not isinstance(refs, list) or not refs or any(
+                            not isinstance(ref, dict) or not ref.get("label") or
+                            not str(ref.get("url") or "").startswith("https://") for ref in refs):
+                        errors.append(f"Projet {project_id}: références absentes ou invalides dans {group}/{index}.")
     for pid in p.get("position_ids", []):
         expression = next((x for x in data["positions"] if x.get("id") == pid), None)
         if expression is None:
