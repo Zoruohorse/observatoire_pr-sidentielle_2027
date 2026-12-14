@@ -2,7 +2,7 @@
  * Les correspondances lexicales ne valent pas validation éditoriale.
  * Pour un rattachement définitif, renseigner des axis_ids explicites après vérification humaine.
  */
-const normalize = s => String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+const normalize = s => String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[’‘]/g,"'").toLowerCase();
 const patterns = {
   'objectifs': /\b(?:objectif|vise|visent|atteindre|atteint|cible|trajectoire|ambition|capacite|gw|twh|mw|pourcentage|%|100 %)\b/,
   'mesures': /\b(?:propos|prevo|souhait|demande|instaur|mettr|interdi|autoris|modifi|supprim|renforc|reform|relanc|creer|lanc|adopt|soutien|aide)\w*/,
