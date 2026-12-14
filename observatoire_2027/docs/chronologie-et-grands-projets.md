@@ -71,3 +71,37 @@ Aucune autre fiche projet n'a été modifiée. Les repères apparaissent dans un
 **Rattachement de deux expressions existantes, sans création d'expressions :** `cb4-expr-083-1` (Nora Mebarek, PS) et `cb4-expr-083-2` (Nicolas Koukas, PCF), rattachées à l'unique source `cb4-60c710ba-0fc0-4299-857b-f0690fbdf23e` qui vise explicitement la ligne THT aérienne en pays d'Arles. Leur statut **`pending` reste inchangé**, la date d'expression étant inférée de la collecte et aucun verbatim direct n'ayant été contrôlé. L'alias `ligne THT aérienne en pays d’Arles` est enregistré pour justifier l'association nominative dans la validation des fiches projets. Ce rattachement ne constitue pas un programme national commun PS–PCF.
 
 **Précautions :** enquête publique ≠ DUP ; avis environnemental et rapports associatifs ≠ autorisation ; opposition au tracé aérien ≠ opposition à la décarbonation ni à tout raccordement ; dates de publication manquantes non reconstruites ; estimation de coût RTE ≠ coût final ; avis et contributions au registre ≠ sondage. Les 16 assertions historiques sans preuve, 120 relations non documentées et 36 extraits anciens sans URL répertoriés dans le journal de lacunes de la cartographie Fos ne sont pas importés dans l'observatoire.
+
+## Cartographies externes Fouju et Châteauroux–Ozans — intégration du 14 décembre 2026
+
+**Corpus source :** [Fouju](https://zoruohorse.github.io/cartographies_Fouju/) et [Châteauroux / Ozans](https://zoruohorse.github.io/cartographies_chateauroux/), chacun mis à jour au **7 décembre 2026** selon son fichier `data/meta.json`.
+
+La sélection s'appuie sur les référentiels complets structurés (acteurs, positions, preuves, sources, relations, chronologie, contenus et audits), ainsi que sur les rapports de relecture et de qualification. Les chiffres suivants sont **états documentaires historiques**, pas des vérifications de l'avancement des chantiers au 14 décembre.
+
+### Campus IA de Fouju
+
+La fiche `dc-fouju` conserve sa prise de position politique existante `cb4-expr-089-2` (Les Écologistes, statut `pending`) et sa source associée, sans création d'expression nouvelle.
+
+Les **cinq repères sourcés** ajoutés dans `documentary_context` couvrent : porteurs et raccordement RTE, dimensionnement à 1,4 GW *envisagé*, puissance contractualisée de 700 MW selon la réponse gouvernementale au Sénat, arrêtés préfectoraux du 29 juillet 2026, et calendrier de premières phases annoncé en 2028.
+
+Les **quatre vigilances** couvrent : les six recours associatifs annoncés contre des actes distincts sans annulation connue, la question sénatoriale de Marianne Margaté sur le fioul et le classement Seveso (sans constat d'infraction établi), les engagements non vérifiés du porteur en matière de gouvernance et de chaleur récupérée, et les interventions distinctes de responsables politiques (Arnaud Saint-Martin, Ersilia Soudais, Cyrielle Chatelain). Un discours critique sur le projet n'est pas assimilé à une position nationale unifiée des partis.
+
+Les surfaces de 70 et 88–90 ha renvoient à des périmètres différents ; la puissance de 1,4 GW est une cible et non de la consommation observée. Le lien officiel du projet renvoie désormais à la fiche **CNDP** plutôt qu'à la page générale de raccordement RTE.
+
+### Google Ozans — Châteauroux / Étrechet
+
+La fiche `dc-chateauroux` conserve sa prise de position `cb4-expr-021-1` (Bruno Retailleau, statut `pending`) et son lien source, sans créer de nouveaux dossiers politiques sur la foi de brèves.
+
+Les **cinq repères sourcés** ajoutés couvrent : porteurs et situation du site, 120 MW à 225 kV pour le premier bâtiment prévu à l'horizon 2030, montée en puissance conditionnelle vers 300 MW puis jusqu'à 1 200 MW sur 400 kV, concertation préalable CNDP programmée du 2 novembre 2026 au 10 janvier 2027, et MoU Google–Engie du 13 novembre concernant des études de solutions énergétiques et de valorisation de chaleur (sans contrat définitif).
+
+Les **quatre vigilances** couvrent : demandes de suspension de la concertation sans recours judiciaire déposé établi au 7 décembre, divergence de positions territoriales et politiques (notamment François Bonneau, Gil Avérous et Bruno Retailleau), controverses sur les hectares, les emplois et l'environnement, et distinction entre Ozans, la ligne RTE Éguzon–Marmagne et l'autre prospection à Villedieu-sur-Indre.
+
+Les 195, ~200 et 212 hectares ne sont pas un chiffre homogène d'artificialisation ; les emplois annoncés ne sont pas des emplois créés. Le lien institutionnel de la fiche renvoie à la présentation du projet sur la plateforme de concertation Google–RTE.
+
+### Règles de qualification conservées
+
+- Les nouveaux éléments sont insérés **uniquement** dans `documentary_context` des deux fiches et ne modifient pas les autres fiches ni les statuts des expressions existantes.
+- Chaque fait ou vigilance est relié à une ou plusieurs références **HTTPS** provenant des dépôts sources ; aucun URL n'a été reconstitué.
+- L'avis d'une autorité indépendante, l'autorisation préfectorale, la déclaration d'un promoteur, la demande d'un collectif et l'expression politique ne sont pas interchangeables.
+- L'absence de jugement, de suspension ou de permis définitif désigne **l'absence d'élément établi dans les corpus au 7 décembre**, non une assertion sur toute l'actualité ultérieure.
+- Les cartes et points de vigilance suivent le module de présentation créé pour Golfe de Gascogne, ces derniers étant refermés par défaut.
