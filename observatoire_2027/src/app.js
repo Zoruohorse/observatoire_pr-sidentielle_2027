@@ -284,6 +284,13 @@ function positionStatementPoints(p){
  const pieces=raw.split(/;\s+|\s+et\s+(?=(?:conteste|réaffirme|refuse|demande|défend|soutient|propose|souhaite|appelle|préconise|critique|rejette|annonce|réclame|privilégie|conditionne)\b)/iu).map(v=>v.trim()).filter(Boolean);
  return (pieces.length>1&&pieces.length<5?pieces:[raw]).map(t=>t.charAt(0).toLocaleUpperCase('fr')+t.slice(1));
 }
+function profilePointText(raw){
+ const t=String(raw||'');
+ const pattern=/(?<![\p{L}\p{N}])(nucléaire|énergies? renouvelables?|éolien en mer|data centers?|IA|intelligence artificielle|raccordement|souveraineté|sobriété|moratoire|RTE|EPR2?|PPE|SNBC|LFI|RN|PS|PCF|LR)(?![\p{L}\p{N}])/giu;
+ let out='',last=0,count=0,match;
+ while((match=pattern.exec(t))&&count<2){out+=e(t.slice(last,match.index))+'<strong>'+e(match[0])+'</strong>';last=match.index+match[0].length;count++;}
+ return out+e(t.slice(last));
+}
 function positionDetailTitle(p){
  return String(p.proposal||p.title||'Prise de position').trim();
 }
@@ -307,7 +314,7 @@ function positionEditorialPage(p){
  const tags=(p.theme_ids||[]).map(t=>get('themes',t)).filter(Boolean);
  const badge=`<span class="scope-origin ${partyClass(p.party_id,org)}" data-party="${e(p.party_id||'')}"><span class="party-badge">${e(partyLabels[p.party_id]||'—')}</span><span class="scope-party-name">${e(org||name('parties',p.party_id))}</span></span>`;
  const meta=`<div class="detail-attribution">${badge}<strong class="detail-speaker">${e(speaker)}</strong><span class="detail-status" data-status="${e(p.status||'pending')}">${verified?'Expression vérifiée':'À confirmer'}</span><span class="detail-date">${p.date?e(p.date):'Date non renseignée'}${p.date_inferred?' · extraction présumée':''}</span></div>`;
- const points=items.length?`<ul class="editorial-points">${items.map(t=>`<li>${e(t)}</li>`).join('')}</ul>`:'<p class="muted">Aucune proposition renseignée dans le corpus.</p>';
+ const points=items.length?`<ul class="editorial-points">${items.map(t=>`<li>${profilePointText(t)}</li>`).join('')}</ul>`:'<p class="muted">Aucune proposition renseignée dans le corpus.</p>';
  const quote=p.quote?`<section class="editorial-block detail-quote-block"><h2>${verified?'Verbatim documenté':'Extrait retranscrit dans le corpus'}</h2><blockquote>${e(p.quote)}</blockquote>${!verified?'<p class="detail-caution">Formulation non encore recoupée avec la source primaire.</p>':''}</section>`:'';
  const analyses=D.analyses.filter(x=>(x.position_ids||[]).includes(p.id));
  return `<h1 class="detail-editorial-title">${e(positionDetailTitle(p))}</h1>
@@ -340,7 +347,7 @@ function actorEditorialPage(x){
  const statements=expressions.length?`<ul class="editorial-points actor-statement-list">${expressions.map(p=>`<li>${a('position',p.id,p.proposal||p.title||'Prise de parole')}${p.date?`<span class="actor-statement-date">${e(p.date)}${p.date_inferred?' (extraction)':''}</span>`:''}<span class="detail-status" data-status="${e(p.status)}">${p.status==='verified'?'Vérifiée':'À confirmer'}</span></li>`).join('')}</ul>`:'<p class="detail-no-evidence">Aucune prise de parole explicitement attribuée à cette personnalité dans le corpus. Aucune position politique ne peut en être déduite.</p>';
  return `<h1 class="detail-editorial-title">${e(x.name)}</h1>
  <article class="panel editorial-panel documented-profile actor-editorial-panel">
- <div class="detail-attribution">${partyBadge}<strong class="detail-speaker">${e(x.role||'Personnalité répertoriée')}</strong><span class="detail-status" data-status="${e(x.status==='à vérifier'?'pending':'verified')}">${e(x.status||'Statut non précisé')}</span></div>
+ <div class="detail-attribution">${partyBadge}<strong class="detail-speaker">${e(x.role||'Personnalité répertoriée')}</strong><span class="detail-status" data-status="${e(x.status==='Fonction documentée par source officielle'?'verified':'pending')}">${e(x.status||'Statut non précisé')}</span></div>
  ${roleLines.length?`<section class="editorial-block"><h2>Fonctions recensées dans le corpus</h2>${roles}</section>`:''}
  <section class="editorial-block"><h2>Prises de parole directement attribuées (${expressions.length})</h2>${statements}</section>
  ${actorEvidence(x,expressions)}
