@@ -140,3 +140,40 @@ Les trois fiches ont été enrichies exclusivement dans `data/projects.json` via
 **Aucune nouvelle expression politique ni relation partis/projets n'a été créée :** les prises de position locales, régionales ou générales sont conservées comme contexte sourcé tant que leur qualification dans le corpus présidentiel n'est pas établie. Il serait incorrect de transformer des critiques de l'ancienne Ÿnsect, de Fouju ou d'autres data centers en oppositions formelles à Poulainville, Montereau ou Escaudain.
 
 Les dates d'arrêté documentaire **9 novembre 2026** ne sont pas des validations indépendantes au jour d'intégration, le **14 décembre 2026**. Les dossiers pourront être réexaminés ultérieurement si de nouvelles sources probantes apparaissent.
+
+## Chaingy, Celtic, Dunkerque et Amiens — mise à jour du 15 décembre 2026
+
+**Sources examinées :** [Chaingy–Dambron](https://zoruohorse.github.io/cartographies_chaingy/), [Celtic Interconnector](https://zoruohorse.github.io/cartographies_celtic/), [Dunkerque / Loon-Plage](https://zoruohorse.github.io/cartographies_dunkerque_loon_plage/) et [Amiens–Petit-Caux](https://zoruohorse.github.io/Cartographies_Amiens/). Les quatre référentiels indiquent un dernier état documentaire au **7 décembre 2026**.
+
+L'examen porte sur les référentiels structurés de chaque dépôt (acteurs, positions, preuves, sources, relations, chronologie), les synthèses, les états techniques et juridiques, ainsi que les audits du corpus. Les références reprises dans les fiches sont toutes des URL préexistantes de leurs `data/sources.json`. Les documents juridiques y sont utilisés selon les qualifications textuelles relevées dans ces référentiels.
+
+### Chaingy–Dambron — `chaingy-dambron`
+
+**Cinq repères sourcés :** 26 km de ligne aérienne 400 kV et dépose de deux anciennes lignes 225 kV ; +2 300 MW de capacité de transit annoncée par RTE ; DUP signée le **20 novembre 2026**, publiée le 25 et applicable le 26 (avec mise en compatibilité du PLUi) ; estimation RTE ≈ 50 M€ et PAP 3 M€ sur une autre assiette ; 62 pylônes et travaux prévisionnels 2027–fin 2028.
+
+**Quatre vigilances :** dérogations espèces protégées encore à établir ; servitudes et indemnisations des agriculteurs ; recommandations IGEDD et demandes des riverains d'Ingré ; projet de batteries Enertrag de Dambron distinct et opposition du maire à ce dernier **non transposable** à la ligne RTE. La DUP ne prouve ni mise en œuvre des prescriptions ERC ni autorisation de chantier complète.
+
+### Celtic Interconnector — `celtic-interconnector`
+
+**Cinq repères sourcés :** liaison RTE–EirGrid 700 MW / environ 575 km ; mise sous tension annoncée des stations Ballyadam et Ar Merzher le **3 décembre 2026** ; exploitation commerciale encore attendue au **T4 2028** ; 84 km de câbles ensouillés et protégés en Irlande et 97–98 km posés côté français selon les sources et les étapes ; distinction entre référence régulatoire 2022 à 1,482 Md€, subvention CEF 530,7 M€ et financements bancaires 800 M€.
+
+**Quatre vigilances :** restrictions maritimes et pêche à lever en 2027 ; 229 M€ de moyens temporaires irlandais **non imputables intégralement** à Celtic ; projections critiques de coûts sans décision budgétaire révisée prouvée ; fonds communautaire et CEF distincts. Aucune position de formation candidate française ne peut être déduite des débats irlandais ou des campagnes contre les data centers.
+
+### Dunkerque / Loon-Plage — `dc-dunkerque-loon-plage`
+
+**Cinq repères sourcés :** projet SoftBank et rôle industriel de Schneider Electric ; pré-réservation RTE **1 300 MW** à Loon-Plage depuis le **17 septembre 2026** ; autre pré-réservation **700 MW à Bourbourg** distincte ; annonces régionales de 45 Md€ et 3,1 GW sur plusieurs sites, distinctes des 75 Md€ et 5 GW à l'échelle nationale potentielle ; désignation de deux garants CNDP le 7 octobre 2026.
+
+**Quatre vigilances :** premier rassemblement local rapporté en novembre sans nombre ou organisateur confirmé ; recours associatifs seulement envisagés ; **motion régionale écologiste rejetée** le 12 novembre, sans effet réglementaire ; besoins en eau et en électricité non chiffrés sur le site ; emplois et souveraineté non inférés à partir du programme SoftBank ou de l'usine Schneider.
+
+### Amiens–Petit-Caux — `amiens-petit-caux`
+
+**Cinq repères sourcés :** double circuit aérien 400 kV / environ 80 km, +6 000 MW de transit annoncés, coût prévisionnel 390 M€ ; **DUP ministérielle du 8 juin 2026** ; DUP des postes Dosset et Bresle du 1er juillet, sous d'autres actes et maîtres d'ouvrage ; **deux requêtes déposées contre la DUP de la ligne** (2604120 et 2604119), transmises le 27 août pour attribution de compétence, **sans décision au fond** ; prévisions de travaux 2028–2034 et dépose de 55 km d'une liaison 225 kV distincte.
+
+**Quatre vigilances :** tracé à travers la forêt d'Eu et variante demandée par STOP THT 76-80 ; requête concernant le poste Dosset seulement rapportée dans la presse ; revendications agricoles sur les indemnisations et la « perte de chance » ; discussion des besoins de RTE et convergence ponctuelle des contestations lors du rassemblement au Bosquel (autre projet de data center).
+
+### Règles d'affichage et de qualification
+
+- L'ensemble des **15 fiches « Grands projets »** affiche désormais la section **« Expressions politiques concernant ce projet » avant « Repères documentés sur le projet »**, même lorsque la première est vide.
+- Les quatre nouveaux dossiers sont ajoutés exclusivement au champ `documentary_context` des fiches existantes. Les onze autres projets sont conservés sans changement de données.
+- **Aucune expression politique nouvelle** n'est créée ni rattachée sans correspondance explicite avec les Smartfolders déjà intégrés à l'observatoire. Les déclarations d'élus territoriaux, les motions et les avis associatifs restent dans les éléments contextuels lorsque leur qualification politique nationale manque.
+- Les arrêtés, avis environnementaux, demandes de dérogation, recours déposés, recours envisagés et rapports de presse sont distingués ; les informations de ces quatre cartographies sont datées du **7 décembre 2026**, non vérifiées comme faits plus récents par simple republication.
