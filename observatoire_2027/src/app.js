@@ -304,14 +304,17 @@ function positionEditorialPage(p){
  const org=p.origin_organization||'';
  const items=positionStatementPoints(p);
  const tags=(p.theme_ids||[]).map(t=>get('themes',t)).filter(Boolean);
- const badge=`<span class="scope-origin ${partyClass(p.party_id,org)}" data-party="${e(p.party_id||'')}"><span class="party-badge">${e(partyLabels[p.party_id]||'—')}</span><span class="scope-party-name">${e(org||name('parties',p.party_id))}</span></span>`;
- const meta=`<div class="detail-attribution">${badge}<strong class="detail-speaker">${e(speaker)}</strong><span class="detail-status" data-status="${e(p.status||'pending')}">${verified?'Expression vérifiée':'À confirmer'}</span><span class="detail-date">${p.date?e(p.date):'Date non renseignée'}${p.date_inferred?' · extraction présumée':''}</span></div>`;
+ const badge=`<span class="scope-origin ${partyClass(p.party_id,org)}" data-party="${e(p.party_id||'')}"><span class="party-badge">${e(partyLabels[p.party_id]||(p.scope==='collective parlementaire'?'COLL.':'IND.'))}</span><span class="scope-party-name">${e(org||name('parties',p.party_id))}</span></span>`;
+ const speakerLink=p.actor_id&&get('actors',p.actor_id)?a('actor',p.actor_id,speaker):e(speaker);
+ const cosigners=[...new Set(p.actor_ids||[])].map(id=>get('actors',id)).filter(Boolean);
+ const cosignersHtml=cosigners.length?`<div class="detail-cosigners"><strong>${p.scope==='collective parlementaire'?'Signataires suivis dans l’observatoire':'Signature identifiée'} :</strong> ${cosigners.map(x=>a('actor',x.id,x.name)).join(' · ')}</div>`:'';
+ const meta=`<div class="detail-attribution">${badge}<strong class="detail-speaker">${speakerLink}</strong><span class="detail-status" data-status="${e(p.status||'pending')}">${verified?'Expression vérifiée':'À confirmer'}</span><span class="detail-date">${p.date?e(p.date):'Date non renseignée'}${p.date_inferred?' · date de publication à préciser':''}</span></div>`;
  const points=items.length?`<ul class="editorial-points">${items.map(t=>`<li>${profilePointText(t)}</li>`).join('')}</ul>`:'<p class="muted">Aucune proposition renseignée dans le corpus.</p>';
  const quote=p.quote?`<section class="editorial-block detail-quote-block"><h2>${verified?'Verbatim documenté':'Extrait retranscrit dans le corpus'}</h2><blockquote>${e(p.quote)}</blockquote>${!verified?'<p class="detail-caution">Formulation non encore recoupée avec la source primaire.</p>':''}</section>`:'';
  const analyses=D.analyses.filter(x=>(x.position_ids||[]).includes(p.id));
  return `<h1 class="detail-editorial-title">${e(positionDetailTitle(p))}</h1>
  <article class="panel editorial-panel documented-profile position-editorial-panel">
- ${meta}${analysisCategories(p.theme_ids||[])}
+ ${meta}${cosignersHtml}${analysisCategories(p.theme_ids||[])}
  <section class="editorial-block"><h2>${verified?'Constats documentés':'Position rapportée dans le corpus'}</h2>${points}</section>
  ${quote}
  ${positionEvidence(p)}
@@ -372,7 +375,7 @@ function projectDetail(p){
 const posIds=(p.position_ids||[]).filter(id=>get('positions',id));
 const availableSources=(p.source_ids||[]).filter(id=>get('sources',id));
 const official=safeUrl(p.official_url);
-return `<nav class="project-back">${a('theme','grands-projets','← Tous les grands projets')}</nav><div class="project-profile"><span class="project-kind">${p.type==='reseau-rte'?'Réseau de transport RTE':'Site de data center'}</span><h1>${e(p.name)}</h1><p class="project-area">${e(p.area||'Localisation à préciser')}</p><p>${e(p.description||'')}</p>${official?`<a href="${e(official)}" target="_blank" rel="noopener noreferrer" class="project-official">Consulter la référence institutionnelle ↗</a>`:''}</div>${section('Expressions politiques concernant ce projet',posIds.length?pos(posIds.map(id=>get('positions',id))):empty('Aucune expression politique explicitement attribuable à ce projet dans les quatre Smartfolders. Cela ne signifie ni soutien ni opposition des formations politiques.'))}${projectDocumentaryContext(p)}${availableSources.length?disclosure('Sources associées ('+availableSources.length+')',docs(availableSources),'associated-sources'):''}<div class="project-tip">Les positions générales sur les infrastructures restent consultables dans les autres thématiques, sans attribution automatique à ce projet.</div>`;
+return `<nav class="project-back">${a('theme','grands-projets','← Tous les grands projets')}</nav><div class="project-profile"><span class="project-kind">${p.type==='reseau-rte'?'Réseau de transport RTE':'Site de data center'}</span><h1>${e(p.name)}</h1><p class="project-area">${e(p.area||'Localisation à préciser')}</p><p>${e(p.description||'')}</p>${official?`<a href="${e(official)}" target="_blank" rel="noopener noreferrer" class="project-official">Consulter la référence institutionnelle ↗</a>`:''}</div>${section('Expressions politiques concernant ce projet',posIds.length?pos(posIds.map(id=>get('positions',id))):empty('Aucune expression politique directement attribuable à ce projet dans les sources intégrées. Cela ne signifie ni soutien ni opposition des formations politiques.'))}${projectDocumentaryContext(p)}${availableSources.length?disclosure('Sources associées ('+availableSources.length+')',docs(availableSources),'associated-sources'):''}<div class="project-tip">Les positions générales sur les infrastructures restent consultables dans les autres thématiques, sans attribution automatique à ce projet.</div>`;
 }
 
 /* Navigation interne : les clics créent de vraies entrées d'historique.
