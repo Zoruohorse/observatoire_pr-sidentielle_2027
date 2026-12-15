@@ -780,14 +780,136 @@
     "name": "Dunkerque / Loon-Plage",
     "type": "data-center",
     "area": "Nord",
-    "description": "Deux sites distincts sur le littoral dunkerquois, répertoriés séparément dans le dispositif d’implantation accélérée.",
-    "official_url": "https://www.services-rte.com/fr/decouvrez-nos-offres-de-service/raccorder-une-installation-au-RPT.html",
+    "description": "Projet de centre de calcul SoftBank envisagé à Loon-Plage dans le port de Dunkerque. RTE a pré-réservé 1 300 MW pour la zone, sans attribution exclusive ni raccordement déjà livré au seul data center ; Bourbourg constitue un site distinct.",
+    "official_url": "https://www.services-rte.com/fr/actualites/validation-par-l-Etat-de-deux-nouveaux-sites-fast-track-a-Dunkerque-et-Bure-Saudron.html",
     "keywords": [
       "Dunkerque",
       "Loon-Plage"
     ],
     "position_ids": [],
-    "source_ids": []
+    "source_ids": [],
+    "documentary_context": {
+      "as_of": "2026-12-07",
+      "origin_title": "Cartographie documentaire Dunkerque / Loon-Plage",
+      "origin_url": "https://zoruohorse.github.io/cartographies_dunkerque_loon_plage/",
+      "introduction": "Projet de centre de calcul et aménagements portuaires associés, dans un territoire industrialo-portuaire très sollicité en électricité. Les annonces régionales de SoftBank ne se confondent pas avec les capacités réservées par RTE à chaque zone.",
+      "facts": [
+        {
+          "label": "Projet annoncé et partenaires",
+          "value": "SoftBank · implantation à Loon-Plage",
+          "detail": "Projet de centre de calcul lié au programme d’IA de SoftBank. Schneider Electric est partenaire industriel et technologique et développe séparément une usine de modules électriques sur le port ; l’emploi de cette usine ne mesure pas celui du data center.",
+          "references": [
+            {
+              "label": "SoftBank — communiqué industriel",
+              "url": "https://group.softbank/en/news/press/20260531_0"
+            },
+            {
+              "label": "Schneider Electric — partenariat",
+              "url": "https://www.se.com/fr/fr/about-us/newsroom/news/press-releases/schneider-electric-partenaire-technologique-et-industriel-strat%C3%A9gique-du-projet-d%E2%80%99investissement-de-softbank-pour-acc%C3%A9l%C3%A9rer-les-infrastructures-d%E2%80%99intelligence-artificielle-en-france-6a1b2cdded5d7c21ae0f3dbc/"
+            }
+          ]
+        },
+        {
+          "label": "Pré-réservation de réseau à Loon-Plage",
+          "value": "1 300 MW à compter du 17 septembre 2026",
+          "detail": "RTE confirme une pré-réservation Fast Track de neuf mois pour la Zone Industries Avenir, prolongeable de trois mois sous conditions. Ces MW ne sont pas démontrés comme intégralement attribués à SoftBank ni comme capacité déjà sous tension.",
+          "references": [
+            {
+              "label": "RTE — décision Fast Track",
+              "url": "https://www.services-rte.com/fr/actualites/validation-par-l-Etat-de-deux-nouveaux-sites-fast-track-a-Dunkerque-et-Bure-Saudron.html"
+            }
+          ]
+        },
+        {
+          "label": "Autre zone portuaire à distinguer",
+          "value": "Bourbourg : 700 MW distincts",
+          "detail": "RTE annonce parallèlement la prolongation de la pré-réservation de 700 MW à la zone Grande Industrie de Bourbourg. Ces deux enveloppes ne doivent pas être additionnées et imputées automatiquement au data center de Loon-Plage.",
+          "references": [
+            {
+              "label": "RTE — Loon-Plage et Bourbourg",
+              "url": "https://www.services-rte.com/fr/actualites/validation-par-l-Etat-de-deux-nouveaux-sites-fast-track-a-Dunkerque-et-Bure-Saudron.html"
+            }
+          ]
+        },
+        {
+          "label": "Investissements annoncés : périmètres différents",
+          "value": "45 Md€ / 3,1 GW régionaux",
+          "detail": "SoftBank présente une première phase multi-sites dans les Hauts-de-France ; les 75 Md€ et 5 GW évoqués à l’échelle de la France désignent un programme potentiel plus large. Aucun de ces montants n’est le coût propre prouvé du site Loon-Plage.",
+          "references": [
+            {
+              "label": "SoftBank — périmètres du programme",
+              "url": "https://group.softbank/en/news/press/20260531_0"
+            }
+          ]
+        },
+        {
+          "label": "Concertation préalable CNDP",
+          "value": "Garants désignés le 7 octobre 2026",
+          "detail": "La CNDP nomme Paul Galli et Jean-Michel Stievenard pour une concertation associant centre de calcul, raccordement électrique et aménagements portuaires hydrauliques et routiers. La décision ne vaut ni autorisation de construire ni approbation définitive du raccordement.",
+          "references": [
+            {
+              "label": "Légifrance — décision CNDP 2026/84",
+              "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054984352"
+            }
+          ]
+        }
+      ],
+      "watchpoints": [
+        {
+          "title": "Premières mobilisations locales et recours encore envisagés",
+          "description": "Un premier rassemblement local à Loon-Plage est rapporté par Nord Littoral le 13 novembre ; ni son effectif, ni son organisateur précis ne sont établis dans le seul chapeau disponible. France Nature Environnement et Les Amis de la Terre envisageaient des recours, sans dépôt prouvé dans le corpus du 7 décembre.",
+          "references": [
+            {
+              "label": "Nord Littoral — premier rassemblement",
+              "url": "https://www.nordlittoral.fr/303970/article/2026-11-13/data-centers-un-mouvement-de-contestation-s-organise-dans-le-dunkerquois"
+            },
+            {
+              "label": "La Lettre — recours envisagés",
+              "url": "https://www.lalettre.fr/fr/politique_lobbying/2026/09/25/la-fronde-anti-data-centers-s-organise-en-france-pour-peser-dans-le-debat-public,110883783-art"
+            }
+          ]
+        },
+        {
+          "title": "Moratoire écologiste rejeté : pas de restriction adoptée",
+          "description": "La délégation écologiste du conseil régional propose le 12 novembre une suspension du soutien régional aux grands data centers et une évaluation des capacités du réseau par RTE, en citant Loon-Plage. La motion est rejetée : elle ne crée ni moratoire applicable ni changement de droit au raccordement.",
+          "references": [
+            {
+              "label": "Les Écologistes Hauts-de-France — motion",
+              "url": "https://lesecologisteshdf.fr/deliberation/pour-un-moratoire-regional-sur-les-projets-de-data-centers/"
+            }
+          ]
+        },
+        {
+          "title": "Électricité, eau et acceptabilité",
+          "description": "La presse régionale rapporte des préoccupations sur les consommations d’électricité et d’eau, et sur une saturation possible du réseau. Aucun volume propre au data center SoftBank, ni saturation effectivement constatée, n’est documenté dans les extraits retenus.",
+          "references": [
+            {
+              "label": "Nord Littoral — enjeux d’eau et d’électricité",
+              "url": "https://www.nordlittoral.fr/304486/article/2026-11-18/ce-projet-xxl-de-data-center-fait-debat-sur-la-cote-d-opale-il-suscite-deja-des"
+            },
+            {
+              "label": "RTE — capacités pré-réservées",
+              "url": "https://www.services-rte.com/fr/actualites/validation-par-l-Etat-de-deux-nouveaux-sites-fast-track-a-Dunkerque-et-Bure-Saudron.html"
+            }
+          ]
+        },
+        {
+          "title": "Emplois, souveraineté et retombées : éviter les transferts de chiffres",
+          "description": "Patrice Vergriete et Xavier Bertrand défendent la dynamique industrielle régionale. Les 150 emplois annoncés pour une usine Schneider ne sont pas ceux du centre SoftBank. L’origine étrangère du capital ne démontre à elle seule ni contrôle contractuel des données ni dépendance opérationnelle précise.",
+          "references": [
+            {
+              "label": "SoftBank — projet et élus",
+              "url": "https://group.softbank/en/news/press/20260531_0"
+            },
+            {
+              "label": "Schneider Electric — usine et partenariat",
+              "url": "https://www.se.com/fr/fr/about-us/newsroom/news/press-releases/schneider-electric-partenaire-technologique-et-industriel-strat%C3%A9gique-du-projet-d%E2%80%99investissement-de-softbank-pour-acc%C3%A9l%C3%A9rer-les-infrastructures-d%E2%80%99intelligence-artificielle-en-france-6a1b2cdded5d7c21ae0f3dbc/"
+            }
+          ]
+        }
+      ],
+      "caveat": "État documentaire au 7 décembre 2026. La motion écologiste rejetée et les propos de responsables régionaux sont des éléments politiques territoriaux, pas des expressions nominativement qualifiées dans le corpus présidentiel. La pré-réservation de 1 300 MW ne vaut ni raccordement effectif, ni attribution exclusive au centre SoftBank."
+    }
   },
   {
     "id": "dc-bosquel",
