@@ -1,4 +1,4 @@
-import {load,esc as e,safeUrl} from './data.js?v=20261215-veille1';
+import {load,esc as e,safeUrl} from './data.js?v=20261215-ozans2';
 import {axisMatches} from './axes.js?v=20261214-axes2';
 import {timelinePage,wireTimeline} from './timeline.js?v=20261211-ux2';
 const app=document.querySelector('#app');let D;const nav=[['home','Accueil'],['themes','Thématiques'],['parties','Partis'],['compare','Comparateur'],['network','Influence'],['timeline','Chronologie'],['signals','Signaux faibles'],['analyses','Analyses']];
