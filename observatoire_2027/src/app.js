@@ -308,14 +308,16 @@ function positionEditorialPage(p){
  const speakerLink=p.actor_id&&get('actors',p.actor_id)?a('actor',p.actor_id,speaker):e(speaker);
  const cosigners=[...new Set(p.actor_ids||[])].map(id=>get('actors',id)).filter(Boolean);
  const cosignersHtml=cosigners.length?`<div class="detail-cosigners"><strong>${p.scope==='collective parlementaire'?'Signataires suivis dans l’observatoire':'Signature identifiée'} :</strong> ${cosigners.map(x=>a('actor',x.id,x.name)).join(' · ')}</div>`:'';
- const meta=`<div class="detail-attribution">${badge}<strong class="detail-speaker">${speakerLink}</strong><span class="detail-status" data-status="${e(p.status||'pending')}">${verified?'Expression vérifiée':'À confirmer'}</span><span class="detail-date">${p.date?e(p.date):'Date non renseignée'}${p.date_inferred?' · date de publication à préciser':''}</span></div>`;
+ const meta=`<div class="detail-attribution">${badge}<strong class="detail-speaker">${speakerLink}</strong><span class="detail-status" data-status="${e(p.status||'pending')}">${verified?'Expression vérifiée':'À confirmer'}</span><span class="detail-date">${p.date_display?e(p.date_display):(p.date?e(p.date):'Date non renseignée')}${p.date_inferred&&!p.date_display?' · date de publication à préciser':''}</span></div>`;
  const points=items.length?`<ul class="editorial-points">${items.map(t=>`<li>${profilePointText(t)}</li>`).join('')}</ul>`:'<p class="muted">Aucune proposition renseignée dans le corpus.</p>';
+ const chronology=p.source_note?`<p class="detail-chronology-note"><strong>Précision de qualification :</strong> ${e(p.source_note)}</p>`:'';
  const quote=p.quote?`<section class="editorial-block detail-quote-block"><h2>${verified?'Verbatim documenté':'Extrait retranscrit dans le corpus'}</h2><blockquote>${e(p.quote)}</blockquote>${!verified?'<p class="detail-caution">Formulation non encore recoupée avec la source primaire.</p>':''}</section>`:'';
  const analyses=D.analyses.filter(x=>(x.position_ids||[]).includes(p.id));
  return `<h1 class="detail-editorial-title">${e(positionDetailTitle(p))}</h1>
  <article class="panel editorial-panel documented-profile position-editorial-panel">
  ${meta}${cosignersHtml}${analysisCategories(p.theme_ids||[])}
  <section class="editorial-block"><h2>${verified?'Constats documentés':'Position rapportée dans le corpus'}</h2>${points}</section>
+ ${chronology}
  ${quote}
  ${positionEvidence(p)}
  </article>
