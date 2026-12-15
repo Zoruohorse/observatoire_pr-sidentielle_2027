@@ -1,6 +1,6 @@
 export const names=['themes','parties','actors','positions','sources','analyses','relations','signals','impacts','projects'];
 const normalizeName = s => String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
-const collectiveLabels = new Set(['LFI','Groupe LFI','LFI / équipe Mélenchon','Les Écologistes','LFI / programme Mer','Alliance LFI–Les Écologistes']);
+const collectiveLabels = new Set(['LFI','Groupe LFI','LFI / équipe Mélenchon','Les Écologistes','LFI / programme Mer','Alliance LFI–Les Écologistes','Signataires de la résolution n° 3293']);
 export async function load(){
   const data=Object.fromEntries(await Promise.all(names.map(async n=>{
     const response=await fetch(new URL('../data/'+n+'.json',import.meta.url),{cache:'no-store'});
@@ -29,6 +29,38 @@ export async function load(){
   const legacy=x=>String(x.id||'').startsWith('curebot-20261209-l');
   data.sources=[...data.sources.filter(x=>!legacy(x)),...batches.flatMap(c=>c.sources),...influence.sources,...complement.sources];
   data.positions=[...data.positions.filter(x=>!legacy(x)),...batches.flatMap(c=>c.positions)];
+
+  // Veille externe validée le 15 décembre : ne modifie pas les lots Smartfolder
+  // (leurs métriques et leurs journaux d'audit restent inchangés).
+  const projectsResp=await fetch(new URL('../data/updates/political_project_positions_20261215.json',import.meta.url),{cache:'no-store'});
+  if(!projectsResp.ok)throw Error('Veille politique des grands projets introuvable : '+projectsResp.status);
+  const externalProjects=await projectsResp.json();
+  if(!Array.isArray(externalProjects.sources)||!Array.isArray(externalProjects.positions)||
+     !Array.isArray(externalProjects.actors)||!Array.isArray(externalProjects.position_links)||
+     !Array.isArray(externalProjects.project_links))throw Error('Veille projets : format du complément invalide');
+  for(const kind of ['sources','positions','actors']){
+    const used=new Set(data[kind].map(x=>x.id));
+    for(const entry of externalProjects[kind]){
+      if(!entry.id||used.has(entry.id))throw Error('Veille projets : identifiant absent ou dupliqué '+kind+'/'+entry.id);
+      used.add(entry.id);
+      data[kind].push(entry);
+    }
+  }
+  const externalPosById=new Map(data.positions.map(x=>[x.id,x]));
+  for(const patch of externalProjects.position_links){
+    const p=externalPosById.get(patch.position_id);
+    if(!p)throw Error('Veille projets : expression source introuvable '+patch.position_id);
+    p.actor_ids=[...new Set([...(p.actor_ids||[]),...(patch.actor_ids||[])])];
+  }
+  const externalProjectById=new Map(data.projects.map(p=>[p.id,p]));
+  for(const patch of externalProjects.project_links){
+    const project=externalProjectById.get(patch.project_id);
+    if(!project||patch.position_ids.some(id=>!externalPosById.has(id)))
+      throw Error('Veille projets : rattachement inconnu '+patch.project_id);
+    project.position_ids=[...new Set([...(project.position_ids||[]),...patch.position_ids])];
+    project.source_ids=[...new Set([...(project.source_ids||[]),...patch.position_ids.flatMap(id=>externalPosById.get(id).source_ids||[])])];
+  }
+
   for(const kind of ['analyses','signals','impacts'])
     data[kind]=[...data[kind],...batches.flatMap(c=>c[kind]||[])];
 
