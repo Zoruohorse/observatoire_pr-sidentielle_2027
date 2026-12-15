@@ -13,10 +13,17 @@
     ],
     "position_ids": [
       "cb4-expr-083-1",
-      "cb4-expr-083-2"
+      "cb4-expr-083-2",
+      "veille-projets-20261215-philippe-fos",
+      "veille-projets-20261215-delga-fos",
+      "veille-projets-20261215-burgoa-fos"
     ],
     "source_ids": [
-      "cb4-60c710ba-0fc0-4299-857b-f0690fbdf23e"
+      "cb4-60c710ba-0fc0-4299-857b-f0690fbdf23e",
+      "veille-projets-20261215-philippe-fos",
+      "veille-projets-20261215-delga-fos",
+      "veille-projets-20261215-burgoa-seance",
+      "veille-projets-20261215-burgoa-question"
     ],
     "documentary_context": {
       "as_of": "2026-12-07",
@@ -761,10 +768,14 @@
       "Ozans"
     ],
     "position_ids": [
-      "cb4-expr-021-1"
+      "cb4-expr-021-1",
+      "veille-projets-20261215-resolution-3293",
+      "veille-projets-20261215-ruffin-plan"
     ],
     "source_ids": [
-      "cb4-29684bf9-192c-4730-9ed2-60b5b0bf70db"
+      "cb4-29684bf9-192c-4730-9ed2-60b5b0bf70db",
+      "veille-projets-20261215-resolution-3293",
+      "veille-projets-20261215-ruffin-plan"
     ],
     "documentary_context": {
       "as_of": "2026-12-07",
@@ -1056,8 +1067,12 @@
       "Le Bosquel",
       "Bosquel"
     ],
-    "position_ids": [],
-    "source_ids": []
+    "position_ids": [
+      "veille-projets-20261215-resolution-3293"
+    ],
+    "source_ids": [
+      "veille-projets-20261215-resolution-3293"
+    ]
   },
   {
     "id": "dc-escaudain",
@@ -1221,10 +1236,17 @@
       "Fouju"
     ],
     "position_ids": [
-      "cb4-expr-089-2"
+      "cb4-expr-089-2",
+      "veille-projets-20261215-resolution-3293",
+      "veille-projets-20261215-ruffin-plan",
+      "veille-projets-20261215-saint-martin-fouju"
     ],
     "source_ids": [
-      "cb4-2ad36ce0-5054-45f8-9f23-b667a12e6dec"
+      "cb4-2ad36ce0-5054-45f8-9f23-b667a12e6dec",
+      "veille-projets-20261215-resolution-3293",
+      "veille-projets-20261215-ruffin-plan",
+      "veille-projets-20261215-saint-martin-fouju",
+      "veille-projets-20261215-saint-martin-question"
     ],
     "documentary_context": {
       "as_of": "2026-12-07",
