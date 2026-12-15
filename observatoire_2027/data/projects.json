@@ -472,13 +472,147 @@
     "name": "Celtic Interconnector",
     "type": "reseau-rte",
     "area": "Bretagne / Irlande",
-    "description": "Interconnexion électrique France–Irlande conduite avec EirGrid.",
+    "description": "Celtic Interconnector, liaison électrique HVDC de 700 MW entre la Bretagne et l’Irlande : deux stations sous tension annoncées en décembre 2026, mais échanges commerciaux encore prévus au quatrième trimestre 2028.",
     "official_url": "https://www.rte-france.com/projets/nos-projets/celtic-interconnector",
     "keywords": [
       "Celtic Interconnector"
     ],
     "position_ids": [],
-    "source_ids": []
+    "source_ids": [],
+    "documentary_context": {
+      "as_of": "2026-12-07",
+      "origin_title": "Cartographie documentaire Celtic Interconnector",
+      "origin_url": "https://zoruohorse.github.io/cartographies_celtic/",
+      "introduction": "Projet d’interconnexion RTE–EirGrid franco-irlandais. La mise sous tension des stations, la pose et la protection des câbles et la mise en service commerciale sont trois jalons distincts.",
+      "facts": [
+        {
+          "label": "Capacité et tracé de l’interconnexion",
+          "value": "700 MW · environ 575 km",
+          "detail": "Liaison HVDC bidirectionnelle entre Bretagne et est de Cork, comprenant environ 500 km sous-marins. Les 700 MW correspondent à la capacité d’échange prévue et non à une consommation électrique supplémentaire constatée.",
+          "references": [
+            {
+              "label": "RTE — Celtic Interconnector",
+              "url": "https://www.rte-france.com/projets/nos-projets/celtic-interconnector"
+            }
+          ]
+        },
+        {
+          "label": "Stations de conversion",
+          "value": "Mise sous tension annoncée le 3 décembre 2026",
+          "detail": "EirGrid annonce le raccordement de Ballyadam au réseau irlandais et la mise sous tension d’Ar Merzher en Bretagne. Les essais et le soutien de tension local ne valent pas exploitation commerciale de la liaison.",
+          "references": [
+            {
+              "label": "EirGrid — communiqué du 3 décembre",
+              "url": "https://www.eirgrid.ie/news/celtic-interconnector-strengthen-irish-grid-east-cork-converter-station-connects-national"
+            },
+            {
+              "label": "Celtic Interconnector — station française",
+              "url": "https://www.celticinterconnector.eu/mise-sous-tension-de-la-station-de-conversion-phase-majeure-du-projet/"
+            }
+          ]
+        },
+        {
+          "label": "Calendrier commercial annoncé",
+          "value": "T4 2028 (prévision)",
+          "detail": "Échéance réaffirmée par EirGrid en décembre 2026, distincte de l’entrée en service envisagée de la station française début 2027 après essais. La liaison n’est pas encore pleinement opérationnelle.",
+          "references": [
+            {
+              "label": "EirGrid — calendrier actuel",
+              "url": "https://www.eirgrid.ie/news/celtic-interconnector-strengthen-irish-grid-east-cork-converter-station-connects-national"
+            },
+            {
+              "label": "EirGrid — projet",
+              "url": "https://www.eirgrid.ie/celticinterconnector"
+            }
+          ]
+        },
+        {
+          "label": "Pose et protection des câbles",
+          "value": "84 km côté irlandais ; 97–98 km côté français",
+          "detail": "EirGrid annonce 84 km posés, ensouillés et protégés en Irlande et 97 km côté français avec protection presque achevée ; RTE citait 98 km posés côté français et une pause des opérations d’ensouillage. Les étapes et périmètres ne sont pas directement interchangeables.",
+          "references": [
+            {
+              "label": "EirGrid — état du chantier",
+              "url": "https://www.eirgrid.ie/news/celtic-interconnector-strengthen-irish-grid-east-cork-converter-station-connects-national"
+            },
+            {
+              "label": "RTE / Celtic — campagne française",
+              "url": "https://www.celticinterconnector.eu/une-etape-majeure-franchie-le-deroulage-des-cables-sous-marins-a-cleder/"
+            }
+          ]
+        },
+        {
+          "label": "Coût et financement : références distinctes",
+          "value": "1,482 Md€ (référence régulatoire 2022)",
+          "detail": "La CRE cite ce coût de référence, non un coût final. La BEI distingue notamment 530,7 M€ de subvention européenne CEF et 800 M€ de financements bancaires : ne pas les additionner comme des subventions ni les confondre avec l’investissement total.",
+          "references": [
+            {
+              "label": "CRE — décision de poursuite",
+              "url": "https://www.cre.fr/actualites/toute-lactualite/decision-de-poursuite-du-projet-d-interconnexion-entre-la-france-et-l-irlande.html"
+            },
+            {
+              "label": "BEI — accords de financement",
+              "url": "https://www.eib.org/en/press/all/2022-507-conclusion-des-accords-sur-l-interconnexion-celtic-entre-la-france-et-l-irlande"
+            }
+          ]
+        }
+      ],
+      "watchpoints": [
+        {
+          "title": "Travaux maritimes et pêche : protections inachevées",
+          "description": "Une nouvelle campagne maritime est prévue en 2027. En Irlande, la majorité du tracé a été rouverte à la pêche mais deux secteurs restaient temporairement fermés selon l’avis maritime du 2 novembre. Côté français, les annonces RTE et EirGrid diffèrent sur la progression de la protection du câble.",
+          "references": [
+            {
+              "label": "KIS-ORCA — avis maritime du 2 novembre",
+              "url": "https://kis-orca.org/news/?id=6066"
+            },
+            {
+              "label": "EirGrid — bilan de décembre",
+              "url": "https://www.eirgrid.ie/news/celtic-interconnector-strengthen-irish-grid-east-cork-converter-station-connects-national"
+            }
+          ]
+        },
+        {
+          "title": "Sécurité d’approvisionnement irlandaise et coûts annexes",
+          "description": "La CRU évalue à 229 M€ les options de prolongation de moyens temporaires de production pour 2027–2029. Les retards de Celtic sont un facteur parmi d’autres ; les 229 M€ ne sont pas une augmentation du budget propre du câble.",
+          "references": [
+            {
+              "label": "CRU — mesures temporaires de sécurité",
+              "url": "https://www.cru.ie/about-us/news/temporary-emergency-generation-arrangements-retained-to-support-electricity-security-of-supply/"
+            }
+          ]
+        },
+        {
+          "title": "Débats sur les coûts sans opposition de principe automatique",
+          "description": "Jennifer Whitmore reconnaît la nécessité de l’interconnexion tout en questionnant ses retards ; Alan McSweeney avance, à titre d’estimation personnelle, un coût potentiel de 2,1 à 2,8 Md€. Ces appréciations ne sont ni un budget final arrêté ni des positions de formations françaises candidates à 2027.",
+          "references": [
+            {
+              "label": "Parlement irlandais — débat du 28 avril",
+              "url": "https://prelive.oireachtas.ie/ga/debates/question/2026-04-28/14/"
+            },
+            {
+              "label": "Irish Times — analyse des coûts",
+              "url": "https://www.irishtimes.com/business/2026/06/08/irish-french-power-line-could-cost-2bn-due-to-delays/"
+            }
+          ]
+        },
+        {
+          "title": "Fonds communautaire et subvention européenne",
+          "description": "Le versement de la dernière tranche du Community Benefit Fund dépend des premiers flux d’électricité d’Irlande vers la France, sans versement final prouvé. Il est distinct de la subvention CEF de 530,7 M€. Aucune contribution régionale de Bretagne de 400 M€ n’est établie dans les sources qualifiées.",
+          "references": [
+            {
+              "label": "EirGrid — fonds communautaire",
+              "url": "https://www.eirgrid.ie/news/celtic-interconnector-strengthen-irish-grid-east-cork-converter-station-connects-national"
+            },
+            {
+              "label": "BEI — financement CEF",
+              "url": "https://www.eib.org/en/press/all/2022-507-conclusion-des-accords-sur-l-interconnexion-celtic-entre-la-france-et-l-irlande"
+            }
+          ]
+        }
+      ],
+      "caveat": "État documentaire au 7 décembre 2026. La mise sous tension annoncée le 3 décembre est un jalon de chantier, pas une interconnexion commercialement en service. Les critiques des coûts, les positions d’élus irlandais et les revendications opposées aux data centers ne constituent pas une opposition politique française attribuable au câble."
+    }
   },
   {
     "id": "dc-chateauroux",
