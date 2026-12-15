@@ -333,13 +333,139 @@
     "name": "Chaingy–Dambron",
     "type": "reseau-rte",
     "area": "Loiret / Eure-et-Loir",
-    "description": "Restructuration du réseau électrique entre Chaingy et Dambron.",
+    "description": "Restructuration du réseau Chaingy–Dambron : création d’une ligne aérienne 400 kV de 26 km et dépose de liaisons 225 kV. DUP acquise en novembre 2026 ; autorisations complémentaires et travaux restent à distinguer.",
     "official_url": "https://www.rte-france.com/projets/nos-projets/restructuration-reseau-electrique-entre-chaingy-dambron",
     "keywords": [
       "Chaingy–Dambron"
     ],
     "position_ids": [],
-    "source_ids": []
+    "source_ids": [],
+    "documentary_context": {
+      "as_of": "2026-12-07",
+      "origin_title": "Cartographie documentaire Chaingy–Dambron",
+      "origin_url": "https://zoruohorse.github.io/cartographies_chaingy/",
+      "introduction": "Projet RTE de renforcement du transport d’électricité dans la Beauce. Les capacités et coûts annoncés, la déclaration d'utilité publique et les suivis environnementaux sont présentés selon leur portée juridique et documentaire.",
+      "facts": [
+        {
+          "label": "Nouvelle liaison et dépose d’ouvrages",
+          "value": "400 kV · 26 km",
+          "detail": "Ligne aérienne entre Chaingy et Dambron ; RTE prévoit la dépose de deux anciennes lignes 225 kV, représentant 26 km de lignes aériennes retirées. Les 30 km évoqués initialement sont une estimation antérieure.",
+          "references": [
+            {
+              "label": "RTE — chiffres clés du projet",
+              "url": "https://www.rte-france.com/projets/nos-projets/restructuration-reseau-electrique-entre-chaingy-dambron"
+            }
+          ]
+        },
+        {
+          "label": "Gain annoncé de capacité de transport",
+          "value": "+2 300 MW",
+          "detail": "Gain de capacité de transit de l’axe électrique selon RTE, et non puissance appelée par un data center ou puissance totale d’une installation.",
+          "references": [
+            {
+              "label": "RTE — capacité de transit",
+              "url": "https://www.rte-france.com/projets/nos-projets/restructuration-reseau-electrique-entre-chaingy-dambron"
+            }
+          ]
+        },
+        {
+          "label": "Déclaration d’utilité publique",
+          "value": "20 novembre 2026",
+          "detail": "Arrêté ministériel signé le 20 novembre, publié le 25 et applicable le 26 novembre, avec mise en compatibilité du PLUi Cœur de Beauce. L’acte établit l’utilité publique mais pas la fin des formalités parcellaires et environnementales.",
+          "references": [
+            {
+              "label": "Légifrance — arrêté de DUP",
+              "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055137331"
+            }
+          ]
+        },
+        {
+          "label": "Coût et accompagnement",
+          "value": "≈ 50 M€ estimés ; PAP de 3 M€",
+          "detail": "RTE communique environ 50 M€ pour le projet, contre 60 M€ dans l’ancienne saisine CNDP. L’annexe de la DUP prévoit 3 M€ de plan d’accompagnement (PAP), sur une assiette propre à la nouvelle ligne : montant distinct des indemnités individuelles et des 50 M€.",
+          "references": [
+            {
+              "label": "RTE — estimation actualisée",
+              "url": "https://www.rte-france.com/projets/nos-projets/restructuration-reseau-electrique-entre-chaingy-dambron"
+            },
+            {
+              "label": "Légifrance — PAP et prescriptions",
+              "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055137331"
+            }
+          ]
+        },
+        {
+          "label": "Calendrier prévisionnel",
+          "value": "Travaux 2027 – fin 2028",
+          "detail": "RTE prévoit 62 pylônes dont 25 km de tracé agricole sur 26 km. Le calendrier 2027–2028 demeure prévisionnel : le corpus ne documente ni chantier commencé ni mise en service effective.",
+          "references": [
+            {
+              "label": "RTE — lettre d’information n° 4",
+              "url": "https://assets.rte-france.com/prod/public/2026-03/2026-03-06-lettre-info-chaingy-dambron-numero-4.pdf"
+            }
+          ]
+        }
+      ],
+      "watchpoints": [
+        {
+          "title": "Dérogations espèces protégées encore à établir",
+          "description": "Consultation préfectorale annoncée du 16 au 30 novembre 2026 ; aucune décision finale d’autorisation de dérogation retrouvée dans le corpus du 7 décembre. La DUP fixe des prescriptions ERC et des suivis, sans attester leur exécution.",
+          "references": [
+            {
+              "label": "Préfecture du Loiret — dérogations",
+              "url": "https://www.loiret.gouv.fr/Publications/Enquetes-publiques-et-consultations-du-public/Concertation-et-participation-publique/Derogations-especes-protegees-dans-le-cadre-de-travaux-sur-le-reseau-electrique-Chaingy-Dambron"
+            },
+            {
+              "label": "Légifrance — mesures ERC",
+              "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055137331"
+            }
+          ]
+        },
+        {
+          "title": "Agriculture, pylônes et servitudes",
+          "description": "L’implantation de 62 pylônes prévisionnels, les indemnisations, la remise en état des parcelles et le suivi agronomique font l’objet de dispositions spécifiques. Aucune indemnité individuelle versée ni convention parcellaire définitive n’est attestée.",
+          "references": [
+            {
+              "label": "RTE — lettre d’information",
+              "url": "https://assets.rte-france.com/prod/public/2026-03/2026-03-06-lettre-info-chaingy-dambron-numero-4.pdf"
+            },
+            {
+              "label": "Légifrance — annexe 2",
+              "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055137331"
+            }
+          ]
+        },
+        {
+          "title": "Champs électromagnétiques et biodiversité",
+          "description": "Des riverains d’Ingré demandent des informations et un suivi. L’Autorité environnementale recommande de mieux documenter les champs électromagnétiques près des habitations, les oiseaux et chauves-souris ainsi que les émissions de GES ; ces recommandations ne démontrent ni un risque sanitaire avéré ni un avis défavorable à l’opportunité.",
+          "references": [
+            {
+              "label": "IGEDD — avis environnemental",
+              "url": "https://www.igedd.developpement-durable.gouv.fr/IMG/pdf/6_-_restructuration_de_rte_entre_chaingy_45_et_dambron_28_et_mecplui_coeur_de_beauce_cle56d631.pdf"
+            },
+            {
+              "label": "Ville d’Ingré — concertation",
+              "url": "https://ingre.fr/node/3802"
+            }
+          ]
+        },
+        {
+          "title": "Ne pas confondre avec les batteries Enertrag de Dambron",
+          "description": "L’opposition du maire Philippe Lesage au projet de batteries Enertrag (124 MW / 496 MWh selon la presse) vise un projet distinct. Elle ne constitue pas une opposition documentée du maire à la ligne RTE Chaingy–Dambron. Aucun recours déposé contre cette dernière n’est établi dans le corpus.",
+          "references": [
+            {
+              "label": "Le Monde — batteries Enertrag",
+              "url": "https://www.lemonde.fr/economie/article/2026/08/29/dans-la-beauce-face-a-un-projet-de-stockage-d-energie-par-batteries-lithium-un-maire-menace-de-demissionner_6760029_3234.html"
+            },
+            {
+              "label": "Légifrance — DUP de la ligne",
+              "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055137331"
+            }
+          ]
+        }
+      ],
+      "caveat": "État documentaire au 7 décembre 2026 : DUP acquise, mais servitudes, autorisations environnementales complémentaires, recours éventuels et mise en service restent à suivre. Les critiques des riverains, les observations de l’Autorité environnementale et l’opposition au projet de batteries Enertrag ne sont pas assimilées à des expressions présidentielles."
+    }
   },
   {
     "id": "celtic-interconnector",
