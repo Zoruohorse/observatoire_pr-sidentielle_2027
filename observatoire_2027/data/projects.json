@@ -307,13 +307,147 @@
     "name": "Amiens–Petit-Caux",
     "type": "reseau-rte",
     "area": "Somme / Seine-Maritime",
-    "description": "Projet de création d’une ligne électrique aérienne 400 kV reliant les régions Normandie et Hauts-de-France.",
+    "description": "Nouvelle ligne RTE aérienne à deux circuits 400 kV Argœuves–Navarre (environ 80 km), déclarée d’utilité publique le 8 juin 2026. Deux requêtes contre cette DUP sont documentées ; aucune suspension ou décision au fond établie dans le corpus du 7 décembre.",
     "official_url": "https://www.rte-france.com/projets/nos-projets/creation-ligne-electrique-amiens-petitcaux",
     "keywords": [
       "Amiens–Petit-Caux"
     ],
     "position_ids": [],
-    "source_ids": []
+    "source_ids": [],
+    "documentary_context": {
+      "as_of": "2026-12-07",
+      "origin_title": "Cartographie territoriale Amiens–Petit-Caux (Argœuves–Navarre)",
+      "origin_url": "https://zoruohorse.github.io/Cartographies_Amiens/",
+      "introduction": "Projet RTE de renforcement du transport d’électricité entre Somme et Seine-Maritime, faisant l’objet de controverses sur le tracé, la forêt d’Eu et les indemnisations. Les autorisations, les recours et les projets connexes sont distingués.",
+      "facts": [
+        {
+          "label": "Ouvrage et capacité de transport annoncés",
+          "value": "Double circuit 400 kV · ≈ 80 km",
+          "detail": "Liaison aérienne Argœuves–Navarre. RTE annonce un gain de transit de 6 000 MW et un coût global estimé de 390 M€ ; ces chiffres ne mesurent ni une production en service ni le coût final réalisé.",
+          "references": [
+            {
+              "label": "RTE — dossier et chiffres clés",
+              "url": "https://www.rte-france.com/projets/nos-projets/creation-ligne-electrique-amiens-petitcaux"
+            }
+          ]
+        },
+        {
+          "label": "Déclaration d’utilité publique de la ligne",
+          "value": "8 juin 2026 (publiée le 11 juin)",
+          "detail": "La DUP ministérielle concerne la ligne aérienne à deux circuits 400 kV, sans valoir autorisation environnementale définitive ni preuve de mise en service ou de travaux engagés.",
+          "references": [
+            {
+              "label": "Légifrance — DUP ministérielle",
+              "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054228910"
+            }
+          ]
+        },
+        {
+          "label": "DUP d’ouvrages connexes distincts",
+          "value": "1er juillet 2026 : Dosset et Bresle",
+          "detail": "Déclarations préfectorales distinctes pour le poste RTE Dosset 400/90 kV et le poste Enedis Bresle 90/20 kV, à Beauchamps. Ne pas confondre les postes, maîtres d’ouvrage ni les périmètres des recours.",
+          "references": [
+            {
+              "label": "Préfecture de la Somme — déclarations d’utilité publique",
+              "url": "https://www.somme.gouv.fr/Actions-de-l-Etat/Environnement/Amenagement-et-expropriations/Declarations-d-utilite-publique"
+            },
+            {
+              "label": "Avis de DUP du poste Dosset",
+              "url": "https://www.proxiterritoires.fr/annonces-legales/declaration-dutilite-publique-pour-la-creation-du-poste-de-transformation-electrique-400-000-90-000-volts-de-dosset-a-beauchamps/"
+            }
+          ]
+        },
+        {
+          "label": "Deux requêtes contre la DUP de la ligne",
+          "value": "2604120 et 2604119",
+          "detail": "Requêtes enregistrées le 7 août et transmises le 27 août 2026 au Conseil d’État pour attribution de compétence. L’une implique notamment STOP THT 76-80 et Millebosc ; l’autre le domaine du Lieu Dieu. Ces ordonnances ne sont ni des jugements au fond ni des suspensions de la DUP.",
+          "references": [
+            {
+              "label": "Ordonnance n° 2604120",
+              "url": "https://justice.pappers.fr/decision/5d454dc3c322b17f5dc9830fa6f0b8685eb52d11"
+            },
+            {
+              "label": "Ordonnance n° 2604119",
+              "url": "https://justice.pappers.fr/decision/abaa182e10695505aa9b70a20bb0053566bd1d9e"
+            }
+          ]
+        },
+        {
+          "label": "Échéances et devenir des lignes existantes",
+          "value": "Travaux 2028–2034 envisagés",
+          "detail": "Un horizon indicatif de travaux est rapporté pour 2028–2034, sous réserve d’autorisations. RTE annonce la dépose d’environ 55 km d’une ancienne ligne 225 kV Amiens–Beauchamps ; aucune dépose réalisée n’est démontrée dans ce corpus.",
+          "references": [
+            {
+              "label": "RTE — présentation du programme",
+              "url": "https://www.rte-france.com/projets/nos-projets/creation-ligne-electrique-amiens-petitcaux"
+            },
+            {
+              "label": "Actu.fr — calendrier et controverse",
+              "url": "https://actu.fr/normandie/millebosc_76438/la-justification-du-projet-est-toujours-extremement-floue-lopposition-a-la-ligne-tht-est-toujours-vive_65027632.html"
+            }
+          ]
+        }
+      ],
+      "watchpoints": [
+        {
+          "title": "Tracé de la forêt d’Eu et variantes alternatives",
+          "description": "STOP THT 76-80 conteste le scénario traversant la forêt d’Eu, défend un « scénario 1 » et avance une alternative souterraine à 225 kV. Ses critiques de la biodiversité, du paysage et de l’économie touristique relèvent d’un argumentaire attribué, non d’impacts environnementaux déjà mesurés.",
+          "references": [
+            {
+              "label": "STOP THT 76-80 — contribution de concertation",
+              "url": "https://assets.rte-france.com/prod/public/concertation-documents/avis_stop_tht_76_80_0_2.pdf"
+            },
+            {
+              "label": "Actu.fr — débat sur la forêt d’Eu",
+              "url": "https://actu.fr/normandie/millebosc_76438/la-justification-du-projet-est-toujours-extremement-floue-lopposition-a-la-ligne-tht-est-toujours-vive_65027632.html"
+            }
+          ]
+        },
+        {
+          "title": "Recours : stade juridictionnel et poste Dosset à distinguer",
+          "description": "Les ordonnances d’août établissent deux saisines contre la DUP de la ligne et leur transmission pour attribution juridictionnelle. La presse évoque un recours supplémentaire contre la DUP du poste Dosset sans acte de dépôt retrouvé ; aucune suspension ou annulation n’est établie.",
+          "references": [
+            {
+              "label": "Ordonnance n° 2604120",
+              "url": "https://justice.pappers.fr/decision/5d454dc3c322b17f5dc9830fa6f0b8685eb52d11"
+            },
+            {
+              "label": "Ordonnance n° 2604119",
+              "url": "https://justice.pappers.fr/decision/abaa182e10695505aa9b70a20bb0053566bd1d9e"
+            },
+            {
+              "label": "Actu.fr — recours Dosset rapporté",
+              "url": "https://actu.fr/normandie/millebosc_76438/la-justification-du-projet-est-toujours-extremement-floue-lopposition-a-la-ligne-tht-est-toujours-vive_65027632.html"
+            }
+          ]
+        },
+        {
+          "title": "Indemnisations et attentes du monde agricole",
+          "description": "Des représentants agricoles contestent le barème au pylône (180 €, puis 225 € par an évoqués) et demandent une compensation pour la « perte de chance » des exploitations. Ce désaccord sur les modalités ne démontre pas une opposition unanime à toute ligne ni un droit acquis à ces montants.",
+          "references": [
+            {
+              "label": "Action agricole picarde — revendications et barèmes",
+              "url": "https://www.action-agricole-picarde.com/ligne-amiens-petit-caux-les-agriculteurs-veulent-indemniser-la-perte-de-chance"
+            }
+          ]
+        },
+        {
+          "title": "Débat sur les besoins électriques et convergence avec Le Bosquel",
+          "description": "STOP THT conteste les projections de RTE et l’argumentation autour des EPR2 ; RTE anticipe une saturation de l’axe à partir de 2035. La présence de membres de STOP THT à une manifestation contre un data center au Bosquel le 8 novembre ne démontre ni coalition permanente ni raccordement contractuel entre cette ligne et le centre projeté.",
+          "references": [
+            {
+              "label": "Actu.fr — discussion du besoin électrique",
+              "url": "https://actu.fr/normandie/millebosc_76438/la-justification-du-projet-est-toujours-extremement-floue-lopposition-a-la-ligne-tht-est-toujours-vive_65027632.html"
+            },
+            {
+              "label": "Courrier Picard — manifestation du Bosquel",
+              "url": "https://www.courrier-picard.fr/id758020/article/2026-11-08/ia-data-center-eoliennes-ligne-haute-tension-le-bosquel-concentre-les-luttes-le"
+            }
+          ]
+        }
+      ],
+      "caveat": "État documentaire au 7 décembre 2026. DUP de la ligne et deux recours formellement déposés documentés, sans jugement au fond retrouvé. Les critiques des riverains et organisations agricoles ne valent pas une opposition d’un candidat ou d’une formation présidentielle ; le rassemblement au Bosquel concerne un autre projet."
+    }
   },
   {
     "id": "eguzon-marmagne",
