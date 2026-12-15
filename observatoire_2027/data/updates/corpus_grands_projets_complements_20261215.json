@@ -1,0 +1,131 @@
+{
+  "generated_at": "2026-12-15",
+  "purpose": "Trois compléments validés depuis le fichier Test - grands projets.xlsx : sources Ruffin, note de chronologie Retailleau, nouveau profil territorial Gil Avérous. Aucune altération des lots Curebot ni de leur qualification originelle.",
+  "sources": [
+    {
+      "id": "complement-projets-20261215-ruffin-ozans-25juin",
+      "title": "François Ruffin en déplacement dans l'Indre : rencontre avec les opposants au projet d'Ozans",
+      "url": "https://www.lanouvellerepublique.fr/chateauroux/la-nullite-de-nos-dirigeants-le-coup-de-gueule-du-candidat-a-la-presidentielle-francois-ruffin-en-deplacement-dans-l-indre-1782400936",
+      "publisher": "La Nouvelle République",
+      "date": "2026-06-25",
+      "kind": "presse locale — déplacement et rencontre, sans verbatim sur Ozans",
+      "provenance": "Test - grands projets.xlsx, ligne 22 (contenu fourni)",
+      "source_row": 22,
+      "summary": "Le 25 juin 2026, François Ruffin rencontre des membres du collectif opposé au centre Google à Ozans. L'article fourni ne comporte pas de citation personnelle directe du candidat se prononçant sur ce projet."
+    },
+    {
+      "id": "complement-projets-20261215-ruffin-ozans-12oct",
+      "title": "France 3 — projet Google à Ozans : opposition de François Ruffin rapportée rétrospectivement",
+      "url": "https://france3-regions.franceinfo.fr/centre-val-de-loire/indre/chateauroux/creation-de-milliers-d-emplois-utilisation-de-l-eau-et-de-l-electricite-le-projet-de-google-pour-installer-son-premier-centre-de-donnees-en-france-3432303.html",
+      "publisher": "France 3 Centre-Val de Loire",
+      "date": "2026-10-12",
+      "kind": "presse régionale — attribution indirecte",
+      "provenance": "Test - grands projets.xlsx, ligne 11 (contenu fourni)",
+      "source_row": 11,
+      "summary": "L'article du 12 octobre 2026 rapporte que François Ruffin s'était déplacé l'été précédent pour exprimer son opposition au projet, présenté comme trop consommateur d'électricité, d'eau et de foncier. Pas de verbatim direct du candidat dans le passage fourni."
+    },
+    {
+      "id": "complement-projets-20261215-gil-ozans-21nov",
+      "title": "Le Figaro — à Ozans, Gil Avérous présente le data center comme indispensable",
+      "url": "https://www.lefigaro.fr/actualite-france/si-j-avais-su-je-serais-reste-aux-courriers-postaux-dans-le-berry-l-arrivee-d-un-data-center-google-vire-au-debat-sur-la-marche-forcee-de-l-ia-20261121",
+      "publisher": "Le Figaro",
+      "date": "2026-11-21",
+      "kind": "reportage de presse — propos cités par un journaliste",
+      "provenance": "Test - grands projets.xlsx, ligne 5 (contenu fourni)",
+      "source_row": 5,
+      "summary": "Le Figaro rapporte que Gil Avérous défend l'implantation du data center à Ozans au titre de la réindustrialisation et juge le projet « indispensable ». Cette citation, issue d'une source secondaire, n'est pas un verbatim officiel contrôlé."
+    },
+    {
+      "id": "complement-projets-20261215-gil-ozans-21sept",
+      "title": "Le Figaro / AFP — Gil Avérous défend le centre Google tout en demandant des réponses aux interrogations",
+      "url": "https://www.lefigaro.fr/flash-eco/la-region-centre-val-de-loire-critique-le-projet-de-centre-de-donnees-google-20260921",
+      "publisher": "Le Figaro / AFP",
+      "date": "2026-09-21",
+      "kind": "dépêche de presse — propos attribués",
+      "provenance": "vérification complémentaire sur la dépêche AFP du 21 septembre 2026",
+      "summary": "Le maire de Châteauroux défend le projet comme une opportunité économique, reconnaissant les inquiétudes et appelant à des réponses claires. Des sources utilisent des étiquettes politiques différentes : ce corpus ne suffit pas à lui assigner une position nationale de LR."
+    }
+  ],
+  "actors": [
+    {
+      "id": "independant-gil-averous",
+      "party_id": null,
+      "name": "Gil Avérous",
+      "role": "Maire de Châteauroux et président de Châteauroux Métropole — personnalité territoriale (non candidat à la présidentielle)",
+      "bio": "Position personnelle de soutien au data center Google d'Ozans. Les sources de presse divergent sur l'étiquette politique (« LR » / « divers droite ») ; aucune attribution à un programme national de parti. Le projet reste soumis à la concertation et aux procédures administratives.",
+      "origin_organization": "Ville de Châteauroux / Châteauroux Métropole",
+      "actor_kind": "personnalite",
+      "status": "Fonction rapportée par sources de presse",
+      "source_ids": [
+        "complement-projets-20261215-gil-ozans-21nov",
+        "complement-projets-20261215-gil-ozans-21sept"
+      ]
+    }
+  ],
+  "positions": [
+    {
+      "id": "complement-projets-20261215-gil-averous-ozans",
+      "title": "Gil Avérous — Défendre le data center Google à Ozans au nom du développement territorial",
+      "actor_label": "Gil Avérous",
+      "actor_id": "independant-gil-averous",
+      "actor_ids": [],
+      "party_id": null,
+      "origin_organization": "Ville de Châteauroux / Châteauroux Métropole",
+      "date": "2026-11-21",
+      "date_basis": "date de publication du reportage Le Figaro du 21 novembre 2026 ; date de prononcé de la citation non attestée",
+      "date_inferred": false,
+      "scope": "individuelle territoriale",
+      "orientation": "favorable",
+      "proposal": "Gil Avérous soutient le projet de data center Google à Ozans–Étrechet, qu'il présente comme « indispensable » dans la réindustrialisation et le développement numérique du territoire, tout en reconnaissant les interrogations locales auxquelles des réponses doivent être apportées.",
+      "arguments": "Soutien personnel d'un élu territorial, attesté par des sources de presse, pas un programme national LR ni une autorisation du projet. Les qualifications partisanes sont contradictoires selon les titres. Citation tirée de la presse secondaire, sans contrôle d'une intervention primaire.",
+      "quote": "indispensable",
+      "quote_status": "courte citation rapportée par Le Figaro ; source primaire non contrôlée",
+      "source_ids": [
+        "complement-projets-20261215-gil-ozans-21nov",
+        "complement-projets-20261215-gil-ozans-21sept"
+      ],
+      "theme_ids": [
+        "data-centers-et-ia",
+        "grands-projets",
+        "reindustrialisation"
+      ],
+      "status": "pending",
+      "source_batch": "complement-grands-projets-20261215",
+      "source_row": 5
+    }
+  ],
+  "source_augmentations": [
+    {
+      "position_id": "veille-projets-20261215-ruffin-plan",
+      "source_ids": [
+        "complement-projets-20261215-ruffin-ozans-25juin",
+        "complement-projets-20261215-ruffin-ozans-12oct"
+      ],
+      "reason": "Corroboration journalistique du déplacement et de l'opposition rapportée, sans création d'une seconde expression individuelle et sans changement du statut vérifié fondé sur le programme primaire."
+    }
+  ],
+  "position_updates": [
+    {
+      "position_id": "cb4-expr-021-1",
+      "changes": {
+        "date_display": "Collecte le 25/11/2026 · visite annoncée le 27/11",
+        "source_note": "Chronologie à vérifier : le 25 novembre 2026 est la date de collecte du fichier ; l’aperçu annonce une visite de Bruno Retailleau le vendredi 27 novembre. Cette collecte ne prouve donc pas une déclaration prononcée le 25 novembre. Aucun verbatim directement contrôlé : attribution maintenue « à confirmer »."
+      },
+      "reason": "Correction d'affichage, sans modification de la date, de la source ni du statut 'pending' du corpus original."
+    }
+  ],
+  "project_links": [
+    {
+      "project_id": "dc-chateauroux",
+      "position_ids": [
+        "complement-projets-20261215-gil-averous-ozans"
+      ],
+      "source_ids": [
+        "complement-projets-20261215-ruffin-ozans-25juin",
+        "complement-projets-20261215-ruffin-ozans-12oct",
+        "complement-projets-20261215-gil-ozans-21nov",
+        "complement-projets-20261215-gil-ozans-21sept"
+      ]
+    }
+  ]
+}
