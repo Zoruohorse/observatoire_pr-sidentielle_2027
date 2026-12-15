@@ -205,3 +205,35 @@ Les `party_id` individuels suivent les formations documentées (Horizons, LFI, P
 Les statuts `verified` indiquent des **verbatims contrôlés dans des sources primaires** ; `pending` signale une attribution indirecte ou des expressions antérieures dont le texte précis n'a pas été vérifié. **Aucune modification de statut n'est déduite d'une proximité partisane.**
 
 Sources principales : [Les Écologistes — Fouju](https://lesecologistes.fr/posts/HMFHzVb8vhQ56vJ50MiZw/fouju-la-fuite-en-avant-des-data-centers-doit-s-arreter) ; [Assemblée nationale — résolution 3293](https://www.assemblee-nationale.fr/dyn/opendata/PNREANR5L17B3293.html) ; [François Ruffin — plan Data centers](https://nouspresident.fr/plan-data-centers/) ; [Assemblée nationale — Arnaud Saint-Martin](https://questions.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/session-ordinaire-de-2025-2026/premiere-seance-du-mardi-13-janvier-2026) ; [Région Occitanie — Carole Delga](https://www.laregion.fr/Carole-Delga-Les-Gardois-n-ont-pas-a-payer-le-prix-fort-pour-ce-projet-de-THT) ; [Sénat — Laurent Burgoa](https://www.senat.fr/questions/base/2025/qSEQ25020326S.html) ; [Objectif Sud — Édouard Philippe](https://www.objectifsud.fr/gard/arles/arles-patrick-de-carolis-eleve-au-rang-de-commandeur-de-la-legion-dhonneur-par-edouard-philippe-172033.php).
+
+## Compléments du fichier Test - grands projets.xlsx — 15 décembre 2026
+
+**Décision éditoriale validée :** trois corrections ciblées sur **Châteauroux–Étrechet / Ozans**. Les lignes du fichier ont été relues en conservant les distinctions de preuve : **ligne 22** (25 juin, rencontre de François Ruffin avec les opposants), **ligne 11** (12 octobre, opposition de Ruffin rapportée rétrospectivement par France 3), **ligne 4** (aperçu payant relatif à Bruno Retailleau : collecte le 25 novembre et visite annoncée le 27), **ligne 5** (reportage du 21 novembre attribuant à Gil Avérous l'appréciation « indispensable »).
+
+L'intégration est isolée dans `data/updates/corpus_grands_projets_complements_20261215.json` : **quatre nouvelles références**, **un profil territorial**, **une expression individuelle à confirmer**, **un complément de deux références à une expression existante**, et **une rectification d'affichage chronologique**. L'original `corpus_20261209_04.json` et le lot de validation `political_project_positions_20261215.json` restent inchangés.
+
+### François Ruffin — compléter, ne pas dupliquer
+
+L'expression de programme `veille-projets-20261215-ruffin-plan` demeure la seule expression individuelle créée dans le lot précédent pour **Fouju et Ozans**. Deux articles sont désormais ajoutés à **ses sources**, sans générer une seconde déclaration :
+- *La Nouvelle République*, **25 juin 2026**, [rencontre avec les opposants d'Ozans](https://www.lanouvellerepublique.fr/chateauroux/la-nullite-de-nos-dirigeants-le-coup-de-gueule-du-candidat-a-la-presidentielle-francois-ruffin-en-deplacement-dans-l-indre-1782400936). La rencontre ne constitue pas à elle seule une citation directe contre le projet.
+- *France 3 Centre-Val de Loire*, **12 octobre 2026**, [article sur le projet Google](https://france3-regions.franceinfo.fr/centre-val-de-loire/indre/chateauroux/creation-de-milliers-d-emplois-utilisation-de-l-eau-et-de-l-electricite-le-projet-de-google-pour-installer-son-premier-centre-de-donnees-en-france-3432303.html), attribuant rétrospectivement à Ruffin une opposition à Ozans fondée sur l'électricité, l'eau et le foncier, sans verbatim précis.
+
+**Qualification inchangée : `verified`**, sur la base de son **programme primaire** ; les deux articles sont des compléments de contexte et de corroboration secondaires.
+
+### Bruno Retailleau — corriger la lecture de la date, sans changer l'expression
+
+La source `cb4-29684bf9-192c-4730-9ed2-60b5b0bf70db` est associée à une **date de collecte au 25 novembre 2026**, mais son aperçu annonce une visite le **vendredi 27 novembre 2026**. L'utilisateur ne doit pas interpréter le 25 comme la date attestée d'une déclaration. Le statut de `cb4-expr-021-1` reste **`pending`**, aucun verbatim direct n'ayant été contrôlé. Cette réserve figure sur la fiche de prise de position dans une courte note, **hors de l'accordéon « Consulter les sources »**, conformément aux règles de lisibilité de l'interface.
+
+### Gil Avérous — profil distinct et position individuelle territoriale
+
+Un profil `independant-gil-averous` est créé comme **personnalité territoriale non candidate**. Sa position `complement-projets-20261215-gil-averous-ozans` est explicitement rattachée **au seul projet Ozans** : soutien à l'implantation du centre Google, présenté comme « indispensable » dans un reportage du *Figaro* du **21 novembre 2026**, complété par une dépêche AFP du **21 septembre 2026** qui décrit le projet comme une opportunité économique et reconnaît des interrogations locales.
+
+**Qualification : `pending`** : les propos sont rapportés par des sources secondaires, pas contrôlés sur une intervention primaire de Gil Avérous. **Aucun `party_id` n'est attribué :** *Le Figaro* le présente comme LR, alors que *Le Monde* le qualifie de « divers droite ». L'observatoire ne transforme pas cette variation d'étiquette en prise de position programmatique LR.
+
+### Vérifications attendues
+
+- Passage de **191 à 192 expressions** au total, sans modification des **328 lignes d'audit Curebot** ni des quatre lots initiaux.
+- Une seule nouvelle expression territoriale et **aucune nouvelle expression François Ruffin / Bruno Retailleau**.
+- Aucune perte de source primaire : pour Ruffin, la source de programme initiale est conservée.
+- Seule la fiche `dc-chateauroux` gagne une nouvelle expression ; les **14 autres grands projets** restent identiques.
+- Les nouveaux liens et les notes méthodologiques sont contrôlés par `scripts/validate.py` et par le chargeur `src/data.js`.
