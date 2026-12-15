@@ -248,9 +248,63 @@ def norm_name(s):
                 if not unicodedata.combining(c)).lower()
     return re.sub(r"(^-+|-+$)", "", re.sub(r"[^a-z0-9]+", "-", s))
 
+# Veille externe approuvée : complète sans modifier les quatre lots Smartfolder.
+additional_path = root / "updates" / "political_project_positions_20261215.json"
+if additional_path.exists():
+    additional = json.loads(additional_path.read_text(encoding="utf-8"))
+    expected_additional = {"sources": 8, "actors": 4, "positions": 6,
+                           "position_links": 2, "project_links": 4}
+    for key, n in expected_additional.items():
+        if not isinstance(additional.get(key), list) or len(additional[key]) != n:
+            errors.append(f"Veille externe : {key} doit contenir {n} éléments.")
+    original_ids = {k: {x.get("id") for x in data[k]} for k in ("sources", "positions", "actors")}
+    for kind in ("sources", "positions", "actors"):
+        for record in additional.get(kind, []):
+            if record.get("id") in original_ids[kind]:
+                errors.append(f"Veille externe : doublon avec le corpus {kind}/{record.get('id')}")
+        data[kind] += additional.get(kind, [])
+    additional_positions = {x.get("id"): x for x in data["positions"]}
+    additional_actors = {x.get("id"): x for x in data["actors"]}
+    additional_sources = {x.get("id"): x for x in data["sources"]}
+    for pos in additional.get("positions", []):
+        if not pos.get("date") or not pos.get("date_basis") or not pos.get("source_ids"):
+            errors.append(f"Veille externe : expression incomplète {pos.get('id')}")
+        if pos.get("status") == "verified" and (not pos.get("quote") or not pos.get("quote_status")):
+            errors.append(f"Veille externe : expression vérifiée sans verbatim {pos.get('id')}")
+        if pos.get("scope") == "collective parlementaire" and pos.get("party_id"):
+            errors.append("La résolution pluripartite ne doit pas recevoir un parti unique.")
+        if any(sid not in additional_sources for sid in pos.get("source_ids", [])):
+            errors.append(f"Veille externe : source manquante {pos.get('id')}")
+    for link in additional.get("position_links", []):
+        expression = additional_positions.get(link.get("position_id"))
+        if not expression:
+            errors.append(f"Veille externe : expression source introuvable {link.get('position_id')}")
+            continue
+        actor_ids = link.get("actor_ids", [])
+        if any(id not in additional_actors for id in actor_ids):
+            errors.append(f"Veille externe : personnalité manquante pour {expression['id']}")
+        expression["actor_ids"] = list(set(expression.get("actor_ids", []) + actor_ids))
+    projects_by_id = {p.get("id"): p for p in data["projects"]}
+    for link in additional.get("project_links", []):
+        project = projects_by_id.get(link.get("project_id"))
+        if not project:
+            errors.append(f"Veille externe : projet inconnu {link.get('project_id')}")
+            continue
+        for pid in link.get("position_ids", []):
+            if pid not in additional_positions:
+                errors.append(f"Veille externe : expression liée au projet introuvable {pid}")
+            elif pid not in project.get("position_ids", []):
+                errors.append(f"Veille externe : projet non synchronisé avec l'expression {project['id']}/{pid}")
+    for p in data["positions"]:
+        if p.get("actor_label") == "Signataires de la résolution n° 3293" and p.get("party_id"):
+            errors.append("La résolution n° 3293 ne peut être présentée comme une position de parti.")
+else:
+    errors.append("Veille externe validée manquante : political_project_positions_20261215.json.")
+
 runtime_actor_ids = set()
 collective_labels = {'LFI','Groupe LFI','LFI / équipe Mélenchon','Les Écologistes',
-                     'LFI / programme Mer','Alliance LFI–Les Écologistes'}
+                     'LFI / programme Mer','Alliance LFI–Les Écologistes',
+                      'Signataires de la résolution n° 3293'}
 for x in data["positions"]:
     if x.get("actor_label") and x["actor_label"] not in collective_labels:
         runtime_actor_ids.add((x.get("party_id") or "independant") + "-" + norm_name(x["actor_label"]))
@@ -375,5 +429,5 @@ for p in projects:
 if errors:
     print("\n".join(errors))
 else:
-    print("Corpus valide : 328 lignes auditées, 185 expressions, 15 grands projets, 104 relations sourcées + 10 pistes à vérifier et références cohérentes.")
+    print("Corpus valide : 328 lignes auditées, 191 expressions (185 Curebot + 6 validées), 15 grands projets, 104 relations sourcées + 10 pistes à vérifier et références cohérentes.")
 sys.exit(bool(errors))
