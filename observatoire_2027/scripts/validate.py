@@ -301,6 +301,59 @@ if additional_path.exists():
 else:
     errors.append("Veille externe validée manquante : political_project_positions_20261215.json.")
 
+# Compléments Excel approuvés : sources additionnelles, réserve chronologique et élu territorial.
+excel_path = root / "updates" / "corpus_grands_projets_complements_20261215.json"
+if excel_path.exists():
+    extras = json.loads(excel_path.read_text(encoding="utf-8"))
+    expected_excel = {"sources": 4, "actors": 1, "positions": 1,
+                      "source_augmentations": 1, "position_updates": 1, "project_links": 1}
+    for key, n in expected_excel.items():
+        if not isinstance(extras.get(key), list) or len(extras[key]) != n:
+            errors.append(f"Compléments Excel : attendu {n} éléments dans {key}.")
+    for kind in ("sources", "actors", "positions"):
+        present = {x.get("id") for x in data[kind]}
+        for x in extras.get(kind, []):
+            if x.get("id") in present:
+                errors.append(f"Compléments Excel : identifiant dupliqué {kind}/{x.get('id')}")
+        data[kind] += extras.get(kind, [])
+    excel_positions = {x.get("id"): x for x in data["positions"]}
+    excel_sources = {x.get("id"): x for x in data["sources"]}
+    for p in extras.get("positions", []):
+        if p.get("status") != "pending" or p.get("party_id") is not None or not p.get("quote"):
+            errors.append("Gil Avérous : expression territoriale doit rester à confirmer et sans parti assigné.")
+        if p.get("actor_id") != "independant-gil-averous":
+            errors.append("Gil Avérous : identifiant du profil incohérent.")
+        if not all(sid in excel_sources for sid in p.get("source_ids", [])):
+            errors.append("Gil Avérous : sources inexistantes.")
+    for aug in extras.get("source_augmentations", []):
+        target = excel_positions.get(aug.get("position_id"))
+        if not target:
+            errors.append(f"Compléments Excel : augmentation sans expression {aug.get('position_id')}")
+            continue
+        if any(sid not in excel_sources for sid in aug.get("source_ids", [])):
+            errors.append(f"Compléments Excel : source introuvable pour {aug.get('position_id')}")
+        target["source_ids"] = list(set(target.get("source_ids", []) + aug.get("source_ids", [])))
+    for update in extras.get("position_updates", []):
+        target = excel_positions.get(update.get("position_id"))
+        changes = update.get("changes", {})
+        if not target or target.get("status") != "pending":
+            errors.append("Retailleau : expression manquante ou statut changé.")
+            continue
+        if any(k not in {"source_note", "date_display"} for k in changes):
+            errors.append("Retailleau : seule une note et la date d'affichage peuvent changer.")
+        target.update(changes)
+    for link in extras.get("project_links", []):
+        project = next((p for p in data["projects"] if p.get("id") == link.get("project_id")), None)
+        if not project or project.get("id") != "dc-chateauroux":
+            errors.append("Compléments Excel : rattachement au mauvais projet.")
+            continue
+        if any(pid not in project.get("position_ids", []) for pid in link.get("position_ids", [])):
+            errors.append("Compléments Excel : expression Gil Avérous non synchronisée dans Ozans.")
+        if any(sid not in project.get("source_ids", []) for sid in link.get("source_ids", [])):
+            errors.append("Compléments Excel : sources Ruffin / Gil non synchronisées dans Ozans.")
+else:
+    errors.append("Compléments Excel absents : corpus_grands_projets_complements_20261215.json.")
+
 runtime_actor_ids = set()
 collective_labels = {'LFI','Groupe LFI','LFI / équipe Mélenchon','Les Écologistes',
                      'LFI / programme Mer','Alliance LFI–Les Écologistes',
@@ -429,5 +482,5 @@ for p in projects:
 if errors:
     print("\n".join(errors))
 else:
-    print("Corpus valide : 328 lignes auditées, 191 expressions (185 Curebot + 6 validées), 15 grands projets, 104 relations sourcées + 10 pistes à vérifier et références cohérentes.")
+    print("Corpus valide : 328 lignes auditées, 192 expressions (185 Curebot + 6 validées + 1 territorial), 15 grands projets, 104 relations sourcées + 10 pistes à vérifier et références cohérentes.")
 sys.exit(bool(errors))
