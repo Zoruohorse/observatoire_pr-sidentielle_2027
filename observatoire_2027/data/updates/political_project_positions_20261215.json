@@ -1,0 +1,376 @@
+{
+  "generated_at": "2026-12-15",
+  "purpose": "Intégration des propositions P1 P2 P4 P5 P6 P7 P8 validées par l'utilisateur, sans modification des quatre lots Smartfolder.",
+  "reviewed_proposals": [
+    "P1",
+    "P2",
+    "P4",
+    "P5",
+    "P6",
+    "P7",
+    "P8"
+  ],
+  "sources": [
+    {
+      "id": "veille-projets-20261215-philippe-fos",
+      "title": "Édouard Philippe à Arles : examen des alternatives à la ligne THT (selon Patrick de Carolis)",
+      "url": "https://www.objectifsud.fr/gard/arles/arles-patrick-de-carolis-eleve-au-rang-de-commandeur-de-la-legion-dhonneur-par-edouard-philippe-172033.php",
+      "date": "2026-11-08",
+      "publisher": "objectifsud.fr",
+      "kind": "presse — attribution indirecte",
+      "provenance": "veille externe validée le 15 décembre 2026",
+      "summary": "Le maire d'Arles attribue à Édouard Philippe une demande d'examen des alternatives ; pas de citation directe de Philippe."
+    },
+    {
+      "id": "veille-projets-20261215-resolution-3293",
+      "title": "Proposition de résolution n° 3293 sur les centres de données non souverains",
+      "url": "https://www.assemblee-nationale.fr/dyn/opendata/PNREANR5L17B3293.html",
+      "date": "2026-10-13",
+      "publisher": "assemblee-nationale.fr",
+      "kind": "texte parlementaire primaire — dépôt",
+      "provenance": "veille externe validée le 15 décembre 2026",
+      "summary": "28 signataires dont François Ruffin, Cyrielle Chatelain et Charles Fournier ; Fouju, Ozans et Le Bosquel cités dans les motifs."
+    },
+    {
+      "id": "veille-projets-20261215-ruffin-plan",
+      "title": "François Ruffin — Plan DATA CENTERS, campagne Nous Président !",
+      "url": "https://nouspresident.fr/plan-data-centers/",
+      "date": "2026-10-15",
+      "publisher": "nouspresident.fr",
+      "kind": "programme de campagne primaire",
+      "provenance": "veille externe validée le 15 décembre 2026",
+      "summary": "Moratoire de cinq ans sur les centres non souverains, préservation des terres agricoles, Fouju et Ozans cités."
+    },
+    {
+      "id": "veille-projets-20261215-saint-martin-fouju",
+      "title": "Assemblée nationale — intervention Arnaud Saint-Martin sur Fouju, 13 janvier 2026",
+      "url": "https://questions.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/session-ordinaire-de-2025-2026/premiere-seance-du-mardi-13-janvier-2026",
+      "date": "2026-01-13",
+      "publisher": "assemblee-nationale.fr",
+      "kind": "compte rendu parlementaire primaire",
+      "provenance": "veille externe validée le 15 décembre 2026",
+      "summary": "Critiques de Fouju sur les besoins, le contrôle des données, la souveraineté, les études d'impact et la concertation."
+    },
+    {
+      "id": "veille-projets-20261215-saint-martin-question",
+      "title": "Question orale n° 501 — Fouju — Arnaud Saint-Martin",
+      "url": "https://questions.assemblee-nationale.fr/q17/17-501QOSD.htm",
+      "date": "2026-01-06",
+      "publisher": "assemblee-nationale.fr",
+      "kind": "question parlementaire primaire",
+      "provenance": "veille externe validée le 15 décembre 2026",
+      "summary": "Question parue le 6 janvier ; intervention le 13 et publication de la réponse le 14 janvier."
+    },
+    {
+      "id": "veille-projets-20261215-delga-fos",
+      "title": "Région Occitanie — Carole Delga : les Gardois et le tracé THT Fos–Jonquières",
+      "url": "https://www.laregion.fr/Carole-Delga-Les-Gardois-n-ont-pas-a-payer-le-prix-fort-pour-ce-projet-de-THT",
+      "date": "2026-09-17",
+      "publisher": "laregion.fr",
+      "kind": "communiqué institutionnel primaire",
+      "provenance": "veille externe validée le 15 décembre 2026",
+      "summary": "Opposition à la configuration aérienne retenue ; accord de principe sur la décarbonation industrielle de Fos."
+    },
+    {
+      "id": "veille-projets-20261215-burgoa-seance",
+      "title": "Sénat — intervention de Laurent Burgoa, 25 mars 2025, Fos–Jonquières",
+      "url": "https://www.senat.fr/seances/s202503/s20250325/s20250325006.html",
+      "date": "2025-03-25",
+      "publisher": "senat.fr",
+      "kind": "intervention parlementaire primaire",
+      "provenance": "veille externe validée le 15 décembre 2026",
+      "summary": "Opposition au tracé aérien retenu, pas à l'objectif de décarbonation ; demande d'étude d'une alternative."
+    },
+    {
+      "id": "veille-projets-20261215-burgoa-question",
+      "title": "Question orale n° 0326S de Laurent Burgoa, publiée le 20 février 2025",
+      "url": "https://www.senat.fr/questions/base/2025/qSEQ25020326S.html",
+      "date": "2025-02-20",
+      "publisher": "senat.fr",
+      "kind": "question parlementaire primaire",
+      "provenance": "veille externe validée le 15 décembre 2026",
+      "summary": "Question initiale publiée le 20 février, séance du 25 mars, réponse publiée le 26 mars."
+    }
+  ],
+  "actors": [
+    {
+      "id": "independant-francois-ruffin",
+      "name": "François Ruffin",
+      "party_id": null,
+      "role": "Député de la Somme ; porteur du plan de campagne « Data centers »",
+      "bio": "Programme « Nous Président ! » et proposition parlementaire n° 3293 ; aucune attribution à un programme officiel LFI/PS.",
+      "source_ids": [
+        "veille-projets-20261215-ruffin-plan",
+        "veille-projets-20261215-resolution-3293"
+      ],
+      "actor_kind": "personnalite",
+      "status": "Fonction documentée par source officielle"
+    },
+    {
+      "id": "lfi-arnaud-saint-martin",
+      "name": "Arnaud Saint-Martin",
+      "party_id": "lfi",
+      "role": "Député de Seine-et-Marne (La France insoumise)",
+      "bio": "Question orale n° 501 sur Fouju, intervention du 13 janvier 2026.",
+      "source_ids": [
+        "veille-projets-20261215-saint-martin-fouju",
+        "veille-projets-20261215-saint-martin-question"
+      ],
+      "actor_kind": "personnalite",
+      "status": "Fonction documentée par source officielle"
+    },
+    {
+      "id": "ps-carole-delga",
+      "name": "Carole Delga",
+      "party_id": "ps",
+      "role": "Présidente de la Région Occitanie (PS)",
+      "bio": "Opposition territoriale au tracé THT Fos–Jonquières, sans extrapolation au programme national.",
+      "source_ids": [
+        "veille-projets-20261215-delga-fos"
+      ],
+      "actor_kind": "personnalite",
+      "status": "Fonction documentée par source officielle"
+    },
+    {
+      "id": "lr-laurent-burgoa",
+      "name": "Laurent Burgoa",
+      "party_id": "lr",
+      "role": "Sénateur du Gard (Les Républicains)",
+      "bio": "Question orale n° 0326S sur Fos–Jonquières, favorable à la décarbonation mais opposé au tracé.",
+      "source_ids": [
+        "veille-projets-20261215-burgoa-seance",
+        "veille-projets-20261215-burgoa-question"
+      ],
+      "actor_kind": "personnalite",
+      "status": "Fonction documentée par source officielle"
+    }
+  ],
+  "positions": [
+    {
+      "id": "veille-projets-20261215-philippe-fos",
+      "status": "pending",
+      "quote_status": "aucun verbatim direct authentifié",
+      "date_inferred": false,
+      "source_batch": "veille-externe-projets-20261215",
+      "title": "Édouard Philippe — Demander l’examen des alternatives à la ligne Fos–Jonquières",
+      "actor_label": "Édouard Philippe",
+      "actor_id": "horizons-edouard-philippe",
+      "actor_ids": [],
+      "party_id": "horizons",
+      "origin_organization": "Horizons",
+      "date": "2026-11-08",
+      "date_basis": "article du 8 novembre 2026, propos rapportés indirectement par Patrick de Carolis",
+      "scope": "individuelle rapportée",
+      "orientation": "demande d'alternative",
+      "proposal": "Sur la ligne Fos–Jonquières, demander l’étude de toutes les solutions alternatives au tracé aérien en Camargue avant de prendre une décision définitive.",
+      "arguments": "Attribution indirecte à Édouard Philippe par le maire d’Arles, sans verbatim authentifié. Ne pas y voir une opposition à tout renforcement du réseau ni à la décarbonation.",
+      "quote": "",
+      "source_ids": [
+        "veille-projets-20261215-philippe-fos"
+      ],
+      "theme_ids": [
+        "grands-projets",
+        "reseaux-electriques-et-grt",
+        "raccordement"
+      ]
+    },
+    {
+      "id": "veille-projets-20261215-resolution-3293",
+      "status": "verified",
+      "quote_status": "verbatim contrôlé dans la source primaire",
+      "date_inferred": false,
+      "source_batch": "veille-externe-projets-20261215",
+      "title": "Résolution n° 3293 — 28 députés proposent un moratoire sur les data centers non souverains",
+      "actor_label": "Signataires de la résolution n° 3293",
+      "actor_id": null,
+      "actor_ids": [
+        "independant-francois-ruffin",
+        "lfi-cyrielle-chatelain",
+        "lfi-charles-fournier"
+      ],
+      "party_id": null,
+      "origin_organization": "Assemblée nationale — 28 députés de plusieurs formations",
+      "date": "2026-10-13",
+      "date_basis": "date d'enregistrement de la proposition de résolution n° 3293",
+      "scope": "collective parlementaire",
+      "orientation": "moratoire proposé",
+      "proposal": "La résolution n° 3293 cite Fouju, Ozans (Châteauroux–Étrechet) et Le Bosquel et demande au Gouvernement un moratoire de cinq ans sur les centres de données non souverains. François Ruffin, Cyrielle Chatelain et Charles Fournier figurent parmi les signataires.",
+      "arguments": "Texte déposé, non décision adoptée. Les sites sont cités dans les motifs ; la cosignature ne prouve pas une opposition inconditionnelle de chaque député à chaque site. Position pluripartite, sans couleur partisane unique.",
+      "quote": "Mettre en place un moratoire de cinq ans sur les projets de centres de données non souverains",
+      "source_ids": [
+        "veille-projets-20261215-resolution-3293"
+      ],
+      "theme_ids": [
+        "grands-projets",
+        "data-centers-et-ia",
+        "ia-et-souverainete-numerique",
+        "sobriete"
+      ]
+    },
+    {
+      "id": "veille-projets-20261215-ruffin-plan",
+      "status": "verified",
+      "quote_status": "verbatim contrôlé dans la source primaire",
+      "date_inferred": true,
+      "source_batch": "veille-externe-projets-20261215",
+      "title": "François Ruffin — Protéger les terres agricoles à Fouju et Ozans",
+      "actor_label": "François Ruffin",
+      "actor_id": "independant-francois-ruffin",
+      "actor_ids": [],
+      "party_id": null,
+      "origin_organization": "Nous Président ! — programme individuel",
+      "date": "2026-10-15",
+      "date_basis": "date du livret de campagne d'après la notice d'archive ; la page en ligne ne donne pas une date explicite",
+      "scope": "programme individuel",
+      "orientation": "restrictive conditionnelle",
+      "proposal": "François Ruffin cite explicitement Fouju et Ozans et propose de préserver les terres agricoles en privilégiant une friche industrielle adaptée. Son programme demande aussi un moratoire ciblé sur les data centers non souverains.",
+      "arguments": "Programme de campagne distinct de la résolution parlementaire n° 3293. Les surfaces citées sont des déclarations du programme, pas des surfaces réalisées. Il ne propose pas l'interdiction universelle des data centers.",
+      "quote": "Aucune terre agricole ou naturelle ne sera artificialisée pour un data center tant qu’une friche industrielle adaptée existe.",
+      "source_ids": [
+        "veille-projets-20261215-ruffin-plan"
+      ],
+      "theme_ids": [
+        "grands-projets",
+        "data-centers-et-ia",
+        "sobriete",
+        "ia-et-souverainete-numerique"
+      ]
+    },
+    {
+      "id": "veille-projets-20261215-saint-martin-fouju",
+      "status": "verified",
+      "quote_status": "verbatim contrôlé dans la source primaire",
+      "date_inferred": false,
+      "source_batch": "veille-externe-projets-20261215",
+      "title": "Arnaud Saint-Martin — Contester les fondements du campus IA de Fouju",
+      "actor_label": "Arnaud Saint-Martin",
+      "actor_id": "lfi-arnaud-saint-martin",
+      "actor_ids": [],
+      "party_id": "lfi",
+      "origin_organization": "La France insoumise",
+      "date": "2026-01-13",
+      "date_basis": "séance publique de l'Assemblée nationale le 13 janvier ; question publiée le 6, réponse le 14",
+      "scope": "individuelle parlementaire",
+      "orientation": "critique",
+      "proposal": "Arnaud Saint-Martin critique le projet de data center à Fouju, la puissance électrique envisagée, la dépendance aux partenaires étrangers et l'absence de garanties suffisantes ; il demande des études d'impact indépendantes et une planification démocratique.",
+      "arguments": "Intervention parlementaire individuelle ; les chiffres invoqués relèvent des propos de l'élu. Aucune doctrine nationale ou de coalition ne peut être extrapolée.",
+      "quote": "Ce numérique sobre et démocratisé doit permettre aux utilisateurs de conserver la main sur leurs données",
+      "source_ids": [
+        "veille-projets-20261215-saint-martin-fouju",
+        "veille-projets-20261215-saint-martin-question"
+      ],
+      "theme_ids": [
+        "grands-projets",
+        "data-centers-et-ia",
+        "ressources-en-eau",
+        "ia-et-souverainete-numerique"
+      ]
+    },
+    {
+      "id": "veille-projets-20261215-delga-fos",
+      "status": "verified",
+      "quote_status": "verbatim contrôlé dans la source primaire",
+      "date_inferred": false,
+      "source_batch": "veille-externe-projets-20261215",
+      "title": "Carole Delga — S’opposer au tracé actuel de la THT Fos–Jonquières",
+      "actor_label": "Carole Delga",
+      "actor_id": "ps-carole-delga",
+      "actor_ids": [],
+      "party_id": "ps",
+      "origin_organization": "Parti socialiste — Région Occitanie",
+      "date": "2026-09-17",
+      "date_basis": "publication du communiqué de la Région Occitanie",
+      "scope": "individuelle territoriale",
+      "orientation": "opposée au tracé aérien",
+      "proposal": "Carole Delga s'oppose au tracé aérien actuel de Fos–Jonquières traversant le Gard et demande l’examen d'alternatives, tout en réaffirmant la nécessité de décarboner la zone de Fos.",
+      "arguments": "Position territoriale documentée dans un communiqué institutionnel ; pas un rejet général de l'électrification ni une doctrine nationale du PS.",
+      "quote": "Nous partageons en outre pleinement les interrogations soulevées par la Région Sud",
+      "source_ids": [
+        "veille-projets-20261215-delga-fos"
+      ],
+      "theme_ids": [
+        "grands-projets",
+        "reseaux-electriques-et-grt",
+        "raccordement",
+        "reindustrialisation"
+      ]
+    },
+    {
+      "id": "veille-projets-20261215-burgoa-fos",
+      "status": "verified",
+      "quote_status": "verbatim contrôlé dans la source primaire",
+      "date_inferred": false,
+      "source_batch": "veille-externe-projets-20261215",
+      "title": "Laurent Burgoa — Contester le tracé aérien de Fos–Jonquières",
+      "actor_label": "Laurent Burgoa",
+      "actor_id": "lr-laurent-burgoa",
+      "actor_ids": [],
+      "party_id": "lr",
+      "origin_organization": "Les Républicains — sénateur du Gard",
+      "date": "2025-03-25",
+      "date_basis": "intervention orale au Sénat le 25 mars ; question initiale publiée le 20 février 2025",
+      "scope": "individuelle parlementaire",
+      "orientation": "opposée au tracé aérien",
+      "proposal": "Laurent Burgoa soutient l'objectif de décarbonation de Fos-sur-Mer mais conteste le tracé retenu pour la ligne Fos–Jonquières en raison de ses impacts agricoles, viticoles et paysagers. Il demande d'étudier l'alternative du collectif Stop THT 13/30.",
+      "arguments": "L'alternative évoquée comprend une réorganisation de la production d'hydrogène et des ouvrages enterrés. Sa prise de position ne vaut pas rejet de toute ligne ni position nationale officielle des Républicains.",
+      "quote": "que m’opposer au tracé retenu, qui traverse le département dont je suis élu",
+      "source_ids": [
+        "veille-projets-20261215-burgoa-seance",
+        "veille-projets-20261215-burgoa-question"
+      ],
+      "theme_ids": [
+        "grands-projets",
+        "reseaux-electriques-et-grt",
+        "raccordement",
+        "reindustrialisation"
+      ]
+    }
+  ],
+  "position_links": [
+    {
+      "position_id": "cb4-expr-089-1",
+      "actor_ids": [
+        "lfi-cyrielle-chatelain"
+      ],
+      "reason": "Cyrielle Chatelain est cosignataire du communiqué officiel du 19 août 2026 ; préserver l'expression institutionnelle existante."
+    },
+    {
+      "position_id": "cb4-expr-089-2",
+      "actor_ids": [
+        "lfi-cyrielle-chatelain"
+      ],
+      "reason": "Même communiqué sur Fouju, attribution nominative à une signataire sans doublon."
+    }
+  ],
+  "project_links": [
+    {
+      "project_id": "fos-jonquieres",
+      "position_ids": [
+        "veille-projets-20261215-philippe-fos",
+        "veille-projets-20261215-delga-fos",
+        "veille-projets-20261215-burgoa-fos"
+      ]
+    },
+    {
+      "project_id": "dc-fouju",
+      "position_ids": [
+        "veille-projets-20261215-resolution-3293",
+        "veille-projets-20261215-ruffin-plan",
+        "veille-projets-20261215-saint-martin-fouju"
+      ]
+    },
+    {
+      "project_id": "dc-chateauroux",
+      "position_ids": [
+        "veille-projets-20261215-resolution-3293",
+        "veille-projets-20261215-ruffin-plan"
+      ]
+    },
+    {
+      "project_id": "dc-bosquel",
+      "position_ids": [
+        "veille-projets-20261215-resolution-3293"
+      ]
+    }
+  ]
+}
