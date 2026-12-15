@@ -61,6 +61,47 @@ export async function load(){
     project.source_ids=[...new Set([...(project.source_ids||[]),...patch.position_ids.flatMap(id=>externalPosById.get(id).source_ids||[])])];
   }
 
+  // Compléments du fichier « Test - grands projets.xlsx », validés le 15/12/2026.
+  // Les lots Curebot et le premier lot de veille restent intacts ; ajouts séparés.
+  const complementResp=await fetch(new URL('../data/updates/corpus_grands_projets_complements_20261215.json',import.meta.url),{cache:'no-store'});
+  if(!complementResp.ok)throw Error('Complément documentaire grands projets absent : '+complementResp.status);
+  const externalComplement=await complementResp.json();
+  if(!Array.isArray(externalComplement.sources)||!Array.isArray(externalComplement.actors)||
+     !Array.isArray(externalComplement.positions)||!Array.isArray(externalComplement.source_augmentations)||
+     !Array.isArray(externalComplement.position_updates)||!Array.isArray(externalComplement.project_links))
+    throw Error('Complément grands projets : format invalide');
+  for(const kind of ['sources','actors','positions']){
+    const used=new Set(data[kind].map(x=>x.id));
+    for(const entry of externalComplement[kind]){
+      if(!entry.id||used.has(entry.id))throw Error('Complément grands projets : doublon '+kind+'/'+entry.id);
+      data[kind].push(entry);
+      used.add(entry.id);
+    }
+  }
+  const posComplement=new Map(data.positions.map(x=>[x.id,x]));
+  for(const augmentation of externalComplement.source_augmentations){
+    const target=posComplement.get(augmentation.position_id);
+    if(!target||augmentation.source_ids.some(id=>!data.sources.some(s=>s.id===id)))
+      throw Error('Complément grands projets : source ou expression inconnue '+augmentation.position_id);
+    target.source_ids=[...new Set([...(target.source_ids||[]),...augmentation.source_ids])];
+  }
+  for(const update of externalComplement.position_updates){
+    const target=posComplement.get(update.position_id);
+    if(!target)throw Error('Complément grands projets : expression non trouvée '+update.position_id);
+    const allowed=['source_note','date_display'];
+    if(Object.keys(update.changes||{}).some(k=>!allowed.includes(k)))
+      throw Error('Complément grands projets : correction non autorisée '+update.position_id);
+    Object.assign(target,update.changes);
+  }
+  for(const link of externalComplement.project_links){
+    const project=data.projects.find(p=>p.id===link.project_id);
+    if(!project||link.position_ids.some(id=>!posComplement.has(id))||
+       link.source_ids.some(id=>!data.sources.some(s=>s.id===id)))
+      throw Error('Complément grands projets : liaison invalide '+link.project_id);
+    project.position_ids=[...new Set([...(project.position_ids||[]),...link.position_ids])];
+    project.source_ids=[...new Set([...(project.source_ids||[]),...link.source_ids])];
+  }
+
   for(const kind of ['analyses','signals','impacts'])
     data[kind]=[...data[kind],...batches.flatMap(c=>c[kind]||[])];
 
