@@ -1,0 +1,1743 @@
+{
+  "generated_at": "2026-12-16",
+  "batch": "ufe-presidentielle-20261216",
+  "event_date": "2026-06-23",
+  "primary_video_url": "https://www.youtube.com/watch?v=WgPk9478It8",
+  "method": "Audit de 9 lignes du fichier UFE - présidentielle(3).xlsx (9 transcriptions distinctes du même événement) ; date recoupée avec le replay UFE. Les extraits sont littéraux dans les transcriptions fournies, mais l'audio n'a pas été réécouté indépendamment. Les chiffres sont attribués aux locuteurs, non entérinés. Chaque expression est individuelle ; aucun projet territorial RTE n'a été nommé.",
+  "audit": [
+    {
+      "row": 2,
+      "title": "Dominique de Villepin – Colloque UFE 2026",
+      "source_id": "ufe-20260623-villepin",
+      "source_url": "https://www.youtube.com/watch?v=WgPk9478It8&t=3180s",
+      "category": "replay primaire et transcription",
+      "event_group": "colloque-ufe-20260623",
+      "source_batch": "ufe-presidentielle-20261216",
+      "expression_date": "2026-06-23",
+      "date_basis": "date de l'événement, distincte de la collecte au 16 décembre",
+      "found_at": "2026-12-16",
+      "content_characters": 7106,
+      "expression_count": 6,
+      "linked_expression_ids": [
+        "ufe-20260623-villepin-prix-marche-gaz",
+        "ufe-20260623-villepin-suppression-cee",
+        "ufe-20260623-villepin-taxe-carbone-restitution",
+        "ufe-20260623-villepin-six-epr2-pacte",
+        "ufe-20260623-villepin-versement-territorial",
+        "ufe-20260623-villepin-programmation-long-terme"
+      ],
+      "decision": "Intervention politique distincte conservée ; propos attribués individuellement. Aucun projet RTE nommé et aucun lien Curebot interne publié.",
+      "is_reviewed": true
+    },
+    {
+      "row": 3,
+      "title": "Aurélie Trouvé – Colloque UFE 2026",
+      "source_id": "ufe-20260623-trouve",
+      "source_url": "https://www.youtube.com/watch?v=WgPk9478It8&t=2821s",
+      "category": "replay primaire et transcription",
+      "event_group": "colloque-ufe-20260623",
+      "source_batch": "ufe-presidentielle-20261216",
+      "expression_date": "2026-06-23",
+      "date_basis": "date de l'événement, distincte de la collecte au 16 décembre",
+      "found_at": "2026-12-16",
+      "content_characters": 8393,
+      "expression_count": 5,
+      "linked_expression_ids": [
+        "ufe-20260623-trouve-planification-electrification",
+        "ufe-20260623-trouve-tarifs-reglementes-plafonds",
+        "ufe-20260623-trouve-sortie-nucleaire-100ren",
+        "ufe-20260623-trouve-sobriete-renovation",
+        "ufe-20260623-trouve-fonds-industrie-renouvelable"
+      ],
+      "decision": "Intervention politique distincte conservée ; propos attribués individuellement. Aucun projet RTE nommé et aucun lien Curebot interne publié.",
+      "is_reviewed": true
+    },
+    {
+      "row": 4,
+      "title": "Marine Tondelier – Colloque UFE 2026",
+      "source_id": "ufe-20260623-tondelier",
+      "source_url": "https://www.youtube.com/watch?v=WgPk9478It8&t=2476s",
+      "category": "replay primaire et transcription",
+      "event_group": "colloque-ufe-20260623",
+      "source_batch": "ufe-presidentielle-20261216",
+      "expression_date": "2026-06-23",
+      "date_basis": "date de l'événement, distincte de la collecte au 16 décembre",
+      "found_at": "2026-12-16",
+      "content_characters": 9378,
+      "expression_count": 5,
+      "linked_expression_ids": [
+        "ufe-20260623-tondelier-arbitrage-datacenters",
+        "ufe-20260623-tondelier-100-renouvelables",
+        "ufe-20260623-tondelier-pas-fermeture-immediate",
+        "ufe-20260623-tondelier-progressivite-tarif",
+        "ufe-20260623-tondelier-industrie-francaise-enr"
+      ],
+      "decision": "Intervention politique distincte conservée ; propos attribués individuellement. Aucun projet RTE nommé et aucun lien Curebot interne publié.",
+      "is_reviewed": true
+    },
+    {
+      "row": 5,
+      "title": "Jean-Philippe Tanguy – Colloque UFE 2026",
+      "source_id": "ufe-20260623-tanguy",
+      "source_url": "https://www.youtube.com/watch?v=WgPk9478It8&t=2127s",
+      "category": "replay primaire et transcription",
+      "event_group": "colloque-ufe-20260623",
+      "source_batch": "ufe-presidentielle-20261216",
+      "expression_date": "2026-06-23",
+      "date_basis": "date de l'événement, distincte de la collecte au 16 décembre",
+      "found_at": "2026-12-16",
+      "content_characters": 9421,
+      "expression_count": 5,
+      "linked_expression_ids": [
+        "ufe-20260623-tanguy-regles-marche-interconnexions",
+        "ufe-20260623-tanguy-edf-controle-rte-enedis",
+        "ufe-20260623-tanguy-baisse-facture",
+        "ufe-20260623-tanguy-nucleaire-200twh",
+        "ufe-20260623-tanguy-hydraulique-mix"
+      ],
+      "decision": "Intervention politique distincte conservée ; propos attribués individuellement. Aucun projet RTE nommé et aucun lien Curebot interne publié.",
+      "is_reviewed": true
+    },
+    {
+      "row": 6,
+      "title": "Agnès Pannier-Runacher – Colloque UFE 2026",
+      "source_id": "ufe-20260623-pannier-runacher",
+      "source_url": "https://www.youtube.com/watch?v=WgPk9478It8&t=1759s",
+      "category": "replay primaire et transcription",
+      "event_group": "colloque-ufe-20260623",
+      "source_batch": "ufe-presidentielle-20261216",
+      "expression_date": "2026-06-23",
+      "date_basis": "date de l'événement, distincte de la collecte au 16 décembre",
+      "found_at": "2026-12-16",
+      "content_characters": 8110,
+      "expression_count": 4,
+      "linked_expression_ids": [
+        "ufe-20260623-pannier-runacher-4-leviers-neutralite",
+        "ufe-20260623-pannier-runacher-surplus-electrique-ia",
+        "ufe-20260623-pannier-runacher-heures-creuses",
+        "ufe-20260623-pannier-runacher-grid-package-prix"
+      ],
+      "decision": "Intervention politique distincte conservée ; propos attribués individuellement. Aucun projet RTE nommé et aucun lien Curebot interne publié.",
+      "is_reviewed": true
+    },
+    {
+      "row": 7,
+      "title": "Fabien Roussel – Colloque UFE 2026",
+      "source_id": "ufe-20260623-roussel",
+      "source_url": "https://www.youtube.com/watch?v=WgPk9478It8&t=1311s",
+      "category": "replay primaire et transcription",
+      "event_group": "colloque-ufe-20260623",
+      "source_batch": "ufe-presidentielle-20261216",
+      "expression_date": "2026-06-23",
+      "date_basis": "date de l'événement, distincte de la collecte au 16 décembre",
+      "found_at": "2026-12-16",
+      "content_characters": 8676,
+      "expression_count": 4,
+      "linked_expression_ids": [
+        "ufe-20260623-roussel-empreinte2050-970twh",
+        "ufe-20260623-roussel-astrid-iter",
+        "ufe-20260623-roussel-prix-marche-30-40",
+        "ufe-20260623-roussel-industrie-demande"
+      ],
+      "decision": "Intervention politique distincte conservée ; propos attribués individuellement. Aucun projet RTE nommé et aucun lien Curebot interne publié.",
+      "is_reviewed": true
+    },
+    {
+      "row": 8,
+      "title": "Bruno Retailleau – Colloque UFE 2026",
+      "source_id": "ufe-20260623-retailleau",
+      "source_url": "https://www.youtube.com/watch?v=WgPk9478It8&t=924s",
+      "category": "replay primaire et transcription",
+      "event_group": "colloque-ufe-20260623",
+      "source_batch": "ufe-presidentielle-20261216",
+      "expression_date": "2026-06-23",
+      "date_basis": "date de l'événement, distincte de la collecte au 16 décembre",
+      "found_at": "2026-12-16",
+      "content_characters": 8081,
+      "expression_count": 5,
+      "linked_expression_ids": [
+        "ufe-20260623-retailleau-six-epr2-prolongation",
+        "ufe-20260623-retailleau-arret-subventions-enr",
+        "ufe-20260623-retailleau-rejeter-grid-package",
+        "ufe-20260623-retailleau-effacement-volontaire-linky",
+        "ufe-20260623-retailleau-critique-ppe3"
+      ],
+      "decision": "Intervention politique distincte conservée ; propos attribués individuellement. Aucun projet RTE nommé et aucun lien Curebot interne publié.",
+      "is_reviewed": true
+    },
+    {
+      "row": 9,
+      "title": "Olivier Faure – Colloque UFE 2026",
+      "source_id": "ufe-20260623-faure",
+      "source_url": "https://www.youtube.com/watch?v=WgPk9478It8&t=520s",
+      "category": "replay primaire et transcription",
+      "event_group": "colloque-ufe-20260623",
+      "source_batch": "ufe-presidentielle-20261216",
+      "expression_date": "2026-06-23",
+      "date_basis": "date de l'événement, distincte de la collecte au 16 décembre",
+      "found_at": "2026-12-16",
+      "content_characters": 9934,
+      "expression_count": 4,
+      "linked_expression_ids": [
+        "ufe-20260623-faure-trois-quatre-epr2",
+        "ufe-20260623-faure-nucleaire-necessaire-renouvelables",
+        "ufe-20260623-faure-dependance-uranium",
+        "ufe-20260623-faure-priorite-decarbonation-fiscalite"
+      ],
+      "decision": "Intervention politique distincte conservée ; propos attribués individuellement. Aucun projet RTE nommé et aucun lien Curebot interne publié.",
+      "is_reviewed": true
+    },
+    {
+      "row": 10,
+      "title": "Christophe Béchu – Colloque UFE 2026",
+      "source_id": "ufe-20260623-bechu",
+      "source_url": "https://www.youtube.com/watch?v=WgPk9478It8&t=187s",
+      "category": "replay primaire et transcription",
+      "event_group": "colloque-ufe-20260623",
+      "source_batch": "ufe-presidentielle-20261216",
+      "expression_date": "2026-06-23",
+      "date_basis": "date de l'événement, distincte de la collecte au 16 décembre",
+      "found_at": "2026-12-16",
+      "content_characters": 9130,
+      "expression_count": 4,
+      "linked_expression_ids": [
+        "ufe-20260623-bechu-mix-nucleaire-enr-europe",
+        "ufe-20260623-bechu-stockage-flex-geothermie",
+        "ufe-20260623-bechu-electrification-industrie-transports",
+        "ufe-20260623-bechu-fusion-ppe-snbc-pnacc"
+      ],
+      "decision": "Intervention politique distincte conservée ; propos attribués individuellement. Aucun projet RTE nommé et aucun lien Curebot interne publié.",
+      "is_reviewed": true
+    }
+  ],
+  "sources": [
+    {
+      "id": "ufe-20260623-villepin",
+      "title": "Colloque UFE 2026 – Intervention de Dominique de Villepin",
+      "url": "https://www.youtube.com/watch?v=WgPk9478It8&t=3180s",
+      "publisher": "Union française de l’électricité (UFE) – chaîne YouTube",
+      "date": "2026-06-23",
+      "found_at": "2026-12-16",
+      "source_row": 2,
+      "source_batch": "ufe-presidentielle-20261216",
+      "event_group": "colloque-ufe-20260623",
+      "kind": "replay d'intervention politique",
+      "provenance": "vidéo primaire publique ; transcription fournie (audio non contrôlé mot à mot)",
+      "summary": "Intervention de Dominique de Villepin au colloque UFE du 23 juin 2026, vers 53:00. La collecte de décembre n'est pas la date de prise de parole.",
+      "content_characters": 7106
+    },
+    {
+      "id": "ufe-20260623-trouve",
+      "title": "Colloque UFE 2026 – Intervention de Aurélie Trouvé",
+      "url": "https://www.youtube.com/watch?v=WgPk9478It8&t=2821s",
+      "publisher": "Union française de l’électricité (UFE) – chaîne YouTube",
+      "date": "2026-06-23",
+      "found_at": "2026-12-16",
+      "source_row": 3,
+      "source_batch": "ufe-presidentielle-20261216",
+      "event_group": "colloque-ufe-20260623",
+      "kind": "replay d'intervention politique",
+      "provenance": "vidéo primaire publique ; transcription fournie (audio non contrôlé mot à mot)",
+      "summary": "Intervention de Aurélie Trouvé au colloque UFE du 23 juin 2026, vers 47:01. La collecte de décembre n'est pas la date de prise de parole.",
+      "content_characters": 8393
+    },
+    {
+      "id": "ufe-20260623-tondelier",
+      "title": "Colloque UFE 2026 – Intervention de Marine Tondelier",
+      "url": "https://www.youtube.com/watch?v=WgPk9478It8&t=2476s",
+      "publisher": "Union française de l’électricité (UFE) – chaîne YouTube",
+      "date": "2026-06-23",
+      "found_at": "2026-12-16",
+      "source_row": 4,
+      "source_batch": "ufe-presidentielle-20261216",
+      "event_group": "colloque-ufe-20260623",
+      "kind": "replay d'intervention politique",
+      "provenance": "vidéo primaire publique ; transcription fournie (audio non contrôlé mot à mot)",
+      "summary": "Intervention de Marine Tondelier au colloque UFE du 23 juin 2026, vers 41:16. La collecte de décembre n'est pas la date de prise de parole.",
+      "content_characters": 9378
+    },
+    {
+      "id": "ufe-20260623-tanguy",
+      "title": "Colloque UFE 2026 – Intervention de Jean-Philippe Tanguy",
+      "url": "https://www.youtube.com/watch?v=WgPk9478It8&t=2127s",
+      "publisher": "Union française de l’électricité (UFE) – chaîne YouTube",
+      "date": "2026-06-23",
+      "found_at": "2026-12-16",
+      "source_row": 5,
+      "source_batch": "ufe-presidentielle-20261216",
+      "event_group": "colloque-ufe-20260623",
+      "kind": "replay d'intervention politique",
+      "provenance": "vidéo primaire publique ; transcription fournie (audio non contrôlé mot à mot)",
+      "summary": "Intervention de Jean-Philippe Tanguy au colloque UFE du 23 juin 2026, vers 35:27. La collecte de décembre n'est pas la date de prise de parole.",
+      "content_characters": 9421
+    },
+    {
+      "id": "ufe-20260623-pannier-runacher",
+      "title": "Colloque UFE 2026 – Intervention de Agnès Pannier-Runacher",
+      "url": "https://www.youtube.com/watch?v=WgPk9478It8&t=1759s",
+      "publisher": "Union française de l’électricité (UFE) – chaîne YouTube",
+      "date": "2026-06-23",
+      "found_at": "2026-12-16",
+      "source_row": 6,
+      "source_batch": "ufe-presidentielle-20261216",
+      "event_group": "colloque-ufe-20260623",
+      "kind": "replay d'intervention politique",
+      "provenance": "vidéo primaire publique ; transcription fournie (audio non contrôlé mot à mot)",
+      "summary": "Intervention de Agnès Pannier-Runacher au colloque UFE du 23 juin 2026, vers 29:19. La collecte de décembre n'est pas la date de prise de parole.",
+      "content_characters": 8110
+    },
+    {
+      "id": "ufe-20260623-roussel",
+      "title": "Colloque UFE 2026 – Intervention de Fabien Roussel",
+      "url": "https://www.youtube.com/watch?v=WgPk9478It8&t=1311s",
+      "publisher": "Union française de l’électricité (UFE) – chaîne YouTube",
+      "date": "2026-06-23",
+      "found_at": "2026-12-16",
+      "source_row": 7,
+      "source_batch": "ufe-presidentielle-20261216",
+      "event_group": "colloque-ufe-20260623",
+      "kind": "replay d'intervention politique",
+      "provenance": "vidéo primaire publique ; transcription fournie (audio non contrôlé mot à mot)",
+      "summary": "Intervention de Fabien Roussel au colloque UFE du 23 juin 2026, vers 21:51. La collecte de décembre n'est pas la date de prise de parole.",
+      "content_characters": 8676
+    },
+    {
+      "id": "ufe-20260623-retailleau",
+      "title": "Colloque UFE 2026 – Intervention de Bruno Retailleau",
+      "url": "https://www.youtube.com/watch?v=WgPk9478It8&t=924s",
+      "publisher": "Union française de l’électricité (UFE) – chaîne YouTube",
+      "date": "2026-06-23",
+      "found_at": "2026-12-16",
+      "source_row": 8,
+      "source_batch": "ufe-presidentielle-20261216",
+      "event_group": "colloque-ufe-20260623",
+      "kind": "replay d'intervention politique",
+      "provenance": "vidéo primaire publique ; transcription fournie (audio non contrôlé mot à mot)",
+      "summary": "Intervention de Bruno Retailleau au colloque UFE du 23 juin 2026, vers 15:24. La collecte de décembre n'est pas la date de prise de parole.",
+      "content_characters": 8081
+    },
+    {
+      "id": "ufe-20260623-faure",
+      "title": "Colloque UFE 2026 – Intervention de Olivier Faure",
+      "url": "https://www.youtube.com/watch?v=WgPk9478It8&t=520s",
+      "publisher": "Union française de l’électricité (UFE) – chaîne YouTube",
+      "date": "2026-06-23",
+      "found_at": "2026-12-16",
+      "source_row": 9,
+      "source_batch": "ufe-presidentielle-20261216",
+      "event_group": "colloque-ufe-20260623",
+      "kind": "replay d'intervention politique",
+      "provenance": "vidéo primaire publique ; transcription fournie (audio non contrôlé mot à mot)",
+      "summary": "Intervention de Olivier Faure au colloque UFE du 23 juin 2026, vers 08:40. La collecte de décembre n'est pas la date de prise de parole.",
+      "content_characters": 9934
+    },
+    {
+      "id": "ufe-20260623-bechu",
+      "title": "Colloque UFE 2026 – Intervention de Christophe Béchu",
+      "url": "https://www.youtube.com/watch?v=WgPk9478It8&t=187s",
+      "publisher": "Union française de l’électricité (UFE) – chaîne YouTube",
+      "date": "2026-06-23",
+      "found_at": "2026-12-16",
+      "source_row": 10,
+      "source_batch": "ufe-presidentielle-20261216",
+      "event_group": "colloque-ufe-20260623",
+      "kind": "replay d'intervention politique",
+      "provenance": "vidéo primaire publique ; transcription fournie (audio non contrôlé mot à mot)",
+      "summary": "Intervention de Christophe Béchu au colloque UFE du 23 juin 2026, vers 03:07. La collecte de décembre n'est pas la date de prise de parole.",
+      "content_characters": 9130
+    }
+  ],
+  "actors": [
+    {
+      "id": "lfi-aurelie-trouve",
+      "name": "Aurélie Trouvé",
+      "party_id": "lfi",
+      "role": "Députée – représentante de La France insoumise lors du colloque UFE 2026",
+      "origin_organization": "La France insoumise",
+      "actor_kind": "personnalite",
+      "source_ids": [
+        "ufe-20260623-trouve"
+      ]
+    },
+    {
+      "id": "renaissance-agnes-pannier-runacher",
+      "name": "Agnès Pannier-Runacher",
+      "party_id": "renaissance",
+      "role": "Intervenante pour Renaissance lors du colloque UFE 2026",
+      "origin_organization": "Renaissance",
+      "actor_kind": "personnalite",
+      "source_ids": [
+        "ufe-20260623-pannier-runacher"
+      ]
+    },
+    {
+      "id": "ps-olivier-faure",
+      "name": "Olivier Faure",
+      "party_id": "ps",
+      "role": "Premier secrétaire du Parti socialiste – intervenant au colloque UFE 2026",
+      "origin_organization": "Parti socialiste",
+      "actor_kind": "personnalite",
+      "source_ids": [
+        "ufe-20260623-faure"
+      ]
+    }
+  ],
+  "positions": [
+    {
+      "id": "ufe-20260623-villepin-prix-marche-gaz",
+      "title": "Dominique de Villepin — Dissocier la facture française de la référence au gaz européen",
+      "actor_id": "la-france-humaniste-dominique-de-villepin",
+      "actor_label": "Dominique de Villepin",
+      "party_id": "la-france-humaniste",
+      "origin_organization": "La France humaniste",
+      "date": "2026-06-23",
+      "date_basis": "date du colloque UFE confirmée par l'organisateur et le replay ; minute selon transcription fournie",
+      "date_inferred": false,
+      "scope": "individuelle",
+      "orientation": "critique",
+      "proposal": "Revoir le mode de formation des prix de l'électricité pour rendre la facture moins dépendante du gaz européen.",
+      "arguments": "Diagnostic de marché et orientation de réforme, sans mécanisme détaillé.",
+      "quote": "le fait d’avoir le prix de notre électricité qui suit le prix du gaz européen est un non-sens",
+      "quote_status": "extrait littéral de la transcription fournie ; audio non contrôlé indépendamment",
+      "source_ids": [
+        "ufe-20260623-villepin"
+      ],
+      "theme_ids": [
+        "marche-europeen",
+        "prix-de-lelectricite"
+      ],
+      "status": "verified",
+      "source_row": 2,
+      "source_batch": "ufe-presidentielle-20261216",
+      "event_group": "colloque-ufe-20260623",
+      "video_timecode": "53:00",
+      "source_note": "Verbatim contrôlé dans le fichier fourni, non réécouté dans l'audio. Expression datée du 23 juin 2026 ; pas une position actuelle confirmée au 16 décembre."
+    },
+    {
+      "id": "ufe-20260623-villepin-suppression-cee",
+      "title": "Dominique de Villepin — Supprimer les CEE pour réduire la facture d’électricité",
+      "actor_id": "la-france-humaniste-dominique-de-villepin",
+      "actor_label": "Dominique de Villepin",
+      "party_id": "la-france-humaniste",
+      "origin_organization": "La France humaniste",
+      "date": "2026-06-23",
+      "date_basis": "date du colloque UFE confirmée par l'organisateur et le replay ; minute selon transcription fournie",
+      "date_inferred": false,
+      "scope": "individuelle",
+      "orientation": "favorable",
+      "proposal": "Supprimer les certificats d'économies d'énergie, ce qui ferait baisser la facture de 10 à 15 % selon l'orateur.",
+      "arguments": "Chiffrage politique non audité.",
+      "quote": "suppression des certificats d’économies d’énergie (CEE)",
+      "quote_status": "extrait littéral de la transcription fournie ; audio non contrôlé indépendamment",
+      "source_ids": [
+        "ufe-20260623-villepin"
+      ],
+      "theme_ids": [
+        "prix-de-lelectricite",
+        "financement"
+      ],
+      "status": "verified",
+      "source_row": 2,
+      "source_batch": "ufe-presidentielle-20261216",
+      "event_group": "colloque-ufe-20260623",
+      "video_timecode": "53:00",
+      "source_note": "Verbatim contrôlé dans le fichier fourni, non réécouté dans l'audio. Expression datée du 23 juin 2026 ; pas une position actuelle confirmée au 16 décembre."
+    },
+    {
+      "id": "ufe-20260623-villepin-taxe-carbone-restitution",
+      "title": "Dominique de Villepin — Créer une tarification du carbone progressive et redistribuée",
+      "actor_id": "la-france-humaniste-dominique-de-villepin",
+      "actor_label": "Dominique de Villepin",
+      "party_id": "la-france-humaniste",
+      "origin_organization": "La France humaniste",
+      "date": "2026-06-23",
+      "date_basis": "date du colloque UFE confirmée par l'organisateur et le replay ; minute selon transcription fournie",
+      "date_inferred": false,
+      "scope": "individuelle",
+      "orientation": "favorable",
+      "proposal": "Instaurer une taxe carbone progressive avec restitution aux ménages pour financer l'électrification, une bande de prix de l'essence évoquée de 1,75 à 2,50 € et une taxation du carbone de luxe.",
+      "arguments": "Principes de progressivité, visibilité et équité ; barème détaillé non communiqué.",
+      "quote": "une taxe carbone qui tire les leçons des erreurs du passé",
+      "quote_status": "extrait littéral de la transcription fournie ; audio non contrôlé indépendamment",
+      "source_ids": [
+        "ufe-20260623-villepin"
+      ],
+      "theme_ids": [
+        "prix-des-carburants",
+        "electrification",
+        "financement"
+      ],
+      "status": "verified",
+      "source_row": 2,
+      "source_batch": "ufe-presidentielle-20261216",
+      "event_group": "colloque-ufe-20260623",
+      "video_timecode": "53:00",
+      "source_note": "Verbatim contrôlé dans le fichier fourni, non réécouté dans l'audio. Expression datée du 23 juin 2026 ; pas une position actuelle confirmée au 16 décembre."
+    },
+    {
+      "id": "ufe-20260623-villepin-six-epr2-pacte",
+      "title": "Dominique de Villepin — Soutenir un pacte national autour des six EPR2",
+      "actor_id": "la-france-humaniste-dominique-de-villepin",
+      "actor_label": "Dominique de Villepin",
+      "party_id": "la-france-humaniste",
+      "origin_organization": "La France humaniste",
+      "date": "2026-06-23",
+      "date_basis": "date du colloque UFE confirmée par l'organisateur et le replay ; minute selon transcription fournie",
+      "date_inferred": false,
+      "scope": "individuelle",
+      "orientation": "favorable",
+      "proposal": "Maintenir le cap de six EPR2 dans un pacte productif national.",
+      "arguments": "Proposition non exclusive de soutien au nucléaire.",
+      "quote": "un pacte productif avec le cap des six EPR2",
+      "quote_status": "extrait littéral de la transcription fournie ; audio non contrôlé indépendamment",
+      "source_ids": [
+        "ufe-20260623-villepin"
+      ],
+      "theme_ids": [
+        "nucleaire",
+        "ppe-et-snbc"
+      ],
+      "status": "verified",
+      "source_row": 2,
+      "source_batch": "ufe-presidentielle-20261216",
+      "event_group": "colloque-ufe-20260623",
+      "video_timecode": "53:00",
+      "source_note": "Verbatim contrôlé dans le fichier fourni, non réécouté dans l'audio. Expression datée du 23 juin 2026 ; pas une position actuelle confirmée au 16 décembre."
+    },
+    {
+      "id": "ufe-20260623-villepin-versement-territorial",
+      "title": "Dominique de Villepin — Associer les habitants aux retombées des infrastructures électriques",
+      "actor_id": "la-france-humaniste-dominique-de-villepin",
+      "actor_label": "Dominique de Villepin",
+      "party_id": "la-france-humaniste",
+      "origin_organization": "La France humaniste",
+      "date": "2026-06-23",
+      "date_basis": "date du colloque UFE confirmée par l'organisateur et le replay ; minute selon transcription fournie",
+      "date_inferred": false,
+      "scope": "individuelle",
+      "orientation": "favorable",
+      "proposal": "Instaurer un bénéfice financier territorial pour les citoyens des zones accueillant des infrastructures électriques.",
+      "arguments": "Aucun projet RTE particulier n'est nommé ; pas de rattachement à une fiche Grands projets.",
+      "quote": "un versement énergétique territorial à l’avantage des citoyens de ces territoires",
+      "quote_status": "extrait littéral de la transcription fournie ; audio non contrôlé indépendamment",
+      "source_ids": [
+        "ufe-20260623-villepin"
+      ],
+      "theme_ids": [
+        "reseaux-electriques-et-grt",
+        "financement"
+      ],
+      "status": "verified",
+      "source_row": 2,
+      "source_batch": "ufe-presidentielle-20261216",
+      "event_group": "colloque-ufe-20260623",
+      "video_timecode": "53:00",
+      "source_note": "Verbatim contrôlé dans le fichier fourni, non réécouté dans l'audio. Expression datée du 23 juin 2026 ; pas une position actuelle confirmée au 16 décembre."
+    },
+    {
+      "id": "ufe-20260623-villepin-programmation-long-terme",
+      "title": "Dominique de Villepin — Articuler programmation énergétique et finances publiques pluriannuelles",
+      "actor_id": "la-france-humaniste-dominique-de-villepin",
+      "actor_label": "Dominique de Villepin",
+      "party_id": "la-france-humaniste",
+      "origin_organization": "La France humaniste",
+      "date": "2026-06-23",
+      "date_basis": "date du colloque UFE confirmée par l'organisateur et le replay ; minute selon transcription fournie",
+      "date_inferred": false,
+      "scope": "individuelle",
+      "orientation": "favorable",
+      "proposal": "Inscrire l'action énergétique et écologique dans une séquence de financement public pluriannuelle, notamment sur cinq ans.",
+      "arguments": "Proposition de gouvernance, pas une loi en vigueur.",
+      "quote": "inscrire une loi de programmation énergétique et écologique",
+      "quote_status": "extrait littéral de la transcription fournie ; audio non contrôlé indépendamment",
+      "source_ids": [
+        "ufe-20260623-villepin"
+      ],
+      "theme_ids": [
+        "ppe-et-snbc",
+        "souverainete-energetique"
+      ],
+      "status": "verified",
+      "source_row": 2,
+      "source_batch": "ufe-presidentielle-20261216",
+      "event_group": "colloque-ufe-20260623",
+      "video_timecode": "01:12:25",
+      "source_note": "Verbatim contrôlé dans le fichier fourni, non réécouté dans l'audio. Expression datée du 23 juin 2026 ; pas une position actuelle confirmée au 16 décembre."
+    },
+    {
+      "id": "ufe-20260623-trouve-planification-electrification",
+      "title": "Aurélie Trouvé — Planifier électrification et sortie des combustibles fossiles",
+      "actor_id": "lfi-aurelie-trouve",
+      "actor_label": "Aurélie Trouvé",
+      "party_id": "lfi",
+      "origin_organization": "La France insoumise",
+      "date": "2026-06-23",
+      "date_basis": "date du colloque UFE confirmée par l'organisateur et le replay ; minute selon transcription fournie",
+      "date_inferred": false,
+      "scope": "individuelle",
+      "orientation": "favorable",
+      "proposal": "Programmer une électrification massive de l'appareil productif, la sortie rapide des énergies fossiles et une planification énergétique stable.",
+      "arguments": "Position de LFI, non automatiquement commune à l'alliance LFI–Les Écologistes.",
+      "quote": "une planification claire, stable",
+      "quote_status": "extrait littéral de la transcription fournie ; audio non contrôlé indépendamment",
+      "source_ids": [
+        "ufe-20260623-trouve"
+      ],
+      "theme_ids": [
+        "electrification",
+        "ppe-et-snbc",
+        "souverainete-energetique"
+      ],
+      "status": "verified",
+      "source_row": 3,
+      "source_batch": "ufe-presidentielle-20261216",
+      "event_group": "colloque-ufe-20260623",
+      "video_timecode": "47:01",
+      "source_note": "Verbatim contrôlé dans le fichier fourni, non réécouté dans l'audio. Expression datée du 23 juin 2026 ; pas une position actuelle confirmée au 16 décembre."
+    },
+    {
+      "id": "ufe-20260623-trouve-tarifs-reglementes-plafonds",
+      "title": "Aurélie Trouvé — Rétablir les tarifs réglementés et plafonner les prix",
+      "actor_id": "lfi-aurelie-trouve",
+      "actor_label": "Aurélie Trouvé",
+      "party_id": "lfi",
+      "origin_organization": "La France insoumise",
+      "date": "2026-06-23",
+      "date_basis": "date du colloque UFE confirmée par l'organisateur et le replay ; minute selon transcription fournie",
+      "date_inferred": false,
+      "scope": "individuelle",
+      "orientation": "favorable",
+      "proposal": "Rétablir les tarifs réglementés pour tous et plafonner les prix de l'énergie, particulièrement de l'électricité.",
+      "arguments": "Modalités et coût de la mesure non explicités.",
+      "quote": "rétablir des tarifs réglementés pour tous avec plafonnement des prix de l’énergie",
+      "quote_status": "extrait littéral de la transcription fournie ; audio non contrôlé indépendamment",
+      "source_ids": [
+        "ufe-20260623-trouve"
+      ],
+      "theme_ids": [
+        "prix-de-lelectricite",
+        "marche-europeen"
+      ],
+      "status": "verified",
+      "source_row": 3,
+      "source_batch": "ufe-presidentielle-20261216",
+      "event_group": "colloque-ufe-20260623",
+      "video_timecode": "47:01",
+      "source_note": "Verbatim contrôlé dans le fichier fourni, non réécouté dans l'audio. Expression datée du 23 juin 2026 ; pas une position actuelle confirmée au 16 décembre."
+    },
+    {
+      "id": "ufe-20260623-trouve-sortie-nucleaire-100ren",
+      "title": "Aurélie Trouvé — Viser la sortie du nucléaire et 100 % renouvelables à terme",
+      "actor_id": "lfi-aurelie-trouve",
+      "actor_label": "Aurélie Trouvé",
+      "party_id": "lfi",
+      "origin_organization": "La France insoumise",
+      "date": "2026-06-23",
+      "date_basis": "date du colloque UFE confirmée par l'organisateur et le replay ; minute selon transcription fournie",
+      "date_inferred": false,
+      "scope": "individuelle",
+      "orientation": "favorable",
+      "proposal": "Conserver le cap d'un mix 100 % renouvelables et d'une sortie du nucléaire à terme en adaptant les projections à l'actualisation des scénarios RTE.",
+      "arguments": "Les scénarios RTE M0 et M1 sont invoqués par l'oratrice ; ne pas présenter cette trajectoire comme la recommandation de RTE.",
+      "quote": "nous gardons comme cap aujourd’hui à la fois la sortie des énergies fossiles et le 100 % d’énergies renouvelables",
+      "quote_status": "extrait littéral de la transcription fournie ; audio non contrôlé indépendamment",
+      "source_ids": [
+        "ufe-20260623-trouve"
+      ],
+      "theme_ids": [
+        "nucleaire",
+        "eolien-terrestre",
+        "photovoltaique",
+        "ppe-et-snbc"
+      ],
+      "status": "verified",
+      "source_row": 3,
+      "source_batch": "ufe-presidentielle-20261216",
+      "event_group": "colloque-ufe-20260623",
+      "video_timecode": "47:01",
+      "source_note": "Verbatim contrôlé dans le fichier fourni, non réécouté dans l'audio. Expression datée du 23 juin 2026 ; pas une position actuelle confirmée au 16 décembre."
+    },
+    {
+      "id": "ufe-20260623-trouve-sobriete-renovation",
+      "title": "Aurélie Trouvé — Accélérer la sobriété et la rénovation des logements",
+      "actor_id": "lfi-aurelie-trouve",
+      "actor_label": "Aurélie Trouvé",
+      "party_id": "lfi",
+      "origin_organization": "La France insoumise",
+      "date": "2026-06-23",
+      "date_basis": "date du colloque UFE confirmée par l'organisateur et le replay ; minute selon transcription fournie",
+      "date_inferred": false,
+      "scope": "individuelle",
+      "orientation": "favorable",
+      "proposal": "Réduire les consommations d'énergie et accélérer les rénovations pour réussir la sortie des fossiles.",
+      "arguments": "Proposition de politique publique.",
+      "quote": "une sobriété dans tous les domaines",
+      "quote_status": "extrait littéral de la transcription fournie ; audio non contrôlé indépendamment",
+      "source_ids": [
+        "ufe-20260623-trouve"
+      ],
+      "theme_ids": [
+        "sobriete",
+        "electrification"
+      ],
+      "status": "verified",
+      "source_row": 3,
+      "source_batch": "ufe-presidentielle-20261216",
+      "event_group": "colloque-ufe-20260623",
+      "video_timecode": "47:01",
+      "source_note": "Verbatim contrôlé dans le fichier fourni, non réécouté dans l'audio. Expression datée du 23 juin 2026 ; pas une position actuelle confirmée au 16 décembre."
+    },
+    {
+      "id": "ufe-20260623-trouve-fonds-industrie-renouvelable",
+      "title": "Aurélie Trouvé — Créer un fonds public pour les filières renouvelables",
+      "actor_id": "lfi-aurelie-trouve",
+      "actor_label": "Aurélie Trouvé",
+      "party_id": "lfi",
+      "origin_organization": "La France insoumise",
+      "date": "2026-06-23",
+      "date_basis": "date du colloque UFE confirmée par l'organisateur et le replay ; minute selon transcription fournie",
+      "date_inferred": false,
+      "scope": "individuelle",
+      "orientation": "favorable",
+      "proposal": "Investir directement via un fonds public dans l'industrie française photovoltaïque et éolienne ; demander un vote parlementaire sur la PPE.",
+      "arguments": "L'appel au vote parlementaire ne signifie pas qu'un vote a eu lieu.",
+      "quote": "un fonds public massif et ambitieux",
+      "quote_status": "extrait littéral de la transcription fournie ; audio non contrôlé indépendamment",
+      "source_ids": [
+        "ufe-20260623-trouve"
+      ],
+      "theme_ids": [
+        "photovoltaique",
+        "eolien-terrestre",
+        "financement"
+      ],
+      "status": "verified",
+      "source_row": 3,
+      "source_batch": "ufe-presidentielle-20261216",
+      "event_group": "colloque-ufe-20260623",
+      "video_timecode": "01:10:38",
+      "source_note": "Verbatim contrôlé dans le fichier fourni, non réécouté dans l'audio. Expression datée du 23 juin 2026 ; pas une position actuelle confirmée au 16 décembre."
+    },
+    {
+      "id": "ufe-20260623-tondelier-arbitrage-datacenters",
+      "title": "Marine Tondelier — Soumettre les besoins des data centers à un arbitrage démocratique",
+      "actor_id": "lfi-marine-tondelier",
+      "actor_label": "Marine Tondelier",
+      "party_id": "lfi",
+      "origin_organization": "Les Écologistes",
+      "date": "2026-06-23",
+      "date_basis": "date du colloque UFE confirmée par l'organisateur et le replay ; minute selon transcription fournie",
+      "date_inferred": false,
+      "scope": "individuelle",
+      "orientation": "critique",
+      "proposal": "Prioriser la demande d'électricité de l'industrie, des transports et de la réindustrialisation plutôt que les data centers énergivores sans arbitrage démocratique.",
+      "arguments": "Pas d'interdiction généralisée des data centers annoncée.",
+      "quote": "pour moi ce n’est pas une priorité pour notre pays",
+      "quote_status": "extrait littéral de la transcription fournie ; audio non contrôlé indépendamment",
+      "source_ids": [
+        "ufe-20260623-tondelier"
+      ],
+      "theme_ids": [
+        "data-centers-et-ia",
+        "electrification",
+        "sobriete"
+      ],
+      "status": "verified",
+      "source_row": 4,
+      "source_batch": "ufe-presidentielle-20261216",
+      "event_group": "colloque-ufe-20260623",
+      "video_timecode": "41:16",
+      "source_note": "Verbatim contrôlé dans le fichier fourni, non réécouté dans l'audio. Expression datée du 23 juin 2026 ; pas une position actuelle confirmée au 16 décembre."
+    },
+    {
+      "id": "ufe-20260623-tondelier-100-renouvelables",
+      "title": "Marine Tondelier — Viser 100 % d’énergies renouvelables à terme",
+      "actor_id": "lfi-marine-tondelier",
+      "actor_label": "Marine Tondelier",
+      "party_id": "lfi",
+      "origin_organization": "Les Écologistes",
+      "date": "2026-06-23",
+      "date_basis": "date du colloque UFE confirmée par l'organisateur et le replay ; minute selon transcription fournie",
+      "date_inferred": false,
+      "scope": "individuelle",
+      "orientation": "favorable",
+      "proposal": "Préparer une trajectoire vers un mix 100 % renouvelables, jugé plus rapide et moins coûteux que de nouveaux EPR2 par l'oratrice.",
+      "arguments": "Jugements de coût et de calendrier attribués, non audités.",
+      "quote": "nous on propose oui 100 % renouvelables à terme",
+      "quote_status": "extrait littéral de la transcription fournie ; audio non contrôlé indépendamment",
+      "source_ids": [
+        "ufe-20260623-tondelier"
+      ],
+      "theme_ids": [
+        "nucleaire",
+        "photovoltaique",
+        "eolien-terrestre"
+      ],
+      "status": "verified",
+      "source_row": 4,
+      "source_batch": "ufe-presidentielle-20261216",
+      "event_group": "colloque-ufe-20260623",
+      "video_timecode": "41:16",
+      "source_note": "Verbatim contrôlé dans le fichier fourni, non réécouté dans l'audio. Expression datée du 23 juin 2026 ; pas une position actuelle confirmée au 16 décembre."
+    },
+    {
+      "id": "ufe-20260623-tondelier-pas-fermeture-immediate",
+      "title": "Marine Tondelier — Exclure une fermeture immédiate de toutes les centrales nucléaires",
+      "actor_id": "lfi-marine-tondelier",
+      "actor_label": "Marine Tondelier",
+      "party_id": "lfi",
+      "origin_organization": "Les Écologistes",
+      "date": "2026-06-23",
+      "date_basis": "date du colloque UFE confirmée par l'organisateur et le replay ; minute selon transcription fournie",
+      "date_inferred": false,
+      "scope": "individuelle",
+      "orientation": "nuancée",
+      "proposal": "Organiser la transition hors nucléaire sans arrêt brutal du parc existant en accélérant le déploiement des renouvelables.",
+      "arguments": "Clarification excluant un arrêt immédiat du parc.",
+      "quote": "il ne va pas dire « Je ferme tout de suite toutes les centrales »",
+      "quote_status": "extrait littéral de la transcription fournie ; audio non contrôlé indépendamment",
+      "source_ids": [
+        "ufe-20260623-tondelier"
+      ],
+      "theme_ids": [
+        "nucleaire",
+        "ppe-et-snbc"
+      ],
+      "status": "verified",
+      "source_row": 4,
+      "source_batch": "ufe-presidentielle-20261216",
+      "event_group": "colloque-ufe-20260623",
+      "video_timecode": "44:36",
+      "source_note": "Verbatim contrôlé dans le fichier fourni, non réécouté dans l'audio. Expression datée du 23 juin 2026 ; pas une position actuelle confirmée au 16 décembre."
+    },
+    {
+      "id": "ufe-20260623-tondelier-progressivite-tarif",
+      "title": "Marine Tondelier — Réformer l’abonnement électrique jugé régressif",
+      "actor_id": "lfi-marine-tondelier",
+      "actor_label": "Marine Tondelier",
+      "party_id": "lfi",
+      "origin_organization": "Les Écologistes",
+      "date": "2026-06-23",
+      "date_basis": "date du colloque UFE confirmée par l'organisateur et le replay ; minute selon transcription fournie",
+      "date_inferred": false,
+      "scope": "individuelle",
+      "orientation": "favorable",
+      "proposal": "Réformer la tarification électrique pour accroître la progressivité selon la consommation et limiter l'effet régressif de l'abonnement.",
+      "arguments": "Principe d'équité ; paramètres tarifaires non détaillés.",
+      "quote": "plus on consomme plus on doit payer",
+      "quote_status": "extrait littéral de la transcription fournie ; audio non contrôlé indépendamment",
+      "source_ids": [
+        "ufe-20260623-tondelier"
+      ],
+      "theme_ids": [
+        "prix-de-lelectricite",
+        "sobriete"
+      ],
+      "status": "verified",
+      "source_row": 4,
+      "source_batch": "ufe-presidentielle-20261216",
+      "event_group": "colloque-ufe-20260623",
+      "video_timecode": "44:36",
+      "source_note": "Verbatim contrôlé dans le fichier fourni, non réécouté dans l'audio. Expression datée du 23 juin 2026 ; pas une position actuelle confirmée au 16 décembre."
+    },
+    {
+      "id": "ufe-20260623-tondelier-industrie-francaise-enr",
+      "title": "Marine Tondelier — Soutenir la fabrication européenne des équipements de transition",
+      "actor_id": "lfi-marine-tondelier",
+      "actor_label": "Marine Tondelier",
+      "party_id": "lfi",
+      "origin_organization": "Les Écologistes",
+      "date": "2026-06-23",
+      "date_basis": "date du colloque UFE confirmée par l'organisateur et le replay ; minute selon transcription fournie",
+      "date_inferred": false,
+      "scope": "individuelle",
+      "orientation": "favorable",
+      "proposal": "Soutenir l'industrie française et européenne des panneaux solaires, des éoliennes et des pompes à chaleur.",
+      "arguments": "Orientation de souveraineté industrielle de la représentante des Écologistes.",
+      "quote": "des panneaux solaires, des éoliennes, des pompes à chaleur conçus en France et en Europe",
+      "quote_status": "extrait littéral de la transcription fournie ; audio non contrôlé indépendamment",
+      "source_ids": [
+        "ufe-20260623-tondelier"
+      ],
+      "theme_ids": [
+        "reindustrialisation",
+        "photovoltaique",
+        "eolien-terrestre"
+      ],
+      "status": "verified",
+      "source_row": 4,
+      "source_batch": "ufe-presidentielle-20261216",
+      "event_group": "colloque-ufe-20260623",
+      "video_timecode": "44:36",
+      "source_note": "Verbatim contrôlé dans le fichier fourni, non réécouté dans l'audio. Expression datée du 23 juin 2026 ; pas une position actuelle confirmée au 16 décembre."
+    },
+    {
+      "id": "ufe-20260623-tanguy-regles-marche-interconnexions",
+      "title": "Jean-Philippe Tanguy — Sortir des règles européennes de prix sans couper les interconnexions",
+      "actor_id": "rn-jean-philippe-tanguy",
+      "actor_label": "Jean-Philippe Tanguy",
+      "party_id": "rn",
+      "origin_organization": "Rassemblement national",
+      "date": "2026-06-23",
+      "date_basis": "date du colloque UFE confirmée par l'organisateur et le replay ; minute selon transcription fournie",
+      "date_inferred": false,
+      "scope": "individuelle",
+      "orientation": "favorable",
+      "proposal": "Redonner à la France la maîtrise des règles de fixation du prix sans supprimer les interconnexions physiques européennes.",
+      "arguments": "Distinguer tarification et échanges physiques, sans en déduire une déconnexion du réseau.",
+      "quote": "sortir des règles de fixation de tarification de l’électricité, et ça ne voulait pas dire qu’on allait couper les câbles",
+      "quote_status": "extrait littéral de la transcription fournie ; audio non contrôlé indépendamment",
+      "source_ids": [
+        "ufe-20260623-tanguy"
+      ],
+      "theme_ids": [
+        "marche-europeen",
+        "interconnexions",
+        "prix-de-lelectricite"
+      ],
+      "status": "verified",
+      "source_row": 5,
+      "source_batch": "ufe-presidentielle-20261216",
+      "event_group": "colloque-ufe-20260623",
+      "video_timecode": "35:27",
+      "source_note": "Verbatim contrôlé dans le fichier fourni, non réécouté dans l'audio. Expression datée du 23 juin 2026 ; pas une position actuelle confirmée au 16 décembre."
+    },
+    {
+      "id": "ufe-20260623-tanguy-edf-controle-rte-enedis",
+      "title": "Jean-Philippe Tanguy — Placer RTE et Enedis sous contrôle intégral d’EDF",
+      "actor_id": "rn-jean-philippe-tanguy",
+      "actor_label": "Jean-Philippe Tanguy",
+      "party_id": "rn",
+      "origin_organization": "Rassemblement national",
+      "date": "2026-06-23",
+      "date_basis": "date du colloque UFE confirmée par l'organisateur et le replay ; minute selon transcription fournie",
+      "date_inferred": false,
+      "scope": "individuelle",
+      "orientation": "favorable",
+      "proposal": "Faire reprendre à EDF le contrôle capitalistique et opérationnel complet de RTE et d'Enedis dans une organisation verticale du secteur.",
+      "arguments": "Proposition politique, pas structure juridique actuellement en vigueur.",
+      "quote": "EDF reprendra le contrôle total de RTE et d’Enedis",
+      "quote_status": "extrait littéral de la transcription fournie ; audio non contrôlé indépendamment",
+      "source_ids": [
+        "ufe-20260623-tanguy"
+      ],
+      "theme_ids": [
+        "gouvernance-des-operateurs",
+        "reseaux-electriques-et-grt"
+      ],
+      "status": "verified",
+      "source_row": 5,
+      "source_batch": "ufe-presidentielle-20261216",
+      "event_group": "colloque-ufe-20260623",
+      "video_timecode": "35:27",
+      "source_note": "Verbatim contrôlé dans le fichier fourni, non réécouté dans l'audio. Expression datée du 23 juin 2026 ; pas une position actuelle confirmée au 16 décembre."
+    },
+    {
+      "id": "ufe-20260623-tanguy-baisse-facture",
+      "title": "Jean-Philippe Tanguy — Annoncer une baisse des factures par réforme de marché et TVA",
+      "actor_id": "rn-jean-philippe-tanguy",
+      "actor_label": "Jean-Philippe Tanguy",
+      "party_id": "rn",
+      "origin_organization": "Rassemblement national",
+      "date": "2026-06-23",
+      "date_basis": "date du colloque UFE confirmée par l'organisateur et le replay ; minute selon transcription fournie",
+      "date_inferred": false,
+      "scope": "individuelle",
+      "orientation": "favorable",
+      "proposal": "Viser une baisse d'un tiers pour les ménages avec la TVA et d'un quart pour les entreprises par réforme de la tarification et du secteur.",
+      "arguments": "Estimations revendiquées sans audit indépendant.",
+      "quote": "un tiers de baisse de la facture",
+      "quote_status": "extrait littéral de la transcription fournie ; audio non contrôlé indépendamment",
+      "source_ids": [
+        "ufe-20260623-tanguy"
+      ],
+      "theme_ids": [
+        "prix-de-lelectricite",
+        "marche-europeen"
+      ],
+      "status": "verified",
+      "source_row": 5,
+      "source_batch": "ufe-presidentielle-20261216",
+      "event_group": "colloque-ufe-20260623",
+      "video_timecode": "35:27",
+      "source_note": "Verbatim contrôlé dans le fichier fourni, non réécouté dans l'audio. Expression datée du 23 juin 2026 ; pas une position actuelle confirmée au 16 décembre."
+    },
+    {
+      "id": "ufe-20260623-tanguy-nucleaire-200twh",
+      "title": "Jean-Philippe Tanguy — Accroître massivement le nucléaire pour la réindustrialisation",
+      "actor_id": "rn-jean-philippe-tanguy",
+      "actor_label": "Jean-Philippe Tanguy",
+      "party_id": "rn",
+      "origin_organization": "Rassemblement national",
+      "date": "2026-06-23",
+      "date_basis": "date du colloque UFE confirmée par l'organisateur et le replay ; minute selon transcription fournie",
+      "date_inferred": false,
+      "scope": "individuelle",
+      "orientation": "favorable",
+      "proposal": "Faire croître la production électrique pour atteindre 18 à 20 % de valeur industrielle dans le PIB d'ici 2050 ; évoque deux chantiers de cinq paires d'équivalents EPR2 et la quatrième génération.",
+      "arguments": "Les chiffres de demande et de chantiers sont ceux du discours, non des prévisions vérifiées.",
+      "quote": "ça nécessite au moins 200 TWh d’électricité d’ici là",
+      "quote_status": "extrait littéral de la transcription fournie ; audio non contrôlé indépendamment",
+      "source_ids": [
+        "ufe-20260623-tanguy"
+      ],
+      "theme_ids": [
+        "nucleaire",
+        "reindustrialisation"
+      ],
+      "status": "verified",
+      "source_row": 5,
+      "source_batch": "ufe-presidentielle-20261216",
+      "event_group": "colloque-ufe-20260623",
+      "video_timecode": "35:27",
+      "source_note": "Verbatim contrôlé dans le fichier fourni, non réécouté dans l'audio. Expression datée du 23 juin 2026 ; pas une position actuelle confirmée au 16 décembre."
+    },
+    {
+      "id": "ufe-20260623-tanguy-hydraulique-mix",
+      "title": "Jean-Philippe Tanguy — Inclure l’hydroélectricité dans le mix énergétique du RN",
+      "actor_id": "rn-jean-philippe-tanguy",
+      "actor_label": "Jean-Philippe Tanguy",
+      "party_id": "rn",
+      "origin_organization": "Rassemblement national",
+      "date": "2026-06-23",
+      "date_basis": "date du colloque UFE confirmée par l'organisateur et le replay ; minute selon transcription fournie",
+      "date_inferred": false,
+      "scope": "individuelle",
+      "orientation": "nuancée",
+      "proposal": "Refuser l'étiquette « tout nucléaire » en soulignant le rôle important de l'hydroélectricité dans le mix revendiqué.",
+      "arguments": "La citation nie le « tout nucléaire » sans fournir un mix complet chiffré.",
+      "quote": "ce n’est pas le programme du Rassemblement national",
+      "quote_status": "extrait littéral de la transcription fournie ; audio non contrôlé indépendamment",
+      "source_ids": [
+        "ufe-20260623-tanguy"
+      ],
+      "theme_ids": [
+        "hydraulique",
+        "nucleaire"
+      ],
+      "status": "verified",
+      "source_row": 5,
+      "source_batch": "ufe-presidentielle-20261216",
+      "event_group": "colloque-ufe-20260623",
+      "video_timecode": "35:27",
+      "source_note": "Verbatim contrôlé dans le fichier fourni, non réécouté dans l'audio. Expression datée du 23 juin 2026 ; pas une position actuelle confirmée au 16 décembre."
+    },
+    {
+      "id": "ufe-20260623-pannier-runacher-4-leviers-neutralite",
+      "title": "Agnès Pannier-Runacher — Défendre sobriété, efficacité, renouvelables et nucléaire",
+      "actor_id": "renaissance-agnes-pannier-runacher",
+      "actor_label": "Agnès Pannier-Runacher",
+      "party_id": "renaissance",
+      "origin_organization": "Renaissance",
+      "date": "2026-06-23",
+      "date_basis": "date du colloque UFE confirmée par l'organisateur et le replay ; minute selon transcription fournie",
+      "date_inferred": false,
+      "scope": "individuelle",
+      "orientation": "favorable",
+      "proposal": "Défendre sobriété, efficacité énergétique, renouvelables et nucléaire au nom d'une neutralité technologique.",
+      "arguments": "Position formulée par l'intervenante en se référant à Gabriel Attal, pas un verbatim de ce dernier.",
+      "quote": "une neutralité technologique",
+      "quote_status": "extrait littéral de la transcription fournie ; audio non contrôlé indépendamment",
+      "source_ids": [
+        "ufe-20260623-pannier-runacher"
+      ],
+      "theme_ids": [
+        "nucleaire",
+        "ppe-et-snbc",
+        "sobriete"
+      ],
+      "status": "verified",
+      "source_row": 6,
+      "source_batch": "ufe-presidentielle-20261216",
+      "event_group": "colloque-ufe-20260623",
+      "video_timecode": "29:19",
+      "source_note": "Verbatim contrôlé dans le fichier fourni, non réécouté dans l'audio. Expression datée du 23 juin 2026 ; pas une position actuelle confirmée au 16 décembre."
+    },
+    {
+      "id": "ufe-20260623-pannier-runacher-surplus-electrique-ia",
+      "title": "Agnès Pannier-Runacher — Valoriser le surplus électrique pour attirer l’industrie et l’IA",
+      "actor_id": "renaissance-agnes-pannier-runacher",
+      "actor_label": "Agnès Pannier-Runacher",
+      "party_id": "renaissance",
+      "origin_organization": "Renaissance",
+      "date": "2026-06-23",
+      "date_basis": "date du colloque UFE confirmée par l'organisateur et le replay ; minute selon transcription fournie",
+      "date_inferred": false,
+      "scope": "individuelle",
+      "orientation": "favorable",
+      "proposal": "Mobiliser les surplus électriques français comme levier d'attractivité pour les industries et l'IA.",
+      "arguments": "Appréciation politique de la valeur économique du surplus.",
+      "quote": "notre surplus électrique est aujourd’hui notre meilleur",
+      "quote_status": "extrait littéral de la transcription fournie ; audio non contrôlé indépendamment",
+      "source_ids": [
+        "ufe-20260623-pannier-runacher"
+      ],
+      "theme_ids": [
+        "data-centers-et-ia",
+        "reindustrialisation",
+        "electrification"
+      ],
+      "status": "verified",
+      "source_row": 6,
+      "source_batch": "ufe-presidentielle-20261216",
+      "event_group": "colloque-ufe-20260623",
+      "video_timecode": "29:19",
+      "source_note": "Verbatim contrôlé dans le fichier fourni, non réécouté dans l'audio. Expression datée du 23 juin 2026 ; pas une position actuelle confirmée au 16 décembre."
+    },
+    {
+      "id": "ufe-20260623-pannier-runacher-heures-creuses",
+      "title": "Agnès Pannier-Runacher — Développer les heures creuses et la flexibilité",
+      "actor_id": "renaissance-agnes-pannier-runacher",
+      "actor_label": "Agnès Pannier-Runacher",
+      "party_id": "renaissance",
+      "origin_organization": "Renaissance",
+      "date": "2026-06-23",
+      "date_basis": "date du colloque UFE confirmée par l'organisateur et le replay ; minute selon transcription fournie",
+      "date_inferred": false,
+      "scope": "individuelle",
+      "orientation": "favorable",
+      "proposal": "Accroître les dispositifs de modulation temporelle des tarifs pour mieux utiliser les surplus et stabiliser les factures.",
+      "arguments": "Prix de gros négatifs ne signifient pas une facture négative pour les ménages.",
+      "quote": "profiter des moments où on produit de l’électricité à des tarifs négatifs",
+      "quote_status": "extrait littéral de la transcription fournie ; audio non contrôlé indépendamment",
+      "source_ids": [
+        "ufe-20260623-pannier-runacher"
+      ],
+      "theme_ids": [
+        "flexibilite",
+        "prix-de-lelectricite"
+      ],
+      "status": "verified",
+      "source_row": 6,
+      "source_batch": "ufe-presidentielle-20261216",
+      "event_group": "colloque-ufe-20260623",
+      "video_timecode": "33:45",
+      "source_note": "Verbatim contrôlé dans le fichier fourni, non réécouté dans l'audio. Expression datée du 23 juin 2026 ; pas une position actuelle confirmée au 16 décembre."
+    },
+    {
+      "id": "ufe-20260623-pannier-runacher-grid-package-prix",
+      "title": "Agnès Pannier-Runacher — Alerter sur l’effet prix du paquet européen interconnexions",
+      "actor_id": "renaissance-agnes-pannier-runacher",
+      "actor_label": "Agnès Pannier-Runacher",
+      "party_id": "renaissance",
+      "origin_organization": "Renaissance",
+      "date": "2026-06-23",
+      "date_basis": "date du colloque UFE confirmée par l'organisateur et le replay ; minute selon transcription fournie",
+      "date_inferred": false,
+      "scope": "individuelle",
+      "orientation": "vigilance",
+      "proposal": "Examiner les effets potentiels du paquet européen interconnexions sur le prix de l'électricité et simplifier les modalités d'application des normes.",
+      "arguments": "Vigilance ≠ opposition catégorique exprimée par Bruno Retailleau.",
+      "quote": "être extrêmement vigilants sur le paquet interconnexions",
+      "quote_status": "extrait littéral de la transcription fournie ; audio non contrôlé indépendamment",
+      "source_ids": [
+        "ufe-20260623-pannier-runacher"
+      ],
+      "theme_ids": [
+        "interconnexions",
+        "marche-europeen"
+      ],
+      "status": "verified",
+      "source_row": 6,
+      "source_batch": "ufe-presidentielle-20261216",
+      "event_group": "colloque-ufe-20260623",
+      "video_timecode": "29:19",
+      "source_note": "Verbatim contrôlé dans le fichier fourni, non réécouté dans l'audio. Expression datée du 23 juin 2026 ; pas une position actuelle confirmée au 16 décembre."
+    },
+    {
+      "id": "ufe-20260623-roussel-empreinte2050-970twh",
+      "title": "Fabien Roussel — Porter la production électrique à 970 TWh dans Empreinte 2050",
+      "actor_id": "pcf-fabien-roussel",
+      "actor_label": "Fabien Roussel",
+      "party_id": "pcf",
+      "origin_organization": "Parti communiste français",
+      "date": "2026-06-23",
+      "date_basis": "date du colloque UFE confirmée par l'organisateur et le replay ; minute selon transcription fournie",
+      "date_inferred": false,
+      "scope": "individuelle",
+      "orientation": "favorable",
+      "proposal": "Défendre le plan Empreinte 2050 associant forte croissance du nucléaire et des renouvelables pour accompagner la neutralité carbone et la réindustrialisation.",
+      "arguments": "Objectif programmatique annoncé, pas prévision indépendante.",
+      "quote": "passer de 500 TWh à 970 TWh d’ici 2050",
+      "quote_status": "extrait littéral de la transcription fournie ; audio non contrôlé indépendamment",
+      "source_ids": [
+        "ufe-20260623-roussel"
+      ],
+      "theme_ids": [
+        "nucleaire",
+        "eolien-en-mer",
+        "photovoltaique",
+        "ppe-et-snbc"
+      ],
+      "status": "verified",
+      "source_row": 7,
+      "source_batch": "ufe-presidentielle-20261216",
+      "event_group": "colloque-ufe-20260623",
+      "video_timecode": "21:51",
+      "source_note": "Verbatim contrôlé dans le fichier fourni, non réécouté dans l'audio. Expression datée du 23 juin 2026 ; pas une position actuelle confirmée au 16 décembre."
+    },
+    {
+      "id": "ufe-20260623-roussel-astrid-iter",
+      "title": "Fabien Roussel — Relancer ASTRID et soutenir la recherche nucléaire",
+      "actor_id": "pcf-fabien-roussel",
+      "actor_label": "Fabien Roussel",
+      "party_id": "pcf",
+      "origin_organization": "Parti communiste français",
+      "date": "2026-06-23",
+      "date_basis": "date du colloque UFE confirmée par l'organisateur et le replay ; minute selon transcription fournie",
+      "date_inferred": false,
+      "scope": "individuelle",
+      "orientation": "favorable",
+      "proposal": "Soutenir la recherche ITER et le projet ASTRID, y compris face aux contraintes de refroidissement.",
+      "arguments": "Orientations de recherche sans calendrier confirmé.",
+      "quote": "relancer ASTRID parce que c’est l’avenir",
+      "quote_status": "extrait littéral de la transcription fournie ; audio non contrôlé indépendamment",
+      "source_ids": [
+        "ufe-20260623-roussel"
+      ],
+      "theme_ids": [
+        "nucleaire",
+        "financement"
+      ],
+      "status": "verified",
+      "source_row": 7,
+      "source_batch": "ufe-presidentielle-20261216",
+      "event_group": "colloque-ufe-20260623",
+      "video_timecode": "21:51",
+      "source_note": "Verbatim contrôlé dans le fichier fourni, non réécouté dans l'audio. Expression datée du 23 juin 2026 ; pas une position actuelle confirmée au 16 décembre."
+    },
+    {
+      "id": "ufe-20260623-roussel-prix-marche-30-40",
+      "title": "Fabien Roussel — Sortir des mécanismes spéculatifs et réduire les prix",
+      "actor_id": "pcf-fabien-roussel",
+      "actor_label": "Fabien Roussel",
+      "party_id": "pcf",
+      "origin_organization": "Parti communiste français",
+      "date": "2026-06-23",
+      "date_basis": "date du colloque UFE confirmée par l'organisateur et le replay ; minute selon transcription fournie",
+      "date_inferred": false,
+      "scope": "individuelle",
+      "orientation": "favorable",
+      "proposal": "Reprendre la maîtrise de la formation des prix et viser une diminution de 30 à 40 % des tarifs d'électricité pour ménages et entreprises.",
+      "arguments": "Baisse annoncée par le représentant PCF, estimation non auditée.",
+      "quote": "prix qui pourraient être baissés dès demain",
+      "quote_status": "extrait littéral de la transcription fournie ; audio non contrôlé indépendamment",
+      "source_ids": [
+        "ufe-20260623-roussel"
+      ],
+      "theme_ids": [
+        "marche-europeen",
+        "prix-de-lelectricite"
+      ],
+      "status": "verified",
+      "source_row": 7,
+      "source_batch": "ufe-presidentielle-20261216",
+      "event_group": "colloque-ufe-20260623",
+      "video_timecode": "21:51",
+      "source_note": "Verbatim contrôlé dans le fichier fourni, non réécouté dans l'audio. Expression datée du 23 juin 2026 ; pas une position actuelle confirmée au 16 décembre."
+    },
+    {
+      "id": "ufe-20260623-roussel-industrie-demande",
+      "title": "Fabien Roussel — Faire de l’électricité pilotable un levier de réindustrialisation",
+      "actor_id": "pcf-fabien-roussel",
+      "actor_label": "Fabien Roussel",
+      "party_id": "pcf",
+      "origin_organization": "Parti communiste français",
+      "date": "2026-06-23",
+      "date_basis": "date du colloque UFE confirmée par l'organisateur et le replay ; minute selon transcription fournie",
+      "date_inferred": false,
+      "scope": "individuelle",
+      "orientation": "favorable",
+      "proposal": "Développer les capacités pilotables pour alimenter les nouveaux sites industriels, l'acier bas-carbone, les pompes à chaleur et les véhicules électriques.",
+      "arguments": "Aucun projet RTE territorial précis n'est cité.",
+      "quote": "nous voulons réindustrialiser la France",
+      "quote_status": "extrait littéral de la transcription fournie ; audio non contrôlé indépendamment",
+      "source_ids": [
+        "ufe-20260623-roussel"
+      ],
+      "theme_ids": [
+        "reindustrialisation",
+        "electrification",
+        "nucleaire"
+      ],
+      "status": "verified",
+      "source_row": 7,
+      "source_batch": "ufe-presidentielle-20261216",
+      "event_group": "colloque-ufe-20260623",
+      "video_timecode": "21:51",
+      "source_note": "Verbatim contrôlé dans le fichier fourni, non réécouté dans l'audio. Expression datée du 23 juin 2026 ; pas une position actuelle confirmée au 16 décembre."
+    },
+    {
+      "id": "ufe-20260623-retailleau-six-epr2-prolongation",
+      "title": "Bruno Retailleau — Prolonger le parc, construire six EPR2 et relancer ASTRID",
+      "actor_id": "lr-bruno-retailleau",
+      "actor_label": "Bruno Retailleau",
+      "party_id": "lr",
+      "origin_organization": "Les Républicains",
+      "date": "2026-06-23",
+      "date_basis": "date du colloque UFE confirmée par l'organisateur et le replay ; minute selon transcription fournie",
+      "date_inferred": false,
+      "scope": "individuelle",
+      "orientation": "favorable",
+      "proposal": "Allonger la durée de fonctionnement des réacteurs, engager six EPR2 et relancer ASTRID.",
+      "arguments": "Proposition, ne pas présenter ASTRID comme relancé.",
+      "quote": "la première tranche de six EPR2",
+      "quote_status": "extrait littéral de la transcription fournie ; audio non contrôlé indépendamment",
+      "source_ids": [
+        "ufe-20260623-retailleau"
+      ],
+      "theme_ids": [
+        "nucleaire",
+        "ppe-et-snbc"
+      ],
+      "status": "verified",
+      "source_row": 8,
+      "source_batch": "ufe-presidentielle-20261216",
+      "event_group": "colloque-ufe-20260623",
+      "video_timecode": "15:24",
+      "source_note": "Verbatim contrôlé dans le fichier fourni, non réécouté dans l'audio. Expression datée du 23 juin 2026 ; pas une position actuelle confirmée au 16 décembre."
+    },
+    {
+      "id": "ufe-20260623-retailleau-arret-subventions-enr",
+      "title": "Bruno Retailleau — Mettre fin aux subventions aux renouvelables sans arrêter les projets",
+      "actor_id": "lr-bruno-retailleau",
+      "actor_label": "Bruno Retailleau",
+      "party_id": "lr",
+      "origin_organization": "Les Républicains",
+      "date": "2026-06-23",
+      "date_basis": "date du colloque UFE confirmée par l'organisateur et le replay ; minute selon transcription fournie",
+      "date_inferred": false,
+      "scope": "individuelle",
+      "orientation": "favorable",
+      "proposal": "Supprimer les subventions aux renouvelables jugées matures, sans annoncer l'arrêt de tous les projets, notamment offshore.",
+      "arguments": "Ne pas déduire un moratoire général ni l'arrêt des raccordements.",
+      "quote": "Non, j’arrête les subventions !",
+      "quote_status": "extrait littéral de la transcription fournie ; audio non contrôlé indépendamment",
+      "source_ids": [
+        "ufe-20260623-retailleau"
+      ],
+      "theme_ids": [
+        "eolien-en-mer",
+        "eolien-terrestre",
+        "photovoltaique",
+        "financement"
+      ],
+      "status": "verified",
+      "source_row": 8,
+      "source_batch": "ufe-presidentielle-20261216",
+      "event_group": "colloque-ufe-20260623",
+      "video_timecode": "20:37",
+      "source_note": "Verbatim contrôlé dans le fichier fourni, non réécouté dans l'audio. Expression datée du 23 juin 2026 ; pas une position actuelle confirmée au 16 décembre."
+    },
+    {
+      "id": "ufe-20260623-retailleau-rejeter-grid-package",
+      "title": "Bruno Retailleau — Bloquer le projet européen Grid Package sur les interconnexions",
+      "actor_id": "lr-bruno-retailleau",
+      "actor_label": "Bruno Retailleau",
+      "party_id": "lr",
+      "origin_organization": "Les Républicains",
+      "date": "2026-06-23",
+      "date_basis": "date du colloque UFE confirmée par l'organisateur et le replay ; minute selon transcription fournie",
+      "date_inferred": false,
+      "scope": "individuelle",
+      "orientation": "opposition",
+      "proposal": "S'opposer au European Grid Package, tout en conservant les exportations et échanges d'électricité européens.",
+      "arguments": "S'oppose au projet réglementaire évoqué, pas aux interconnexions physiques.",
+      "quote": "je bloquerai le projet européen sur les interconnexions",
+      "quote_status": "extrait littéral de la transcription fournie ; audio non contrôlé indépendamment",
+      "source_ids": [
+        "ufe-20260623-retailleau"
+      ],
+      "theme_ids": [
+        "interconnexions",
+        "reseaux-electriques-et-grt",
+        "marche-europeen"
+      ],
+      "status": "verified",
+      "source_row": 8,
+      "source_batch": "ufe-presidentielle-20261216",
+      "event_group": "colloque-ufe-20260623",
+      "video_timecode": "15:24",
+      "source_note": "Verbatim contrôlé dans le fichier fourni, non réécouté dans l'audio. Expression datée du 23 juin 2026 ; pas une position actuelle confirmée au 16 décembre."
+    },
+    {
+      "id": "ufe-20260623-retailleau-effacement-volontaire-linky",
+      "title": "Bruno Retailleau — Encourager l’effacement volontaire grâce aux compteurs Linky",
+      "actor_id": "lr-bruno-retailleau",
+      "actor_label": "Bruno Retailleau",
+      "party_id": "lr",
+      "origin_organization": "Les Républicains",
+      "date": "2026-06-23",
+      "date_basis": "date du colloque UFE confirmée par l'organisateur et le replay ; minute selon transcription fournie",
+      "date_inferred": false,
+      "scope": "individuelle",
+      "orientation": "favorable",
+      "proposal": "Développer des incitations à l'effacement volontaire pour réduire la pointe et la facture des consommateurs.",
+      "arguments": "Bénéfice quantifié en équivalent réacteurs : estimation politique.",
+      "quote": "s’effacer volontairement",
+      "quote_status": "extrait littéral de la transcription fournie ; audio non contrôlé indépendamment",
+      "source_ids": [
+        "ufe-20260623-retailleau"
+      ],
+      "theme_ids": [
+        "flexibilite",
+        "sobriete",
+        "reseaux-electriques-et-grt"
+      ],
+      "status": "verified",
+      "source_row": 8,
+      "source_batch": "ufe-presidentielle-20261216",
+      "event_group": "colloque-ufe-20260623",
+      "video_timecode": "15:24",
+      "source_note": "Verbatim contrôlé dans le fichier fourni, non réécouté dans l'audio. Expression datée du 23 juin 2026 ; pas une position actuelle confirmée au 16 décembre."
+    },
+    {
+      "id": "ufe-20260623-retailleau-critique-ppe3",
+      "title": "Bruno Retailleau — Contester le dimensionnement de la PPE3",
+      "actor_id": "lr-bruno-retailleau",
+      "actor_label": "Bruno Retailleau",
+      "party_id": "lr",
+      "origin_organization": "Les Républicains",
+      "date": "2026-06-23",
+      "date_basis": "date du colloque UFE confirmée par l'organisateur et le replay ; minute selon transcription fournie",
+      "date_inferred": false,
+      "scope": "individuelle",
+      "orientation": "critique",
+      "proposal": "Rejeter les orientations de la PPE3, jugées coûteuses au regard de 600 TWh de production évoqués pour 2035.",
+      "arguments": "Les 600 TWh et les coûts annoncés sont des chiffres de l'orateur.",
+      "quote": "la PPE3 est une aberration",
+      "quote_status": "extrait littéral de la transcription fournie ; audio non contrôlé indépendamment",
+      "source_ids": [
+        "ufe-20260623-retailleau"
+      ],
+      "theme_ids": [
+        "ppe-et-snbc",
+        "prix-de-lelectricite"
+      ],
+      "status": "verified",
+      "source_row": 8,
+      "source_batch": "ufe-presidentielle-20261216",
+      "event_group": "colloque-ufe-20260623",
+      "video_timecode": "01:06:06",
+      "source_note": "Verbatim contrôlé dans le fichier fourni, non réécouté dans l'audio. Expression datée du 23 juin 2026 ; pas une position actuelle confirmée au 16 décembre."
+    },
+    {
+      "id": "ufe-20260623-faure-trois-quatre-epr2",
+      "title": "Olivier Faure — Limiter les nouveaux EPR2 à trois ou quatre réacteurs",
+      "actor_id": "ps-olivier-faure",
+      "actor_label": "Olivier Faure",
+      "party_id": "ps",
+      "origin_organization": "Parti socialiste",
+      "date": "2026-06-23",
+      "date_basis": "date du colloque UFE confirmée par l'organisateur et le replay ; minute selon transcription fournie",
+      "date_inferred": false,
+      "scope": "individuelle",
+      "orientation": "favorable",
+      "proposal": "Envisager de réduire le programme à trois ou quatre EPR2, selon la montée en puissance des renouvelables.",
+      "arguments": "Hypothèse individuelle, non attribuable automatiquement à Place publique.",
+      "quote": "plutôt de trois ou quatre EPR2",
+      "quote_status": "extrait littéral de la transcription fournie ; audio non contrôlé indépendamment",
+      "source_ids": [
+        "ufe-20260623-faure"
+      ],
+      "theme_ids": [
+        "nucleaire",
+        "ppe-et-snbc"
+      ],
+      "status": "verified",
+      "source_row": 9,
+      "source_batch": "ufe-presidentielle-20261216",
+      "event_group": "colloque-ufe-20260623",
+      "video_timecode": "13:50",
+      "source_note": "Verbatim contrôlé dans le fichier fourni, non réécouté dans l'audio. Expression datée du 23 juin 2026 ; pas une position actuelle confirmée au 16 décembre."
+    },
+    {
+      "id": "ufe-20260623-faure-nucleaire-necessaire-renouvelables",
+      "title": "Olivier Faure — Défendre les renouvelables sans exclure le nucléaire",
+      "actor_id": "ps-olivier-faure",
+      "actor_label": "Olivier Faure",
+      "party_id": "ps",
+      "origin_organization": "Parti socialiste",
+      "date": "2026-06-23",
+      "date_basis": "date du colloque UFE confirmée par l'organisateur et le replay ; minute selon transcription fournie",
+      "date_inferred": false,
+      "scope": "individuelle",
+      "orientation": "favorable",
+      "proposal": "Conserver le nucléaire jugé nécessaire à la sécurité d'approvisionnement tout en développant les renouvelables, dont l'offshore et l'hydroélectricité.",
+      "arguments": "Formule opposée à un « tout nucléaire ».",
+      "quote": "le nucléaire autant qu’il est nécessaire, les renouvelables autant qu’il est possible",
+      "quote_status": "extrait littéral de la transcription fournie ; audio non contrôlé indépendamment",
+      "source_ids": [
+        "ufe-20260623-faure"
+      ],
+      "theme_ids": [
+        "nucleaire",
+        "eolien-en-mer",
+        "hydraulique"
+      ],
+      "status": "verified",
+      "source_row": 9,
+      "source_batch": "ufe-presidentielle-20261216",
+      "event_group": "colloque-ufe-20260623",
+      "video_timecode": "08:40",
+      "source_note": "Verbatim contrôlé dans le fichier fourni, non réécouté dans l'audio. Expression datée du 23 juin 2026 ; pas une position actuelle confirmée au 16 décembre."
+    },
+    {
+      "id": "ufe-20260623-faure-dependance-uranium",
+      "title": "Olivier Faure — Souligner les dépendances de la chaîne nucléaire",
+      "actor_id": "ps-olivier-faure",
+      "actor_label": "Olivier Faure",
+      "party_id": "ps",
+      "origin_organization": "Parti socialiste",
+      "date": "2026-06-23",
+      "date_basis": "date du colloque UFE confirmée par l'organisateur et le replay ; minute selon transcription fournie",
+      "date_inferred": false,
+      "scope": "individuelle",
+      "orientation": "vigilance",
+      "proposal": "Tenir compte de l'approvisionnement en uranium, des déchets et des débouchés industriels à l'export.",
+      "arguments": "Les chiffres du discours n'ont pas été audités.",
+      "quote": "il n’y a plus en tout cas d’extraction d’uranium en France depuis 2001",
+      "quote_status": "extrait littéral de la transcription fournie ; audio non contrôlé indépendamment",
+      "source_ids": [
+        "ufe-20260623-faure"
+      ],
+      "theme_ids": [
+        "nucleaire",
+        "souverainete-energetique"
+      ],
+      "status": "verified",
+      "source_row": 9,
+      "source_batch": "ufe-presidentielle-20261216",
+      "event_group": "colloque-ufe-20260623",
+      "video_timecode": "08:40",
+      "source_note": "Verbatim contrôlé dans le fichier fourni, non réécouté dans l'audio. Expression datée du 23 juin 2026 ; pas une position actuelle confirmée au 16 décembre."
+    },
+    {
+      "id": "ufe-20260623-faure-priorite-decarbonation-fiscalite",
+      "title": "Olivier Faure — Privilégier la décarbonation à la défiscalisation générale",
+      "actor_id": "ps-olivier-faure",
+      "actor_label": "Olivier Faure",
+      "party_id": "ps",
+      "origin_organization": "Parti socialiste",
+      "date": "2026-06-23",
+      "date_basis": "date du colloque UFE confirmée par l'organisateur et le replay ; minute selon transcription fournie",
+      "date_inferred": false,
+      "scope": "individuelle",
+      "orientation": "nuancée",
+      "proposal": "Se montrer prudent sur la défiscalisation générale de l'électricité au regard du budget et de l'urgence climatique.",
+      "arguments": "Ne signifie pas un refus universel de toute baisse fiscale.",
+      "quote": "relever le défi de la décarbonation avant de se poser le défi de la défiscalisation",
+      "quote_status": "extrait littéral de la transcription fournie ; audio non contrôlé indépendamment",
+      "source_ids": [
+        "ufe-20260623-faure"
+      ],
+      "theme_ids": [
+        "prix-de-lelectricite",
+        "electrification"
+      ],
+      "status": "verified",
+      "source_row": 9,
+      "source_batch": "ufe-presidentielle-20261216",
+      "event_group": "colloque-ufe-20260623",
+      "video_timecode": "14:22",
+      "source_note": "Verbatim contrôlé dans le fichier fourni, non réécouté dans l'audio. Expression datée du 23 juin 2026 ; pas une position actuelle confirmée au 16 décembre."
+    },
+    {
+      "id": "ufe-20260623-bechu-mix-nucleaire-enr-europe",
+      "title": "Christophe Béchu — Promouvoir un mix reposant sur nucléaire, renouvelables et Europe",
+      "actor_id": "horizons-christophe-bechu",
+      "actor_label": "Christophe Béchu",
+      "party_id": "horizons",
+      "origin_organization": "Horizons",
+      "date": "2026-06-23",
+      "date_basis": "date du colloque UFE confirmée par l'organisateur et le replay ; minute selon transcription fournie",
+      "date_inferred": false,
+      "scope": "individuelle",
+      "orientation": "favorable",
+      "proposal": "Articuler prolongation et nouveau nucléaire, renouvelables et interconnexions européennes comme piliers de souveraineté.",
+      "arguments": "Déclaration de Béchu pour Horizons, pas citation personnelle d'Édouard Philippe.",
+      "quote": "le nucléaire, les ENR et l’Europe",
+      "quote_status": "extrait littéral de la transcription fournie ; audio non contrôlé indépendamment",
+      "source_ids": [
+        "ufe-20260623-bechu"
+      ],
+      "theme_ids": [
+        "nucleaire",
+        "interconnexions",
+        "souverainete-energetique"
+      ],
+      "status": "verified",
+      "source_row": 10,
+      "source_batch": "ufe-presidentielle-20261216",
+      "event_group": "colloque-ufe-20260623",
+      "video_timecode": "03:07",
+      "source_note": "Verbatim contrôlé dans le fichier fourni, non réécouté dans l'audio. Expression datée du 23 juin 2026 ; pas une position actuelle confirmée au 16 décembre."
+    },
+    {
+      "id": "ufe-20260623-bechu-stockage-flex-geothermie",
+      "title": "Christophe Béchu — Accélérer stockage, flexibilité et géothermie",
+      "actor_id": "horizons-christophe-bechu",
+      "actor_label": "Christophe Béchu",
+      "party_id": "horizons",
+      "origin_organization": "Horizons",
+      "date": "2026-06-23",
+      "date_basis": "date du colloque UFE confirmée par l'organisateur et le replay ; minute selon transcription fournie",
+      "date_inferred": false,
+      "scope": "individuelle",
+      "orientation": "favorable",
+      "proposal": "Investir dans les capacités de stockage, la flexibilité et les usages thermiques de la géothermie, notamment de surface.",
+      "arguments": "Ne pas confondre géothermie de chaleur avec production électrique.",
+      "quote": "accélérer sur le stockage et sur la flexibilité",
+      "quote_status": "extrait littéral de la transcription fournie ; audio non contrôlé indépendamment",
+      "source_ids": [
+        "ufe-20260623-bechu"
+      ],
+      "theme_ids": [
+        "flexibilite",
+        "geoenergie-geothermie"
+      ],
+      "status": "verified",
+      "source_row": 10,
+      "source_batch": "ufe-presidentielle-20261216",
+      "event_group": "colloque-ufe-20260623",
+      "video_timecode": "03:07",
+      "source_note": "Verbatim contrôlé dans le fichier fourni, non réécouté dans l'audio. Expression datée du 23 juin 2026 ; pas une position actuelle confirmée au 16 décembre."
+    },
+    {
+      "id": "ufe-20260623-bechu-electrification-industrie-transports",
+      "title": "Christophe Béchu — Électrifier bâtiments, transports lourds et industrie",
+      "actor_id": "horizons-christophe-bechu",
+      "actor_label": "Christophe Béchu",
+      "party_id": "horizons",
+      "origin_organization": "Horizons",
+      "date": "2026-06-23",
+      "date_basis": "date du colloque UFE confirmée par l'organisateur et le replay ; minute selon transcription fournie",
+      "date_inferred": false,
+      "scope": "individuelle",
+      "orientation": "favorable",
+      "proposal": "Accélérer l'électrification des mobilités, bâtiments et poids lourds, et la récupération de chaleur industrielle.",
+      "arguments": "Les annonces industrielles citées ne sont pas des faits auditables depuis ce seul verbatim.",
+      "quote": "l’électrification des usages",
+      "quote_status": "extrait littéral de la transcription fournie ; audio non contrôlé indépendamment",
+      "source_ids": [
+        "ufe-20260623-bechu"
+      ],
+      "theme_ids": [
+        "electrification",
+        "mobilite-electrique",
+        "reindustrialisation"
+      ],
+      "status": "verified",
+      "source_row": 10,
+      "source_batch": "ufe-presidentielle-20261216",
+      "event_group": "colloque-ufe-20260623",
+      "video_timecode": "03:07",
+      "source_note": "Verbatim contrôlé dans le fichier fourni, non réécouté dans l'audio. Expression datée du 23 juin 2026 ; pas une position actuelle confirmée au 16 décembre."
+    },
+    {
+      "id": "ufe-20260623-bechu-fusion-ppe-snbc-pnacc",
+      "title": "Christophe Béchu — Fusionner PPE, SNBC et PNACC dans une stratégie 2050",
+      "actor_id": "horizons-christophe-bechu",
+      "actor_label": "Christophe Béchu",
+      "party_id": "horizons",
+      "origin_organization": "Horizons",
+      "date": "2026-06-23",
+      "date_basis": "date du colloque UFE confirmée par l'organisateur et le replay ; minute selon transcription fournie",
+      "date_inferred": false,
+      "scope": "individuelle",
+      "orientation": "favorable",
+      "proposal": "Créer une programmation de long terme intégrant production, usages, atténuation et adaptation climatiques.",
+      "arguments": "Proposition, pas réforme en vigueur.",
+      "quote": "une stratégie énergétique 2050 unique qui fusionne la PPE, la SNBC et le PNACC",
+      "quote_status": "extrait littéral de la transcription fournie ; audio non contrôlé indépendamment",
+      "source_ids": [
+        "ufe-20260623-bechu"
+      ],
+      "theme_ids": [
+        "ppe-et-snbc",
+        "adaptation-climatique"
+      ],
+      "status": "verified",
+      "source_row": 10,
+      "source_batch": "ufe-presidentielle-20261216",
+      "event_group": "colloque-ufe-20260623",
+      "video_timecode": "06:58",
+      "source_note": "Verbatim contrôlé dans le fichier fourni, non réécouté dans l'audio. Expression datée du 23 juin 2026 ; pas une position actuelle confirmée au 16 décembre."
+    }
+  ],
+  "analyses": [
+    {
+      "id": "ufe-20260623-analyse-operateurs",
+      "title": "Gouvernance des opérateurs : projet de réintégration par le RN",
+      "date": "2026-12-16",
+      "author": "Observatoire – analyse documentaire",
+      "status": "pending",
+      "body": "Fait documenté : le 23 juin 2026, Jean-Philippe Tanguy propose explicitement de placer RTE et Enedis sous le contrôle capitalistique et opérationnel complet d’EDF. Il associe cette réforme à une reprise en main nationale des règles de tarification. Cette orientation porte sur la structure du secteur, et se distingue d'un débat sur le seul mix électrique. À vérifier : faisabilité juridique, obligations de séparation des gestionnaires de réseau et état du programme du RN après juin 2026. Aucune réforme adoptée n'est établie par le corpus.",
+      "theme_ids": [
+        "gouvernance-des-operateurs",
+        "reseaux-electriques-et-grt",
+        "marche-europeen"
+      ],
+      "party_ids": [
+        "rn"
+      ],
+      "actor_ids": [
+        "rn-jean-philippe-tanguy"
+      ],
+      "position_ids": [
+        "ufe-20260623-tanguy-edf-controle-rte-enedis",
+        "ufe-20260623-tanguy-regles-marche-interconnexions"
+      ],
+      "source_ids": [
+        "ufe-20260623-tanguy"
+      ]
+    },
+    {
+      "id": "ufe-20260623-analyse-interconnexions",
+      "title": "Interconnexions : distinguer marché physique, régulation et projet européen",
+      "date": "2026-12-16",
+      "author": "Observatoire – analyse documentaire",
+      "status": "pending",
+      "body": "Faits : Bruno Retailleau s'oppose au projet européen Grid Package tout en affirmant soutenir les exportations ; Agnès Pannier-Runacher appelle à la vigilance sur les coûts ; Jean-Philippe Tanguy précise que sa critique du marché européen concerne les règles de tarification et non les câbles transfrontaliers ; Christophe Béchu souligne la fonction sécurisante des échanges européens. Ces déclarations visent des objets distincts ; elles ne démontrent pas une volonté commune d'isoler le réseau français. Les détails et le statut du Grid Package doivent être vérifiés séparément.",
+      "theme_ids": [
+        "interconnexions",
+        "marche-europeen",
+        "reseaux-electriques-et-grt"
+      ],
+      "party_ids": [
+        "lr",
+        "renaissance",
+        "rn",
+        "horizons"
+      ],
+      "actor_ids": [
+        "lr-bruno-retailleau",
+        "renaissance-agnes-pannier-runacher",
+        "rn-jean-philippe-tanguy",
+        "horizons-christophe-bechu"
+      ],
+      "position_ids": [
+        "ufe-20260623-retailleau-rejeter-grid-package",
+        "ufe-20260623-pannier-runacher-grid-package-prix",
+        "ufe-20260623-tanguy-regles-marche-interconnexions",
+        "ufe-20260623-bechu-mix-nucleaire-enr-europe"
+      ],
+      "source_ids": [
+        "ufe-20260623-retailleau",
+        "ufe-20260623-pannier-runacher",
+        "ufe-20260623-tanguy",
+        "ufe-20260623-bechu"
+      ]
+    }
+  ],
+  "impacts": [],
+  "signals": [],
+  "metrics": {
+    "input_rows": 9,
+    "unique_public_video": 1,
+    "source_entries": 9,
+    "political_expressions": 42,
+    "actor_profiles_created": 3,
+    "analyses": 2
+  }
+}
