@@ -18,6 +18,15 @@ Les quatre corpus et journaux d'audit se trouvent dans `data/updates/corpus_2026
 
 La refonte UX du 11 décembre 2026 est décrite dans [l'architecture de navigation et de présentation](docs/architecture-ux-20261211.md), notamment les profils dynamiques au sein des partis et les deux niveaux d'accordéon du réseau d'influence.
 
+## Complément UFE : expressions du 23 juin 2026 (intégrées le 16 décembre)
+
+- **9 interventions** de Christophe Béchu, Olivier Faure, Bruno Retailleau, Fabien Roussel, Agnès Pannier-Runacher, Jean-Philippe Tanguy, Marine Tondelier, Aurélie Trouvé et Dominique de Villepin : **42 expressions politiques distinctes**, **2 analyses transversales** et **3 profils d'intervenants** complétant le référentiel.
+- L'import dispose d'un [audit exhaustif, ligne par ligne](docs/analyse_ufe_20260623_20261216.md) et d'une [source de données dédiée](data/updates/corpus_ufe_20260623.json), chargée par `src/data.js` sans altérer les quatre lots Smartfolder historiques.
+- **Date de la prise de parole : 23 juin 2026** ; **date de collecte : 16 décembre 2026**. L'historique chronologique utilise juin.
+- **Statut des preuves :** les verbatims proviennent de transcriptions fournies avec le fichier ; le replay public et la date ont été recoupés auprès de l'UFE mais le contrôle mot à mot de l'audio demeure à effectuer. Les chiffres évoqués par les participants sont des affirmations politiques, non des indicateurs techniques audités.
+- **Périmètre :** expressions personnelles conservant leur organisation d'origine ; aucune attribution automatique aux coalitions PS–Place publique ou LFI–Les Écologistes ; aucun lien territorial Grands projets sans projet explicitement nommé ; aucun lien interne Curebot publié.
+- **Situation cumulée après import : 337 lignes d'export auditées et 234 expressions** (dont 42 du colloque UFE), 52 analyses documentaires, sous réserve de réussite des tests automatisés.
+
 ## Consulter le site localement
 
 Depuis `observatoire_2027/` :
