@@ -354,6 +354,48 @@ if excel_path.exists():
 else:
     errors.append("Compléments Excel absents : corpus_grands_projets_complements_20261215.json.")
 
+# Complément primaire UFE : 9 lignes du fichier du 16 décembre, paroles datées du 23 juin 2026.
+ufe_path = root / "updates" / "corpus_ufe_20260623.json"
+ufe = {}
+if ufe_path.exists():
+    ufe = json.loads(ufe_path.read_text(encoding="utf-8"))
+    expected_ufe = {"audit": 9, "sources": 9, "actors": 3, "positions": 42, "analyses": 2}
+    for group, expected_count in expected_ufe.items():
+        items = ufe.get(group)
+        if not isinstance(items, list) or len(items) != expected_count:
+            errors.append(f"UFE : {group} incomplet, attendu {expected_count}.")
+    ufe_rows = [item.get("row") for item in ufe.get("audit", [])]
+    if sorted(ufe_rows) != list(range(2, 11)):
+        errors.append("UFE : audit non exhaustif des lignes Excel 2 à 10.")
+    for item in ufe.get("audit", []):
+        if item.get("expression_date") != "2026-06-23" or not item.get("is_reviewed"):
+            errors.append(f"UFE : audit ligne {item.get('row')} mal daté ou non validé.")
+        if not item.get("source_url", "").startswith("https://www.youtube.com/"):
+            errors.append(f"UFE : source publique manquante pour la ligne {item.get('row')}.")
+    valid_ufe_sources = {item.get("id") for item in ufe.get("sources", [])}
+    for item in ufe.get("sources", []):
+        if item.get("date") != "2026-06-23" or item.get("found_at") != "2026-12-16":
+            errors.append(f"UFE : date de diffusion/collecte confondue pour {item.get('id')}.")
+        if not item.get("url", "").startswith("https://www.youtube.com/"):
+            errors.append(f"UFE : source interne ou lien invalide pour {item.get('id')}.")
+    for item in ufe.get("positions", []):
+        if (item.get("date") != "2026-06-23" or item.get("date_inferred") is not False
+            or item.get("scope") != "individuelle" or not item.get("origin_organization")
+            or item.get("status") != "verified" or not item.get("quote")
+            or not item.get("video_timecode")):
+            errors.append(f"UFE : expression mal qualifiée {item.get('id')}.")
+        if any(sid not in valid_ufe_sources for sid in item.get("source_ids", [])):
+            errors.append(f"UFE : source inconnue {item.get('id')}.")
+        if "grands-projets" in item.get("theme_ids", []):
+            errors.append(f"UFE : rattachement territorial injustifié {item.get('id')}.")
+    for group in ("sources", "actors", "positions", "analyses"):
+        existing = {item.get("id") for item in data[group]}
+        if any(item.get("id") in existing for item in ufe.get(group, [])):
+            errors.append(f"UFE : doublon de référence dans {group}.")
+        data[group] += ufe.get(group, [])
+else:
+    errors.append("Corpus UFE 2026 absent.")
+
 runtime_actor_ids = set()
 collective_labels = {'LFI','Groupe LFI','LFI / équipe Mélenchon','Les Écologistes',
                      'LFI / programme Mer','Alliance LFI–Les Écologistes',
@@ -482,5 +524,5 @@ for p in projects:
 if errors:
     print("\n".join(errors))
 else:
-    print("Corpus valide : 328 lignes auditées, 192 expressions (185 Curebot + 6 validées + 1 territorial), 15 grands projets, 104 relations sourcées + 10 pistes à vérifier et références cohérentes.")
+    print(f"Corpus valide : {328 + len(ufe.get('audit', []))} lignes auditées, {len(data['positions'])} expressions politiques, 15 grands projets, références cohérentes.")
 sys.exit(bool(errors))
