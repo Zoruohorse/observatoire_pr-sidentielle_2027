@@ -105,6 +105,23 @@ export async function load(){
   for(const kind of ['analyses','signals','impacts'])
     data[kind]=[...data[kind],...batches.flatMap(c=>c[kind]||[])];
 
+  // Colloque UFE du 23 juin 2026 : 9 transcriptions auditées à la collecte du 16 décembre.
+  // Import distinct pour préserver les quatre lots Smartfolder et la chronologie de juin.
+  const ufeResp=await fetch(new URL('../data/updates/corpus_ufe_20260623.json',import.meta.url),{cache:'no-store'});
+  if(!ufeResp.ok)throw Error('Corpus UFE 2026 introuvable : '+ufeResp.status);
+  const ufe=await ufeResp.json();
+  if(ufe.audit?.length!==9||ufe.sources?.length!==9||ufe.positions?.length!==42||
+     ufe.actors?.length!==3||ufe.analyses?.length!==2)
+    throw Error('Corpus UFE 2026 incomplet.');
+  for(const kind of ['sources','actors','positions','analyses']){
+    const used=new Set(data[kind].map(x=>x.id));
+    for(const entry of ufe[kind]){
+      if(!entry.id||used.has(entry.id))throw Error('Corpus UFE : identifiant dupliqué '+kind+'/'+entry.id);
+      used.add(entry.id);
+      data[kind].push(entry);
+    }
+  }
+
   // Les compléments liés aux articles déjà capitalisés ne créent pas de nouvelles prises de position.
   const positionsById=new Map(data.positions.map(x=>[x.id,x]));
   for(const supplement of batches.flatMap(c=>c.source_augmentations||[])){
@@ -152,7 +169,9 @@ export async function load(){
   }
   data.relations=[...data.relations,...batches.flatMap(c=>c.relations||[]),...influence.relations,...complement.relations];
   data.audit=batches.flatMap((c,i)=>c.audit.map(item=>({...item,batch_index:i+1,batch_label:'Lot '+(i+1)})));
-  if(data.audit.length!==328)throw Error('Journal d’audit incomplet : 328 lignes attendues.');
+  if(data.audit.length!==328)throw Error('Journal historique d’audit incomplet : 328 lignes attendues.');
+  data.audit.push(...ufe.audit.map(item=>({...item,batch_index:5,batch_label:'Colloque UFE (23 juin 2026)'})));
+  if(data.audit.length!==337)throw Error('Journal cumulatif incomplet : 337 lignes attendues.');
   data.metrics={
     input_rows:data.audit.length,
     unique_curebot_urls:new Set(data.sources.filter(x=>/^https?:/.test(x.url||'')).map(x=>x.url)).size,
@@ -162,7 +181,7 @@ export async function load(){
     impacts:data.impacts.length,
     signals:data.signals.length,
     dates_inferred_from_extraction:data.positions.filter(p=>p.date_inferred).length,
-    batch_details:batches.map(c=>c.metrics),
+    batch_details:[...batches.map(c=>c.metrics),ufe.metrics],
     unique_source_references:data.sources.length,
     source_merges_across_batches:batches.reduce((n,c)=>n+(c.source_augmentations||[]).length,0),
     cumulative_resource_rows:data.audit.length,
