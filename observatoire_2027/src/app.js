@@ -325,11 +325,7 @@ function positionEditorialPage(p){
 }
 function actorEvidence(x,expressions){
  const ids=[...new Set([...(x.source_ids||[]),...expressions.flatMap(p=>p.source_ids||[])])].filter(id=>get('sources',id));
- const status=String(x.status||'Non précisé');
  return `<details class="analysis-evidence detail-evidence"><summary>Vérifier les éléments de ce profil (${ids.length} ${ids.length===1?'source':'sources'})</summary><div class="analysis-evidence-content">
- <p>Les fonctions recensées proviennent du référentiel des acteurs. Elles ne constituent pas une certification indépendante des nominations ou des responsabilités actuelles.</p>
- <dl class="detail-audit-grid"><div><dt>Statut du profil</dt><dd>${e(status)}</dd></div><div><dt>Prises de parole directement attribuées</dt><dd>${expressions.length}</dd></div></dl>
- ${x.bio?`<p class="detail-editorial-note"><strong>Informations et réserves du corpus :</strong> ${e(x.bio)}</p>`:''}
  <div class="detail-source-list"><strong>Sources disponibles pour ce profil ou ses expressions</strong><div class="evidence-links">${citationLinks(ids)}</div></div>
  </div></details>`;
 }
@@ -341,7 +337,7 @@ function actorEditorialPage(x){
  const origin=x.appointments?.[0]?.organization||x.origin_organization||'';
  const partyBadge=x.party_id?`<span class="scope-origin ${partyClass(x.party_id,origin)}" data-party="${e(x.party_id)}"><span class="party-badge">${e(partyLabels[x.party_id]||'—')}</span><span class="scope-party-name">${e(name('parties',x.party_id))}</span></span>`:'';
  const roles=roleLines.length?`<ul class="editorial-points">${roleLines.map(v=>`<li>${e(v)}</li>`).join('')}</ul>`:'<p class="muted">Aucune fonction détaillée dans le référentiel.</p>';
- const statements=expressions.length?`<ul class="editorial-points actor-statement-list">${expressions.map(p=>`<li>${a('position',p.id,p.proposal||p.title||'Prise de parole')}${p.date?`<span class="actor-statement-date">${e(p.date)}${p.date_inferred?' (extraction)':''}</span>`:''}<span class="detail-status" data-status="${e(p.status)}">${p.status==='verified'?'Vérifiée':'À confirmer'}</span></li>`).join('')}</ul>`:'<p class="detail-no-evidence">Aucune prise de parole explicitement attribuée à cette personnalité dans le corpus. Aucune position politique ne peut en être déduite.</p>';
+ const statements=expressions.length?`<ul class="editorial-points actor-statement-list">${expressions.map(p=>`<li>${a('position',p.id,p.proposal||p.title||'Prise de parole')}${p.date?`<span class="actor-statement-date">${e(p.date)}</span>`:''}<span class="detail-status" data-status="${e(p.status)}">${p.status==='verified'?'Vérifiée':'À confirmer'}</span></li>`).join('')}</ul>`:'<p class="detail-no-evidence">Aucune prise de parole explicitement attribuée à cette personnalité dans le corpus. Aucune position politique ne peut en être déduite.</p>';
  return `<h1 class="detail-editorial-title">${e(x.name)}</h1>
  <article class="panel editorial-panel documented-profile actor-editorial-panel">
  <div class="detail-attribution">${partyBadge}<strong class="detail-speaker">${e(x.role||'Personnalité répertoriée')}</strong><span class="detail-status" data-status="${e(x.status==='Fonction documentée par source officielle'?'verified':'pending')}">${e(x.status||'Statut non précisé')}</span></div>
