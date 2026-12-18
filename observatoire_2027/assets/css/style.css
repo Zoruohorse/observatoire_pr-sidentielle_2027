@@ -468,3 +468,19 @@ main{padding-top:28px}
 /* Réserve chronologique ponctuelle : visible sur la fiche, sans alourdir les sources. */
 .documented-profile .detail-chronology-note{margin:8px 0 15px;padding:0 0 0 12px;border-left:2px solid #9db0b4;color:#536975;font-size:12px;line-height:1.75;max-width:95ch}
 .documented-profile .detail-chronology-note strong{color:#375461;font-weight:730}
+
+/* Fiches acteur : synthèses et renvois documentaires */
+.actor-editorial-panel .actor-topics h2{font-size:19px;margin:22px 0 10px}
+.actor-editorial-panel dl{margin:0}
+.actor-editorial-panel .actor-line{display:grid;grid-template-columns: minmax(0,27%) minmax(0,1fr);gap:20px;padding:14px 0;border-top:1px solid #dbe8e9;line-height:1.55}
+.actor-line dt{font-weight:650;color:#173650}
+.actor-line dd{margin:0;color:#304b60}
+.actor-line button[data-reference]{border:0;background:transparent;color:#245e90;font:inherit;font-size:14px;padding:2px 3px;cursor:pointer}
+.actor-line button[data-reference]:hover{text-decoration:underline}
+.actor-editorial-panel .actor-pending{background:#fffcf5;border-color:#e4d6b9}
+.actor-editorial-panel .actor-pending summary{color:#75501a}
+.actor-editorial-panel .actor-refs ol{padding-left:24px;margin:0;overflow-wrap:anywhere}
+.actor-refs li:focus{outline:2px solid #32758c;outline-offset:3px;background:white}
+.actor-editorial-panel .actor-preview{font-size:15px;color:#415971}
+.actor-editorial-panel .detail-attribution .scope-origin{max-width:100%;flex-shrink:1;overflow-wrap:anywhere}
+@media(max-width:640px){.actor-editorial-panel .actor-line{grid-template-columns:1fr;gap:4px}}

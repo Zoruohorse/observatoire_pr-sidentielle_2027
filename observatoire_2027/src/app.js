@@ -1,3 +1,4 @@
+import {actorSummaries} from './actor-summaries.js?v=20261218';
 import {load,esc as e,safeUrl} from './data.js?v=20261215-ozans2';
 import {axisMatches} from './axes.js?v=20261214-axes2';
 import {timelinePage,wireTimeline} from './timeline.js?v=20261211-ux2';
@@ -323,36 +324,101 @@ function positionEditorialPage(p){
  </article>
  ${analyses.length?section('Analyses associées à cette expression',records('analyses',analyses)):''}`;
 }
-function actorEvidence(x,expressions){
- const ids=[...new Set([...(x.source_ids||[]),...expressions.flatMap(p=>p.source_ids||[])])].filter(id=>get('sources',id));
- return `<details class="analysis-evidence detail-evidence"><summary>Consulter les sources (${ids.length})</summary><div class="analysis-evidence-content">
- <div class="detail-source-list"><strong>Sources disponibles pour ce profil ou ses expressions</strong><div class="evidence-links">${citationLinks(ids)}</div></div>
- </div></details>`;
+function actorTopics(expressions){
+ return [...new Set(expressions.flatMap(p=>p.theme_ids||[]))].map(id=>get('themes',id)?.name).filter(Boolean).slice(0,3);
 }
 function actorIdentity(x,expressions){
  const appointments=x.appointments||[];
  const org=x.origin_organization||appointments.find(a=>a.organization&&a.organization!==x.party_id)?.organization;
  const label=org||({rn:'Rassemblement national',lr:'Les Républicains',pcf:'Parti communiste français'})[x.party_id]||(x.party_id?name('parties',x.party_id):'');
  const badge=partyLabels[x.party_id];
- const affiliation=label?`<span class="scope-origin ${partyClass(x.party_id,org||'')}" data-party="${e(x.party_id||'')}">${badge&&badge!==label?`<span class="party-badge">${e(badge)}</span>`:''}<span class="scope-party-name">${e(label)}</span></span>`:'';
+ const affiliation=label&& !['lfi-hendrik-davi','lfi-lisa-belluco','lfi-hendrik-davi-et-lisa-belluco'].includes(x.id)?`<span class="scope-origin ${partyClass(x.party_id,org||'')}" data-party="${e(x.party_id||'')}">${badge&&badge!==label?`<span class="party-badge">${e(badge)}</span>`:''}<span class="scope-party-name">${e(label)}</span></span>`:'';
  let role=/^Intervenant (politique — expression sectorielle|extérieur aux forces politiques suivies)$/.test(x.role)?'':x.role;
  if(appointments.length&&x.status==='à vérifier'){
   const roles=appointments.filter(a=>a.scope!=='Mention dans la cartographie'&&a.role);
   if(roles.length)role=[...new Set(roles.map(a=>[a.scope,a.role].filter(Boolean).join(' — ')))].slice(0,2).join(' · ');
   if(role)role+=' (à confirmer)';
  }
- const themes=[...new Set(expressions.flatMap(p=>p.theme_ids||[]))].map(id=>get('themes',id)?.name).filter(Boolean).slice(0,3);
+ const themes=actorTopics(expressions);
+ if(campaignRoles[x.id])role=campaignRoles[x.id];
+ if(role==='Expression sectorielle documentée')role='';
+ if(!role&&label&&expressions.some(p=>p.status==='verified'))return `<div class="detail-attribution">${affiliation}</div>`;
  const summary=role||(themes.length?'Sujets abordés : '+themes.join(' · '):'Fonction non renseignée');
  return `<div class="detail-attribution">${affiliation}<span class="detail-speaker">${e(summary)}</span></div>`;
 }
+const campaignRoles={
+ 'rn-jean-philippe-tanguy':'Responsable du pôle économie et finances de la campagne · Énergie (à confirmer)',
+ 'lfi-cyrielle-chatelain':'Les Écologistes · Cosignataire de la proposition de résolution n° 3293',
+ 'lfi-manuel-bompard':'Coordonnateur de LFI et directeur de campagne de Jean-Luc Mélenchon',
+ 'lfi-matthias-tavel':'Chef de file parlementaire sur la programmation énergétique et l’éolien en mer en 2025',
+ 'renaissance-sandrine-le-feur':'Responsable du pôle Production et transformation écologique auprès de Gabriel Attal',
+ 'renaissance-jean-luc-fugit':'Ambassadeur thématique Énergie auprès de Gabriel Attal',
+ 'horizons-anne-cecile-violland':'Membre de l’équipe « Grandes transitions » d’Édouard Philippe',
+ 'rn-alexandre-loubet':'Coordinateur du pôle Industrie et Énergie de la campagne de Marine Le Pen',
+ 'ps-boris-vallaud':'Conseiller spécial de Raphaël Glucksmann',
+ 'ps-aurore-lalucq':'Coprésidente de Place publique et porte-parole de la campagne de Raphaël Glucksmann',
+ 'ps-olivier-faure':'Premier secrétaire du PS et membre du comité politique de campagne de Raphaël Glucksmann',
+ 'lfi-marine-tondelier':'Secrétaire nationale des Écologistes, chargée des négociations de l’accord annoncé avec LFI',
+ 'ps-raphael-glucksmann':'Coprésident de Place publique et candidat à la présidentielle pour le PS et Place publique',
+ 'renaissance-agnes-pannier-runacher':'Copilote avec Paul Midy le projet de campagne de Gabriel Attal (annonce de septembre 2026)',
+ 'horizons-agnes-firmin-le-bodo':'Intervient pour l’équipe d’Édouard Philippe sur les questions maritimes',
+ 'lr-daniel-fesquel':'Intervient pour l’équipe de Bruno Retailleau sur les questions maritimes',
+ 'rn-herve-de-lepinau':'Intervient pour l’équipe de Marine Le Pen sur les questions maritimes'
+};
+const bregeonProfiles=['renaissance-maud-bregeon','horizons-maud-bregeon','independant-maud-bregeon'];
 function actorEditorialPage(x){
- const expressions=sort(D.positions.filter(p=>positionMentionsActor(p,x.id)));
+ const ids=bregeonProfiles.includes(x.id)?bregeonProfiles:[x.id];
+ const expressions=sort(D.positions.filter(p=>ids.some(id=>positionMentionsActor(p,id))));
+ const linked=new Map(expressions.map(p=>[p.id,p]));
+ const identity=ids.length>1?{...x,party_id:null,origin_organization:'',appointments:[],role:'',status:''}:x;
+ const relations=D.relations.filter(r=>ids.includes(r.to_id)&&r.status==='verified');
+ const sourceIds=[...new Set([...expressions,...relations,...ids.map(id=>get('actors',id)).filter(Boolean)].flatMap(p=>p.source_ids||[]))].filter(id=>get('sources',id));
+ const refs=ps=>[...new Set(ps.flatMap(p=>p.source_ids||[]))].filter(id=>sourceIds.includes(id)).map(id=>{
+  const n=sourceIds.indexOf(id)+1;
+  return `<button type="button" data-reference="${n}" aria-label="Source ${n}" title="${e(get('sources',id).title)}">[${n}]</button>`;
+ }).join(' ');
+ const groups=[[],[],[]];
+ const covered=new Set();
+ for(const entry of actorSummaries){
+  const ps=entry.ids.map(id=>linked.get(id));
+  if(!ps.every(Boolean))continue;
+  entry.ids.forEach(id=>covered.add(id));
+  const group=ps.every(p=>p.status==='verified')?(entry.collective?1:0):2;
+  const prefix=entry.collective&&group===2?'Position collective · ':'';
+  groups[group].push(`<div class="actor-line"><dt>${e(entry.topic)}</dt><dd>${prefix}${e(entry.text)} ${refs(ps)}</dd></div>`);
+ }
+ // Une nouvelle expression reste accessible avant la prochaine synthèse éditoriale.
+ for(const p of expressions.filter(p=>!covered.has(p.id))){
+  const collective=p.scope?.includes('collective')||p.actor_id!==x.id&&!ids.includes(p.actor_id);
+  const group=p.status==='verified'?(collective?1:0):2;
+  groups[group].push(`<div class="actor-line"><dt>${e(name('themes',p.theme_ids?.[0]))}</dt><dd>${a('position',p.id,(collective?(p.actor_label||'Position collective')+' · ':'')+(p.proposal||p.title))} ${refs([p])}</dd></div>`);
+ }
+ const block=(i,title)=>groups[i].length?`<section class="actor-topics"><h2>${title}</h2><dl>${groups[i].join('')}</dl></section>`:'';
+ const onlyPending=groups[2].length&&!groups[0].length&&!groups[1].length;
+ const topics=onlyPending&&(campaignRoles[x.id]||(identity.role&&!identity.role.startsWith('Intervenant ')&&identity.role!=='Expression sectorielle documentée'))?actorTopics(expressions):[];
+ const pending=groups[2].length?`<details class="analysis-evidence actor-pending"><summary>À confirmer</summary><div class="analysis-evidence-content"><p>Ces éléments restent à vérifier auprès des sources originales.</p><dl>${groups[2].join('')}</dl></div></details>`:'';
+ const sources=sourceIds.map((id,i)=>{
+  const s=get('sources',id),url=safeUrl(s.url);
+  return `<li id="actor-ref-${i+1}" tabindex="-1">${url?`<a href="${e(url)}" target="_blank" rel="noopener noreferrer">${e(s.title||s.publisher||'Source')} ↗</a>`:a('source',id,s.title||s.publisher||'Source')}</li>`;
+ }).join('');
+ const evidence=`<details class="analysis-evidence detail-evidence actor-refs"><summary>Consulter les sources (${sourceIds.length})</summary><div class="analysis-evidence-content">${sources?'<ol>'+sources+'</ol>':citationLinks([])}</div></details>`;
  return `<h1 class="detail-editorial-title">${e(x.name)}</h1>
  <article class="panel editorial-panel documented-profile actor-editorial-panel">
- ${actorIdentity(x,expressions)}
- ${actorEvidence(x,expressions)}
+ ${actorIdentity(identity,expressions)}
+ ${topics.length?'<p class="actor-preview">Sujets abordés : '+e(topics.join(' · '))+'</p>':''}
+ ${block(0,'Expressions vérifiées')}${block(1,'Positions collectives')}${pending}${evidence}
  </article>`;
 }
+app.addEventListener('click',event=>{
+ const ref=event.target.closest('.actor-line [data-reference]');
+ if(!ref)return;
+ event.preventDefault();
+ const details=app.querySelector('.actor-refs');
+ details.open=true;
+ const item=details.querySelector('#actor-ref-'+ref.dataset.reference);
+ item.focus({preventScroll:true});
+ item.scrollIntoView({block:'center'});
+});
 function projectReferenceLinks(refs=[]){
  const links=refs.map(ref=>{const url=safeUrl(ref.url);return url?`<a href="${e(url)}" target="_blank" rel="noopener noreferrer">${e(ref.label||'Source')} ↗</a>`:''}).filter(Boolean);
  return links.length?`<div class="project-research-sources">${links.join('')}</div>`:'';
