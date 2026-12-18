@@ -484,3 +484,8 @@ main{padding-top:28px}
 .actor-editorial-panel .actor-preview{font-size:15px;color:#415971}
 .actor-editorial-panel .detail-attribution .scope-origin{max-width:100%;flex-shrink:1;overflow-wrap:anywhere}
 @media(max-width:640px){.actor-editorial-panel .actor-line{grid-template-columns:1fr;gap:4px}}
+
+/* Liens explicites sur les fiches des personnes dans la vue Influence et les expressions. */
+.influence-head h2 a,.influence-person a,.axis-entry-head strong a,.scope-actor a,.change-actor a,.expression-description a{color:#17627f;text-decoration:underline;text-decoration-color:#8bb3bf;text-underline-offset:3px;font-weight:inherit;cursor:pointer}
+.influence-head h2 a:hover,.influence-person a:hover,.axis-entry-head strong a:hover,.scope-actor a:hover,.change-actor a:hover,.expression-description a:hover{color:#0d465e;text-decoration-color:currentColor}
+.influence-head h2 a:focus-visible,.influence-person a:focus-visible{outline:2px solid #17627f;outline-offset:3px;border-radius:3px}
