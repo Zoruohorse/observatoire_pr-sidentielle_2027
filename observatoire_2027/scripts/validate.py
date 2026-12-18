@@ -396,6 +396,34 @@ if ufe_path.exists():
 else:
     errors.append("Corpus UFE 2026 absent.")
 
+renaissance = json.loads((root / "updates" / "renaissance_20261218.json").read_text(encoding="utf-8"))
+for group, count in {"audit": 37, "positions": 32, "sources": 31, "augmentations": 3}.items():
+    if len(renaissance[group]) != count:
+        errors.append(f"Renaissance : nombre incorrect pour {group}")
+if sorted(x["row"] for x in renaissance["audit"]) != list(range(2, 39)):
+    errors.append("Renaissance : lignes Excel 2 à 38 attendues")
+for group in ("sources", "positions"):
+    data[group].extend(renaissance[group])
+re_sources = {x["id"]: x for x in data["sources"]}
+re_positions = {x["id"]: x for x in data["positions"]}
+for extra in renaissance["augmentations"]:
+    p = re_positions[extra["position_id"]]
+    p["source_ids"] = list(dict.fromkeys(extra["source_ids"] + p["source_ids"] if extra["quote"] else p["source_ids"] + extra["source_ids"]))
+    if extra["quote"]:
+        p.update(status="verified", quote=extra["quote"], quote_status="exact-extrait-du-fichier-source")
+for row in renaissance["audit"]:
+    sid = row["source_id"]
+    if sid not in re_sources or not row["decision"] or not row["position_ids"]:
+        errors.append(f"Renaissance : ligne incomplète {row['row']}")
+    if not row["primary_url"].startswith("https://") and row["row"] not in (5, 23):
+        errors.append(f"Renaissance : URL manquante ligne {row['row']}")
+    for pid in row["position_ids"]:
+        if sid not in re_positions.get(pid, {}).get("source_ids", []):
+            errors.append(f"Renaissance : lien manquant {sid} / {pid}")
+for expr in renaissance["positions"]:
+    if expr["status"] == "verified" and not re_sources[expr["source_ids"][0]]["url"].startswith("https://"):
+        errors.append(f"Renaissance : expression sans référence publique {expr['id']}")
+
 runtime_actor_ids = set()
 collective_labels = {'LFI','Groupe LFI','LFI / équipe Mélenchon','Les Écologistes',
                      'LFI / programme Mer','Alliance LFI–Les Écologistes',
@@ -524,5 +552,5 @@ for p in projects:
 if errors:
     print("\n".join(errors))
 else:
-    print(f"Corpus valide : {328 + len(ufe.get('audit', []))} lignes auditées, {len(data['positions'])} expressions politiques, 15 grands projets, références cohérentes.")
+    print(f"Corpus valide : {328 + len(ufe.get('audit', [])) + len(renaissance['audit'])} lignes auditées, {len(data['positions'])} expressions politiques, 15 grands projets, références cohérentes.")
 sys.exit(bool(errors))

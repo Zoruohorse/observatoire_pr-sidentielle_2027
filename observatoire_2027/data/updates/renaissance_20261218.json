@@ -1,0 +1,2095 @@
+{
+  "audit": [
+    {
+      "row": 2,
+      "title": "Sandrine Le Feur sur les contrats photovoltaïques",
+      "source_id": "re26-doc-2",
+      "event_group": "solaire-agricole",
+      "category": "Nouvelle source",
+      "decision": "Le Feur conteste la révision des contrats solaires. La saisine est proposée, son dépôt reste à établir.",
+      "primary_url": "https://www.facebook.com/sandrine.l.f/posts/pfbid0w322AytqSDoWtPQ1PsyX3sNbQWAE1FWhCBUyzWzB2XynRenPLFzBiG4rrRBsCp2yl",
+      "extract_chars": 1441,
+      "provenance": "source-primaire",
+      "date_expression_identifiee": true,
+      "position_ids": [
+        "re26-solaire"
+      ]
+    },
+    {
+      "row": 3,
+      "title": "Fusion nucléaire : ce que propose Gabriel Attal",
+      "source_id": "re26-doc-3",
+      "event_group": "fusion",
+      "category": "Source complémentaire",
+      "decision": "La campagne commente le record de confinement du plasma à Cadarache. Même projet de recherche que les lignes 16 et 22, sans production commerciale annoncée.",
+      "primary_url": "https://attalpresident.fr/actualites/fusion-nucleaire-ce-que-propose-gabriel-attal",
+      "extract_chars": 1388,
+      "provenance": "source-primaire",
+      "date_expression_identifiee": false,
+      "position_ids": [
+        "cb-expr-009-2"
+      ]
+    },
+    {
+      "row": 4,
+      "title": "« Le Premier ministre est dans une forme de prise d'otages », estime Agnès Pannier Runacher",
+      "source_id": "re26-doc-4",
+      "event_group": "rcf",
+      "category": "Nouvelle source",
+      "decision": "À 0:41, 7:36 et 8:09, isoler les réponses de Pannier-Runacher. Les huit réacteurs supplémentaires sont évoqués par le journaliste. Même entretien que la ligne 27.",
+      "primary_url": "https://www.youtube.com/watch?v=cJAcg25svP8",
+      "extract_chars": 3545,
+      "provenance": "transcription",
+      "date_expression_identifiee": false,
+      "position_ids": [
+        "re26-rcf-solaire",
+        "re26-rcf-atome",
+        "re26-rcf-auto"
+      ]
+    },
+    {
+      "row": 5,
+      "title": "Programme de Gabriel Attal (extrait partiel sans lien public)",
+      "source_id": "re26-doc-5",
+      "event_group": "messmer",
+      "category": "Extrait sans URL publique",
+      "decision": "Livret partiel. Recouper le plan énergétique avec la ligne 25. Conserver sous réserve les mesures sur l’eau, la chaleur et l’IA sans lien public dans le fichier. Les 200 Md€ ne sont pas un budget dédié aux centres de données.",
+      "primary_url": "",
+      "extract_chars": 32767,
+      "provenance": "source-primaire",
+      "date_expression_identifiee": false,
+      "position_ids": [
+        "re26-eau",
+        "re26-chaleur",
+        "re26-calcul",
+        "re26-minerais",
+        "re26-geo",
+        "re26-fossiles",
+        "re26-usages",
+        "re26-reacteurs",
+        "re26-tarifs",
+        "re26-formation",
+        "cb3-expr-020-1",
+        "cb3-expr-060-1"
+      ]
+    },
+    {
+      "row": 6,
+      "title": "Les matières premières au cœur de notre diplomatie",
+      "source_id": "re26-doc-6",
+      "event_group": "minerais",
+      "category": "Nouvelle source",
+      "decision": "Sécurisation diplomatique des approvisionnements, distincte de l’extraction nationale.",
+      "primary_url": "https://attalpresident.fr/programme/mesures/matieres-premieres-diplomatie",
+      "extract_chars": 1273,
+      "provenance": "source-primaire",
+      "date_expression_identifiee": false,
+      "position_ids": [
+        "re26-minerais"
+      ]
+    },
+    {
+      "row": 7,
+      "title": "Une voiture électrique française à 10 000 euros",
+      "source_id": "re26-doc-7",
+      "event_group": "voiture",
+      "category": "Source complémentaire",
+      "decision": "Confirme le prix de 10 000 € déjà relevé ligne 34 et précise la production française. Une seule proposition comptée.",
+      "primary_url": "https://attalpresident.fr/programme/mesures/voiture-electrique-dix-mille-euros",
+      "extract_chars": 1102,
+      "provenance": "source-primaire",
+      "date_expression_identifiee": false,
+      "position_ids": [
+        "re26-occasion",
+        "cb3-expr-020-1"
+      ]
+    },
+    {
+      "row": 8,
+      "title": "Étendre le leasing social aux voitures électriques d'occasion",
+      "source_id": "re26-doc-8",
+      "event_group": "mobilite",
+      "category": "Nouvelle source",
+      "decision": "Extension des aides à l’occasion et déploiement des bornes. Le 23 septembre concerne le plan pour les travailleurs de première ligne.",
+      "primary_url": "https://attalpresident.fr/programme/mesures/leasing-electrique-premiere-ligne",
+      "extract_chars": 812,
+      "provenance": "source-primaire",
+      "date_expression_identifiee": false,
+      "position_ids": [
+        "re26-occasion"
+      ]
+    },
+    {
+      "row": 9,
+      "title": "Réduire de moitié les émissions de GES en dix ans",
+      "source_id": "re26-doc-9",
+      "event_group": "climat",
+      "category": "Nouvelle source",
+      "decision": "Objectif de division par deux des émissions en dix ans. Aucune année de référence ajoutée.",
+      "primary_url": "https://attalpresident.fr/programme/mesures/diviser-par-deux-les-emissions",
+      "extract_chars": 862,
+      "provenance": "source-primaire",
+      "date_expression_identifiee": false,
+      "position_ids": [
+        "re26-ges"
+      ]
+    },
+    {
+      "row": 10,
+      "title": "Relocaliser nos productions critiques",
+      "source_id": "re26-doc-10",
+      "event_group": "industrie",
+      "category": "Nouvelle source",
+      "decision": "Relocalisations ciblées et préférence dans les achats publics. Les matières premières recoupent les lignes 6 et 12.",
+      "primary_url": "https://attalpresident.fr/programme/mesures/relocaliser-productions-critiques",
+      "extract_chars": 1936,
+      "provenance": "source-primaire",
+      "date_expression_identifiee": false,
+      "position_ids": [
+        "re26-achats",
+        "re26-cuivre",
+        "re26-fossiles"
+      ]
+    },
+    {
+      "row": 11,
+      "title": "Accélérer les projets de minage de lithium dans le Massif central et en Alsace",
+      "source_id": "re26-doc-11",
+      "event_group": "minerais",
+      "category": "Nouvelle source",
+      "decision": "Deux zones d’extraction du lithium citées, sans décision d’ouverture ni raccordement identifié.",
+      "primary_url": "https://attalpresident.fr/programme/mesures/lithium-massif-central-alsace",
+      "extract_chars": 673,
+      "provenance": "source-primaire",
+      "date_expression_identifiee": false,
+      "position_ids": [
+        "re26-minerais"
+      ]
+    },
+    {
+      "row": 12,
+      "title": "Devenir la première économie circulaire au monde",
+      "source_id": "re26-doc-12",
+      "event_group": "recyclage",
+      "category": "Nouvelle source",
+      "decision": "Réemploi, recyclage et substitution du cuivre dans certains réseaux. Aucun réseau RTE désigné.",
+      "primary_url": "https://attalpresident.fr/programme/mesures/premiere-economie-circulaire",
+      "extract_chars": 1799,
+      "provenance": "source-primaire",
+      "date_expression_identifiee": false,
+      "position_ids": [
+        "re26-cuivre"
+      ]
+    },
+    {
+      "row": 13,
+      "title": "Bâtir les États-Unis d'Europe",
+      "source_id": "re26-doc-13",
+      "event_group": "europe",
+      "category": "Nouvelle source",
+      "decision": "Interconnexions, stockage et dette commune pour l’adaptation. Aucun ouvrage ni volume d’échanges annoncé.",
+      "primary_url": "https://attalpresident.fr/programme/mesures/etats-unis-d-europe",
+      "extract_chars": 2702,
+      "provenance": "source-primaire",
+      "date_expression_identifiee": false,
+      "position_ids": [
+        "re26-achats",
+        "re26-europe",
+        "re26-puces"
+      ]
+    },
+    {
+      "row": 14,
+      "title": "Financer la moitié des boîtiers E85 pour voiture",
+      "source_id": "re26-doc-14",
+      "event_group": "carburants",
+      "category": "Nouvelle source",
+      "decision": "Aide sur le coût du boîtier E85 installé, distincte des aides à l’électrique.",
+      "primary_url": "https://attalpresident.fr/programme/mesures/boitiers-e85",
+      "extract_chars": 771,
+      "provenance": "source-primaire",
+      "date_expression_identifiee": false,
+      "position_ids": [
+        "re26-e85"
+      ]
+    },
+    {
+      "row": 15,
+      "title": "Un plan de formation et de reconversion vers les métiers de la géoénergie",
+      "source_id": "re26-doc-15",
+      "event_group": "geoenergie",
+      "category": "Nouvelle source",
+      "decision": "Formation et reconversion dès 2027, regroupées avec le plan de filière.",
+      "primary_url": "https://attalpresident.fr/programme/mesures/reconversion-geoenergie",
+      "extract_chars": 924,
+      "provenance": "source-primaire",
+      "date_expression_identifiee": false,
+      "position_ids": [
+        "re26-geo"
+      ]
+    },
+    {
+      "row": 16,
+      "title": "Développer la recherche sur la fusion nucléaire au niveau européen",
+      "source_id": "re26-doc-16",
+      "event_group": "fusion",
+      "category": "Source complémentaire",
+      "decision": "Fiche de campagne confirmant la coopération européenne déjà rapportée ligne 31.",
+      "primary_url": "https://attalpresident.fr/programme/mesures/fusion-nucleaire-europe",
+      "extract_chars": 713,
+      "provenance": "source-primaire",
+      "date_expression_identifiee": false,
+      "position_ids": [
+        "re26-fossiles",
+        "cb-expr-009-2"
+      ]
+    },
+    {
+      "row": 17,
+      "title": "Simplifier les règles des forages géothermiques",
+      "source_id": "re26-doc-17",
+      "event_group": "geoenergie",
+      "category": "Nouvelle source",
+      "decision": "Allègement des règles pour les forages peu profonds. Pas de suppression générale des autorisations.",
+      "primary_url": "https://attalpresident.fr/programme/mesures/simplifier-forages-geothermiques",
+      "extract_chars": 479,
+      "provenance": "source-primaire",
+      "date_expression_identifiee": false,
+      "position_ids": [
+        "re26-geo",
+        "re26-forages"
+      ]
+    },
+    {
+      "row": 18,
+      "title": "Répondre à toute demande de subvention pour la géoénergie en moins de 90 jours",
+      "source_id": "re26-doc-18",
+      "event_group": "geoenergie",
+      "category": "Nouvelle source",
+      "decision": "Réponse en moins de 90 jours, sans garantie d’attribution de l’aide.",
+      "primary_url": "https://attalpresident.fr/programme/mesures/reponse-subvention-quatre-vingt-dix-jours",
+      "extract_chars": 522,
+      "provenance": "source-primaire",
+      "date_expression_identifiee": false,
+      "position_ids": [
+        "re26-geo",
+        "re26-forages"
+      ]
+    },
+    {
+      "row": 19,
+      "title": "Multiplier par cinq les capacités de production en géoénergie d’ici 2035",
+      "source_id": "re26-doc-19",
+      "event_group": "geoenergie",
+      "category": "Nouvelle source",
+      "decision": "Capacités multipliées par cinq pour le chauffage et le froid. Aucun objectif de production électrique déduit.",
+      "primary_url": "https://attalpresident.fr/programme/mesures/quintupler-capacites-geoenergie",
+      "extract_chars": 698,
+      "provenance": "source-primaire",
+      "date_expression_identifiee": false,
+      "position_ids": [
+        "re26-geo"
+      ]
+    },
+    {
+      "row": 20,
+      "title": "Doubler les subventions à la géoénergie",
+      "source_id": "re26-doc-20",
+      "event_group": "geoenergie",
+      "category": "Nouvelle source",
+      "decision": "Doublement à 160 M€ par an par redéploiement envisagé. Financement non acquis.",
+      "primary_url": "https://attalpresident.fr/programme/mesures/doubler-subventions-geoenergie",
+      "extract_chars": 1263,
+      "provenance": "source-primaire",
+      "date_expression_identifiee": false,
+      "position_ids": [
+        "re26-geo",
+        "re26-forages"
+      ]
+    },
+    {
+      "row": 21,
+      "title": "Agnès Pannier-Runacher - Colloque UFE 2026 / Quelle politique énergétique pour la France ?",
+      "source_id": "ufe-20260623-pannier-runacher",
+      "event_group": "ufe",
+      "category": "Référence existante",
+      "decision": "Réutilisation du colloque du 23 juin. Quatre positions déjà présentes. Ajout de la réponse à Fabien Roussel sur le prix du nucléaire historique.",
+      "primary_url": "https://www.youtube.com/watch?v=WgPk9478It8&t=1759s",
+      "extract_chars": 8110,
+      "provenance": "transcription",
+      "date_expression_identifiee": true,
+      "position_ids": [
+        "re26-historique",
+        "ufe-20260623-pannier-runacher-4-leviers-neutralite",
+        "ufe-20260623-pannier-runacher-surplus-electrique-ia",
+        "ufe-20260623-pannier-runacher-heures-creuses",
+        "ufe-20260623-pannier-runacher-grid-package-prix"
+      ]
+    },
+    {
+      "row": 22,
+      "title": "Gabriel Attal sur la fusion à Cadarache",
+      "source_id": "re26-doc-22",
+      "event_group": "fusion",
+      "category": "Source complémentaire",
+      "decision": "Publication du 15 décembre à l’origine du commentaire de la ligne 3. Appui à la recherche, sans échéance industrielle.",
+      "primary_url": "https://x.com/GabrielAttal/status/2132919313807859773",
+      "extract_chars": 915,
+      "provenance": "source-primaire",
+      "date_expression_identifiee": true,
+      "position_ids": [
+        "cb-expr-009-2"
+      ]
+    },
+    {
+      "row": 23,
+      "title": "Agnès Pannier-Runacher au Medef IDFN (extrait sans lien public)",
+      "source_id": "re26-doc-23",
+      "event_group": "medef",
+      "category": "Extrait sans URL publique",
+      "decision": "À 35:50, prix de fourniture évoqué sans unité de volume ni date certaine. Ne pas l’assimiler à l’objectif du candidat.",
+      "primary_url": "",
+      "extract_chars": 456,
+      "provenance": "transcription",
+      "date_expression_identifiee": false,
+      "position_ids": [
+        "re26-medef"
+      ]
+    },
+    {
+      "row": 24,
+      "title": "Maud Bregeon sur le cycle du combustible à La Hague",
+      "source_id": "re26-doc-24",
+      "event_group": "la-hague",
+      "category": "Nouvelle source",
+      "decision": "Intervention gouvernementale sur le cycle du combustible. Ne pas l’attribuer au programme de Renaissance.",
+      "primary_url": "https://x.com/MaudBregeon/status/2132550569709523127",
+      "extract_chars": 9561,
+      "provenance": "source-primaire",
+      "date_expression_identifiee": true,
+      "position_ids": [
+        "re26-hague"
+      ]
+    },
+    {
+      "row": 25,
+      "title": "Réduire notre dépendance énergétique",
+      "source_id": "re26-doc-25",
+      "event_group": "messmer",
+      "category": "Nouvelle source",
+      "decision": "Source principale sur les usages, le mix et les prix. 30 % de fossiles en 2035 ici, 29 % dans le graphique du livret et moins de 30 % aux lignes 10 et 16.",
+      "primary_url": "https://attalpresident.fr/programme/mesures/plan-messmer-2",
+      "extract_chars": 2773,
+      "provenance": "source-primaire",
+      "date_expression_identifiee": false,
+      "position_ids": [
+        "re26-minerais",
+        "re26-occasion",
+        "re26-cuivre",
+        "re26-fossiles",
+        "re26-usages",
+        "re26-reacteurs",
+        "re26-mix",
+        "re26-tarifs"
+      ]
+    },
+    {
+      "row": 26,
+      "title": "Agriculture, nucléaire : ce qu'a dit Gabriel Attal à La Manche Libre",
+      "source_id": "re26-doc-26",
+      "event_group": "nucleaire",
+      "category": "Nouvelle source",
+      "decision": "Entretien du 10 décembre. La construction en série et les petits réacteurs complètent les 14 EPR2. Pas de calendrier de mise en service.",
+      "primary_url": "https://attalpresident.fr/actualites/gabriel-attal-manche-libre-agriculture-nucleaire",
+      "extract_chars": 4939,
+      "provenance": "source-primaire",
+      "date_expression_identifiee": true,
+      "position_ids": [
+        "re26-reacteurs"
+      ]
+    },
+    {
+      "row": 27,
+      "title": "Agnès Pannier-Runacher : « Le Rassemblement national bordélise le pays »",
+      "source_id": "re26-doc-27",
+      "event_group": "rcf",
+      "category": "Source complémentaire",
+      "decision": "Compte rendu du même entretien que la ligne 4. Recoupement sur le pari industriel du nucléaire, sans second comptage.",
+      "primary_url": "https://www.rcf.fr/articles/actualite/agnes-pannierrunacher-le-rassemblement-national-bordelise-le-pays",
+      "extract_chars": 4748,
+      "provenance": "presse",
+      "date_expression_identifiee": false,
+      "position_ids": [
+        "re26-rcf-atome"
+      ]
+    },
+    {
+      "row": 28,
+      "title": "Présidentielle 2027 : du tout-nucléaire au 100 % renouvelable, ce que les candidats proposent sur l'énergie",
+      "source_id": "re26-doc-28",
+      "event_group": "messmer",
+      "category": "Source complémentaire",
+      "decision": "Comparatif de presse. Les bénéficiaires des prix cibles sont précisés par la ligne 25. Les autres candidatures ne servent pas à qualifier Renaissance.",
+      "primary_url": "https://www.ladepeche.fr/2026/12/09/presidentielle-2027-du-tout-nucleaire-au-100-renouvelable-ce-que-les-candidats-proposent-sur-lenergie-13692459.php",
+      "extract_chars": 3838,
+      "provenance": "presse",
+      "date_expression_identifiee": false,
+      "position_ids": [
+        "re26-fossiles",
+        "re26-reacteurs"
+      ]
+    },
+    {
+      "row": 29,
+      "title": "Présidentielle 2027 : les industriels mettent les candidats face au défi du « produire en France »",
+      "source_id": "re26-doc-29",
+      "event_group": "france-industrie",
+      "category": "Nouvelle source",
+      "decision": "Rencontre du 2 décembre. Fiscalité et délais rapportés par la presse. Les projections de RTE relèvent du contexte journalistique.",
+      "primary_url": "https://www.gazdaujourdhui.fr/presidentielle-2027-les-industriels-mettent-les-candidats-face-au-defi-du-produire-en-france/",
+      "extract_chars": 17382,
+      "provenance": "presse",
+      "date_expression_identifiee": true,
+      "position_ids": [
+        "re26-industrie"
+      ]
+    },
+    {
+      "row": 30,
+      "title": "Gabriel Attal - IA: le débat présidentiel (Le Pen, Retailleau, Attal, Philippe, Glucksmann)",
+      "source_id": "cb3-afe6ba6b-f90c-4b75-b07a-afe5e35adc7b",
+      "event_group": "debat-ia",
+      "category": "Référence existante",
+      "decision": "Vidéo du 4 décembre déjà référencée. Transcription partielle. Retenir les réponses d’Attal à 9:27, 1:05:24 et 1:21:39 sur la formation, le financement et les technologies critiques.",
+      "primary_url": "https://www.youtube.com/watch?v=eXnkqbg4id0",
+      "extract_chars": 32767,
+      "provenance": "transcription",
+      "date_expression_identifiee": true,
+      "position_ids": [
+        "re26-formation",
+        "re26-puces"
+      ]
+    },
+    {
+      "row": 31,
+      "title": "Programmes de la présidentielle 2027 : l'Europe souveraine dans le programme de Gabriel Attal",
+      "source_id": "cb-5a765306-8248-4b2d-b3b5-eabbed9dbf01",
+      "event_group": "europe",
+      "category": "Référence existante",
+      "decision": "Article déjà exploité sur les investissements étrangers et la fusion. Rapprochement avec les fiches de campagne, sans nouvelle expression.",
+      "primary_url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-souveraine-dans-le-programme-de-gabriel-attal/",
+      "extract_chars": 13189,
+      "provenance": "presse",
+      "date_expression_identifiee": false,
+      "position_ids": [
+        "cb-expr-009-1",
+        "cb-expr-009-2"
+      ]
+    },
+    {
+      "row": 32,
+      "title": "Souveraineté, défense, éolien en mer : les propositions maritimes des candidats à la présidentielle disséquées à Montpellier",
+      "source_id": "cb3-0210ce47-7280-4d85-a02f-4e7a865b2953",
+      "event_group": "maritime",
+      "category": "Référence existante",
+      "decision": "Analyse maritime déjà intégrée pour Pannier-Runacher. Ne pas extrapoler à un parc en particulier.",
+      "primary_url": "https://www.midilibre.fr/2026/11/25/souverainete-defense-eolien-en-mer-les-propositions-maritimes-des-candidats-a-la-presidentielle-dissequees-a-montpellier-13671114.php",
+      "extract_chars": 4247,
+      "provenance": "presse",
+      "date_expression_identifiee": false,
+      "position_ids": [
+        "cb3-expr-013-3"
+      ]
+    },
+    {
+      "row": 33,
+      "title": "Gabriel Attal sur la sortie des fossiles à la COP31",
+      "source_id": "re26-doc-33",
+      "event_group": "cop31",
+      "category": "Nouvelle source",
+      "decision": "Réaction personnelle au texte de la COP31. Distinguer sa prise de position du constat sur le déroulement des négociations.",
+      "primary_url": "https://x.com/GabrielAttal/status/2124853320439214150",
+      "extract_chars": 1434,
+      "provenance": "source-primaire",
+      "date_expression_identifiee": true,
+      "position_ids": [
+        "re26-cop"
+      ]
+    },
+    {
+      "row": 34,
+      "title": "\"L'heure de vérité\" avec Gabriel Attal",
+      "source_id": "cb3-303df147-0305-4da0-b365-7f31c6233f20",
+      "event_group": "voiture",
+      "category": "Référence existante",
+      "decision": "Entretien déjà intégré sur le véhicule électrique à 10 000 €. Transcription partielle, précisée par la ligne 7.",
+      "primary_url": "https://www.youtube.com/watch?v=gHEjiMPY5BI",
+      "extract_chars": 32767,
+      "provenance": "transcription",
+      "date_expression_identifiee": true,
+      "position_ids": [
+        "cb3-expr-020-1"
+      ]
+    },
+    {
+      "row": 35,
+      "title": "Le Fonds chaleur, c’est un investissement public qui rapporte !",
+      "source_id": "cb-609b64e9-6b8a-466c-9477-33600832540f",
+      "event_group": "chaleur",
+      "category": "Référence existante",
+      "decision": "Même publication sur le Fonds chaleur. Aucun nouvel engagement budgétaire compté.",
+      "primary_url": "https://www.agnespannierrunacher.fr/le-fonds-chaleur-cest-un-investissement-public-qui-rapporte/",
+      "extract_chars": 2058,
+      "provenance": "source-primaire",
+      "date_expression_identifiee": false,
+      "position_ids": [
+        "cb-expr-026-1"
+      ]
+    },
+    {
+      "row": 36,
+      "title": "Plus d’énergie décarbonée, plus vite, moins cher.",
+      "source_id": "re26-doc-36",
+      "event_group": "couts",
+      "category": "Nouvelle source",
+      "decision": "Tribune sur les coûts et les filières industrielles. Les 900 TWh évoqués concernent les fossiles à remplacer, sans équivalence directe en demande électrique.",
+      "primary_url": "https://www.agnespannierrunacher.fr/plus-denergie-decarbonee-plus-vite-moins-cher/",
+      "extract_chars": 2474,
+      "provenance": "source-primaire",
+      "date_expression_identifiee": false,
+      "position_ids": [
+        "re26-couts",
+        "re26-filieres"
+      ]
+    },
+    {
+      "row": 37,
+      "title": "Garantir la stabilité des prix de l'électricité sur cinq ans",
+      "source_id": "re26-doc-37",
+      "event_group": "prix",
+      "category": "Nouvelle source",
+      "decision": "Engagement de stabilité sur cinq ans pour attirer usines et centres de calcul. Aucun tarif spécifique aux centres de données.",
+      "primary_url": "https://attalpresident.fr/programme/mesures/stabilite-prix-electricite",
+      "extract_chars": 613,
+      "provenance": "source-primaire",
+      "date_expression_identifiee": false,
+      "position_ids": [
+        "re26-stabilite"
+      ]
+    },
+    {
+      "row": 38,
+      "title": "Une loi de programmation économique, fiscale et énergétique sur dix ans",
+      "source_id": "re26-doc-38",
+      "event_group": "programmation",
+      "category": "Nouvelle source",
+      "decision": "Visibilité des règles sur dix ans dès 2027. À distinguer de la stabilité des prix sur cinq ans et du plan d’investissement sectoriel.",
+      "primary_url": "https://attalpresident.fr/programme/mesures/loi-de-stabilite-fiscale",
+      "extract_chars": 1496,
+      "provenance": "source-primaire",
+      "date_expression_identifiee": false,
+      "position_ids": [
+        "re26-loi"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "re26-doc-2",
+      "title": "Sandrine Le Feur sur les contrats photovoltaïques",
+      "url": "https://www.facebook.com/sandrine.l.f/posts/pfbid0w322AytqSDoWtPQ1PsyX3sNbQWAE1FWhCBUyzWzB2XynRenPLFzBiG4rrRBsCp2yl",
+      "publisher": "facebook.com",
+      "date": "2026-12-17",
+      "found_at": "2026-12-17T19:00:57.451000",
+      "source_row": 2,
+      "batch": 6,
+      "event_group": "solaire-agricole",
+      "kind": "political",
+      "provenance": "source-primaire",
+      "summary": "Le Feur conteste la révision des contrats solaires. La saisine est proposée, son dépôt reste à établir.",
+      "content_characters": 1441,
+      "truncated_in_export": false
+    },
+    {
+      "id": "re26-doc-3",
+      "title": "Fusion nucléaire : ce que propose Gabriel Attal",
+      "url": "https://attalpresident.fr/actualites/fusion-nucleaire-ce-que-propose-gabriel-attal",
+      "publisher": "attalpresident.fr",
+      "date": "",
+      "found_at": "2026-12-17T17:16:09.733000",
+      "source_row": 3,
+      "batch": 6,
+      "event_group": "fusion",
+      "kind": "political",
+      "provenance": "source-primaire",
+      "summary": "La campagne commente le record de confinement du plasma à Cadarache. Même projet de recherche que les lignes 16 et 22, sans production commerciale annoncée.",
+      "content_characters": 1388,
+      "truncated_in_export": false
+    },
+    {
+      "id": "re26-doc-4",
+      "title": "« Le Premier ministre est dans une forme de prise d'otages », estime Agnès Pannier Runacher",
+      "url": "https://www.youtube.com/watch?v=cJAcg25svP8",
+      "publisher": "youtube.com",
+      "date": "",
+      "found_at": "2026-12-17T15:44:13.362000",
+      "source_row": 4,
+      "batch": 6,
+      "event_group": "rcf",
+      "kind": "political",
+      "provenance": "transcription",
+      "summary": "À 0:41, 7:36 et 8:09, isoler les réponses de Pannier-Runacher. Les huit réacteurs supplémentaires sont évoqués par le journaliste. Même entretien que la ligne 27.",
+      "content_characters": 3545,
+      "truncated_in_export": false
+    },
+    {
+      "id": "re26-doc-5",
+      "title": "Programme de Gabriel Attal (extrait partiel sans lien public)",
+      "url": "",
+      "publisher": "Extrait documentaire",
+      "date": "",
+      "found_at": "2026-12-17T14:53:55.639000",
+      "source_row": 5,
+      "batch": 6,
+      "event_group": "messmer",
+      "kind": "political",
+      "provenance": "source-primaire",
+      "summary": "Livret partiel. Recouper le plan énergétique avec la ligne 25. Conserver sous réserve les mesures sur l’eau, la chaleur et l’IA sans lien public dans le fichier. Les 200 Md€ ne sont pas un budget dédié aux centres de données.",
+      "content_characters": 32767,
+      "truncated_in_export": true
+    },
+    {
+      "id": "re26-doc-6",
+      "title": "Les matières premières au cœur de notre diplomatie",
+      "url": "https://attalpresident.fr/programme/mesures/matieres-premieres-diplomatie",
+      "publisher": "attalpresident.fr",
+      "date": "",
+      "found_at": "2026-12-17T14:53:16.105000",
+      "source_row": 6,
+      "batch": 6,
+      "event_group": "minerais",
+      "kind": "political",
+      "provenance": "source-primaire",
+      "summary": "Sécurisation diplomatique des approvisionnements, distincte de l’extraction nationale.",
+      "content_characters": 1273,
+      "truncated_in_export": false
+    },
+    {
+      "id": "re26-doc-7",
+      "title": "Une voiture électrique française à 10 000 euros",
+      "url": "https://attalpresident.fr/programme/mesures/voiture-electrique-dix-mille-euros",
+      "publisher": "attalpresident.fr",
+      "date": "",
+      "found_at": "2026-12-17T14:52:56.714000",
+      "source_row": 7,
+      "batch": 6,
+      "event_group": "voiture",
+      "kind": "political",
+      "provenance": "source-primaire",
+      "summary": "Confirme le prix de 10 000 € déjà relevé ligne 34 et précise la production française. Une seule proposition comptée.",
+      "content_characters": 1102,
+      "truncated_in_export": false
+    },
+    {
+      "id": "re26-doc-8",
+      "title": "Étendre le leasing social aux voitures électriques d'occasion",
+      "url": "https://attalpresident.fr/programme/mesures/leasing-electrique-premiere-ligne",
+      "publisher": "attalpresident.fr",
+      "date": "",
+      "found_at": "2026-12-17T14:52:44.259000",
+      "source_row": 8,
+      "batch": 6,
+      "event_group": "mobilite",
+      "kind": "political",
+      "provenance": "source-primaire",
+      "summary": "Extension des aides à l’occasion et déploiement des bornes. Le 23 septembre concerne le plan pour les travailleurs de première ligne.",
+      "content_characters": 812,
+      "truncated_in_export": false
+    },
+    {
+      "id": "re26-doc-9",
+      "title": "Réduire de moitié les émissions de GES en dix ans",
+      "url": "https://attalpresident.fr/programme/mesures/diviser-par-deux-les-emissions",
+      "publisher": "attalpresident.fr",
+      "date": "",
+      "found_at": "2026-12-17T14:52:18.670000",
+      "source_row": 9,
+      "batch": 6,
+      "event_group": "climat",
+      "kind": "political",
+      "provenance": "source-primaire",
+      "summary": "Objectif de division par deux des émissions en dix ans. Aucune année de référence ajoutée.",
+      "content_characters": 862,
+      "truncated_in_export": false
+    },
+    {
+      "id": "re26-doc-10",
+      "title": "Relocaliser nos productions critiques",
+      "url": "https://attalpresident.fr/programme/mesures/relocaliser-productions-critiques",
+      "publisher": "attalpresident.fr",
+      "date": "",
+      "found_at": "2026-12-17T14:51:44.422000",
+      "source_row": 10,
+      "batch": 6,
+      "event_group": "industrie",
+      "kind": "political",
+      "provenance": "source-primaire",
+      "summary": "Relocalisations ciblées et préférence dans les achats publics. Les matières premières recoupent les lignes 6 et 12.",
+      "content_characters": 1936,
+      "truncated_in_export": false
+    },
+    {
+      "id": "re26-doc-11",
+      "title": "Accélérer les projets de minage de lithium dans le Massif central et en Alsace",
+      "url": "https://attalpresident.fr/programme/mesures/lithium-massif-central-alsace",
+      "publisher": "attalpresident.fr",
+      "date": "",
+      "found_at": "2026-12-17T14:51:26.093000",
+      "source_row": 11,
+      "batch": 6,
+      "event_group": "minerais",
+      "kind": "political",
+      "provenance": "source-primaire",
+      "summary": "Deux zones d’extraction du lithium citées, sans décision d’ouverture ni raccordement identifié.",
+      "content_characters": 673,
+      "truncated_in_export": false
+    },
+    {
+      "id": "re26-doc-12",
+      "title": "Devenir la première économie circulaire au monde",
+      "url": "https://attalpresident.fr/programme/mesures/premiere-economie-circulaire",
+      "publisher": "attalpresident.fr",
+      "date": "",
+      "found_at": "2026-12-17T14:50:54.224000",
+      "source_row": 12,
+      "batch": 6,
+      "event_group": "recyclage",
+      "kind": "political",
+      "provenance": "source-primaire",
+      "summary": "Réemploi, recyclage et substitution du cuivre dans certains réseaux. Aucun réseau RTE désigné.",
+      "content_characters": 1799,
+      "truncated_in_export": false
+    },
+    {
+      "id": "re26-doc-13",
+      "title": "Bâtir les États-Unis d'Europe",
+      "url": "https://attalpresident.fr/programme/mesures/etats-unis-d-europe",
+      "publisher": "attalpresident.fr",
+      "date": "",
+      "found_at": "2026-12-17T14:50:45.181000",
+      "source_row": 13,
+      "batch": 6,
+      "event_group": "europe",
+      "kind": "political",
+      "provenance": "source-primaire",
+      "summary": "Interconnexions, stockage et dette commune pour l’adaptation. Aucun ouvrage ni volume d’échanges annoncé.",
+      "content_characters": 2702,
+      "truncated_in_export": false
+    },
+    {
+      "id": "re26-doc-14",
+      "title": "Financer la moitié des boîtiers E85 pour voiture",
+      "url": "https://attalpresident.fr/programme/mesures/boitiers-e85",
+      "publisher": "attalpresident.fr",
+      "date": "",
+      "found_at": "2026-12-17T14:49:42.796000",
+      "source_row": 14,
+      "batch": 6,
+      "event_group": "carburants",
+      "kind": "political",
+      "provenance": "source-primaire",
+      "summary": "Aide sur le coût du boîtier E85 installé, distincte des aides à l’électrique.",
+      "content_characters": 771,
+      "truncated_in_export": false
+    },
+    {
+      "id": "re26-doc-15",
+      "title": "Un plan de formation et de reconversion vers les métiers de la géoénergie",
+      "url": "https://attalpresident.fr/programme/mesures/reconversion-geoenergie",
+      "publisher": "attalpresident.fr",
+      "date": "",
+      "found_at": "2026-12-17T14:48:45.976000",
+      "source_row": 15,
+      "batch": 6,
+      "event_group": "geoenergie",
+      "kind": "political",
+      "provenance": "source-primaire",
+      "summary": "Formation et reconversion dès 2027, regroupées avec le plan de filière.",
+      "content_characters": 924,
+      "truncated_in_export": false
+    },
+    {
+      "id": "re26-doc-16",
+      "title": "Développer la recherche sur la fusion nucléaire au niveau européen",
+      "url": "https://attalpresident.fr/programme/mesures/fusion-nucleaire-europe",
+      "publisher": "attalpresident.fr",
+      "date": "",
+      "found_at": "2026-12-17T14:47:36.486000",
+      "source_row": 16,
+      "batch": 6,
+      "event_group": "fusion",
+      "kind": "political",
+      "provenance": "source-primaire",
+      "summary": "Fiche de campagne confirmant la coopération européenne déjà rapportée ligne 31.",
+      "content_characters": 713,
+      "truncated_in_export": false
+    },
+    {
+      "id": "re26-doc-17",
+      "title": "Simplifier les règles des forages géothermiques",
+      "url": "https://attalpresident.fr/programme/mesures/simplifier-forages-geothermiques",
+      "publisher": "attalpresident.fr",
+      "date": "",
+      "found_at": "2026-12-17T14:47:15.546000",
+      "source_row": 17,
+      "batch": 6,
+      "event_group": "geoenergie",
+      "kind": "political",
+      "provenance": "source-primaire",
+      "summary": "Allègement des règles pour les forages peu profonds. Pas de suppression générale des autorisations.",
+      "content_characters": 479,
+      "truncated_in_export": false
+    },
+    {
+      "id": "re26-doc-18",
+      "title": "Répondre à toute demande de subvention pour la géoénergie en moins de 90 jours",
+      "url": "https://attalpresident.fr/programme/mesures/reponse-subvention-quatre-vingt-dix-jours",
+      "publisher": "attalpresident.fr",
+      "date": "",
+      "found_at": "2026-12-17T14:46:56.194000",
+      "source_row": 18,
+      "batch": 6,
+      "event_group": "geoenergie",
+      "kind": "political",
+      "provenance": "source-primaire",
+      "summary": "Réponse en moins de 90 jours, sans garantie d’attribution de l’aide.",
+      "content_characters": 522,
+      "truncated_in_export": false
+    },
+    {
+      "id": "re26-doc-19",
+      "title": "Multiplier par cinq les capacités de production en géoénergie d’ici 2035",
+      "url": "https://attalpresident.fr/programme/mesures/quintupler-capacites-geoenergie",
+      "publisher": "attalpresident.fr",
+      "date": "",
+      "found_at": "2026-12-17T14:46:34.356000",
+      "source_row": 19,
+      "batch": 6,
+      "event_group": "geoenergie",
+      "kind": "political",
+      "provenance": "source-primaire",
+      "summary": "Capacités multipliées par cinq pour le chauffage et le froid. Aucun objectif de production électrique déduit.",
+      "content_characters": 698,
+      "truncated_in_export": false
+    },
+    {
+      "id": "re26-doc-20",
+      "title": "Doubler les subventions à la géoénergie",
+      "url": "https://attalpresident.fr/programme/mesures/doubler-subventions-geoenergie",
+      "publisher": "attalpresident.fr",
+      "date": "",
+      "found_at": "2026-12-17T14:46:12.846000",
+      "source_row": 20,
+      "batch": 6,
+      "event_group": "geoenergie",
+      "kind": "political",
+      "provenance": "source-primaire",
+      "summary": "Doublement à 160 M€ par an par redéploiement envisagé. Financement non acquis.",
+      "content_characters": 1263,
+      "truncated_in_export": false
+    },
+    {
+      "id": "re26-doc-22",
+      "title": "Gabriel Attal sur la fusion à Cadarache",
+      "url": "https://x.com/GabrielAttal/status/2132919313807859773",
+      "publisher": "x.com",
+      "date": "2026-12-15",
+      "found_at": "2026-12-16T04:09:24.608000",
+      "source_row": 22,
+      "batch": 6,
+      "event_group": "fusion",
+      "kind": "political",
+      "provenance": "source-primaire",
+      "summary": "Publication du 15 décembre à l’origine du commentaire de la ligne 3. Appui à la recherche, sans échéance industrielle.",
+      "content_characters": 915,
+      "truncated_in_export": false
+    },
+    {
+      "id": "re26-doc-23",
+      "title": "Agnès Pannier-Runacher au Medef IDFN (extrait sans lien public)",
+      "url": "",
+      "publisher": "Extrait documentaire",
+      "date": "",
+      "found_at": "2026-12-15T08:39:53.280000",
+      "source_row": 23,
+      "batch": 6,
+      "event_group": "medef",
+      "kind": "political",
+      "provenance": "transcription",
+      "summary": "À 35:50, prix de fourniture évoqué sans unité de volume ni date certaine. Ne pas l’assimiler à l’objectif du candidat.",
+      "content_characters": 456,
+      "truncated_in_export": false
+    },
+    {
+      "id": "re26-doc-24",
+      "title": "Maud Bregeon sur le cycle du combustible à La Hague",
+      "url": "https://x.com/MaudBregeon/status/2132550569709523127",
+      "publisher": "x.com",
+      "date": "2026-12-14",
+      "found_at": "2026-12-15T03:29:28.366000",
+      "source_row": 24,
+      "batch": 6,
+      "event_group": "la-hague",
+      "kind": "political",
+      "provenance": "source-primaire",
+      "summary": "Intervention gouvernementale sur le cycle du combustible. Ne pas l’attribuer au programme de Renaissance.",
+      "content_characters": 9561,
+      "truncated_in_export": false
+    },
+    {
+      "id": "re26-doc-25",
+      "title": "Réduire notre dépendance énergétique",
+      "url": "https://attalpresident.fr/programme/mesures/plan-messmer-2",
+      "publisher": "attalpresident.fr",
+      "date": "",
+      "found_at": "2026-12-11T15:55:19.859000",
+      "source_row": 25,
+      "batch": 6,
+      "event_group": "messmer",
+      "kind": "political",
+      "provenance": "source-primaire",
+      "summary": "Source principale sur les usages, le mix et les prix. 30 % de fossiles en 2035 ici, 29 % dans le graphique du livret et moins de 30 % aux lignes 10 et 16.",
+      "content_characters": 2773,
+      "truncated_in_export": false
+    },
+    {
+      "id": "re26-doc-26",
+      "title": "Agriculture, nucléaire : ce qu'a dit Gabriel Attal à La Manche Libre",
+      "url": "https://attalpresident.fr/actualites/gabriel-attal-manche-libre-agriculture-nucleaire",
+      "publisher": "attalpresident.fr",
+      "date": "",
+      "found_at": "2026-12-11T11:08:00.525000",
+      "source_row": 26,
+      "batch": 6,
+      "event_group": "nucleaire",
+      "kind": "political",
+      "provenance": "source-primaire",
+      "summary": "Entretien du 10 décembre. La construction en série et les petits réacteurs complètent les 14 EPR2. Pas de calendrier de mise en service.",
+      "content_characters": 4939,
+      "truncated_in_export": false
+    },
+    {
+      "id": "re26-doc-27",
+      "title": "Agnès Pannier-Runacher : « Le Rassemblement national bordélise le pays »",
+      "url": "https://www.rcf.fr/articles/actualite/agnes-pannierrunacher-le-rassemblement-national-bordelise-le-pays",
+      "publisher": "rcf.fr",
+      "date": "",
+      "found_at": "2026-12-09T09:34:17.442000",
+      "source_row": 27,
+      "batch": 6,
+      "event_group": "rcf",
+      "kind": "political",
+      "provenance": "presse",
+      "summary": "Compte rendu du même entretien que la ligne 4. Recoupement sur le pari industriel du nucléaire, sans second comptage.",
+      "content_characters": 4748,
+      "truncated_in_export": false
+    },
+    {
+      "id": "re26-doc-28",
+      "title": "Présidentielle 2027 : du tout-nucléaire au 100 % renouvelable, ce que les candidats proposent sur l'énergie",
+      "url": "https://www.ladepeche.fr/2026/12/09/presidentielle-2027-du-tout-nucleaire-au-100-renouvelable-ce-que-les-candidats-proposent-sur-lenergie-13692459.php",
+      "publisher": "ladepeche.fr",
+      "date": "",
+      "found_at": "2026-12-09T09:05:04.312000",
+      "source_row": 28,
+      "batch": 6,
+      "event_group": "messmer",
+      "kind": "political",
+      "provenance": "presse",
+      "summary": "Comparatif de presse. Les bénéficiaires des prix cibles sont précisés par la ligne 25. Les autres candidatures ne servent pas à qualifier Renaissance.",
+      "content_characters": 3838,
+      "truncated_in_export": false
+    },
+    {
+      "id": "re26-doc-29",
+      "title": "Présidentielle 2027 : les industriels mettent les candidats face au défi du « produire en France »",
+      "url": "https://www.gazdaujourdhui.fr/presidentielle-2027-les-industriels-mettent-les-candidats-face-au-defi-du-produire-en-france/",
+      "publisher": "gazdaujourdhui.fr",
+      "date": "",
+      "found_at": "2026-12-07T20:46:19.017000",
+      "source_row": 29,
+      "batch": 6,
+      "event_group": "france-industrie",
+      "kind": "political",
+      "provenance": "presse",
+      "summary": "Rencontre du 2 décembre. Fiscalité et délais rapportés par la presse. Les projections de RTE relèvent du contexte journalistique.",
+      "content_characters": 17382,
+      "truncated_in_export": false
+    },
+    {
+      "id": "re26-doc-33",
+      "title": "Gabriel Attal sur la sortie des fossiles à la COP31",
+      "url": "https://x.com/GabrielAttal/status/2124853320439214150",
+      "publisher": "x.com",
+      "date": "2026-11-23",
+      "found_at": "2026-11-23T15:20:53.533000",
+      "source_row": 33,
+      "batch": 6,
+      "event_group": "cop31",
+      "kind": "political",
+      "provenance": "source-primaire",
+      "summary": "Réaction personnelle au texte de la COP31. Distinguer sa prise de position du constat sur le déroulement des négociations.",
+      "content_characters": 1434,
+      "truncated_in_export": false
+    },
+    {
+      "id": "re26-doc-36",
+      "title": "Plus d’énergie décarbonée, plus vite, moins cher.",
+      "url": "https://www.agnespannierrunacher.fr/plus-denergie-decarbonee-plus-vite-moins-cher/",
+      "publisher": "agnespannierrunacher.fr",
+      "date": "",
+      "found_at": "2026-11-10T13:32:31.351000",
+      "source_row": 36,
+      "batch": 6,
+      "event_group": "couts",
+      "kind": "political",
+      "provenance": "source-primaire",
+      "summary": "Tribune sur les coûts et les filières industrielles. Les 900 TWh évoqués concernent les fossiles à remplacer, sans équivalence directe en demande électrique.",
+      "content_characters": 2474,
+      "truncated_in_export": false
+    },
+    {
+      "id": "re26-doc-37",
+      "title": "Garantir la stabilité des prix de l'électricité sur cinq ans",
+      "url": "https://attalpresident.fr/programme/mesures/stabilite-prix-electricite",
+      "publisher": "attalpresident.fr",
+      "date": "",
+      "found_at": "2026-10-31T06:57:08.420000",
+      "source_row": 37,
+      "batch": 6,
+      "event_group": "prix",
+      "kind": "political",
+      "provenance": "source-primaire",
+      "summary": "Engagement de stabilité sur cinq ans pour attirer usines et centres de calcul. Aucun tarif spécifique aux centres de données.",
+      "content_characters": 613,
+      "truncated_in_export": false
+    },
+    {
+      "id": "re26-doc-38",
+      "title": "Une loi de programmation économique, fiscale et énergétique sur dix ans",
+      "url": "https://attalpresident.fr/programme/mesures/loi-de-stabilite-fiscale",
+      "publisher": "attalpresident.fr",
+      "date": "",
+      "found_at": "2026-10-30T23:25:59.470000",
+      "source_row": 38,
+      "batch": 6,
+      "event_group": "programmation",
+      "kind": "political",
+      "provenance": "source-primaire",
+      "summary": "Visibilité des règles sur dix ans dès 2027. À distinguer de la stabilité des prix sur cinq ans et du plan d’investissement sectoriel.",
+      "content_characters": 1496,
+      "truncated_in_export": false
+    }
+  ],
+  "positions": [
+    {
+      "id": "re26-solaire",
+      "title": "Sandrine Le Feur — Sandrine Le Feur s’oppose à la baisse des tarifs de rachat déjà contractualisés. Elle propose avec ses collègues du groupe EPR de saisir le Conseil constitutionnel.",
+      "actor_id": "renaissance-sandrine-le-feur",
+      "actor_label": "Sandrine Le Feur",
+      "party_id": "renaissance",
+      "origin_organization": null,
+      "theme_ids": [
+        "photovoltaique",
+        "financement"
+      ],
+      "date": "2026-12-17",
+      "date_inferred": false,
+      "date_basis": "Date de l’intervention ou de la publication",
+      "scope": "individuelle",
+      "orientation": "defavorable",
+      "proposal": "Sandrine Le Feur s’oppose à la baisse des tarifs de rachat déjà contractualisés. Elle propose avec ses collègues du groupe EPR de saisir le Conseil constitutionnel.",
+      "arguments": "Elle souligne le risque pour les agriculteurs qui remboursent encore leurs installations en toiture. La publication ne confirme pas le dépôt du recours.",
+      "source_note": "Elle souligne le risque pour les agriculteurs qui remboursent encore leurs installations en toiture. La publication ne confirme pas le dépôt du recours.",
+      "quote": "nous proposons de saisir le Conseil constitutionnel",
+      "quote_status": "exact-extrait-du-fichier-source",
+      "status": "verified",
+      "source_ids": [
+        "re26-doc-2"
+      ],
+      "source_row": 2,
+      "event_group": "solaire-agricole",
+      "source_batch": 6
+    },
+    {
+      "id": "re26-rcf-solaire",
+      "title": "Agnès Pannier-Runacher — Elle alerte sur la perte de revenus agricoles et sur la remise en cause des engagements de l’État envers la filière solaire.",
+      "actor_id": "renaissance-agnes-pannier-runacher",
+      "actor_label": "Agnès Pannier-Runacher",
+      "party_id": "renaissance",
+      "origin_organization": null,
+      "theme_ids": [
+        "photovoltaique"
+      ],
+      "date": "2026-12-17",
+      "date_inferred": true,
+      "date_basis": "Date de collecte",
+      "scope": "individuelle",
+      "orientation": "defavorable",
+      "proposal": "Elle alerte sur la perte de revenus agricoles et sur la remise en cause des engagements de l’État envers la filière solaire.",
+      "arguments": "Extrait RCF à 0:41. Date de diffusion à confirmer.",
+      "source_note": "Extrait RCF à 0:41. Date de diffusion à confirmer.",
+      "quote": "retirer du revenu aux agriculteurs",
+      "quote_status": "exact-extrait-du-fichier-source",
+      "status": "pending",
+      "source_ids": [
+        "re26-doc-4"
+      ],
+      "source_row": 4,
+      "event_group": "rcf",
+      "source_batch": 6
+    },
+    {
+      "id": "re26-rcf-atome",
+      "title": "Agnès Pannier-Runacher — Elle voit dans la relance nucléaire un moyen de sortir des fossiles et évoque plus de 100 000 recrutements pour la filière.",
+      "actor_id": "renaissance-agnes-pannier-runacher",
+      "actor_label": "Agnès Pannier-Runacher",
+      "party_id": "renaissance",
+      "origin_organization": null,
+      "theme_ids": [
+        "nucleaire",
+        "reindustrialisation",
+        "souverainete-energetique"
+      ],
+      "date": "2026-12-17",
+      "date_inferred": true,
+      "date_basis": "Date de collecte",
+      "scope": "individuelle",
+      "orientation": "favorable",
+      "proposal": "Elle voit dans la relance nucléaire un moyen de sortir des fossiles et évoque plus de 100 000 recrutements pour la filière.",
+      "arguments": "RCF, 7:36. Le nombre de réacteurs figure dans la question du journaliste.",
+      "source_note": "RCF, 7:36. Le nombre de réacteurs figure dans la question du journaliste.",
+      "quote": "plus de 100 000 recrutements",
+      "quote_status": "exact-extrait-du-fichier-source",
+      "status": "pending",
+      "source_ids": [
+        "re26-doc-4",
+        "re26-doc-27"
+      ],
+      "source_row": 4,
+      "event_group": "rcf",
+      "source_batch": 6
+    },
+    {
+      "id": "re26-rcf-auto",
+      "title": "Agnès Pannier-Runacher — Elle juge probable la disparition à terme des voitures thermiques et insiste sur les avantages que les automobilistes trouvent à l’électrique.",
+      "actor_id": "renaissance-agnes-pannier-runacher",
+      "actor_label": "Agnès Pannier-Runacher",
+      "party_id": "renaissance",
+      "origin_organization": null,
+      "theme_ids": [
+        "mobilite-electrique",
+        "electrification"
+      ],
+      "date": "2026-12-17",
+      "date_inferred": true,
+      "date_basis": "Date de collecte",
+      "scope": "individuelle",
+      "orientation": "favorable",
+      "proposal": "Elle juge probable la disparition à terme des voitures thermiques et insiste sur les avantages que les automobilistes trouvent à l’électrique.",
+      "arguments": "RCF, 8:09 puis 9:05. Elle appelle à anticiper les tensions pétrolières et gazières sans fixer de date d’interdiction.",
+      "source_note": "RCF, 8:09 puis 9:05. Elle appelle à anticiper les tensions pétrolières et gazières sans fixer de date d’interdiction.",
+      "quote": "il ne faut jamais dire jamais",
+      "quote_status": "exact-extrait-du-fichier-source",
+      "status": "pending",
+      "source_ids": [
+        "re26-doc-4"
+      ],
+      "source_row": 4,
+      "event_group": "rcf",
+      "source_batch": 6
+    },
+    {
+      "id": "re26-eau",
+      "title": "Gabriel Attal — Économiser 1 000 milliards de litres d’eau par an d’ici 2035, réparer en priorité les 500 réseaux les plus vétustes, porter la réutilisation à 10 % et mutualiser les stockages.",
+      "actor_id": "renaissance-gabriel-attal",
+      "actor_label": "Gabriel Attal",
+      "party_id": "renaissance",
+      "origin_organization": null,
+      "theme_ids": [
+        "ressources-en-eau",
+        "adaptation-climatique"
+      ],
+      "date": "2026-12-17",
+      "date_inferred": true,
+      "date_basis": "Date de collecte",
+      "scope": "candidat",
+      "orientation": "favorable",
+      "proposal": "Économiser 1 000 milliards de litres d’eau par an d’ici 2035, réparer en priorité les 500 réseaux les plus vétustes, porter la réutilisation à 10 % et mutualiser les stockages.",
+      "arguments": "Livret, mesure 16. Un bouclier tarifaire sur l’eau est également proposé. Extrait partiel sans lien public.",
+      "source_note": "Livret, mesure 16. Un bouclier tarifaire sur l’eau est également proposé. Extrait partiel sans lien public.",
+      "quote": "500 réseaux les plus vétustes",
+      "quote_status": "exact-extrait-du-fichier-source",
+      "status": "pending",
+      "source_ids": [
+        "re26-doc-5"
+      ],
+      "source_row": 5,
+      "event_group": "messmer",
+      "source_batch": 6
+    },
+    {
+      "id": "re26-chaleur",
+      "title": "Gabriel Attal — Lancer en cinq ans l’adaptation de toutes les écoles et de tous les hôpitaux à la chaleur et créer un droit à la climatisation et à la rénovation.",
+      "actor_id": "renaissance-gabriel-attal",
+      "actor_label": "Gabriel Attal",
+      "party_id": "renaissance",
+      "origin_organization": null,
+      "theme_ids": [
+        "adaptation-climatique",
+        "climatisation-et-froid"
+      ],
+      "date": "2026-12-17",
+      "date_inferred": true,
+      "date_basis": "Date de collecte",
+      "scope": "candidat",
+      "orientation": "favorable",
+      "proposal": "Lancer en cinq ans l’adaptation de toutes les écoles et de tous les hôpitaux à la chaleur et créer un droit à la climatisation et à la rénovation.",
+      "arguments": "Livret, mesure 17. Le délai vise le lancement des travaux.",
+      "source_note": "Livret, mesure 17. Le délai vise le lancement des travaux.",
+      "quote": "Éradiquer les îlots de chaleur",
+      "quote_status": "exact-extrait-du-fichier-source",
+      "status": "pending",
+      "source_ids": [
+        "re26-doc-5"
+      ],
+      "source_row": 5,
+      "event_group": "messmer",
+      "source_batch": 6
+    },
+    {
+      "id": "re26-calcul",
+      "title": "Gabriel Attal — Faire passer la part européenne de la puissance de calcul mondiale de 3 % à 20 %, privilégier les modèles français dans les achats publics, réviser l’AI Act et créer une agence internationale de l’IA.",
+      "actor_id": "renaissance-gabriel-attal",
+      "actor_label": "Gabriel Attal",
+      "party_id": "renaissance",
+      "origin_organization": null,
+      "theme_ids": [
+        "ia-et-souverainete-numerique",
+        "data-centers-et-ia"
+      ],
+      "date": "2026-12-17",
+      "date_inferred": true,
+      "date_basis": "Date de collecte",
+      "scope": "candidat",
+      "orientation": "favorable",
+      "proposal": "Faire passer la part européenne de la puissance de calcul mondiale de 3 % à 20 %, privilégier les modèles français dans les achats publics, réviser l’AI Act et créer une agence internationale de l’IA.",
+      "arguments": "Livret partiel, mesures 33 et 34 notamment. Pas de puissance électrique ni de site annoncés.",
+      "source_note": "Livret partiel, mesures 33 et 34 notamment. Pas de puissance électrique ni de site annoncés.",
+      "quote": "Réviser l’AI Act européen",
+      "quote_status": "exact-extrait-du-fichier-source",
+      "status": "pending",
+      "source_ids": [
+        "re26-doc-5"
+      ],
+      "source_row": 5,
+      "event_group": "messmer",
+      "source_batch": 6
+    },
+    {
+      "id": "re26-minerais",
+      "title": "Gabriel Attal — Diversifier les fournisseurs de métaux critiques par la diplomatie, lancer un inventaire minier fin 2027 et accélérer les projets de lithium en Alsace et dans le Massif central.",
+      "actor_id": "renaissance-gabriel-attal",
+      "actor_label": "Gabriel Attal",
+      "party_id": "renaissance",
+      "origin_organization": null,
+      "theme_ids": [
+        "souverainete-energetique",
+        "reindustrialisation",
+        "electrification"
+      ],
+      "date": "2026-12-17",
+      "date_inferred": true,
+      "date_basis": "Date de collecte",
+      "scope": "candidat",
+      "orientation": "favorable",
+      "proposal": "Diversifier les fournisseurs de métaux critiques par la diplomatie, lancer un inventaire minier fin 2027 et accélérer les projets de lithium en Alsace et dans le Massif central.",
+      "arguments": "Sécurisation diplomatique des approvisionnements, distincte de l’extraction nationale.",
+      "source_note": "",
+      "quote": "sécuriser les approvisionnements et à diversifier les fournisseurs",
+      "quote_status": "exact-extrait-du-fichier-source",
+      "status": "verified",
+      "source_ids": [
+        "re26-doc-6",
+        "re26-doc-11",
+        "re26-doc-25",
+        "re26-doc-5"
+      ],
+      "source_row": 6,
+      "event_group": "minerais",
+      "source_batch": 6
+    },
+    {
+      "id": "re26-occasion",
+      "title": "Gabriel Attal — Étendre le leasing social et le bonus aux voitures électriques d’occasion, proposer un leasing aux travailleurs de première ligne et déployer des bornes dans toute la France.",
+      "actor_id": "renaissance-gabriel-attal",
+      "actor_label": "Gabriel Attal",
+      "party_id": "renaissance",
+      "origin_organization": null,
+      "theme_ids": [
+        "mobilite-electrique",
+        "electrification"
+      ],
+      "date": "2026-12-17",
+      "date_inferred": true,
+      "date_basis": "Date de collecte",
+      "scope": "candidat",
+      "orientation": "favorable",
+      "proposal": "Étendre le leasing social et le bonus aux voitures électriques d’occasion, proposer un leasing aux travailleurs de première ligne et déployer des bornes dans toute la France.",
+      "arguments": "Extension des aides à l’occasion et déploiement des bornes. Le 23 septembre concerne le plan pour les travailleurs de première ligne.",
+      "source_note": "",
+      "quote": "le bonus électrique aux véhicules électriques d'occasion",
+      "quote_status": "exact-extrait-du-fichier-source",
+      "status": "verified",
+      "source_ids": [
+        "re26-doc-8",
+        "re26-doc-7",
+        "re26-doc-25"
+      ],
+      "source_row": 8,
+      "event_group": "mobilite",
+      "source_batch": 6
+    },
+    {
+      "id": "re26-ges",
+      "title": "Gabriel Attal — Diviser par deux les émissions de gaz à effet de serre en dix ans en investissant conjointement dans le nucléaire et les renouvelables.",
+      "actor_id": "renaissance-gabriel-attal",
+      "actor_label": "Gabriel Attal",
+      "party_id": "renaissance",
+      "origin_organization": null,
+      "theme_ids": [
+        "ppe-et-snbc",
+        "nucleaire"
+      ],
+      "date": "2026-12-17",
+      "date_inferred": true,
+      "date_basis": "Date de collecte",
+      "scope": "candidat",
+      "orientation": "favorable",
+      "proposal": "Diviser par deux les émissions de gaz à effet de serre en dix ans en investissant conjointement dans le nucléaire et les renouvelables.",
+      "arguments": "Objectif de division par deux des émissions en dix ans. Aucune année de référence ajoutée.",
+      "source_note": "",
+      "quote": "réduire de moitié les émissions de gaz à effet de serre en dix ans",
+      "quote_status": "exact-extrait-du-fichier-source",
+      "status": "verified",
+      "source_ids": [
+        "re26-doc-9"
+      ],
+      "source_row": 9,
+      "event_group": "climat",
+      "source_batch": 6
+    },
+    {
+      "id": "re26-achats",
+      "title": "Gabriel Attal — Relocaliser une partie des productions critiques, dont les composants électroniques, et favoriser les fournisseurs français et européens dans les achats publics.",
+      "actor_id": "renaissance-gabriel-attal",
+      "actor_label": "Gabriel Attal",
+      "party_id": "renaissance",
+      "origin_organization": null,
+      "theme_ids": [
+        "reindustrialisation",
+        "souverainete-energetique"
+      ],
+      "date": "2026-12-17",
+      "date_inferred": true,
+      "date_basis": "Date de collecte",
+      "scope": "candidat",
+      "orientation": "favorable",
+      "proposal": "Relocaliser une partie des productions critiques, dont les composants électroniques, et favoriser les fournisseurs français et européens dans les achats publics.",
+      "arguments": "Relocalisations ciblées et préférence dans les achats publics. Les matières premières recoupent les lignes 6 et 12.",
+      "source_note": "",
+      "quote": "la préférence française et européenne dans les achats publics",
+      "quote_status": "exact-extrait-du-fichier-source",
+      "status": "verified",
+      "source_ids": [
+        "re26-doc-10",
+        "re26-doc-13"
+      ],
+      "source_row": 10,
+      "event_group": "industrie",
+      "source_batch": 6
+    },
+    {
+      "id": "re26-cuivre",
+      "title": "Gabriel Attal — Couvrir à terme 30 % des besoins en matières premières par le réemploi et le recyclage. Développer le raffinage européen, prolonger la vie des équipements et remplacer le cuivre par de l’aluminium dans certains réseaux.",
+      "actor_id": "renaissance-gabriel-attal",
+      "actor_label": "Gabriel Attal",
+      "party_id": "renaissance",
+      "origin_organization": null,
+      "theme_ids": [
+        "reseaux-electriques-et-grt",
+        "sobriete",
+        "reindustrialisation"
+      ],
+      "date": "2026-12-17",
+      "date_inferred": true,
+      "date_basis": "Date de collecte",
+      "scope": "candidat",
+      "orientation": "favorable",
+      "proposal": "Couvrir à terme 30 % des besoins en matières premières par le réemploi et le recyclage. Développer le raffinage européen, prolonger la vie des équipements et remplacer le cuivre par de l’aluminium dans certains réseaux.",
+      "arguments": "Le texte ne précise ni les réseaux concernés ni les volumes de métal substituables.",
+      "source_note": "Le texte ne précise ni les réseaux concernés ni les volumes de métal substituables.",
+      "quote": "utiliser de l'aluminium à la place du cuivre dans certains réseaux",
+      "quote_status": "exact-extrait-du-fichier-source",
+      "status": "verified",
+      "source_ids": [
+        "re26-doc-12",
+        "re26-doc-10",
+        "re26-doc-25"
+      ],
+      "source_row": 12,
+      "event_group": "recyclage",
+      "source_batch": 6
+    },
+    {
+      "id": "re26-europe",
+      "title": "Gabriel Attal — Développer les interconnexions et le stockage entre pays européens volontaires et financer l’adaptation climatique par une dette commune.",
+      "actor_id": "renaissance-gabriel-attal",
+      "actor_label": "Gabriel Attal",
+      "party_id": "renaissance",
+      "origin_organization": null,
+      "theme_ids": [
+        "interconnexions",
+        "flexibilite",
+        "financement",
+        "adaptation-climatique"
+      ],
+      "date": "2026-12-17",
+      "date_inferred": true,
+      "date_basis": "Date de collecte",
+      "scope": "candidat",
+      "orientation": "favorable",
+      "proposal": "Développer les interconnexions et le stockage entre pays européens volontaires et financer l’adaptation climatique par une dette commune.",
+      "arguments": "Interconnexions, stockage et dette commune pour l’adaptation. Aucun ouvrage ni volume d’échanges annoncé.",
+      "source_note": "",
+      "quote": "interconnexions et stockage de l'énergie",
+      "quote_status": "exact-extrait-du-fichier-source",
+      "status": "verified",
+      "source_ids": [
+        "re26-doc-13"
+      ],
+      "source_row": 13,
+      "event_group": "europe",
+      "source_batch": 6
+    },
+    {
+      "id": "re26-e85",
+      "title": "Gabriel Attal — Faire prendre en charge par l’État la moitié du coût d’installation des boîtiers de conversion au superéthanol E85.",
+      "actor_id": "renaissance-gabriel-attal",
+      "actor_label": "Gabriel Attal",
+      "party_id": "renaissance",
+      "origin_organization": null,
+      "theme_ids": [
+        "prix-des-carburants"
+      ],
+      "date": "2026-12-17",
+      "date_inferred": true,
+      "date_basis": "Date de collecte",
+      "scope": "candidat",
+      "orientation": "favorable",
+      "proposal": "Faire prendre en charge par l’État la moitié du coût d’installation des boîtiers de conversion au superéthanol E85.",
+      "arguments": "Aide sur le coût du boîtier E85 installé, distincte des aides à l’électrique.",
+      "source_note": "",
+      "quote": "la moitié du coût d'installation d'un boîtier E85",
+      "quote_status": "exact-extrait-du-fichier-source",
+      "status": "verified",
+      "source_ids": [
+        "re26-doc-14"
+      ],
+      "source_row": 14,
+      "event_group": "carburants",
+      "source_batch": 6
+    },
+    {
+      "id": "re26-geo",
+      "title": "Gabriel Attal — Multiplier par cinq les capacités géothermiques de chauffage et de rafraîchissement d’ici 2035. Doubler les aides à 160 M€ par an dès 2027 et former des professionnels dès cette année-là.",
+      "actor_id": "renaissance-gabriel-attal",
+      "actor_label": "Gabriel Attal",
+      "party_id": "renaissance",
+      "origin_organization": null,
+      "theme_ids": [
+        "geoenergie-geothermie",
+        "climatisation-et-froid",
+        "financement"
+      ],
+      "date": "2026-12-17",
+      "date_inferred": true,
+      "date_basis": "Date de collecte",
+      "scope": "candidat",
+      "orientation": "favorable",
+      "proposal": "Multiplier par cinq les capacités géothermiques de chauffage et de rafraîchissement d’ici 2035. Doubler les aides à 160 M€ par an dès 2027 et former des professionnels dès cette année-là.",
+      "arguments": "La campagne propose de redéployer des budgets sous-utilisés, notamment dans la biomasse.",
+      "source_note": "La campagne propose de redéployer des budgets sous-utilisés, notamment dans la biomasse.",
+      "quote": "multiplier par cinq les capacités de production d'ici 2035",
+      "quote_status": "exact-extrait-du-fichier-source",
+      "status": "verified",
+      "source_ids": [
+        "re26-doc-19",
+        "re26-doc-20",
+        "re26-doc-15",
+        "re26-doc-17",
+        "re26-doc-18",
+        "re26-doc-5"
+      ],
+      "source_row": 19,
+      "event_group": "geoenergie",
+      "source_batch": 6
+    },
+    {
+      "id": "re26-forages",
+      "title": "Gabriel Attal — Alléger les règles des forages peu profonds et répondre en moins de 90 jours à toute demande de subvention géothermique.",
+      "actor_id": "renaissance-gabriel-attal",
+      "actor_label": "Gabriel Attal",
+      "party_id": "renaissance",
+      "origin_organization": null,
+      "theme_ids": [
+        "geoenergie-geothermie"
+      ],
+      "date": "2026-12-17",
+      "date_inferred": true,
+      "date_basis": "Date de collecte",
+      "scope": "candidat",
+      "orientation": "favorable",
+      "proposal": "Alléger les règles des forages peu profonds et répondre en moins de 90 jours à toute demande de subvention géothermique.",
+      "arguments": "Le délai porte sur la réponse administrative, sans garantie de financement.",
+      "source_note": "Le délai porte sur la réponse administrative, sans garantie de financement.",
+      "quote": "une réponse en moins de 90 jours",
+      "quote_status": "exact-extrait-du-fichier-source",
+      "status": "verified",
+      "source_ids": [
+        "re26-doc-18",
+        "re26-doc-17",
+        "re26-doc-20"
+      ],
+      "source_row": 18,
+      "event_group": "geoenergie",
+      "source_batch": 6
+    },
+    {
+      "id": "re26-historique",
+      "title": "Agnès Pannier-Runacher — Elle estime qu’aligner le prix de fourniture sur celui du nucléaire historique renchérirait l’électricité pour les ménages et les entreprises.",
+      "actor_id": "renaissance-agnes-pannier-runacher",
+      "actor_label": "Agnès Pannier-Runacher",
+      "party_id": "renaissance",
+      "origin_organization": null,
+      "theme_ids": [
+        "prix-de-lelectricite",
+        "nucleaire"
+      ],
+      "date": "2026-06-23",
+      "date_inferred": false,
+      "date_basis": "Date de l’intervention ou de la publication",
+      "scope": "individuelle",
+      "orientation": "defavorable",
+      "proposal": "Elle estime qu’aligner le prix de fourniture sur celui du nucléaire historique renchérirait l’électricité pour les ménages et les entreprises.",
+      "arguments": "Réponse à Fabien Roussel au colloque UFE du 23 juin 2026. La comparaison porte sur les prix de fourniture de 2025.",
+      "source_note": "Réponse à Fabien Roussel au colloque UFE du 23 juin 2026. La comparaison porte sur les prix de fourniture de 2025.",
+      "quote": "au niveau du prix du nucléaire historique, le prix augmenterait",
+      "quote_status": "exact-extrait-du-fichier-source",
+      "status": "verified",
+      "source_ids": [
+        "ufe-20260623-pannier-runacher"
+      ],
+      "source_row": 21,
+      "event_group": "ufe",
+      "source_batch": 6
+    },
+    {
+      "id": "re26-medef",
+      "title": "Agnès Pannier-Runacher — Elle évoque un prix de fourniture de 50 € sous condition d’investissements dans le nucléaire, les renouvelables, l’efficacité et la sobriété.",
+      "actor_id": "renaissance-agnes-pannier-runacher",
+      "actor_label": "Agnès Pannier-Runacher",
+      "party_id": "renaissance",
+      "origin_organization": null,
+      "theme_ids": [
+        "prix-de-lelectricite",
+        "nucleaire",
+        "sobriete"
+      ],
+      "date": "2026-12-15",
+      "date_inferred": true,
+      "date_basis": "Date de collecte",
+      "scope": "individuelle",
+      "orientation": "favorable",
+      "proposal": "Elle évoque un prix de fourniture de 50 € sous condition d’investissements dans le nucléaire, les renouvelables, l’efficacité et la sobriété.",
+      "arguments": "À 35:50, prix de fourniture évoqué sans unité de volume ni date certaine. Ne pas l’assimiler à l’objectif du candidat.",
+      "source_note": "À 35:50, prix de fourniture évoqué sans unité de volume ni date certaine. Ne pas l’assimiler à l’objectif du candidat.",
+      "quote": "50 € prix de fourniture de l’électricité",
+      "quote_status": "exact-extrait-du-fichier-source",
+      "status": "pending",
+      "source_ids": [
+        "re26-doc-23"
+      ],
+      "source_row": 23,
+      "event_group": "medef",
+      "source_batch": 6
+    },
+    {
+      "id": "re26-hague",
+      "title": "Maud Bregeon — Au nom du gouvernement, elle défend une simplification juridique pour accélérer le projet Aval du futur à La Hague et préserver la maîtrise du cycle du combustible.",
+      "actor_id": "independant-maud-bregeon",
+      "actor_label": "Maud Bregeon",
+      "party_id": null,
+      "origin_organization": "Gouvernement",
+      "theme_ids": [
+        "nucleaire",
+        "souverainete-energetique"
+      ],
+      "date": "2026-12-14",
+      "date_inferred": false,
+      "date_basis": "Date de l’intervention ou de la publication",
+      "scope": "gouvernement",
+      "orientation": "favorable",
+      "proposal": "Au nom du gouvernement, elle défend une simplification juridique pour accélérer le projet Aval du futur à La Hague et préserver la maîtrise du cycle du combustible.",
+      "arguments": "Publication du 14 décembre relayant une intervention au Sénat. Le gain de temps annoncé est de l’ordre d’un an.",
+      "source_note": "Publication du 14 décembre relayant une intervention au Sénat. Le gain de temps annoncé est de l’ordre d’un an.",
+      "quote": "nous simplifions le cadre juridique",
+      "quote_status": "exact-extrait-du-fichier-source",
+      "status": "verified",
+      "source_ids": [
+        "re26-doc-24"
+      ],
+      "source_row": 24,
+      "event_group": "la-hague",
+      "source_batch": 6
+    },
+    {
+      "id": "re26-fossiles",
+      "title": "Gabriel Attal — Le plan Messmer II vise une hausse de 10 % de la consommation électrique d’ici 2028 en substitution au pétrole et au gaz, puis une part des fossiles de 40 % en 2030 et d’environ 30 % en 2035, avant la neutralité carbone en 2050.",
+      "actor_id": "renaissance-gabriel-attal",
+      "actor_label": "Gabriel Attal",
+      "party_id": "renaissance",
+      "origin_organization": null,
+      "theme_ids": [
+        "electrification",
+        "souverainete-energetique",
+        "ppe-et-snbc"
+      ],
+      "date": "2026-12-11",
+      "date_inferred": true,
+      "date_basis": "Date de collecte",
+      "scope": "candidat",
+      "orientation": "favorable",
+      "proposal": "Le plan Messmer II vise une hausse de 10 % de la consommation électrique d’ici 2028 en substitution au pétrole et au gaz, puis une part des fossiles de 40 % en 2030 et d’environ 30 % en 2035, avant la neutralité carbone en 2050.",
+      "arguments": "Source principale sur les usages, le mix et les prix. 30 % de fossiles en 2035 ici, 29 % dans le graphique du livret et moins de 30 % aux lignes 10 et 16. La base de calcul des 10 % n’est pas précisée.",
+      "source_note": "Source principale sur les usages, le mix et les prix. 30 % de fossiles en 2035 ici, 29 % dans le graphique du livret et moins de 30 % aux lignes 10 et 16. La base de calcul des 10 % n’est pas précisée.",
+      "quote": "la consommation d'électricité doit augmenter de 10 % en remplaçant le pétrole et le gaz",
+      "quote_status": "exact-extrait-du-fichier-source",
+      "status": "verified",
+      "source_ids": [
+        "re26-doc-25",
+        "re26-doc-5",
+        "re26-doc-10",
+        "re26-doc-16",
+        "re26-doc-28"
+      ],
+      "source_row": 25,
+      "event_group": "messmer",
+      "source_batch": 6
+    },
+    {
+      "id": "re26-usages",
+      "title": "Gabriel Attal — Électrifier les poids lourds, développer les pompes à chaleur, la géothermie et les réseaux de chaleur et réduire le gaspillage en commençant par l’État.",
+      "actor_id": "renaissance-gabriel-attal",
+      "actor_label": "Gabriel Attal",
+      "party_id": "renaissance",
+      "origin_organization": null,
+      "theme_ids": [
+        "electrification",
+        "mobilite-electrique",
+        "sobriete",
+        "geoenergie-geothermie"
+      ],
+      "date": "2026-12-11",
+      "date_inferred": true,
+      "date_basis": "Date de collecte",
+      "scope": "candidat",
+      "orientation": "favorable",
+      "proposal": "Électrifier les poids lourds, développer les pompes à chaleur, la géothermie et les réseaux de chaleur et réduire le gaspillage en commençant par l’État.",
+      "arguments": "Source principale sur les usages, le mix et les prix. 30 % de fossiles en 2035 ici, 29 % dans le graphique du livret et moins de 30 % aux lignes 10 et 16.",
+      "source_note": "",
+      "quote": "électrifier les poids lourds",
+      "quote_status": "exact-extrait-du-fichier-source",
+      "status": "verified",
+      "source_ids": [
+        "re26-doc-25",
+        "re26-doc-5"
+      ],
+      "source_row": 25,
+      "event_group": "messmer",
+      "source_batch": 6
+    },
+    {
+      "id": "re26-reacteurs",
+      "title": "Gabriel Attal — Confirmer la commande de 14 EPR2 et construire en série pour viser un réacteur par an. Développer aussi de petits réacteurs modulaires.",
+      "actor_id": "renaissance-gabriel-attal",
+      "actor_label": "Gabriel Attal",
+      "party_id": "renaissance",
+      "origin_organization": null,
+      "theme_ids": [
+        "nucleaire",
+        "reindustrialisation"
+      ],
+      "date": "2026-12-10",
+      "date_inferred": false,
+      "date_basis": "Date de l’intervention ou de la publication",
+      "scope": "candidat",
+      "orientation": "favorable",
+      "proposal": "Confirmer la commande de 14 EPR2 et construire en série pour viser un réacteur par an. Développer aussi de petits réacteurs modulaires.",
+      "arguments": "Entretien du 10 décembre reproduit par la campagne. Le rythme de construction visé ne constitue pas un calendrier de mise en service.",
+      "source_note": "Entretien du 10 décembre reproduit par la campagne. Le rythme de construction visé ne constitue pas un calendrier de mise en service.",
+      "quote": "un réacteur par an, les construire en série",
+      "quote_status": "exact-extrait-du-fichier-source",
+      "status": "verified",
+      "source_ids": [
+        "re26-doc-26",
+        "re26-doc-25",
+        "re26-doc-5",
+        "re26-doc-28"
+      ],
+      "source_row": 26,
+      "event_group": "nucleaire",
+      "source_batch": 6
+    },
+    {
+      "id": "re26-mix",
+      "title": "Gabriel Attal — Accélérer aussi l’hydraulique, le solaire, l’éolien, les gaz renouvelables et la géoénergie.",
+      "actor_id": "renaissance-gabriel-attal",
+      "actor_label": "Gabriel Attal",
+      "party_id": "renaissance",
+      "origin_organization": null,
+      "theme_ids": [
+        "hydraulique",
+        "photovoltaique",
+        "geoenergie-geothermie"
+      ],
+      "date": "2026-12-11",
+      "date_inferred": true,
+      "date_basis": "Date de collecte",
+      "scope": "candidat",
+      "orientation": "favorable",
+      "proposal": "Accélérer aussi l’hydraulique, le solaire, l’éolien, les gaz renouvelables et la géoénergie.",
+      "arguments": "La fiche ne distingue pas éolien terrestre et éolien en mer.",
+      "source_note": "La fiche ne distingue pas éolien terrestre et éolien en mer.",
+      "quote": "L'hydraulique, le solaire, l'éolien, les gaz renouvelables et la géoénergie doivent accélérer aussi.",
+      "quote_status": "exact-extrait-du-fichier-source",
+      "status": "verified",
+      "source_ids": [
+        "re26-doc-25"
+      ],
+      "source_row": 25,
+      "event_group": "messmer",
+      "source_batch": 6
+    },
+    {
+      "id": "re26-tarifs",
+      "title": "Gabriel Attal — Le plan Messmer II vise 75 €/MWh pour les ménages et moins de 50 €/MWh pour les entreprises.",
+      "actor_id": "renaissance-gabriel-attal",
+      "actor_label": "Gabriel Attal",
+      "party_id": "renaissance",
+      "origin_organization": null,
+      "theme_ids": [
+        "prix-de-lelectricite",
+        "electrification"
+      ],
+      "date": "2026-12-11",
+      "date_inferred": true,
+      "date_basis": "Date de collecte",
+      "scope": "candidat",
+      "orientation": "favorable",
+      "proposal": "Le plan Messmer II vise 75 €/MWh pour les ménages et moins de 50 €/MWh pour les entreprises.",
+      "arguments": "Objectifs de prix de l’électricité. La fiche ne précise ni la fiscalité applicable ni le mécanisme de fixation. Ces montants ne sont pas des coûts de construction.",
+      "source_note": "Objectifs de prix de l’électricité. La fiche ne précise ni la fiscalité applicable ni le mécanisme de fixation. Ces montants ne sont pas des coûts de construction.",
+      "quote": "un mégawattheure à 75 euros pour les ménages",
+      "quote_status": "exact-extrait-du-fichier-source",
+      "status": "verified",
+      "source_ids": [
+        "re26-doc-25",
+        "re26-doc-5"
+      ],
+      "source_row": 25,
+      "event_group": "messmer",
+      "source_batch": 6
+    },
+    {
+      "id": "re26-industrie",
+      "title": "Gabriel Attal — Selon Gaz d’aujourd’hui, il veut plafonner les impôts de production à 3 % de la valeur ajoutée, généraliser l’accord tacite après deux mois de silence administratif et limiter la durée cumulée des recours à dix-huit mois.",
+      "actor_id": "renaissance-gabriel-attal",
+      "actor_label": "Gabriel Attal",
+      "party_id": "renaissance",
+      "origin_organization": null,
+      "theme_ids": [
+        "reindustrialisation"
+      ],
+      "date": "2026-12-02",
+      "date_inferred": false,
+      "date_basis": "Date de l’intervention ou de la publication",
+      "scope": "candidat",
+      "orientation": "favorable",
+      "proposal": "Selon Gaz d’aujourd’hui, il veut plafonner les impôts de production à 3 % de la valeur ajoutée, généraliser l’accord tacite après deux mois de silence administratif et limiter la durée cumulée des recours à dix-huit mois.",
+      "arguments": "France Industrie, 2 décembre. Compte rendu de presse, sans extension déduite aux procédures de raccordement.",
+      "source_note": "France Industrie, 2 décembre. Compte rendu de presse, sans extension déduite aux procédures de raccordement.",
+      "quote": "plafonner à dix-huit mois la durée cumulée des recours",
+      "quote_status": "exact-extrait-du-fichier-source",
+      "status": "pending",
+      "source_ids": [
+        "re26-doc-29"
+      ],
+      "source_row": 29,
+      "event_group": "france-industrie",
+      "source_batch": 6
+    },
+    {
+      "id": "re26-formation",
+      "title": "Gabriel Attal — Former tôt à l’IA et permettre aux actifs de se former en cours de carrière. Le livret de campagne vise 20 millions de salariés, y compris dans les TPE et PME.",
+      "actor_id": "renaissance-gabriel-attal",
+      "actor_label": "Gabriel Attal",
+      "party_id": "renaissance",
+      "origin_organization": null,
+      "theme_ids": [
+        "ia-et-souverainete-numerique"
+      ],
+      "date": "2026-12-04",
+      "date_inferred": false,
+      "date_basis": "Date de l’intervention ou de la publication",
+      "scope": "candidat",
+      "orientation": "favorable",
+      "proposal": "Former tôt à l’IA et permettre aux actifs de se former en cours de carrière. Le livret de campagne vise 20 millions de salariés, y compris dans les TPE et PME.",
+      "arguments": "Débat à 9:27. Le chiffre provient uniquement du livret partiel.",
+      "source_note": "Débat à 9:27. Le chiffre provient uniquement du livret partiel.",
+      "quote": "la formation est un enjeu absolument clé",
+      "quote_status": "exact-extrait-du-fichier-source",
+      "status": "pending",
+      "source_ids": [
+        "cb3-afe6ba6b-f90c-4b75-b07a-afe5e35adc7b",
+        "re26-doc-5"
+      ],
+      "source_row": 30,
+      "event_group": "debat-ia",
+      "source_batch": 6
+    },
+    {
+      "id": "re26-puces",
+      "title": "Gabriel Attal — Concentrer les efforts européens sur les maillons critiques de l’IA, notamment les puces et les modèles. Mobiliser l’épargne européenne pour financer les jeunes entreprises grâce à l’union des marchés de capitaux.",
+      "actor_id": "renaissance-gabriel-attal",
+      "actor_label": "Gabriel Attal",
+      "party_id": "renaissance",
+      "origin_organization": null,
+      "theme_ids": [
+        "ia-et-souverainete-numerique",
+        "data-centers-et-ia",
+        "financement"
+      ],
+      "date": "2026-12-04",
+      "date_inferred": false,
+      "date_basis": "Date de l’intervention ou de la publication",
+      "scope": "candidat",
+      "orientation": "favorable",
+      "proposal": "Concentrer les efforts européens sur les maillons critiques de l’IA, notamment les puces et les modèles. Mobiliser l’épargne européenne pour financer les jeunes entreprises grâce à l’union des marchés de capitaux.",
+      "arguments": "Transcription partielle, 1:05:24 et 1:21:39. Il ne prône pas une autonomie sur toute la chaîne.",
+      "source_note": "Transcription partielle, 1:05:24 et 1:21:39. Il ne prône pas une autonomie sur toute la chaîne.",
+      "quote": "moi je défends l’union des marchés de capitaux",
+      "quote_status": "exact-extrait-du-fichier-source",
+      "status": "pending",
+      "source_ids": [
+        "cb3-afe6ba6b-f90c-4b75-b07a-afe5e35adc7b",
+        "re26-doc-13"
+      ],
+      "source_row": 30,
+      "event_group": "debat-ia",
+      "source_batch": 6
+    },
+    {
+      "id": "re26-cop",
+      "title": "Gabriel Attal — Il approuve le refus de signer un texte de la COP31 qui, selon lui, omettait la sortie des fossiles. Il défend l’électrification des voitures et de l’industrie.",
+      "actor_id": "renaissance-gabriel-attal",
+      "actor_label": "Gabriel Attal",
+      "party_id": "renaissance",
+      "origin_organization": null,
+      "theme_ids": [
+        "electrification",
+        "mobilite-electrique",
+        "reindustrialisation"
+      ],
+      "date": "2026-11-23",
+      "date_inferred": false,
+      "date_basis": "Date de l’intervention ou de la publication",
+      "scope": "candidat",
+      "orientation": "favorable",
+      "proposal": "Il approuve le refus de signer un texte de la COP31 qui, selon lui, omettait la sortie des fossiles. Il défend l’électrification des voitures et de l’industrie.",
+      "arguments": "Réaction personnelle au texte de la COP31. Distinguer sa prise de position du constat sur le déroulement des négociations.",
+      "source_note": "",
+      "quote": "électrifier nos usages, nos voitures, notre industrie",
+      "quote_status": "exact-extrait-du-fichier-source",
+      "status": "verified",
+      "source_ids": [
+        "re26-doc-33"
+      ],
+      "source_row": 33,
+      "event_group": "cop31",
+      "source_batch": 6
+    },
+    {
+      "id": "re26-couts",
+      "title": "Agnès Pannier-Runacher — Elle propose de simplifier les projets et de limiter la surinterprétation des règles européennes pour réduire les coûts de production et stabiliser les prix industriels.",
+      "actor_id": "renaissance-agnes-pannier-runacher",
+      "actor_label": "Agnès Pannier-Runacher",
+      "party_id": "renaissance",
+      "origin_organization": null,
+      "theme_ids": [
+        "prix-de-lelectricite",
+        "reindustrialisation",
+        "nucleaire",
+        "photovoltaique"
+      ],
+      "date": "2026-11-10",
+      "date_inferred": true,
+      "date_basis": "Date de collecte",
+      "scope": "individuelle",
+      "orientation": "favorable",
+      "proposal": "Elle propose de simplifier les projets et de limiter la surinterprétation des règles européennes pour réduire les coûts de production et stabiliser les prix industriels.",
+      "arguments": "Tribune sur les coûts et les filières industrielles. Les 900 TWh évoqués concernent les fossiles à remplacer, sans équivalence directe en demande électrique.",
+      "source_note": "Tribune sur les coûts et les filières industrielles. Les 900 TWh évoqués concernent les fossiles à remplacer, sans équivalence directe en demande électrique.",
+      "quote": "Pour baisser les prix, nous devons accélérer les projets et les simplifier",
+      "quote_status": "exact-extrait-du-fichier-source",
+      "status": "verified",
+      "source_ids": [
+        "re26-doc-36"
+      ],
+      "source_row": 36,
+      "event_group": "couts",
+      "source_batch": 6
+    },
+    {
+      "id": "re26-filieres",
+      "title": "Agnès Pannier-Runacher — Elle souhaite développer en France les filières des câbles, des batteries, des véhicules électriques, des composants, du nucléaire et de l’hydrogène.",
+      "actor_id": "renaissance-agnes-pannier-runacher",
+      "actor_label": "Agnès Pannier-Runacher",
+      "party_id": "renaissance",
+      "origin_organization": null,
+      "theme_ids": [
+        "reindustrialisation",
+        "reseaux-electriques-et-grt",
+        "hydrogene-et-electrolyse",
+        "mobilite-electrique"
+      ],
+      "date": "2026-11-10",
+      "date_inferred": true,
+      "date_basis": "Date de collecte",
+      "scope": "individuelle",
+      "orientation": "favorable",
+      "proposal": "Elle souhaite développer en France les filières des câbles, des batteries, des véhicules électriques, des composants, du nucléaire et de l’hydrogène.",
+      "arguments": "Tribune sur les coûts et les filières industrielles. Les 900 TWh évoqués concernent les fossiles à remplacer, sans équivalence directe en demande électrique.",
+      "source_note": "",
+      "quote": "notre politique énergétique doit être une politique industrielle",
+      "quote_status": "exact-extrait-du-fichier-source",
+      "status": "verified",
+      "source_ids": [
+        "re26-doc-36"
+      ],
+      "source_row": 36,
+      "event_group": "couts",
+      "source_batch": 6
+    },
+    {
+      "id": "re26-stabilite",
+      "title": "Gabriel Attal — Garantir aux entreprises des prix de l’électricité stables sur cinq ans pour attirer des usines et des centres de calcul en France.",
+      "actor_id": "renaissance-gabriel-attal",
+      "actor_label": "Gabriel Attal",
+      "party_id": "renaissance",
+      "origin_organization": null,
+      "theme_ids": [
+        "prix-de-lelectricite",
+        "data-centers-et-ia",
+        "reindustrialisation"
+      ],
+      "date": "2026-10-31",
+      "date_inferred": true,
+      "date_basis": "Date de collecte",
+      "scope": "candidat",
+      "orientation": "favorable",
+      "proposal": "Garantir aux entreprises des prix de l’électricité stables sur cinq ans pour attirer des usines et des centres de calcul en France.",
+      "arguments": "Engagement de stabilité sur cinq ans pour attirer usines et centres de calcul. Aucun tarif spécifique aux centres de données.",
+      "source_note": "Engagement de stabilité sur cinq ans pour attirer usines et centres de calcul. Aucun tarif spécifique aux centres de données.",
+      "quote": "stabilité des prix de l'électricité pour les cinq prochaines années",
+      "quote_status": "exact-extrait-du-fichier-source",
+      "status": "verified",
+      "source_ids": [
+        "re26-doc-37"
+      ],
+      "source_row": 37,
+      "event_group": "prix",
+      "source_batch": 6
+    },
+    {
+      "id": "re26-loi",
+      "title": "Gabriel Attal — Proposer dès 2027 une loi de programmation économique, fiscale et énergétique sur dix ans pour donner aux ménages et aux entreprises une visibilité sur les prix.",
+      "actor_id": "renaissance-gabriel-attal",
+      "actor_label": "Gabriel Attal",
+      "party_id": "renaissance",
+      "origin_organization": null,
+      "theme_ids": [
+        "prix-de-lelectricite",
+        "reindustrialisation"
+      ],
+      "date": "2026-10-30",
+      "date_inferred": true,
+      "date_basis": "Date de collecte",
+      "scope": "candidat",
+      "orientation": "favorable",
+      "proposal": "Proposer dès 2027 une loi de programmation économique, fiscale et énergétique sur dix ans pour donner aux ménages et aux entreprises une visibilité sur les prix.",
+      "arguments": "Visibilité des règles sur dix ans dès 2027. À distinguer de la stabilité des prix sur cinq ans et du plan d’investissement sectoriel.",
+      "source_note": "Visibilité des règles sur dix ans dès 2027. À distinguer de la stabilité des prix sur cinq ans et du plan d’investissement sectoriel.",
+      "quote": "une loi de programmation qui fixe les règles pour dix ans",
+      "quote_status": "exact-extrait-du-fichier-source",
+      "status": "verified",
+      "source_ids": [
+        "re26-doc-38"
+      ],
+      "source_row": 38,
+      "event_group": "programmation",
+      "source_batch": 6
+    }
+  ],
+  "augmentations": [
+    {
+      "position_id": "cb-expr-009-2",
+      "source_ids": [
+        "re26-doc-16",
+        "re26-doc-3",
+        "re26-doc-22"
+      ],
+      "quote": "Gabriel Attal veut réunir les meilleurs ingénieurs européens autour de la fusion nucléaire."
+    },
+    {
+      "position_id": "cb3-expr-020-1",
+      "source_ids": [
+        "re26-doc-7",
+        "re26-doc-5"
+      ],
+      "quote": "une voiture électrique française à 10 000 euros"
+    },
+    {
+      "position_id": "cb3-expr-060-1",
+      "source_ids": [
+        "re26-doc-5"
+      ],
+      "quote": ""
+    }
+  ],
+  "metrics": {
+    "input_rows": 37,
+    "political_expressions": 32,
+    "new_sources": 31
+  }
+}

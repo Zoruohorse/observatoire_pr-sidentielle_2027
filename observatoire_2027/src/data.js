@@ -122,6 +122,33 @@ export async function load(){
     }
   }
 
+  // Renaissance : rattacher les documents complémentaires aux expressions existantes.
+  const responseRE=await fetch(new URL('../data/updates/renaissance_20261218.json',import.meta.url),{cache:'no-store'});
+  if(!responseRE.ok)throw Error('Corpus Renaissance introuvable : '+responseRE.status);
+  const re=await responseRE.json();
+  if(re.audit?.length!==37||re.sources?.length!==31||re.positions?.length!==32||re.augmentations?.length!==3)
+    throw Error('Corpus Renaissance incomplet.');
+  for(const kind of ['sources','positions']){
+    const used=new Set(data[kind].map(x=>x.id));
+    for(const entry of re[kind]){
+      if(!entry.id||used.has(entry.id))throw Error('Doublon Renaissance : '+entry.id);
+      used.add(entry.id);
+      data[kind].push(entry);
+    }
+  }
+  for(const extra of re.augmentations){
+    const p=data.positions.find(x=>x.id===extra.position_id);
+    if(!p||extra.source_ids.some(id=>!data.sources.some(s=>s.id===id)))
+      throw Error('Référence Renaissance inconnue : '+extra.position_id);
+    p.source_ids=[...new Set(extra.quote?[...extra.source_ids,...p.source_ids]:[...p.source_ids,...extra.source_ids])];
+    if(extra.quote){
+      p.quote=extra.quote;
+      p.quote_status='exact-extrait-du-fichier-source';
+      p.status='verified';
+      p.source_note='Proposition confirmée par la fiche de campagne citée en premier, dont provient l’extrait. La date affichée reste celle du relevé initial.';
+    }
+  }
+
   // Les compléments liés aux articles déjà capitalisés ne créent pas de nouvelles prises de position.
   const positionsById=new Map(data.positions.map(x=>[x.id,x]));
   for(const supplement of batches.flatMap(c=>c.source_augmentations||[])){
@@ -172,6 +199,7 @@ export async function load(){
   if(data.audit.length!==328)throw Error('Journal historique d’audit incomplet : 328 lignes attendues.');
   data.audit.push(...ufe.audit.map(item=>({...item,batch_index:5,batch_label:'Colloque UFE (23 juin 2026)'})));
   if(data.audit.length!==337)throw Error('Journal cumulatif incomplet : 337 lignes attendues.');
+  data.audit.push(...re.audit.map(item=>({...item,batch_index:6,batch_label:'Renaissance · 18 décembre 2026'})));
   data.metrics={
     input_rows:data.audit.length,
     unique_curebot_urls:new Set(data.sources.filter(x=>/^https?:/.test(x.url||'')).map(x=>x.url)).size,
@@ -181,9 +209,9 @@ export async function load(){
     impacts:data.impacts.length,
     signals:data.signals.length,
     dates_inferred_from_extraction:data.positions.filter(p=>p.date_inferred).length,
-    batch_details:[...batches.map(c=>c.metrics),ufe.metrics],
+    batch_details:[...batches.map(c=>c.metrics),ufe.metrics,re.metrics],
     unique_source_references:data.sources.length,
-    source_merges_across_batches:batches.reduce((n,c)=>n+(c.source_augmentations||[]).length,0),
+    source_merges_across_batches:re.augmentations.length+batches.reduce((n,c)=>n+(c.source_augmentations||[]).length,0),
     cumulative_resource_rows:data.audit.length,
     influence_relations:data.relations.filter(r=>r.status==='verified').length,
     influence_public_sources:influence.sources.length+complement.sources.length,
