@@ -329,10 +329,27 @@ function actorEvidence(x,expressions){
  <div class="detail-source-list"><strong>Sources disponibles pour ce profil ou ses expressions</strong><div class="evidence-links">${citationLinks(ids)}</div></div>
  </div></details>`;
 }
+function actorIdentity(x,expressions){
+ const appointments=x.appointments||[];
+ const org=x.origin_organization||appointments.find(a=>a.organization&&a.organization!==x.party_id)?.organization;
+ const label=org||({rn:'Rassemblement national',lr:'Les Républicains',pcf:'Parti communiste français'})[x.party_id]||(x.party_id?name('parties',x.party_id):'');
+ const badge=partyLabels[x.party_id];
+ const affiliation=label?`<span class="scope-origin ${partyClass(x.party_id,org||'')}" data-party="${e(x.party_id||'')}">${badge&&badge!==label?`<span class="party-badge">${e(badge)}</span>`:''}<span class="scope-party-name">${e(label)}</span></span>`:'';
+ let role=/^Intervenant (politique — expression sectorielle|extérieur aux forces politiques suivies)$/.test(x.role)?'':x.role;
+ if(appointments.length&&x.status==='à vérifier'){
+  const roles=appointments.filter(a=>a.scope!=='Mention dans la cartographie'&&a.role);
+  if(roles.length)role=[...new Set(roles.map(a=>[a.scope,a.role].filter(Boolean).join(' — ')))].slice(0,2).join(' · ');
+  if(role)role+=' (à confirmer)';
+ }
+ const themes=[...new Set(expressions.flatMap(p=>p.theme_ids||[]))].map(id=>get('themes',id)?.name).filter(Boolean).slice(0,3);
+ const summary=role||(themes.length?'Sujets abordés : '+themes.join(' · '):'Fonction non renseignée');
+ return `<div class="detail-attribution">${affiliation}<span class="detail-speaker">${e(summary)}</span></div>`;
+}
 function actorEditorialPage(x){
  const expressions=sort(D.positions.filter(p=>positionMentionsActor(p,x.id)));
  return `<h1 class="detail-editorial-title">${e(x.name)}</h1>
  <article class="panel editorial-panel documented-profile actor-editorial-panel">
+ ${actorIdentity(x,expressions)}
  ${actorEvidence(x,expressions)}
  </article>`;
 }
